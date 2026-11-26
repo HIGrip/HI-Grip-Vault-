@@ -16,7 +16,9 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-11-05-briefing-performance-days]]
 - [[Agent Werk & Kwaliteit Overzicht]]
 - [[Compliance To-Do Lijst]]
-- [[Feedback & Iteratie Log]]
+- [[08_Operations_Agent/Feedback & Iteratie Log|08_Operations_Agent/Feedback & Iteratie Log]]
+- [[08_Operations_Agent/Feedback & Iteratie Log|08_Operations_Agent/Feedback & Iteratie Log]]
+- [[08_Operations_Agent/Feedback & Iteratie Log|08_Operations_Agent/Feedback & Iteratie Log]]
 - [[Leerregels per Agent]]
 - [[Stappenplan — Verdere Bouw]]
 - [[Sterrenbeoordeling]]
@@ -27,9 +29,13 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-11-02]]
 - [[2026-11-16]]
 
+### Vault-controle
+- [[2026-11-19]]
+
 ### Vault-onderhoud
 - [[2026-11-10]]
 - [[2026-11-16-computerpaden-verwijderd]]
+- [[2026-11-24]]
 
 ### _archief
 - [[Stappenplan — Verdere Bouw (Claude Code-tijd)]]

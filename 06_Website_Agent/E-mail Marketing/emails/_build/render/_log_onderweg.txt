@@ -1,0 +1,30 @@
+   vandaag: CTA https://voorbeeld.invalid/track/3SHIG0001042 2x als href
+   los-pakket: CTA https://voorbeeld.invalid/track/3SHIG0001046 2x als href
+   deelzending-geen-naam: CTA https://voorbeeld.invalid/track/JVGL0001044A 2x als href
+   geen-tracking: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+== uitvoer: OK
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\onderweg\V2--vandaag.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 32 tekens (voorbeeld: Vandaag binnen: bestelling #1042)
+   INFO   preheader 63 tekens (langste tak, voorbeeld: Je pakket is vandaag onderweg naar je deur. Zo mis je het niet.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\onderweg\V2--los-pakket.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 32 tekens (voorbeeld: Vandaag binnen: bestelling #1046)
+   INFO   preheader 63 tekens (langste tak, voorbeeld: Je pakket is vandaag onderweg naar je deur. Zo mis je het niet.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\onderweg\V2--deelzending-geen-naam.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 32 tekens (voorbeeld: Vandaag binnen: bestelling #1044)
+   INFO   preheader 63 tekens (langste tak, voorbeeld: Je pakket is vandaag onderweg naar je deur. Zo mis je het niet.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\onderweg\V2--geen-tracking.html
+   OK
+   INFO   onderwerp 32 tekens (voorbeeld: Vandaag binnen: bestelling #1043)
+   INFO   preheader 63 tekens (langste tak, voorbeeld: Je pakket is vandaag onderweg naar je deur. Zo mis je het niet.)
+   shot V2--vandaag--390.png  scrollWidth 390 OK
+   shot V2--vandaag--800.png  scrollWidth 800 OK
+   shot V2--deelzending-geen-naam--390.png  scrollWidth 390 OK
+   shot V2--deelzending-geen-naam--800.png  scrollWidth 800 OK
+   shot V2--geen-tracking--390.png  scrollWidth 390 OK
+   shot V2--geen-tracking--800.png  scrollWidth 800 OK

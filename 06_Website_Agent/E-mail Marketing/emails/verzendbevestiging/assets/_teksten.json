@@ -1,0 +1,38 @@
+{
+ "higrip-verzendbevestiging-knop-volgen.jpg": {
+  "soort": "tekst",
+  "tekst": "Volg je pakket",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-verzendbevestiging-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Bevestigd Verzonden Bezorgd",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-verzendbevestiging-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "JE PAKKET IS ONDERWEG.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-verzendbevestiging-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je bestelling is de deur uit. Hieronder zie je wat erin zit, waar hij heen gaat en hoe je hem volgt.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-verzendbevestiging-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Klopt je adres niet of heb je een vraag over je zending? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-verzendbevestiging-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je bestelling op higrip.nl is verzonden. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ }
+}

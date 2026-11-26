@@ -1,0 +1,86 @@
+{
+ "higrip-betaling-mislukt-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "NIETS AFGESCHREVEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-betaling-mislukt-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je betaling kwam niet door, dus er is niets van je rekening gegaan. Met één klik probeer je het opnieuw.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-betaling-mislukt-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Besteld Betalen Verzenden",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-betaling-mislukt-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Probeer opnieuw te betalen",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-betaling-mislukt-lijst.jpg": {
+  "soort": "tekst",
+  "tekst": "ZO LOS JE HET OP Klik op de knop hierboven Je komt op de pagina van je bestelling. Kies je betaalmethode Lukt het weer niet? Kies een andere, of mail ons. Klaar Na je betaling gaat je bestelling binnen 1 werkdag de deur uit.",
+  "w": 335,
+  "h": 238
+ },
+ "higrip-betaling-mislukt-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Lukt betalen ook de tweede keer niet? Mail ons op info@higrip.nl met je bestelnummer, dan zoeken we het uit. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-betaling-mislukt-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat de betaling van je bestelling bij HÏ Grip niet is gelukt. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-betaling-mislukt-final-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "OEPS, ER IS IETS MISGEGAAN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-betaling-mislukt-final-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je betaling is niet gelukt. Bekijk je bestelling en rond hem af, nu het nog kan.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-betaling-mislukt-final-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Rond je bestelling af",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-betaling-mislukt-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Oeps, er is iets misgegaan.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-betaling-mislukt-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je betaling is niet gelukt. Bekijk je bestelling en rond hem af, nu het nog kan.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-betaling-mislukt-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Rond je bestelling af",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-betaling-mislukt-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Lukt betalen ook de tweede keer niet? Mail ons op info@higrip.nl met je bestelnummer, dan zoeken we het uit. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

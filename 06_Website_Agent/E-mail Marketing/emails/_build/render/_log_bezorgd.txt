@@ -1,0 +1,22 @@
+   bezorgd: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+   deelzending-geen-naam: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+   geen-tracking: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+== uitvoer: OK
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorgd\V2--bezorgd.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Ze zijn er: bestelling #1042)
+   INFO   preheader 85 tekens (langste tak, voorbeeld: Je gripsokken zijn bezorgd. Niet gevonden of maat niet goed? Het antwoord staat erin.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorgd\V2--deelzending-geen-naam.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Ze zijn er: bestelling #1044)
+   INFO   preheader 85 tekens (langste tak, voorbeeld: Je gripsokken zijn bezorgd. Niet gevonden of maat niet goed? Het antwoord staat erin.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorgd\V2--geen-tracking.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Ze zijn er: bestelling #1043)
+   INFO   preheader 85 tekens (langste tak, voorbeeld: Je gripsokken zijn bezorgd. Niet gevonden of maat niet goed? Het antwoord staat erin.)
+   shot V2--bezorgd--390.png  scrollWidth 390 OK
+   shot V2--bezorgd--800.png  scrollWidth 800 OK
+   shot V2--deelzending-geen-naam--390.png  scrollWidth 390 OK
+   shot V2--deelzending-geen-naam--800.png  scrollWidth 800 OK
+   shot V2--geen-tracking--390.png  scrollWidth 390 OK
+   shot V2--geen-tracking--800.png  scrollWidth 800 OK

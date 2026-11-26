@@ -7,7 +7,7 @@ bijgewerkt: 2026-11-20
 
 # Bron: copywriting-video's (samenvatting en afweging)
 
-> Eigen samenvatting, geen transcript. Opgesteld door Denzel op verzoek van Lars (20-11-2026). Basis voor de skill `higrip-copywriting` (concept v0.1). Review door Social Agent, toets door Content-QA en akkoord Lars staan nog open.
+> Eigen samenvatting, geen transcript. Opgesteld door Denzel op verzoek van Lars (20-11-2026). Basis voor de skill `higrip-copywriting`. Stand 26-11-2026: v1.0 definitief (review Social, QA GOED door Website, akkoord Lars 26-11-2026), geïnstalleerd voor Social, Website en Ads.
 
 ## Bronnen
 
@@ -70,3 +70,5 @@ Beide komen uit de Amerikaanse/Australische direct-response-wereld (verkopen via
 ## Open punten
 
 - Copy Bank (regel 45) noemt nog 'De keuze van 3000+ sporters'; Feiten & Actuele Staat schrijft 3500+ voor (besluit Lars 11-10-2026). Voor de Social Agent om te corrigeren, na akkoord.
+
+> Map: [[04 Social Agent — Index]]

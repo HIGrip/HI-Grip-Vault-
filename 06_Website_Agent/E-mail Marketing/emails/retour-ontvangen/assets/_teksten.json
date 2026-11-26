@@ -1,0 +1,68 @@
+{
+ "higrip-retour-ontvangen-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "BINNEN. JIJ BENT KLAAR.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-retour-ontvangen-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je retour is bij ons binnen. Je hoeft niets meer te doen, de rest regelen wij.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retour-ontvangen-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Opgestuurd Ontvangen Terugbetaald",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-retour-ontvangen-stappen.jpg": {
+  "soort": "tekst",
+  "tekst": "1 Wij controleren je retour Daar hoef jij niets voor te doen. 2 Wij betalen je terug Daarover krijg je een aparte mail.",
+  "w": 335,
+  "h": 144
+ },
+ "higrip-retour-ontvangen-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vraag over je retour of over je terugbetaling? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-retour-ontvangen-usp-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Status Mijn bestelling",
+  "w": 110,
+  "h": 84
+ },
+ "higrip-retour-ontvangen-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat we je retour voor een bestelling op higrip.nl ontvingen. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-retour-ontvangen-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Retour binnen.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-retour-ontvangen-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Na de controle betalen we terug. Daarover krijg je een aparte mail.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retour-ontvangen-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Opgestuurd en ontvangen. Daarna: terugbetaald.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-retour-ontvangen-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vragen over je retour? Mail naar info@higrip.nl of antwoord op deze mail. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 154
+ }
+}

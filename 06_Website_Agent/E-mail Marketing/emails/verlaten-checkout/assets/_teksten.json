@@ -1,0 +1,99 @@
+{
+ "higrip-verlaten-checkout-foto.jpg": {
+  "soort": "foto",
+  "tekst": "Twee witte HÏ Grip-gripsokken met het zwarte grippatroon op de zool, op een zwarte achtergrond",
+  "w": 552,
+  "h": 300,
+  "bron": "Productfoto's/PERFORMANCE GRIP SOCKS/IMG_1566.JPG"
+ },
+ "higrip-verlaten-checkout-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "KLAAR VOOR DE VOLGENDE MOVE?",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-verlaten-checkout-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je selectie wacht nog op je. Rond af, dan gaat je bestelling binnen 1 werkdag de deur uit.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-verlaten-checkout-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Gekozen Checkout Afrekenen",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-verlaten-checkout-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga verder met afrekenen",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-verlaten-checkout-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Twijfel je nog over je maat of heb je een andere vraag? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-verlaten-checkout-usp-gratis.jpg": {
+  "soort": "tekst",
+  "tekst": "Gratis vanaf €35",
+  "w": 110,
+  "h": 84
+ },
+ "higrip-verlaten-checkout-link-afmelden.jpg": {
+  "soort": "tekst",
+  "tekst": "Afmelden",
+  "w": 61,
+  "h": 20
+ },
+ "higrip-verlaten-checkout-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je bij HÏ Grip een bestelling bent begonnen maar nog niet hebt afgerekend. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-verlaten-checkout-final-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "HÉ, JE BENT IETS VERGETEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-verlaten-checkout-final-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Maar geen zorgen, ik heb je winkelwagen voor je bewaard.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-verlaten-checkout-final-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Terug naar je winkelwagen",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-verlaten-checkout-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Hé, je bent iets vergeten.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-verlaten-checkout-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Maar geen zorgen, ik heb je winkelwagen voor je bewaard.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-verlaten-checkout-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Terug naar je winkelwagen",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-verlaten-checkout-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Twijfel je nog over je maat of heb je een andere vraag? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

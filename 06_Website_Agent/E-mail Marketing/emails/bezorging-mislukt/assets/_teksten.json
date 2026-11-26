@@ -1,0 +1,62 @@
+{
+ "higrip-bezorging-mislukt-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "JE PAKKET WACHT OP JE.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-bezorging-mislukt-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Geen zorgen. De bezorging lukte deze keer niet. Hieronder zie je waar je pakket staat en hoe je het alsnog krijgt.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-bezorging-mislukt-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Verzonden Bezorgpoging Bij jou",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-bezorging-mislukt-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Klopt je adres niet of kom je er niet uit? Mail ons op info@higrip.nl met je bestelnummer, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-bezorging-mislukt-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat de bezorging van je bestelling op higrip.nl niet lukte. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-bezorging-mislukt-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Bezorging niet gelukt.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-bezorging-mislukt-v4-intro-tracking.jpg": {
+  "soort": "tekst",
+  "tekst": "In de track & trace zie je wat er nu met je pakket gebeurt, bijvoorbeeld een nieuwe poging of een afhaalpunt.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-bezorging-mislukt-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Op je bestelpagina zie je de laatste status van je pakket.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bezorging-mislukt-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Verzonden. Nu: bezorgpoging. Daarna: bij jou.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-bezorging-mislukt-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Klopt je adres niet of kom je er niet uit? Mail naar info@higrip.nl met je bestelnummer. Je kunt ook op deze mail antwoorden. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

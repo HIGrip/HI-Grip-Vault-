@@ -1,0 +1,24 @@
+   nieuwe-code: CTA https://voorbeeld.invalid/track/3SHIG0001042X 2x als href
+   twee-pakketten: CTA https://voorbeeld.invalid/track/JVGL0001044A 2x als href
+   geen-url: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+== uitvoer: OK
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendupdate\V2--nieuwe-code.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 39 tekens (voorbeeld: Je pakket heeft een nieuwe trackingcode)
+   INFO   preheader 77 tekens (langste tak, voorbeeld: Niets aan de hand: hetzelfde pakket, alleen een nieuwe code om het te volgen.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendupdate\V2--twee-pakketten.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 39 tekens (voorbeeld: Je pakket heeft een nieuwe trackingcode)
+   INFO   preheader 77 tekens (langste tak, voorbeeld: Niets aan de hand: hetzelfde pakket, alleen een nieuwe code om het te volgen.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendupdate\V2--geen-url.html
+   OK
+   INFO   onderwerp 39 tekens (voorbeeld: Je pakket heeft een nieuwe trackingcode)
+   INFO   preheader 77 tekens (langste tak, voorbeeld: Niets aan de hand: hetzelfde pakket, alleen een nieuwe code om het te volgen.)
+   shot V2--nieuwe-code--390.png  scrollWidth 390 OK
+   shot V2--nieuwe-code--800.png  scrollWidth 800 OK
+   shot V2--twee-pakketten--390.png  scrollWidth 390 OK
+   shot V2--twee-pakketten--800.png  scrollWidth 800 OK
+   shot V2--geen-url--390.png  scrollWidth 390 OK
+   shot V2--geen-url--800.png  scrollWidth 800 OK

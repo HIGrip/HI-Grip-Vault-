@@ -1,0 +1,75 @@
+{
+ "higrip-kortingscode-verloopt-foto.jpg": {
+  "soort": "foto",
+  "tekst": "Een witte HÏ Grip-gripsok met het grippatroon op de zool, in het licht op een zwarte achtergrond",
+  "w": 552,
+  "h": 260,
+  "bron": "Productfoto's/PERFORMANCE GRIP SOCKS/IMG_1551.JPG"
+ },
+ "higrip-kortingscode-verloopt-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "JE CODE WERKT NOG.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-kortingscode-verloopt-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Eén klik op de knop en je code wordt bij het afrekenen automatisch toegepast. Overtypen hoeft niet.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-kortingscode-verloopt-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Gebruik je code",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-kortingscode-verloopt-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Twijfel je nog over je maat? Mail ons op info@higrip.nl, dan helpen we je kiezen. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 154
+ },
+ "higrip-kortingscode-verloopt-link-shop.jpg": {
+  "soort": "tekst",
+  "tekst": "Shop",
+  "w": 32,
+  "h": 20
+ },
+ "higrip-kortingscode-verloopt-link-afmelden.jpg": {
+  "soort": "tekst",
+  "tekst": "Afmelden",
+  "w": 61,
+  "h": 20
+ },
+ "higrip-kortingscode-verloopt-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je een kortingscode van HÏ Grip hebt en je aangemeld bent voor onze mails. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-kortingscode-verloopt-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Je code is nog geldig.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-kortingscode-verloopt-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Even een seintje van mij: je hebt nog een kortingscode tegoed.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-kortingscode-verloopt-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Shop met je code",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-kortingscode-verloopt-v4-klaar.jpg": {
+  "soort": "tekst",
+  "tekst": "Je code staat dan al klaar bij het afrekenen. Werkt dat niet, vul hem dan zelf in.",
+  "w": 335,
+  "h": 52
+ }
+}

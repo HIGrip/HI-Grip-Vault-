@@ -1,0 +1,84 @@
+# Account bevestigd (Shopify > Instellingen > Meldingen > Klantmeldingen > Customer account welcome).
+# Bouwen: py -3.12 bouw.py account-bevestigd
+import basis as b
+import account_extra as x
+
+NAAM = "account-bevestigd"
+REDEN = "Je ontvangt deze e-mail omdat je een account hebt geactiveerd op higrip.nl."
+ACCOUNT = "{{ shop.url }}/account"
+SHOP = "{{ shop.url }}"
+PRELUDE = ('{%- comment -%} HÏ Grip account bevestigd, gebouwd met emails/_build. Variabelen: customer.first_name, shop.url. '
+           '[CHECK] /account is het standaardpad van Shopify; higrip.nl/account stuurt op 24-11-2026 door naar de nieuwe klantaccounts. '
+           'Of Shopify deze welkomstmail bij nieuwe klantaccounts verstuurt is niet bevestigd. {%- endcomment -%}\n'
+           + x.PRELUDE_KLANT)
+
+USP = [("1 werkdag", "verzonden", b.VERZENDBELEID), ("30 dagen", "retour", b.RETOURBELEID), ("&euro;35", "gratis verzending vanaf", b.VERZENDBELEID)]
+
+
+def versie_a():
+    """A, veilig: Shopify-standaard (welkom, knop) in de stijl van de referentie, plus de vaste beloftes uit Feiten."""
+    rijen = [
+        b.logo_rij(),
+        b.kop("Welkom bij HÏ Grip",
+              intro_html=b.voornaam_aanhef(na=", je account is actief. ", zonder="Je account is actief. ") + "Je bestellingen en adressen staan vanaf nu op één plek.",
+              meta_html="Account actief"),
+        b.cta_rij(ACCOUNT, "Naar je account", breedte=230),
+        b.usp_strip(USP, pad_boven="4px"),
+        x.vragen(),
+        b.footer(REDEN),
+    ]
+    return dict(onderwerp="Welkom bij HÏ Grip, je account is actief",
+                preheader="Je bestellingen en adressen staan vanaf nu op één plek.",
+                titel="Welkom bij HÏ Grip", rijen=rijen)
+
+
+def versie_b():
+    """B, psychologisch: bezitseffect. Laat zien wat er al voor je klaarstaat, zodat het account meteen van jou voelt."""
+    tijd = b.tijdlijn([
+        (True, "Je bestellingen", "Volg ze en bekijk ze later terug."),
+        (True, "Je adressen", "Bewaard, zodat je ze niet opnieuw zoekt."),
+        (True, "Je eigen login", "Inloggen met je e-mailadres en wachtwoord."),
+    ])
+    rijen = [
+        b.logo_rij(),
+        b.kop("Je account is actief",
+              intro_html=b.voornaam_aanhef(na=", welkom. ", zonder="Welkom. ") + "Dit staat nu voor je klaar.",
+              meta_html="Account HÏ Grip"),
+        b.kaart(b.label("Van jou") + '<div style="height:6px;line-height:6px;font-size:0;">&nbsp;</div>' + tijd, pad_boven="32px"),
+        b.cta_rij(ACCOUNT, "Naar je account", breedte=230),
+        b.tekst_rij("Binnen 1 werkdag verzonden en 30 dagen om te retourneren. " + b.tekstlink(b.VERZENDBELEID, "Verzending") + " &middot; "
+                    + b.tekstlink(b.RETOURBELEID, "Retourneren"), pad="0 40px 0", grootte=14, align="center"),
+        x.vragen(),
+        b.footer(REDEN),
+    ]
+    return dict(onderwerp="Je account is actief. Dit staat klaar",
+                preheader="Je bestellingen, je adressen en je eigen login. Alles op één plek.",
+                titel="Je account is actief | HÏ Grip", rijen=rijen)
+
+
+def versie_c():
+    """C, gedurfd: merk eerst. Links uitgelijnd, grote welkomstkop, social proof uit Feiten als held, knop naar de shop."""
+    bewijs = ('<tr><td class="px" style="padding:32px 40px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" '
+              'style="border-top:1px solid ' + b.LINE + ';border-bottom:1px solid ' + b.LINE + ';"><tr>'
+              '<td valign="middle" class="keep-volt" style="padding:20px 0;font-size:44px;line-height:46px;font-weight:800;color:' + b.VOLT + ';white-space:nowrap;width:1%;">3500+</td>'
+              '<td valign="middle" style="padding:20px 0 20px 18px;font-size:15px;line-height:22px;color:' + b.MUTED + ';">'
+              '<span class="keep-white" style="color:' + b.WHITE + ';font-weight:600;">sporters gingen je voor.</span><br>Welkom erbij.</td>'
+              '</tr></table></td></tr>')
+    rijen = [
+        b.topbalk("Account actief"),
+        b.kop("Welkom in het team",
+              intro_html=b.voornaam_aanhef(na=", je account op higrip.nl is actief. ", zonder="Je account op higrip.nl is actief. ") + "Wij leggen de basis, jij presteert.",
+              align="left", pad="44px 40px 0", klasse="h1xl", grootte=48),
+        bewijs,
+        b.usp_strip(USP, pad_boven="16px"),
+        b.cta_rij(SHOP, "Naar de shop", breedte=210, pad="32px 40px 8px", align="left"),
+        b.tekst_rij("Je bestellingen en adressen vind je altijd onder Account op higrip.nl.", pad="16px 40px 0", grootte=14),
+        x.vragen(pad="12px 40px 0", align="left"),
+        b.footer(REDEN),
+    ]
+    return dict(onderwerp="Welkom in het team",
+                preheader="Je account op higrip.nl is actief. De keuze van 3500+ sporters.",
+                titel="Welkom in het team | HÏ Grip", rijen=rijen)
+
+
+VERSIES = {"A": versie_a, "B": versie_b, "C": versie_c}

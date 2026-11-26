@@ -1,7 +1,7 @@
 ---
 id: 2026-11-23-funnel-ga4-verkeersbronnen
 titel: "Funnel en verkeersbronnen — waar komt verkeer vandaan en waar lopen we klanten mis"
-kerntitel: "Organic Search verdient, Paid Social levert 0 aankopen, en 44% van het verkeer komt uit het buitenland"
+kerntitel: "Organic Search verdient, Paid Social geeft 0 aankopen, 44% verkeer uit buitenland"
 datum: 2026-11-23
 bron: los
 routine: ""

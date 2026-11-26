@@ -1,0 +1,50 @@
+{
+ "higrip-onderweg-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "VANDAAG BINNEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-onderweg-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je pakket is vandaag onderweg naar je deur. Zorg dat iemand kan opendoen, dan mis je het niet.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-onderweg-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Verzonden Vandaag Bezorgd",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-onderweg-thuis.jpg": {
+  "soort": "tekst",
+  "tekst": "Niet thuis? Bij de vervoerder zie je welke opties je hebt, zoals de buren of een afhaalpunt.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-onderweg-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Is je pakket vandaag niet gekomen of heb je een vraag? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-onderweg-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat de vervoerder meldt dat je bestelling vandaag wordt bezorgd. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-onderweg-final-knop-trackentrace.jpg": {
+  "soort": "tekst",
+  "tekst": "Bekijk track & trace",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-onderweg-final-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Ik heb goed nieuws: je pakket komt vandaag naar je deur. Zorg dat iemand kan opendoen, dan mis je het niet.",
+  "w": 335,
+  "h": 78
+ }
+}

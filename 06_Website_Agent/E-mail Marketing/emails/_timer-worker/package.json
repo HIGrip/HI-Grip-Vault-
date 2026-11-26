@@ -1,0 +1,9 @@
+{
+  "name": "higrip-timer-worker",
+  "private": true,
+  "type": "module",
+  "description": "Aftellende timer (GIF) voor de mail kortingscode-verloopt van HÏ Grip",
+  "scripts": {
+    "test": "node test/lokaal.mjs"
+  }
+}

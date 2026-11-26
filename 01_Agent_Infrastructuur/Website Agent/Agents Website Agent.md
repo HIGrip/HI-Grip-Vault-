@@ -8,6 +8,8 @@ status: concept
 
 > **Brand Core (00):** [[Feiten & Actuele Staat]] · [[Brand Voice & Tone of Voice]] · [[01 Agent Infrastructuur — Index]]
 
+**Copywriting (akkoord Lars, 26-11-2026):** laad bij elke tekst voor HÏ Grip (caption, advertentie, pagina, mail) de skill `higrip-copywriting` (v1.0). Werkwijze, geen merkregels; vault en Brand Core gaan altijd voor. Naslag: getoetste stijlreferenties van sportmerken in de skill, bestand `references/stijlreferenties-sportmerken.md`.
+
 Basisregels: [[user]]. Briefing-opbouw: [[Opdrachtprotocol]]. Merkregels: zie bovenstaande links en skill `higrip-vault`. Feiten (prijzen, aantallen, ID's, thema-ID's) staan hier nooit; haal ze gericht uit de Brand Core of uit `shopify theme list`.
 
 ## 1. Hoofdagent: Website Agent

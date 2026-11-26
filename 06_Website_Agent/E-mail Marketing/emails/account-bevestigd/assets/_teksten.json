@@ -1,0 +1,93 @@
+{
+ "higrip-account-bevestigd-kicker.jpg": {
+  "soort": "tekst",
+  "tekst": "/// Je staat in de selectie",
+  "w": 335,
+  "h": 24
+ },
+ "higrip-account-bevestigd-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "WELKOM IN HET TEAM.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-account-bevestigd-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Wij leggen de basis, jij presteert.",
+  "w": 335,
+  "h": 26
+ },
+ "higrip-account-bevestigd-foto.jpg": {
+  "soort": "foto",
+  "tekst": "Drie tennissers op een gravelbaan met rackets, van onderen gezien, met witte HÏ Grip-gripsokken",
+  "w": 552,
+  "h": 300,
+  "bron": "Campagnes _ Events/FOTO'S TVB OPEN 2026/20260719-KC8A0087.jpg"
+ },
+ "higrip-account-bevestigd-getal.jpg": {
+  "soort": "tekst",
+  "tekst": "3500+ sporters gingen je voor. Nu speel jij mee.",
+  "w": 335,
+  "h": 150
+ },
+ "higrip-account-bevestigd-schema-verzonden.jpg": {
+  "soort": "tekst",
+  "tekst": "1 Snelle aftrap Binnen 1 werkdag verzonden.",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-account-bevestigd-schema-retour.jpg": {
+  "soort": "tekst",
+  "tekst": "30 Wisselen mag 30 dagen om te retourneren.",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-account-bevestigd-schema-gratis.jpg": {
+  "soort": "tekst",
+  "tekst": "€35 Gratis verzending Vanaf een bestelling van €35.",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-account-bevestigd-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Naar de shop",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-account-bevestigd-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Fijn dat je erbij bent. Je bestellingen en adressen vind je vanaf nu onder Account op higrip.nl. Vraag over je maat? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 202
+ },
+ "higrip-account-bevestigd-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je een account hebt geactiveerd op higrip.nl. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-account-bevestigd-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Welkom bij HÏ Grip.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-account-bevestigd-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je bestellingen en adressen staan vanaf nu op één plek.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-account-bevestigd-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Naar je account",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-account-bevestigd-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vragen? Mail naar info@higrip.nl. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 130
+ }
+}

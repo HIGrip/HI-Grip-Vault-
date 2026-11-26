@@ -1,0 +1,68 @@
+{
+ "higrip-bestelling-geannuleerd-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "BESTELLING GEANNULEERD.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-bestelling-geannuleerd-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "We versturen niets. Hieronder lees je wat er met je geld gebeurt.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bestelling-geannuleerd-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Klopt dit niet of heb je een vraag? Mail ons op info@higrip.nl met je bestelnummer, dan zoeken we het uit. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-bestelling-geannuleerd-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je bestelling op higrip.nl is geannuleerd. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-bestelling-geannuleerd-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Bestelling geannuleerd.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-bestelling-geannuleerd-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "We versturen niets. Hieronder lees je wat er met je geld gebeurt.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bestelling-geannuleerd-v4-geld-terug.jpg": {
+  "soort": "tekst",
+  "tekst": "Hoe snel het op je rekening staat, hangt af van je bank.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bestelling-geannuleerd-v4-geld-niet.jpg": {
+  "soort": "tekst",
+  "tekst": "Je betaling is vervallen. Je betaalt niets voor deze bestelling.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bestelling-geannuleerd-v4-geld-deels.jpg": {
+  "soort": "tekst",
+  "tekst": "Een deel is teruggestort. Op je bestelpagina zie je welk bedrag.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bestelling-geannuleerd-v4-geld-open.jpg": {
+  "soort": "tekst",
+  "tekst": "We regelen de terugbetaling en sturen je een bevestiging zodra die verwerkt is.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bestelling-geannuleerd-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Klopt dit niet of heb je een vraag? Mail ons op info@higrip.nl met je bestelnummer, dan zoeken we het uit. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

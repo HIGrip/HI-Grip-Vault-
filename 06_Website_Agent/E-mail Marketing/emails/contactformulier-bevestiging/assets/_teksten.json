@@ -1,0 +1,62 @@
+{
+ "higrip-contactformulier-bevestiging-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "BERICHT ONTVANGEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-contactformulier-bevestiging-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Bedankt voor je bericht. Dit gebeurt er nu.",
+  "w": 335,
+  "h": 26
+ },
+ "higrip-contactformulier-bevestiging-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Ontvangen Wij lezen Antwoord",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-contactformulier-bevestiging-nu.jpg": {
+  "soort": "tekst",
+  "tekst": "Je hoeft niets te doen. Je krijgt antwoord per mail, op het adres dat je invulde.",
+  "w": 335,
+  "h": 72
+ },
+ "higrip-contactformulier-bevestiging-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Wil je iets aanvullen? Mail naar info@higrip.nl. Gaat het over een bestelling? Zet dan je bestelnummer erbij. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-contactformulier-bevestiging-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je een bericht stuurde via het contactformulier op higrip.nl. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-contactformulier-bevestiging-final-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "WE HEBBEN JE BERICHT ONTVANGEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-contactformulier-bevestiging-final-terug.jpg": {
+  "soort": "tekst",
+  "tekst": "We komen zo snel mogelijk bij je terug.",
+  "w": 335,
+  "h": 24
+ },
+ "higrip-contactformulier-bevestiging-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je bericht ontvangen.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-contactformulier-bevestiging-v4-terug.jpg": {
+  "soort": "tekst",
+  "tekst": "We komen zo snel mogelijk bij je terug.",
+  "w": 335,
+  "h": 26
+ }
+}

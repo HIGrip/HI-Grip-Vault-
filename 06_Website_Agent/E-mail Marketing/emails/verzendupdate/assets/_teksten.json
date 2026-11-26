@@ -1,0 +1,50 @@
+{
+ "higrip-verzendupdate-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "ZELFDE PAKKET, NIEUWE CODE.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-verzendupdate-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Niets aan de hand. Je pakket is gewoon onderweg. Alleen de code waarmee je het volgt is veranderd.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-verzendupdate-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Zie je ineens twee codes of klopt er iets niet? Mail ons op info@higrip.nl, dan zoeken we het uit. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-verzendupdate-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat de trackinggegevens van je bestelling op higrip.nl zijn gewijzigd. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-verzendupdate-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Nieuwe trackingcode.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-verzendupdate-v4-intro-tracking.jpg": {
+  "soort": "tekst",
+  "tekst": "Het is hetzelfde pakket, er komt niets extra. Volg het vanaf nu met de gegevens hieronder.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-verzendupdate-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Het is hetzelfde pakket, er komt niets extra. Op je bestelpagina zie je de actuele stand.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-verzendupdate-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Bevestigd en verzonden. Daarna: bezorgd.",
+  "w": 335,
+  "h": 60
+ }
+}

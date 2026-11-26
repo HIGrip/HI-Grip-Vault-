@@ -1,0 +1,50 @@
+{
+ "higrip-wachtwoord-resetten-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "NIEUW WACHTWOORD.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-wachtwoord-resetten-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Kies een nieuw wachtwoord",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-wachtwoord-resetten-kader.jpg": {
+  "soort": "tekst",
+  "tekst": "Was jij dit niet? Geen zorgen. Zonder klik op de knop verandert er niets. Je huidige wachtwoord blijft werken.",
+  "w": 335,
+  "h": 144
+ },
+ "higrip-wachtwoord-resetten-fallback.jpg": {
+  "soort": "tekst",
+  "tekst": "Werkt de knop niet? Open deze link:",
+  "w": 335,
+  "h": 20
+ },
+ "higrip-wachtwoord-resetten-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat er een nieuw wachtwoord is aangevraagd voor je account op higrip.nl. © HÏ Grip",
+  "w": 335,
+  "h": 95
+ },
+ "higrip-wachtwoord-resetten-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Nieuw wachtwoord.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-wachtwoord-resetten-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Kies een nieuw wachtwoord",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-wachtwoord-resetten-v4-kader.jpg": {
+  "soort": "tekst",
+  "tekst": "Was jij dit niet? Geen zorgen. Zonder klik op de knop verandert er niets. Je huidige wachtwoord blijft werken.",
+  "w": 335,
+  "h": 144
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "higrip-terugbetaling-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "JE GELD KOMT TERUG.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-terugbetaling-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je terugbetaling verwerkt. Je hoeft zelf niets meer te doen.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-terugbetaling-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Gestart Verwerkt Op je rekening",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-terugbetaling-melding.jpg": {
+  "soort": "tekst",
+  "tekst": "Nu is je bank aan zet. Hoe snel het bedrag op je rekening staat, hangt af van je bank.",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-terugbetaling-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Klopt er iets niet aan je terugbetaling? Mail ons op info@higrip.nl, dan zoeken we het voor je uit. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-terugbetaling-usp-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Status Mijn bestelling",
+  "w": 110,
+  "h": 84
+ },
+ "higrip-terugbetaling-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat we een terugbetaling voor je bestelling op higrip.nl verwerkten. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-terugbetaling-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Terugbetaling verwerkt.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-terugbetaling-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Hoe snel het op je rekening staat, hangt af van je bank.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-terugbetaling-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Gestart en verwerkt. Daarna: op je rekening.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-terugbetaling-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Klopt het bedrag niet of heb je een vraag? Mail naar info@higrip.nl met je bestelnummer, of antwoord op deze mail. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

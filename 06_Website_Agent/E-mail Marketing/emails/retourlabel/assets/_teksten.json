@@ -1,0 +1,56 @@
+{
+ "higrip-retourlabel-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "RETOUR IN 3 STAPPEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-retourlabel-intro-label.jpg": {
+  "soort": "tekst",
+  "tekst": "Je retour is goedgekeurd. Meer dan dit hoef je niet te doen.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retourlabel-intro-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "Je retour is goedgekeurd. Je retourlabel volgt in een aparte mail. Daarna is het dit:",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retourlabel-stappen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "1 Download je retourlabel Met de knop hieronder. Print het uit. 2 Pak in en plak Doe alles in een stevige verpakking. Plak het label erop en oude labels af. 3 Breng het weg Naar een afgiftepunt van de vervoerder die op je label staat.",
+  "w": 335,
+  "h": 256
+ },
+ "higrip-retourlabel-stappen-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "1 Wacht op je retourlabel Dat komt in een aparte mail. 2 Pak in en plak Doe alles in een stevige verpakking. Plak het label erop en oude labels af. 3 Breng het weg Naar een afgiftepunt van de vervoerder die op je label staat.",
+  "w": 335,
+  "h": 256
+ },
+ "higrip-retourlabel-knop-label.jpg": {
+  "soort": "tekst",
+  "tekst": "Download je retourlabel",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-retourlabel-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Lukt het printen niet of heb je een vraag over je retour? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-retourlabel-usp-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Status Mijn bestelling",
+  "w": 110,
+  "h": 84
+ },
+ "higrip-retourlabel-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je een retour hebt aangemeld voor een bestelling op higrip.nl. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ }
+}

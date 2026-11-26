@@ -1,0 +1,11 @@
+# Cloudflare Worker: aftellende timer voor de mail kortingscode-verloopt (HÏ Grip).
+# Bewust GEEN account_id, routes of secrets in dit bestand: wrangler vraagt bij `wrangler login` om het account.
+# Het eigen subdomein (bv. timer.higrip.nl) koppel je in het Cloudflare-dashboard, zie README.md stap 6.
+name = "higrip-timer"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Geen logging van verzoeken (de URL bevat alleen een datum, maar we bewaren niets).
+[observability]
+enabled = false

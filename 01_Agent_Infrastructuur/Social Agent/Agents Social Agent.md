@@ -8,6 +8,8 @@ status: concept (QA 25-10-2026: voldoende met herstel, herstel verwerkt)
 
 > **Brand Core (00):** [[Feiten & Actuele Staat]] · [[Brand Voice & Tone of Voice]] · [[01 Agent Infrastructuur — Index]]
 
+**Copywriting (akkoord Lars, 26-11-2026):** laad bij elke tekst voor HÏ Grip (caption, advertentie, pagina, mail) de skill `higrip-copywriting` (v1.0). Werkwijze, geen merkregels; vault en Brand Core gaan altijd voor. Naslag: getoetste stijlreferenties van sportmerken in de skill, bestand `references/stijlreferenties-sportmerken.md`.
+
 Merkregels (merknaam altijd **HÏ Grip** met umlaut, tone of voice), algemene harde grenzen en veiligheid (uitgaand nooit zelf versturen of publiceren, geen gevoelige bestanden of tokens, nooit naar het live thema pushen, geen prijzen of voorraad wijzigen, grote logs niet volledig lezen, sub-agents leveren max ~400 woorden): zie bovenstaande links, `CLAUDE.md` en skill `higrip-vault`. Feiten staan hier nooit.
 
 ## 1. Hoofdagent: Social Agent (voorheen Content Agent)

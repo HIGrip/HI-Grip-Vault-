@@ -1,0 +1,81 @@
+{
+ "higrip-bezorgd-foto.jpg": {
+  "soort": "foto",
+  "tekst": "Rijen verpakte witte HÏ Grip-gripsokken met zwarte labels op een zwarte achtergrond",
+  "w": 552,
+  "h": 300,
+  "bron": "Campagnes _ Events/FOTO'S TVB OPEN 2026/20260719-KC8A0031.jpg"
+ },
+ "higrip-bezorgd-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "ZE ZIJN ER.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-bezorgd-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je pakket is bezorgd. Trek ze aan, je volgende training wacht.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bezorgd-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Bevestigd Verzonden Bezorgd",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-bezorgd-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Pakket niet gevonden? Kijk bij de buren of op een veilige plek bij de deur. Is het er echt niet? Mail ons op info@higrip.nl. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-bezorgd-retour.jpg": {
+  "soort": "tekst",
+  "tekst": "Past de maat niet? Je hebt 30 dagen om je bestelling terug te sturen.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bezorgd-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat de vervoerder meldt dat je bestelling is bezorgd. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-bezorgd-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Je pakket is bezorgd.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-bezorgd-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Ik hoop dat je veel plezier hebt van je gripsokken.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-bezorgd-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Bevestigd, verzonden en bezorgd.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-bezorgd-v4-niet-gevonden-tracking.jpg": {
+  "soort": "tekst",
+  "tekst": "Niet gevonden? Kijk bij de buren, in je brievenbus of op een veilige plek bij de deur. Bij de vervoerder zie je waar het is afgeleverd. Is het er echt niet, mail ons dan met je bestelnummer.",
+  "w": 335,
+  "h": 124
+ },
+ "higrip-bezorgd-v4-niet-gevonden.jpg": {
+  "soort": "tekst",
+  "tekst": "Niet gevonden? Kijk bij de buren, in je brievenbus of op een veilige plek bij de deur. Is het er echt niet, mail ons dan met je bestelnummer.",
+  "w": 335,
+  "h": 100
+ },
+ "higrip-bezorgd-v4-retour.jpg": {
+  "soort": "tekst",
+  "tekst": "Past de maat niet? Je hebt 30 dagen om het terug te sturen. Zo werkt retourneren",
+  "w": 335,
+  "h": 80
+ }
+}

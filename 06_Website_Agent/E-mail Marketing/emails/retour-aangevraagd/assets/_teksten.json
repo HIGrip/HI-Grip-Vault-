@@ -1,0 +1,134 @@
+{
+ "higrip-retour-aangevraagd-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "RETOUR AANGEVRAAGD.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-retour-aangevraagd-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je aanvraag is binnen. We bekijken hem en mailen je zodra hij is beoordeeld.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retour-aangevraagd-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Aangevraagd Beoordeling Opsturen",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-retour-aangevraagd-melding.jpg": {
+  "soort": "tekst",
+  "tekst": "Je hoeft nu niets te doen. Pak nog niets in en stuur nog niets op. In onze volgende mail staat precies hoe je je retour verstuurt.",
+  "w": 335,
+  "h": 98
+ },
+ "higrip-retour-aangevraagd-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vraag over je retour of twijfel je over je maat? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-retour-aangevraagd-usp-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Status Mijn bestelling",
+  "w": 110,
+  "h": 84
+ },
+ "higrip-retour-aangevraagd-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je een retour aanvroeg voor een bestelling op higrip.nl. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-retour-aangevraagd-final-titel-label.jpg": {
+  "soort": "tekst",
+  "tekst": "JE RETOURLABEL.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-retour-aangevraagd-final-titel-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "AANVRAAG ONTVANGEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-retour-aangevraagd-final-intro-label.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je retouraanvraag ontvangen. Hierbij je retourlabel.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retour-aangevraagd-final-intro-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je retouraanvraag ontvangen. Je retourlabel volgt in een aparte mail.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retour-aangevraagd-final-knop-label.jpg": {
+  "soort": "tekst",
+  "tekst": "Download je retourlabel",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-retour-aangevraagd-final-stappen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "1 Print je label Download het met de knop hierboven. 2 Pak in en plak Doe alles in een stevige verpakking. Plak het label erop en oude labels af. 3 Breng het weg Naar een afgiftepunt van de vervoerder die op je label staat.",
+  "w": 335,
+  "h": 256
+ },
+ "higrip-retour-aangevraagd-final-stappen-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "1 Wacht op je retourlabel Dat komt in een aparte mail. 2 Pak in en plak Doe alles in een stevige verpakking. Plak het label erop en oude labels af. 3 Breng het weg Naar een afgiftepunt van de vervoerder die op je label staat.",
+  "w": 335,
+  "h": 256
+ },
+ "higrip-retour-aangevraagd-v4-titel-label.jpg": {
+  "soort": "tekst",
+  "tekst": "Je retourlabel.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-retour-aangevraagd-v4-titel-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "Aanvraag ontvangen.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-retour-aangevraagd-v4-intro-label.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je retouraanvraag ontvangen. Hierbij je retourlabel.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retour-aangevraagd-v4-intro-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je retouraanvraag ontvangen. Je retourlabel volgt in een aparte mail.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-retour-aangevraagd-v4-knop-label.jpg": {
+  "soort": "tekst",
+  "tekst": "Download je retourlabel",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-retour-aangevraagd-v4-stappen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "1. Print je label. Download het met de knop hierboven. 2. Pak in en plak. Doe alles in een stevige verpakking. Plak het label erop en oude labels af. 3. Breng het weg. Naar een afgiftepunt van de vervoerder die op je label staat.",
+  "w": 335,
+  "h": 256
+ },
+ "higrip-retour-aangevraagd-v4-stappen-geen-label.jpg": {
+  "soort": "tekst",
+  "tekst": "1. Wacht op je retourlabel. Dat komt in een aparte mail. 2. Pak in en plak. Doe alles in een stevige verpakking. Plak het label erop en oude labels af. 3. Breng het weg. Naar een afgiftepunt van de vervoerder die op je label staat.",
+  "w": 335,
+  "h": 256
+ },
+ "higrip-retour-aangevraagd-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vraag over je retour of twijfel je over je maat? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "higrip-mail-knop-volg-pakket.jpg": {
+  "soort": "tekst",
+  "tekst": "Volg je pakket",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-mail-usp-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Status Mijn bestelling",
+  "w": 110,
+  "h": 84
+ },
+ "higrip-mail-usp-gratis.jpg": {
+  "soort": "tekst",
+  "tekst": "Gratis vanaf €35",
+  "w": 110,
+  "h": 84
+ },
+ "higrip-mail-notitie-vragen.jpg": {
+  "soort": "tekst",
+  "tekst": "Vragen? Mail naar info@higrip.nl of antwoord op deze mail. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 154
+ },
+ "higrip-mail-footer-contact.jpg": {
+  "soort": "tekst",
+  "tekst": "Contact | info@higrip.nl",
+  "w": 335,
+  "h": 29
+ },
+ "higrip-mail-footer-adres.jpg": {
+  "soort": "tekst",
+  "tekst": "IJsseldijk Noord 48 Ouderkerk aan den IJssel 2935 BH  NL",
+  "w": 335,
+  "h": 29
+ },
+ "higrip-mail-footer-afmelden.jpg": {
+  "soort": "tekst",
+  "tekst": "Wil je deze e-mails niet langer ontvangen? Afmelden",
+  "w": 335,
+  "h": 29
+ },
+ "higrip-mail-footer-copyright.jpg": {
+  "soort": "tekst",
+  "tekst": "© 2026 HÏ Grip",
+  "w": 335,
+  "h": 29
+ },
+ "higrip-footer-instagram.png": {
+  "soort": "icoon",
+  "tekst": "Instagram",
+  "w": 14,
+  "h": 14,
+  "bron": "_build/footer_v3_assets"
+ },
+ "higrip-footer-tiktok.png": {
+  "soort": "icoon",
+  "tekst": "TikTok",
+  "w": 14,
+  "h": 14,
+  "bron": "_build/footer_v3_assets"
+ },
+ "higrip-footer-facebook.png": {
+  "soort": "icoon",
+  "tekst": "Facebook",
+  "w": 14,
+  "h": 14,
+  "bron": "_build/footer_v3_assets"
+ },
+ "higrip-mail-icoon-instagram.jpg": {
+  "soort": "icoon",
+  "tekst": "Instagram",
+  "w": 14,
+  "h": 14,
+  "bron": "_build/footer_v3_assets/higrip-footer-instagram.png"
+ },
+ "higrip-mail-icoon-tiktok.jpg": {
+  "soort": "icoon",
+  "tekst": "TikTok",
+  "w": 14,
+  "h": 14,
+  "bron": "_build/footer_v3_assets/higrip-footer-tiktok.png"
+ },
+ "higrip-mail-icoon-facebook.jpg": {
+  "soort": "icoon",
+  "tekst": "Facebook",
+  "w": 14,
+  "h": 14,
+  "bron": "_build/footer_v3_assets/higrip-footer-facebook.png"
+ }
+}

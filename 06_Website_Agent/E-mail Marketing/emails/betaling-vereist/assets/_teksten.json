@@ -1,0 +1,86 @@
+{
+ "higrip-betaling-vereist-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "NOG ÉÉN STAP.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-betaling-vereist-titel-te-laat.jpg": {
+  "soort": "tekst",
+  "tekst": "EVEN EEN HERINNERING.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-betaling-vereist-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je bestelling is rond, alleen de betaling staat nog open. Met de knop hieronder regel je het in een minuut.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-betaling-vereist-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Besteld Betalen Verzenden",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-betaling-vereist-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Betaal je bestelling",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-betaling-vereist-al-betaald.jpg": {
+  "soort": "tekst",
+  "tekst": "Al betaald? Dan kruisen onze berichten elkaar en hoef je niets te doen.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-betaling-vereist-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Lukt betalen niet, of klopt er iets niet aan je bestelling? Mail ons op info@higrip.nl, dan zoeken we het samen uit. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-betaling-vereist-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat er voor je bestelling bij HÏ Grip nog een betaling openstaat. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-betaling-vereist-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Er staat nog een betaling open.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-betaling-vereist-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Met de knop hieronder betaal je in een paar stappen.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-betaling-vereist-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Besteld gedaan. Nu: betalen. Daarna: verzenden.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-betaling-vereist-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Betaal je bestelling",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-betaling-vereist-v4-al-betaald.jpg": {
+  "soort": "tekst",
+  "tekst": "Al betaald? Dan kruisen onze berichten elkaar en hoef je niets te doen.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-betaling-vereist-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vragen? Mail naar info@higrip.nl. Je kunt ook gewoon op deze mail antwoorden. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 154
+ }
+}

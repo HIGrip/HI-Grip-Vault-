@@ -1,0 +1,74 @@
+{
+ "higrip-afhaalklaar-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "KLAAR OM AF TE HALEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-afhaalklaar-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je bestelling ligt voor je klaar. Je kunt hem ophalen bij het afhaalpunt.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-afhaalklaar-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Bevestigd Klaar Opgehaald",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-afhaalklaar-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Bekijk afhaaldetails",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-afhaalklaar-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Lukt ophalen niet of heb je een vraag? Mail ons op info@higrip.nl met je bestelnummer, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-afhaalklaar-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat je bestelling op higrip.nl klaarligt om af te halen. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-afhaalklaar-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Klaar om af te halen.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-afhaalklaar-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Je bestelling ligt voor je klaar. Je kunt hem ophalen bij het afhaalpunt.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-afhaalklaar-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Bevestigd en klaar om af te halen. Nog te doen: opgehaald.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-afhaalklaar-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Bekijk afhaaldetails",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-afhaalklaar-v4-details.jpg": {
+  "soort": "tekst",
+  "tekst": "Het adres en de openingstijden van het afhaalpunt staan op je bestelpagina.",
+  "w": 335,
+  "h": 52
+ },
+ "higrip-afhaalklaar-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Lukt ophalen niet of heb je een vraag? Mail ons op info@higrip.nl met je bestelnummer, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

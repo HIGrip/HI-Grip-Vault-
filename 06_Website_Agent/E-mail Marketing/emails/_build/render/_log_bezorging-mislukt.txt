@@ -1,0 +1,15 @@
+   met-tracking: CTA https://www.higrip.nl/voorbeeld-track-en-trace/3SVOORBEELD0001 1x als href
+   geen-tracking-geen-naam: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+== uitvoer: OK
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorging-mislukt\V2--met-tracking.html
+   OK
+   INFO   onderwerp 27 tekens (voorbeeld: Je pakket #1042 wacht op je)
+   INFO   preheader 84 tekens (langste tak, voorbeeld: De bezorging lukte niet. Zo krijg je je pakket alsnog: volg hem in de track & trace.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorging-mislukt\V2--geen-tracking-geen-naam.html
+   OK
+   INFO   onderwerp 27 tekens (voorbeeld: Je pakket #1043 wacht op je)
+   INFO   preheader 54 tekens (langste tak, voorbeeld: De bezorging lukte niet. Zo krijg je je pakket alsnog.)
+   shot V2--met-tracking--390.png  scrollWidth 390 OK
+   shot V2--met-tracking--800.png  scrollWidth 800 OK
+   shot V2--geen-tracking-geen-naam--390.png  scrollWidth 390 OK
+   shot V2--geen-tracking-geen-naam--800.png  scrollWidth 800 OK

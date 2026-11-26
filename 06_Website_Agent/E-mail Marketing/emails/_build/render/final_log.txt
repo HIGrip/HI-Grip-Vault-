@@ -1,0 +1,189 @@
+== afhaalklaar (basis V2)
+   met-naam: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 1x
+   geen-naam-geen-locatie: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 1x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\afhaalklaar\FINAL--met-naam.html
+   OK
+   INFO   onderwerp 30 tekens (voorbeeld: Je bestelling #1044 ligt klaar)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je kunt je bestelling ophalen. Neem je bestelnummer #1044 mee.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\afhaalklaar\FINAL--geen-naam-geen-locatie.html
+   OK
+   INFO   onderwerp 30 tekens (voorbeeld: Je bestelling #1046 ligt klaar)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je kunt je bestelling ophalen. Neem je bestelnummer #1046 mee.)
+   shot FINAL--met-naam--390.png  scrollWidth 390 OK
+   shot FINAL--met-naam--800.png  scrollWidth 800 OK
+   shot FINAL--geen-naam-geen-locatie--390.png  scrollWidth 390 OK
+   shot FINAL--geen-naam-geen-locatie--800.png  scrollWidth 800 OK
+   uitslag: OK
+== bestelling-geannuleerd (basis V2)
+   terugbetaald: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 1x
+   vervallen-geen-naam: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 1x
+   betaald-nog-geen-refund: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 1x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bestelling-geannuleerd\FINAL--terugbetaald.html
+   OK
+   INFO   onderwerp 31 tekens (voorbeeld: Bestelling #1042 is geannuleerd)
+   INFO   preheader 50 tekens (langste tak, voorbeeld: We hebben €62,90 teruggestort. We versturen niets.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bestelling-geannuleerd\FINAL--vervallen-geen-naam.html
+   OK
+   INFO   onderwerp 31 tekens (voorbeeld: Bestelling #1043 is geannuleerd)
+   INFO   preheader 45 tekens (langste tak, voorbeeld: Er is niets afgeschreven. We versturen niets.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bestelling-geannuleerd\FINAL--betaald-nog-geen-refund.html
+   OK
+   INFO   onderwerp 31 tekens (voorbeeld: Bestelling #1047 is geannuleerd)
+   INFO   preheader 47 tekens (langste tak, voorbeeld: Zo zit het met je betaling. We versturen niets.)
+   shot FINAL--terugbetaald--390.png  scrollWidth 390 OK
+   shot FINAL--terugbetaald--800.png  scrollWidth 800 OK
+   shot FINAL--vervallen-geen-naam--390.png  scrollWidth 390 OK
+   shot FINAL--vervallen-geen-naam--800.png  scrollWidth 800 OK
+   shot FINAL--betaald-nog-geen-refund--390.png  scrollWidth 390 OK
+   shot FINAL--betaald-nog-geen-refund--800.png  scrollWidth 800 OK
+   uitslag: OK
+== accountuitnodiging (basis V2)
+   met-naam: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/activate/1234567890/voorbeeldtoken0123456789abcdef-1795555555 2x
+   geen-naam: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/activate/1234567890/voorbeeldtoken0123456789abcdef-1795555555 2x
+   naam-spatie: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/activate/1234567890/voorbeeldtoken0123456789abcdef-1795555555 2x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\accountuitnodiging\FINAL--met-naam.html
+   OK
+   INFO   onderwerp 36 tekens (voorbeeld: Je account staat klaar, nog één stap)
+   INFO   preheader 69 tekens (langste tak, voorbeeld: Wij maakten je account al aan. Kies een wachtwoord en je bent binnen.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\accountuitnodiging\FINAL--geen-naam.html
+   OK
+   INFO   onderwerp 36 tekens (voorbeeld: Je account staat klaar, nog één stap)
+   INFO   preheader 69 tekens (langste tak, voorbeeld: Wij maakten je account al aan. Kies een wachtwoord en je bent binnen.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\accountuitnodiging\FINAL--naam-spatie.html
+   OK
+   INFO   onderwerp 36 tekens (voorbeeld: Je account staat klaar, nog één stap)
+   INFO   preheader 69 tekens (langste tak, voorbeeld: Wij maakten je account al aan. Kies een wachtwoord en je bent binnen.)
+   shot FINAL--met-naam--390.png  scrollWidth 390 OK
+   shot FINAL--met-naam--800.png  scrollWidth 800 OK
+   shot FINAL--geen-naam--390.png  scrollWidth 390 OK
+   shot FINAL--geen-naam--800.png  scrollWidth 800 OK
+   uitslag: OK
+== account-bevestigd (basis A)
+   met-naam: ook in basis A (geen regressie): ["verwacht '3500+' niet zichtbaar", "verwacht 'Naar de shop' niet zichtbaar", "verwacht 'Welkom in het team' niet zichtbaar"]
+   met-naam: 3 testmeldingen (basis 3), nieuw 0, CTA https://www.higrip.nl 1x
+   geen-naam: ook in basis A (geen regressie): ["verwacht 'Je account op higrip.nl is actief' niet zichtbaar", "verwacht 'Naar de shop' niet zichtbaar"]
+   geen-naam: 2 testmeldingen (basis 2), nieuw 0, CTA https://www.higrip.nl 1x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\account-bevestigd\FINAL--met-naam.html
+   OK
+   INFO   onderwerp 40 tekens (voorbeeld: Welkom bij HÏ Grip, je account is actief)
+   INFO   preheader 55 tekens (langste tak, voorbeeld: Je bestellingen en adressen staan vanaf nu op één plek.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\account-bevestigd\FINAL--geen-naam.html
+   OK
+   INFO   onderwerp 40 tekens (voorbeeld: Welkom bij HÏ Grip, je account is actief)
+   INFO   preheader 55 tekens (langste tak, voorbeeld: Je bestellingen en adressen staan vanaf nu op één plek.)
+   shot FINAL--met-naam--390.png  scrollWidth 390 OK
+   shot FINAL--met-naam--800.png  scrollWidth 800 OK
+   shot FINAL--geen-naam--390.png  scrollWidth 390 OK
+   shot FINAL--geen-naam--800.png  scrollWidth 800 OK
+   uitslag: OK
+== bezorgd (basis A)
+   bezorgd: ook in basis A (geen regressie): ["verwacht 'Pakket niet gevonden' niet zichtbaar", "verwacht 'Ze zijn er' niet zichtbaar"]
+   bezorgd: 2 testmeldingen (basis 2), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+   deelzending-geen-naam: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+   geen-tracking: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorgd\FINAL--bezorgd.html
+   OK
+   INFO   onderwerp 27 tekens (voorbeeld: Bestelling #1042 is bezorgd)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je pakket is er. Niet gevonden? Hier lees je wat je kunt doen.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorgd\FINAL--deelzending-geen-naam.html
+   OK
+   INFO   onderwerp 27 tekens (voorbeeld: Bestelling #1044 is bezorgd)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je pakket is er. Niet gevonden? Hier lees je wat je kunt doen.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorgd\FINAL--geen-tracking.html
+   OK
+   INFO   onderwerp 27 tekens (voorbeeld: Bestelling #1043 is bezorgd)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je pakket is er. Niet gevonden? Hier lees je wat je kunt doen.)
+   shot FINAL--bezorgd--390.png  scrollWidth 390 OK
+   shot FINAL--bezorgd--800.png  scrollWidth 800 OK
+   shot FINAL--deelzending-geen-naam--390.png  scrollWidth 390 OK
+   shot FINAL--deelzending-geen-naam--800.png  scrollWidth 800 OK
+   shot FINAL--geen-tracking--390.png  scrollWidth 390 OK
+   shot FINAL--geen-tracking--800.png  scrollWidth 800 OK
+   uitslag: OK
+== bezorging-mislukt (basis A)
+   met-tracking: ook in basis A (geen regressie): ["verwacht 'Geen zorgen' niet zichtbaar", "verwacht 'Je pakket wacht op je' niet zichtbaar", "verwacht 'PostNL kon je pakket deze keer niet afgeven' niet zichtbaar", "verwacht 'PostNL, trackingnummer 3SVOORBEELD0001' niet zichtbaar"]
+   met-tracking: 4 testmeldingen (basis 4), nieuw 0, CTA https://www.higrip.nl/voorbeeld-track-en-trace/3SVOORBEELD0001 2x
+   geen-tracking-geen-naam: ook in basis A (geen regressie): ["verwacht 'Dit is de stand van je pakket' niet zichtbaar"]
+   geen-tracking-geen-naam: 1 testmeldingen (basis 1), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorging-mislukt\FINAL--met-tracking.html
+   OK
+   INFO   onderwerp 34 tekens (voorbeeld: Bezorging van #1042 is niet gelukt)
+   INFO   preheader 82 tekens (langste tak, voorbeeld: PostNL kon je pakket niet afleveren. In de track & trace zie je wat er nu gebeurt.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\bezorging-mislukt\FINAL--geen-tracking-geen-naam.html
+   OK
+   INFO   onderwerp 34 tekens (voorbeeld: Bezorging van #1043 is niet gelukt)
+   INFO   preheader 68 tekens (langste tak, voorbeeld: De vervoerder kon je pakket niet afleveren. Bekijk de status online.)
+   shot FINAL--met-tracking--390.png  scrollWidth 390 OK
+   shot FINAL--met-tracking--800.png  scrollWidth 800 OK
+   shot FINAL--geen-tracking-geen-naam--390.png  scrollWidth 390 OK
+   shot FINAL--geen-tracking-geen-naam--800.png  scrollWidth 800 OK
+   uitslag: OK
+== terugbetaling (basis A)
+   volledig: ook in basis A (geen regressie): ["verwacht 'Volledig terugbetaald via iDEAL' niet zichtbaar"]
+   volledig: 1 testmeldingen (basis 1), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+   deels-geen-naam: ook in basis A (geen regressie): ["verwacht 'De terugbetaling voor bestelling #1048' niet zichtbaar", "verwacht 'Deels terugbetaald via Visa' niet zichtbaar"]
+   deels-geen-naam: 2 testmeldingen (basis 2), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+   zonder-producten: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\terugbetaling\FINAL--volledig.html
+   OK
+   INFO   onderwerp 26 tekens (voorbeeld: Terugbetaling #1042: €0,00)
+   INFO   preheader 40 tekens (langste tak, voorbeeld: We hebben €62,90 teruggestort via iDEAL.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\terugbetaling\FINAL--deels-geen-naam.html
+   OK
+   INFO   onderwerp 26 tekens (voorbeeld: Terugbetaling #1048: €0,00)
+   INFO   preheader 39 tekens (langste tak, voorbeeld: We hebben €17,95 teruggestort via Visa.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\terugbetaling\FINAL--zonder-producten.html
+   OK
+   INFO   onderwerp 26 tekens (voorbeeld: Terugbetaling #1049: €0,00)
+   INFO   preheader 50 tekens (langste tak, voorbeeld: We hebben €4,50 teruggestort via je betaalmethode.)
+   shot FINAL--volledig--390.png  scrollWidth 390 OK
+   shot FINAL--volledig--800.png  scrollWidth 800 OK
+   shot FINAL--deels-geen-naam--390.png  scrollWidth 390 OK
+   shot FINAL--deels-geen-naam--800.png  scrollWidth 800 OK
+   shot FINAL--zonder-producten--390.png  scrollWidth 390 OK
+   shot FINAL--zonder-producten--800.png  scrollWidth 800 OK
+   uitslag: OK
+== verzendupdate (basis A)
+   nieuwe-code: ook in basis A (geen regressie): ["verwacht '4 artikelen' niet zichtbaar", "verwacht 'Niets aan de hand' niet zichtbaar", "verwacht 'Voorbeeldstraat 1' niet zichtbaar"]
+   nieuwe-code: 3 testmeldingen (basis 3), nieuw 0, CTA https://voorbeeld.invalid/track/3SHIG0001042X 3x
+   twee-pakketten: ook in basis A (geen regressie): ["verwacht 'Deel van je bestelling' niet zichtbaar", "verwacht 'Hier is je nieuwe code' niet zichtbaar", "verwacht 'van de 3' niet zichtbaar"]
+   twee-pakketten: 3 testmeldingen (basis 3), nieuw 0, CTA https://voorbeeld.invalid/track/JVGL0001044A 3x
+   geen-url: ook in basis A (geen regressie): ["verwacht '1 artikel' niet zichtbaar", "verwacht 'Hier is je nieuwe code' niet zichtbaar"]
+   geen-url: 2 testmeldingen (basis 2), nieuw 0, CTA https://www.higrip.nl/account/orders/voorbeeld 2x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendupdate\FINAL--nieuwe-code.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 28 tekens (voorbeeld: Update voor bestelling #1042)
+   INFO   preheader 78 tekens (langste tak, voorbeeld: Je trackinggegevens zijn bijgewerkt. Hetzelfde pakket, alleen een nieuwe code.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendupdate\FINAL--twee-pakketten.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 28 tekens (voorbeeld: Update voor bestelling #1044)
+   INFO   preheader 78 tekens (langste tak, voorbeeld: Je trackinggegevens zijn bijgewerkt. Hetzelfde pakket, alleen een nieuwe code.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendupdate\FINAL--geen-url.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Update voor bestelling #1043)
+   INFO   preheader 78 tekens (langste tak, voorbeeld: Je trackinggegevens zijn bijgewerkt. Hetzelfde pakket, alleen een nieuwe code.)
+   shot FINAL--nieuwe-code--390.png  scrollWidth 390 OK
+   shot FINAL--nieuwe-code--800.png  scrollWidth 800 OK
+   shot FINAL--twee-pakketten--390.png  scrollWidth 390 OK
+   shot FINAL--twee-pakketten--800.png  scrollWidth 800 OK
+   shot FINAL--geen-url--390.png  scrollWidth 390 OK
+   shot FINAL--geen-url--800.png  scrollWidth 800 OK
+   uitslag: OK
+== wachtwoord-resetten (basis V2)
+   met-naam: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/reset/1234567890/voorbeeldtoken0123456789abcdef0123456789abcdef-1795555555 2x
+   geen-naam: 0 testmeldingen (basis 0), nieuw 0, CTA https://www.higrip.nl/account/reset/1234567890/voorbeeldtoken0123456789abcdef0123456789abcdef-1795555555 2x
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\wachtwoord-resetten\FINAL--met-naam.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Nieuw wachtwoord aangevraagd)
+   INFO   preheader 75 tekens (langste tak, voorbeeld: Was jij dit niet? Dan verandert er niets. Was jij het wel? Gebruik de knop.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\wachtwoord-resetten\FINAL--geen-naam.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Nieuw wachtwoord aangevraagd)
+   INFO   preheader 75 tekens (langste tak, voorbeeld: Was jij dit niet? Dan verandert er niets. Was jij het wel? Gebruik de knop.)
+   shot FINAL--met-naam--390.png  scrollWidth 390 OK
+   shot FINAL--met-naam--800.png  scrollWidth 800 OK
+   shot FINAL--geen-naam--390.png  scrollWidth 390 OK
+   shot FINAL--geen-naam--800.png  scrollWidth 800 OK
+   uitslag: OK

@@ -1,0 +1,54 @@
+== afhaalklaar: basis V2, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\afhaalklaar\FINAL.html (13 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\afhaalklaar\FINAL.html
+   OK
+   INFO   onderwerp 30 tekens (voorbeeld: Je bestelling #1042 ligt klaar)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je kunt je bestelling ophalen. Neem je bestelnummer #1042 mee.)
+== bestelling-geannuleerd: basis V2, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\bestelling-geannuleerd\FINAL.html (16 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\bestelling-geannuleerd\FINAL.html
+   OK
+   INFO   onderwerp 31 tekens (voorbeeld: Bestelling #1042 is geannuleerd)
+   INFO   preheader 54 tekens (langste tak, voorbeeld: We hebben XXXXXXXXXX teruggestort. We versturen niets.)
+== accountuitnodiging: basis V2, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\accountuitnodiging\FINAL.html (9 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\accountuitnodiging\FINAL.html
+   OK
+   INFO   onderwerp 36 tekens (voorbeeld: Je account staat klaar, nog één stap)
+   INFO   preheader 69 tekens (langste tak, voorbeeld: Wij maakten je account al aan. Kies een wachtwoord en je bent binnen.)
+== account-bevestigd: basis A, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\account-bevestigd\FINAL.html (9 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\account-bevestigd\FINAL.html
+   OK
+   INFO   onderwerp 40 tekens (voorbeeld: Welkom bij HÏ Grip, je account is actief)
+   INFO   preheader 55 tekens (langste tak, voorbeeld: Je bestellingen en adressen staan vanaf nu op één plek.)
+== bezorgd: basis A, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\bezorgd\FINAL.html (14 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\bezorgd\FINAL.html
+   OK
+   INFO   onderwerp 27 tekens (voorbeeld: Bestelling #1042 is bezorgd)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je pakket is er. Niet gevonden? Hier lees je wat je kunt doen.)
+== bezorging-mislukt: basis A, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\bezorging-mislukt\FINAL.html (15 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\bezorging-mislukt\FINAL.html
+   OK
+   INFO   onderwerp 34 tekens (voorbeeld: Bezorging van #1042 is niet gelukt)
+   INFO   preheader 86 tekens (langste tak, voorbeeld: XXXXXXXXXX kon je pakket niet afleveren. In de track & trace zie je wat er nu gebeurt.)
+== terugbetaling: basis A, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\terugbetaling\FINAL.html (11 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\terugbetaling\FINAL.html
+   OK
+   INFO   onderwerp 31 tekens (voorbeeld: Terugbetaling #1042: XXXXXXXXXX)
+   INFO   preheader 55 tekens (langste tak, voorbeeld: We hebben XXXXXXXXXX teruggestort via je betaalmethode.)
+== verzendupdate: basis A, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\verzendupdate\FINAL.html (15 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\verzendupdate\FINAL.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Update voor bestelling #1042)
+   INFO   preheader 78 tekens (langste tak, voorbeeld: Je trackinggegevens zijn bijgewerkt. Hetzelfde pakket, alleen een nieuwe code.)
+== wachtwoord-resetten: basis V2, kop gelijk aan basis tot de footer: True, staart gelijk: True
+   geschreven C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\wachtwoord-resetten\FINAL.html (8 KB)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\wachtwoord-resetten\FINAL.html
+   OK
+   INFO   onderwerp 28 tekens (voorbeeld: Nieuw wachtwoord aangevraagd)
+   INFO   preheader 75 tekens (langste tak, voorbeeld: Was jij dit niet? Dan verandert er niets. Was jij het wel? Gebruik de knop.)

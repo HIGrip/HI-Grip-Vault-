@@ -1,0 +1,15 @@
+   met-naam: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+   geen-naam-geen-locatie: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+== uitvoer: OK
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\afhaalklaar\V2--met-naam.html
+   OK
+   INFO   onderwerp 30 tekens (voorbeeld: Je bestelling #1044 ligt klaar)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je kunt je bestelling ophalen. Neem je bestelnummer #1044 mee.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\afhaalklaar\V2--geen-naam-geen-locatie.html
+   OK
+   INFO   onderwerp 30 tekens (voorbeeld: Je bestelling #1046 ligt klaar)
+   INFO   preheader 62 tekens (langste tak, voorbeeld: Je kunt je bestelling ophalen. Neem je bestelnummer #1046 mee.)
+   shot V2--met-naam--390.png  scrollWidth 390 OK
+   shot V2--met-naam--800.png  scrollWidth 800 OK
+   shot V2--geen-naam-geen-locatie--390.png  scrollWidth 390 OK
+   shot V2--geen-naam-geen-locatie--800.png  scrollWidth 800 OK

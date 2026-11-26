@@ -1,0 +1,86 @@
+{
+ "higrip-accountuitnodiging-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "NOG ÉÉN STAP.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-accountuitnodiging-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Aangemaakt Wachtwoord Binnen",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-accountuitnodiging-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Wij maakten je account al aan. Kies een wachtwoord en je bestellingen en adressen staan op één plek.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-accountuitnodiging-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Activeer je account",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-accountuitnodiging-weigeren.jpg": {
+  "soort": "tekst",
+  "tekst": "Niet voor jou bedoeld? Open de link en weiger de uitnodiging. Dan gebeurt er niets met je e-mailadres.",
+  "w": 335,
+  "h": 63
+ },
+ "higrip-accountuitnodiging-fallback.jpg": {
+  "soort": "tekst",
+  "tekst": "Werkt de knop niet? Open deze link:",
+  "w": 335,
+  "h": 20
+ },
+ "higrip-accountuitnodiging-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vraag over je account of je bestelling? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-accountuitnodiging-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat er voor jou een account is aangemaakt op higrip.nl. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-accountuitnodiging-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Nog één stap.",
+  "w": 520,
+  "h": 50
+ },
+ "higrip-accountuitnodiging-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "Wij maakten je account al aan. Kies een wachtwoord en je bestellingen en adressen staan op één plek.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-accountuitnodiging-v4-status.jpg": {
+  "soort": "tekst",
+  "tekst": "Account aangemaakt. Nu: wachtwoord kiezen. Daarna: binnen.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-accountuitnodiging-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Activeer je account",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-accountuitnodiging-v4-weigeren.jpg": {
+  "soort": "tekst",
+  "tekst": "Niet voor jou bedoeld? Open de link en weiger de uitnodiging. Dan gebeurt er niets met je e-mailadres.",
+  "w": 335,
+  "h": 63
+ },
+ "higrip-accountuitnodiging-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Vraag over je account of je bestelling? Mail ons op info@higrip.nl, dan helpen we je verder. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

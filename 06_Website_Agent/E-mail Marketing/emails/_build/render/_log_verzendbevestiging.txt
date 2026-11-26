@@ -1,0 +1,29 @@
+   tracking: CTA https://voorbeeld.invalid/track/3SHIG0001042 2x als href
+   geen-tracking: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+   deelzending-2-pakketten: CTA https://voorbeeld.invalid/track/JVGL0001044A 2x als href
+   nummer-zonder-url: CTA https://www.higrip.nl/account/orders/voorbeeld 2x als href
+== uitvoer: OK
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendbevestiging\V2--tracking.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 38 tekens (voorbeeld: Verzonden: zo volg je bestelling #1042)
+   INFO   preheader 71 tekens (langste tak, voorbeeld: Je trackingnummer staat bovenaan. Eén tik en je ziet waar je pakket is.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendbevestiging\V2--geen-tracking.html
+   OK
+   INFO   onderwerp 38 tekens (voorbeeld: Verzonden: zo volg je bestelling #1043)
+   INFO   preheader 72 tekens (langste tak, voorbeeld: Je pakket is de deur uit. Hier staat wat erin zit en waar het heen gaat.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendbevestiging\V2--deelzending-2-pakketten.html
+   OK
+   LET OP extern domein niet op de lijst: voorbeeld.invalid
+   INFO   onderwerp 38 tekens (voorbeeld: Verzonden: zo volg je bestelling #1044)
+   INFO   preheader 71 tekens (langste tak, voorbeeld: Je trackingnummer staat bovenaan. Eén tik en je ziet waar je pakket is.)
+== C:\Users\lars\Documents\ObsidianVault\06_Website_Agent\E-mail Marketing\emails\_build\render\verzendbevestiging\V2--nummer-zonder-url.html
+   OK
+   INFO   onderwerp 38 tekens (voorbeeld: Verzonden: zo volg je bestelling #1045)
+   INFO   preheader 72 tekens (langste tak, voorbeeld: Je pakket is de deur uit. Hier staat wat erin zit en waar het heen gaat.)
+   shot V2--tracking--390.png  scrollWidth 390 OK
+   shot V2--tracking--800.png  scrollWidth 800 OK
+   shot V2--geen-tracking--390.png  scrollWidth 390 OK
+   shot V2--geen-tracking--800.png  scrollWidth 800 OK
+   shot V2--deelzending-2-pakketten--390.png  scrollWidth 390 OK
+   shot V2--deelzending-2-pakketten--800.png  scrollWidth 800 OK

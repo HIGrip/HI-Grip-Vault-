@@ -1,0 +1,80 @@
+{
+ "higrip-besteloverzicht-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "ALLEEN NOG AFREKENEN.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-besteloverzicht-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je bestelling samengesteld. Artikelen, maten en prijzen zijn ingevuld. Jij hoeft alleen nog te betalen.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-besteloverzicht-status-verzending.jpg": {
+  "soort": "tekst",
+  "tekst": "Samengesteld Afrekenen Verzonden",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-besteloverzicht-status-zonder.jpg": {
+  "soort": "tekst",
+  "tekst": "Samengesteld Afrekenen Bevestigd",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-besteloverzicht-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Reken je bestelling af",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-besteloverzicht-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Wil je iets aanpassen aan deze bestelling, zoals een maat of een aantal? Mail ons op info@higrip.nl, dan regelen we het. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ },
+ "higrip-besteloverzicht-voet.jpg": {
+  "soort": "tekst",
+  "tekst": "Ga door waar anderen stoppen. Je ontvangt deze e-mail omdat HÏ Grip een bestelling voor je heeft samengesteld. © HÏ Grip",
+  "w": 335,
+  "h": 76
+ },
+ "higrip-besteloverzicht-v4-titel.jpg": {
+  "soort": "tekst",
+  "tekst": "Alleen nog afrekenen.",
+  "w": 520,
+  "h": 96
+ },
+ "higrip-besteloverzicht-v4-intro.jpg": {
+  "soort": "tekst",
+  "tekst": "We hebben je bestelling samengesteld. Artikelen, maten en prijzen zijn ingevuld. Jij hoeft alleen nog te betalen.",
+  "w": 335,
+  "h": 78
+ },
+ "higrip-besteloverzicht-v4-status-verzending.jpg": {
+  "soort": "tekst",
+  "tekst": "Samengesteld gedaan. Nu: afrekenen. Daarna: verzonden.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-besteloverzicht-v4-status-zonder.jpg": {
+  "soort": "tekst",
+  "tekst": "Samengesteld gedaan. Nu: afrekenen. Daarna: bevestigd.",
+  "w": 335,
+  "h": 60
+ },
+ "higrip-besteloverzicht-v4-knop.jpg": {
+  "soort": "tekst",
+  "tekst": "Reken je bestelling af",
+  "w": 280,
+  "h": 52
+ },
+ "higrip-besteloverzicht-v4-notitie.jpg": {
+  "soort": "tekst",
+  "tekst": "Wil je iets aanpassen aan deze bestelling, zoals een maat of een aantal? Mail ons op info@higrip.nl, dan regelen we het. Vriendelijke groet, Lars Cretz Co-founder HÏ Grip",
+  "w": 335,
+  "h": 178
+ }
+}

@@ -9,7 +9,7 @@ categorie: SEO
 status: nieuw
 prioriteit: P2
 samenvatting: "Twee nieuwe pagina's (/pages/gripsokken-2-0 en /pages/gripsokken-2-1), die deze week voor het eerst actief betaald social-verkeer krijgen, missen allebei een meta description en zijn — anders dan de al bekende noindex'd /-a/-b-varianten — zonder robots-meta dus gewoon indexeerbare, bijna-identieke duplicaten van elkaar. De prijs zelf klopt (€19,95 staat correct doorgestreept als 'Normale prijs', €17,95 is de echte 'Prijs met korting', in lijn met het besluit van 29-10); het risico zit in duplicate content, niet in de prijs."
-gerelateerd: [2026-10-27-seo-audit-higrip-nl, 2026-10-29-ads-funnel-en-snelheid-productpagina]
+gerelateerd: []
 vervangt: []
 bronbestand: ""
 deadline: ""

@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P1
 samenvatting: "Het 3-pack 2.0 (€44,95, was €53,85) staat live als bundelblok op de productpagina, maar niet op de landingspagina's voetbal en rugby. De pixel laadt zonder cookiebanner en met alle consent op toestaan; voorraad en checkout-prijs zijn niet vast te stellen zonder Shopify-beheer."
-gerelateerd: [2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby, 2026-10-29-ads-funnel-en-snelheid-productpagina]
+gerelateerd: [2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby]
 vervangt: []
 bronbestand: ""
 deadline: "2026-11-13"

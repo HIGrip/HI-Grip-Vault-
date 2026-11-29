@@ -2066,9 +2066,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-12-blogs-stappenplan#04c7ed95": {
-   "bewijs": "hoe-verleng-je-de-levensduur staat niet in de huidige articles-lijst (blogstructuur sinds 19-11 gewijzigd); doelartikel hoe-zorg-ik-voor-mijn-gripsokken bestaat wel, samenvoeging niet vast te stellen",
-   "controle": "Is hoe-verleng-je-de-levensduur samengevoegd in hoe-zorg-ik-voor-mijn-gripsokken?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "bronartikel hoe-verleng-je-de-levensduur geeft 404 zonder redirect; doelartikel hoe-zorg-ik-voor-mijn-gripsokken bestaat wel (in articles-lijst) maar samenvoeging is niet vast te stellen",
+   "controle": "Is hoe-verleng-je-de-levensduur samengevoegd in hoe-zorg-ik-voor-mijn-gripsokken",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2101,16 +2101,16 @@
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#1b7a34a5": {
-   "bewijs": "blogstructuur is sinds 19-11 ingrijpend gewijzigd; het artikel staat niet in de huidige articles-lijst (404 zonder 301), ongewijzigd",
-   "controle": "Bestaat 'waarom sporten meer is dan bewegen' nog en is hij 301'd?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/blogs/hi-grip/waarom-sporten-meer-is-dan-bewegen geeft 404 zonder redirect - ongewijzigd",
+   "controle": "Bestaat 'waarom sporten meer is dan bewegen' nog en is hij 301'd",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#287aebbc": {
-   "bewijs": "blogstructuur is sinds 19-11 ingrijpend gewijzigd; het artikel staat niet in de huidige articles-lijst (404 zonder 301), ongewijzigd",
-   "controle": "Bestaat de sportvoeding-blogpost nog en is hij 301'd naar /blogs/trends?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/blogs/hi-grip/sportvoeding geeft 404 zonder redirect - ongewijzigd",
+   "controle": "Bestaat de sportvoeding-blogpost nog en is hij 301'd naar /blogs/trends",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2199,9 +2199,9 @@
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#b12308d8": {
-   "bewijs": "/blogs/hi-grip heeft nog 2x /collections/all en 0x /collections/gripsokken; de hoe-zorg-ik-blog nog 3x /collections/all, ongewijzigd t.o.v. 27-11",
-   "controle": "Is de globale blog-CTA van /collections/all naar /collections/gripsokken gezet?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/blogs/hi-grip heeft nog 2x /collections/all en 0x /collections/gripsokken - ongewijzigd",
+   "controle": "Is de globale blog-CTA van /collections/all naar /collections/gripsokken gezet",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2227,16 +2227,16 @@
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#e2a7fd66": {
-   "bewijs": "blogstructuur is sinds 19-11 ingrijpend gewijzigd; het artikel staat niet in de huidige articles-lijst (404 zonder 301), ongewijzigd",
-   "controle": "Zijn waarom-gripsokken-het-verschil-maken en meer-grip-meer-vertrouwen samengevoegd in de blessureblog?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: beide bronartikelen geven 404 en de genoemde doel-blessureblog (hoe-gripsokken-kunnen-helpen-bij-het-voorkomen-van-blessures) komt niet voor in de huidige articles(first:50)-lijst van 15 artikelen",
+   "controle": "Zijn waarom-gripsokken-het-verschil-maken en meer-grip-meer-vertrouwen samengevoegd in de blessureblog",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#eb0152d7": {
-   "bewijs": "de krachttraining-blog staat niet in de huidige articles-lijst (blogstructuur sinds 19-11 gewijzigd), niet te controleren",
-   "controle": "Is de gebroken link in de krachttraining-blog vervangen?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: de krachttraining-blog zelf bestaat niet meer in de huidige articles-lijst (blogstructuur overhaald), dus de link kan niet gecontroleerd worden",
+   "controle": "Is de gebroken link in de krachttraining-blog vervangen",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2263,9 +2263,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-12-voordelenpagina-analyse#6b326f42": {
-   "bewijs": "geen pagina of artikel met 'voordelen' in de titel gevonden (pages/articles-lijst gecontroleerd), ongewijzigd",
-   "controle": "Is de conceptpagina voordelen gebouwd en als blogsjabloon gezet?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "pages(first:50) en articles(first:50) bevatten geen pagina/artikel met 'voordelen' in handle of titel - ongewijzigd",
+   "controle": "Is de conceptpagina voordelen gebouwd en als blogsjabloon gezet",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2330,9 +2330,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-13-homepage-redesign#4bf416c7": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: google_data.py keyevents wordt in deze sessie geblokkeerd door de cc-plugin-privacy sandboxplugin ('holds or reads the account's email address beside what looks like a client's identity') - zelfde blokkade als 28-11",
    "controle": "Staat het meetfundament voor de homepage-bouw klaar met 4 weken baseline",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
@@ -2351,9 +2351,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-13-homepage-redesign#907cdb2d": {
-   "bewijs": "geen treffers in Shopify Files (GenericFile) voor frame-bestanden, ongewijzigd",
-   "controle": "Zijn de 206 360°-frames geëxporteerd naar Shopify Files?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "GraphQL files(query: media_type:GenericFile) en filename:frame* geven 0 resultaten - ongewijzigd",
+   "controle": "Zijn de 206 360-frames geexporteerd naar Shopify Files",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2443,9 +2443,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan#5f6a6839": {
-   "bewijs": "meta description van https://www.higrip.nl/ telt nog 22 woorden zonder dubbele punt; geen 'description'-veld in de JSON-LD-blokken, ongewijzigd t.o.v. 27-11",
-   "controle": "Zijn entiteitsalinea en schema-description gelijkgetrokken met de 58-woorden-alinea?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "meta description op https://www.higrip.nl/ telt nog 22 woorden zonder dubbele punt; geen description-veld in de JSON-LD-blokken - ongewijzigd",
+   "controle": "Zijn entiteitsalinea en schema-description gelijkgetrokken met de 58-woorden-alinea",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2856,10 +2856,10 @@
    "uitkomst": "handmatig"
   },
   "2026-10-27-seo-audit-higrip-nl#f3e9102c": {
-   "bewijs": "collectiebeschrijving van /collections/gripsokken zegt nog 'Al 3000+ sporters gingen je voor', geen harmonisatie doorgevoerd in de collectietekst, ongewijzigd",
-   "controle": "Is het sportersaantal geharmoniseerd naar 3000+/1000+/3500+ per plek?",
-   "gecontroleerd": "2026-11-28",
-   "methode": "shopify",
+   "bewijs": "/collections/gripsokken zegt nog 'Al 3000+ sporters gingen je voor' (2x '3000+', 0x '3500+'), ongewijzigd",
+   "controle": "Is het sportersaantal geharmoniseerd",
+   "gecontroleerd": "2026-11-29",
+   "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#022f2841": {
@@ -3091,9 +3091,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-30-snelheid-code-audit-homepage#0d3f9d8c": {
-   "bewijs": "https://www.higrip.nl/ heeft nog 2x mailto: en 0x href=\"tel: in de HTML, ongewijzigd t.o.v. 27-11",
-   "controle": "Is de footer-telefoonlink van mailto: naar tel: gezet?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/ heeft nog 2x mailto: en 0x href=\"tel: - ongewijzigd",
+   "controle": "Footer-telefoonlink mailto: vs tel:",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -3121,9 +3121,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-30-snelheid-code-audit-homepage#32cf7103": {
-   "bewijs": "hp-06-brandvideo.liquid gebruikt video_lo_url nog als losse fallback (s.video_lo_url), geen standaard lichte versie voor alle mobiel, ongewijzigd",
-   "controle": "Is de lichte mobiele merkvideo standaard geworden?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "sections/hp-06-brandvideo.liquid in live-thema 205415153991 heeft video_lo_url nog als los optioneel instellingenveld/fallback (assign src_lo = s.video_lo_url), geen standaard-mobiel - ongewijzigd",
+   "controle": "Is de lichte mobiele merkvideo standaard geworden",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3135,9 +3135,9 @@
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#64c67434": {
-   "bewijs": "hp-09-logoband.liquid gebruikt geen <img sizes> meer (CSS-logoblokken, sectie herbouwd); hp-10 staat nog op 30vw/92vw (niet 46vw) en hp-02 nog op 50vw/50vw (niet 38vw desktop) - doelwaarden nog niet gehaald",
-   "controle": "Zijn de sizes-waarden in hp-09/hp-10/hp-02 gecorrigeerd naar de doelwaarden?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "live-thema 205415153991: hp-09 render hp-img sizes '200px' (niet 160/120px), hp-10 nog '(min-width:900px) 30vw, 92vw' (niet 46vw), hp-02 nog '(min-width:769px) 50vw, 50vw' (niet 38vw desktop) - doelwaarden nog niet gehaald",
+   "controle": "Sizes-waarden hp-09/hp-10/hp-02 tegen de doelwaarden",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3627,9 +3627,9 @@
    "uitkomst": "open"
   },
   "2026-11-04-snelheid-vergelijking-andere-webshops#8eb09d9b": {
-   "bewijs": "Upfront komt alleen voor in andere notities (omzetgroei, winkelwagen-voorbeelden, partnership), niet in een app-besluiten-sectie van de werkthema-notitie",
-   "controle": "Is Upfront als referentie vastgelegd bij de app-besluiten in de werkthema-notitie?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "02_Dashboard/Website-techniek/2026-11-04-snelheid-vergelijking-andere-webshops.md noemt Upfront en een algemene 'apps die bij openen laden'-lijst, maar nog geen per-app WERKTHEMA-02-besluitentabel (laden/wachten/weg) - ongewijzigd",
+   "controle": "Is Upfront als referentie vastgelegd bij de app-besluiten in de werkthema-notitie",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -4620,9 +4620,9 @@
    "uitkomst": "open"
   },
   "2026-11-09-regressiecheck-handmatig#811c3f82": {
-   "bewijs": "https://www.higrip.nl/pages/teamorder (titel 'Teamorder – HÏ Grip') nog geen meta description - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/pages/teamorder (titel 'Teamorder - HI Grip') heeft geen meta description - ongewijzigd",
    "controle": "Meta description /pages/teamorder",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -5868,16 +5868,16 @@
    "uitkomst": "open"
   },
   "backlog#246c61d9": {
-   "bewijs": "/pages/verzendbeleid (1 werkdag), /pages/retourbeleid (30 dagen) en /pages/terugbetalingsbeleid zijn niet leeg, maar spreken de officiële shopPolicies nog tegen (refund 14 dagen/25%/ongeopend, shipping 'vóór 16:00', terms €4,25), ongewijzigd",
-   "controle": "Zijn de nieuwe verzend-/retour-/betalingspagina's compleet en kloppen ze met de officiële beleidspagina's?",
-   "gecontroleerd": "2026-11-28",
-   "methode": "shopify",
+   "bewijs": "/policies/terms-of-service art.4 is nu bijgewerkt (geen 4,25 meer maar 4,50/gratis vanaf 35, 1 werkdag i.p.v. 22:00) - deels verbeterd t.o.v. 28-11, maar /policies/refund-policy (14 dagen/25%/ongeopend) en /policies/shipping-policy (voor 16:00) spreken /pages/retourbeleid (30 dagen) en /pages/verzendbeleid (4,50/35, 1 werkdag) nog tegen",
+   "controle": "Kloppen de nieuwe verzend-/retour-/betalingspagina's met de officiele beleidspagina's",
+   "gecontroleerd": "2026-11-29",
+   "methode": "site",
    "uitkomst": "open"
   },
   "backlog#2e5c5044": {
-   "bewijs": "homepage (/) heeft 85 alt-attributen totaal, waarvan 12 leeg (alt=\"\") - exact gelijk aan 27-11, ongewijzigd",
-   "controle": "13x alt leeg op homepage contentafbeeldingen",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/ heeft 85 alt-attributen, 12 leeg - ongewijzigd t.o.v. 28-11",
+   "controle": "Aantal lege alt-attributen op de homepage",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -5937,14 +5937,6 @@
    "methode": "site",
    "uitkomst": "open"
   },
-  "backlog#8a590428": {
-   "bewijs": "Titel is nu 'HÏ Grip | Performance Grip Socks for Athletes' en de meta description noemt expliciet 'Performance grip socks ... football, tennis, padel and rugby', wat de zoekterm 'grip socks' direct dekt; de Search Console-notitie van 9 nov meldt al een CTR-verbetering (1,88% → 3,49%) voor deze pagina.",
-   "controle": "Titel en meta description van /en (EN-homepage) gelezen en op de EN-zoekintentie ('grip socks') getoetst.",
-   "gecontroleerd": "2026-11-24",
-   "methode": "site",
-   "sinds": "2026-11-24",
-   "uitkomst": "gedaan"
-  },
   "backlog#8d435a25": {
    "bewijs": "301-redirect naar /blogs/hi-grip/wat-zijn-gripsokken; eindpagina-titel \"HÏ Grip | Wat zijn gripsokken? Waarom gripsokken dragen?\" (merk vooraan) en meta description bevat nog u-vorm (\"komt u... te weten\") en \"witte gripsokken\" - ongewijzigd",
    "controle": "Titel/meta blog 'waarom HÏ Grip gripsokken' herschrijven",
@@ -5979,14 +5971,6 @@
    "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
-  },
-  "backlog#a1f3e1a2": {
-   "bewijs": "NL: titel 'HÏ Grip | Hoe was ik mijn gripsokken? Op hoeveel graden?' met meta over wastemperatuur/binnenstebuiten; EN: titel 'HÏ Grip | How do I wash my grip socks? What temperature?' met bijpassende meta — beide in vraagvorm die de zoekintentie direct dekt, consistent met de CTR-verbetering (1,x% → 3,33%/2,08%) die de Search Console-notitie van 2 nov al signaleerde.",
-   "controle": "Titel en meta description van de NL- en EN-versie van 'hoe zorg ik voor mijn gripsokken' gelezen en op zoekintentie getoetst.",
-   "gecontroleerd": "2026-11-24",
-   "methode": "site",
-   "sinds": "2026-11-24",
-   "uitkomst": "gedaan"
   },
   "backlog#a2e3406d": {
    "bewijs": "/products/performance-gripsokken: 0 treffers voor 'per paar' of '/paar' - ongewijzigd",
@@ -6078,22 +6062,6 @@
    "gecontroleerd": "2026-11-03",
    "methode": "geen",
    "uitkomst": "handmatig"
-  },
-  "backlog#df9a37ab": {
-   "bewijs": "het blok bestaat (4646 tekens) en staat gekoppeld als blok 'hi_pack_value_bar_seoconv4' in block_order van templates/product.json.",
-   "controle": "blocks/hi-pack-value-bar.liquid en templates/product.json opgehaald in thema 204029296967.",
-   "gecontroleerd": "2026-11-24",
-   "methode": "shopify",
-   "sinds": "2026-11-24",
-   "uitkomst": "gedaan"
-  },
-  "backlog#e920d0ff": {
-   "bewijs": "het beleidsveld bevat volledige retour- en betalingstekst, inclusief iDEAL, creditcard, Klarna, Bancontact en Apple Pay als betaalmethoden; de conceptteksten staan geplakt in de paginainstellingen.",
-   "controle": "shop.shopPolicies (REFUND_POLICY) opgehaald en gecontroleerd op retour-, betalings- en iDEAL-inhoud.",
-   "gecontroleerd": "2026-11-24",
-   "methode": "shopify",
-   "sinds": "2026-11-24",
-   "uitkomst": "gedaan"
   },
   "backlog#eaa40e7c": {
    "bewijs": "beleidsbeslissing over verplichte factcheck van AI-teksten; puur mensenwerk, geen systeem om dit af te dwingen te controleren",

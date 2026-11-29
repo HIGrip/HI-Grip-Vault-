@@ -9,7 +9,7 @@ categorie: CRO
 status: nieuw
 prioriteit: P1
 samenvatting: "De grootste winst zit niet in een spelletje maar in de instellingen: de popup verschijnt pas na 30 seconden, terwijl 6 tot 15 seconden in twee datasets (samen ruim 2 miljard vertoningen) het best scoort, en 21 tot 60 seconden het slechtst. Eerst timing, frequentie, doelgroep en de merkconforme knop goedzetten, daarna een gamified variant (EcomSend heeft spin-the-wheel en games) via een A/B-test tegen die verbeterde basis zetten."
-gerelateerd: [2026-10-29-ads-funnel-en-snelheid-productpagina, 2026-10-30-snelheid-code-audit-homepage]
+gerelateerd: [2026-10-30-snelheid-code-audit-homepage]
 vervangt: []
 bronbestand: ""
 deadline: ""

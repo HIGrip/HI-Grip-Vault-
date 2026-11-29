@@ -1,5 +1,5 @@
 {
- "laatste_run": "2026-11-28T04:02:48+01:00",
+ "laatste_run": "2026-11-29T04:02:34+01:00",
  "resultaten": {
   "2026-09-03-analytics-kpi-meetgat#872bb605": {
    "bewijs": "kpi.json-weken bevatten nog alleen GA4/GSC-velden (gsc_* en de GA4-gebaseerde velden), geen apart Shopify-omzetveld; shopify.json blijft het losse bestand, ongewijzigd",
@@ -1878,16 +1878,16 @@
    "uitkomst": "open"
   },
   "2026-10-11-concurrentie-seo-per-merk#0496d928": {
-   "bewijs": "/pages/gripsokken-voor-voetbal bevat geen 'clubkous', 'sokhoogte' of 'lengte', ongewijzigd t.o.v. 27-11",
+   "bewijs": "/pages/gripsokken-voor-voetbal bevat 0x 'clubkous', 0x 'sokhoogte', 0x 'lengte' (wel 'pasvorm' 6x en 'maat' 8x, maar geen keuzegids-structuur), ongewijzigd t.o.v. 28-11",
    "controle": "Is /pages/gripsokken-voor-voetbal uitgebouwd tot een keuzegids?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-11-concurrentie-seo-per-merk#17bbd9e9": {
-   "bewijs": "meta description van /blogs/hi-grip/wat-zijn-gripsokken is ongewijzigd: nog 'komt u alles te weten' (u-vorm) en de 'witte gripsokken'-vermelding, ongewijzigd t.o.v. 27-11",
+   "bewijs": "meta description is nog 'Wat zijn gripsokken? Waarom dragen sporters gripsokken? In deze blog komt u alles te weten over gripsokken. Ontdek optimale grip met witte gripsokken' (u-vorm + 'witte gripsokken'), ongewijzigd t.o.v. 28-11",
    "controle": "Is de meta description van wat-zijn-gripsokken herschreven?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -1899,9 +1899,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-11-concurrentie-seo-per-merk#5c78540b": {
-   "bewijs": "er bestaat nog maar 1 collectie (Gripsokken, 3 producten), geen aparte witte/zwarte-gripsokken-collecties, ongewijzigd",
+   "bewijs": "search_collections (Shopify Admin API) geeft precies 1 collectie ('Gripsokken', 3 producten), geen witte-gripsokken/zwarte-gripsokken-collecties, ongewijzigd",
    "controle": "Bestaan er aparte collecties voor witte en zwarte gripsokken?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2009,9 +2009,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-11-seo-audit-weekdelta#a37c4e83": {
-   "bewijs": "hoofdinhoud van /pages/ons-verhaal telt nog circa 85 woorden en bevat geen link naar /pages/over-ons of een 2.0-productpagina, ongewijzigd t.o.v. 27-11",
+   "bewijs": "hoofdinhoud onder de H1 is nog maar circa 25 woorden ('3 sporters die de wereld kennis laten maken...HÏ Grip is opgericht in december 2024 door drie founders...'); de over-ons/2.0-links op de pagina komen alleen uit de vaste nav/footer/productwidgets, niet uit het verhaal zelf, ongewijzigd t.o.v. 28-11",
    "controle": "Is /pages/ons-verhaal uitgebouwd tot een oprichtersverhaal met links naar over-ons/2.0?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2031,16 +2031,16 @@
    "uitkomst": "handmatig"
   },
   "2026-10-11-seo-audit-weekdelta#e9957d88": {
-   "bewijs": "geen regel over verouderde EN-vertalingen in 02_Dashboard/Routines/SEO.md, ongewijzigd t.o.v. 27-11",
+   "bewijs": "grep op 'vertaling|EN-vertaling|verouderde' in 02_Dashboard/Routines/SEO.md geeft geen match, ongewijzigd t.o.v. 28-11",
    "controle": "Staat de wekelijkse EN-vertalingscheck in de SEO-regressiecheck?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-10-12-b2b-pagina-inspiratie#2a9d5001": {
-   "bewijs": "'mini-plan' komt alleen voor in weekoverzichten (verwijzing naar deze actie), geen apart plan-document of testthema-wijziging gevonden",
+   "bewijs": "'mini-plan' komt alleen voor in weekoverzichten en de oorspronkelijke notitie, geen apart plan-document of testthema-wijziging gevonden, ongewijzigd",
    "controle": "Is er een mini-plan voor de zakelijke pagina opgesteld in het testthema?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -2073,16 +2073,16 @@
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#0a106c79": {
-   "bewijs": "/blogs/hi-grip/hoe-zorg-ik-voor-mijn-gripsokken telt circa 276 woorden, 0x 'levensduur' en 0x 'fout(en)' in de hoofdtekst, ongewijzigd t.o.v. 27-11",
+   "bewijs": "https://www.higrip.nl/blogs/hi-grip/hoe-zorg-ik-voor-mijn-gripsokken telt circa 184-276 woorden, 0x 'levensduur' en 0x 'fout' in de hoofdtekst - ongewijzigd",
    "controle": "Is de verzorgingsblog uitgebreid naar 900-1.200 woorden met levensduur- en foutensectie?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#0ad43436": {
-   "bewijs": "blogstructuur is sinds 19-11 ingrijpend gewijzigd; het artikel staat niet in de huidige articles-lijst (404 zonder 301), ongewijzigd",
+   "bewijs": "huidige /blogs/hi-grip-artikellijst (6: wat-zijn-gripsokken, hoe-zorg-ik-voor-mijn-gripsokken, de-wetenschap-achter-gripsokken, welke-maat-gripsokken, waarom-glijdt-je-voet-in-je-schoen, waarom-hi-grip-gripsokken) bevat geen pilates-artikel, ongewijzigd t.o.v. 28-11",
    "controle": "Is gripsokken-tijdens-pilates-en-yoga samengevoegd in de pilatesblog?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2094,9 +2094,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-12-blogs-stappenplan#16eea17b": {
-   "bewijs": "/blogs/hi-grip/wat-zijn-gripsokken heeft titel met merk vooraan en H1 'Wat zijn gripsokken?', artikeltekst is circa 343 woorden (ver onder 1.400-1.600), ongewijzigd t.o.v. 27-11",
+   "bewijs": "/blogs/hi-grip/wat-zijn-gripsokken: <title> = 'HÏ Grip | Wat zijn gripsokken? Waarom gripsokken dragen?' (merk vooraan), H1 nog 'Wat zijn gripsokken?' zonder 'Voordelen en verschil met gewone sokken', artikeltekst nog ver onder 1.400-1.600 woorden, ongewijzigd t.o.v. 28-11",
    "controle": "Is 'Wat zijn gripsokken?' herschreven tot een hoofdgids van 1.400-1.600 woorden met de nieuwe titel/H1?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2115,51 +2115,51 @@
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#308272a7": {
-   "bewijs": "geen van beide artikelen (welke-gripsokken-bestaan, beste-gripsokken-voetbal-2026) staat in de huidige articles-lijst, nog niet gedaan",
+   "bewijs": "geen voetbal-specifiek artikel in de huidige 6-artikelenlijst van /blogs/hi-grip, nog niet gedaan",
    "controle": "Is welke-gripsokken-bestaan herschreven tot 'Beste gripsokken voetbal 2026'?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#382a06c0": {
-   "bewijs": "blogstructuur is sinds 19-11 ingrijpend gewijzigd; het artikel staat niet in de huidige articles-lijst (404 zonder 301), ongewijzigd",
+   "bewijs": "artikel staat niet in de huidige 6-artikelenlijst van /blogs/hi-grip, dus 404 zonder zichtbare 301, ongewijzigd t.o.v. 28-11",
    "controle": "Is hoe-is-hi-grip-ontstaan verwijderd en 301'd naar /pages/over-ons?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#40c4a507": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is Search Console per blog na 4 en 8 weken opnieuw gedraaid",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#41609879": {
-   "bewijs": "/pages/ontdek-jouw-sport bestaat al, maar voor-welke-sport-zijn-gripsokken-onmisbaar staat niet in de articles-lijst (404 zonder 301)",
+   "bewijs": "curl -sI https://www.higrip.nl/blogs/hi-grip/voor-welke-sport-zijn-gripsokken-onmisbaar geeft HTTP 404, geen redirect, ongewijzigd t.o.v. 28-11",
    "controle": "Is voor-welke-sport-zijn-gripsokken-onmisbaar 301'd naar /pages/ontdek-jouw-sport?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#42cbed6f": {
-   "bewijs": "geen van deze artikelen (grippatroon/geschiedenis/sportclubs) staat in de huidige articles-lijst (blogstructuur sinds 19-11 gewijzigd), niet te controleren",
+   "bewijs": "niet te controleren: geen van deze artikelen staat in de huidige 6-artikelenlijst van /blogs/hi-grip",
    "controle": "Zijn de overige behouden posts (grippatroon, geschiedenis, sportclubs) licht bijgewerkt?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#4b1810bd": {
-   "bewijs": "wat-zijn-gripsokken en hoe-zorg-ik-voor-mijn-gripsokken hebben beide nog titel met het merk vooraan, niet het zoekwoord, ongewijzigd t.o.v. 27-11",
+   "bewijs": "wat-zijn-gripsokken (<title>'HÏ Grip | Wat zijn gripsokken? ...') en hoe-zorg-ik-voor-mijn-gripsokken (<title>'HÏ Grip | Hoe was ik mijn gripsokken? ...') hebben beide nog het merk vooraan i.p.v. het zoekwoord, ongewijzigd t.o.v. 28-11",
    "controle": "Staan de titels met het zoekwoord vooraan (max 60 tekens) en '| HÏ Grip' achteraan?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#6fc78586": {
-   "bewijs": "het artikel voor-welke-sport-zijn-gripsokken-onmisbaar bestaat nog niet (niet in de articles-lijst), metatekst dus niet te controleren, ongewijzigd",
+   "bewijs": "artikel voor-welke-sport (-zijn-gripsokken-onmisbaar) komt niet voor in de articles(first:50)-lijst van de hi-grip-blog, bestaat dus nog niet - niet te controleren, ongewijzigd",
    "controle": "Is 'nu beperkt op voorraad' uit de meta van het blog voor-welke-sport gehaald?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2171,30 +2171,30 @@
    "uitkomst": "handmatig"
   },
   "2026-10-12-blogs-stappenplan#9602726a": {
-   "bewijs": "/blogs/hi-grip/de-wetenschap-achter-gripsokken heeft 'bewezen beter' nog 3x, geen '9,3%' en geen 'afremmen' in de tekst, Friedl alleen in de bronnenlijst, ongewijzigd t.o.v. 27-11",
+   "bewijs": "/blogs/hi-grip/de-wetenschap-achter-gripsokken bevat 'bewezen beter' nog 3x, '9,3%' 0x, 'afremmen' 0x, Friedl slechts 1x (bronnenlijst), ongewijzigd t.o.v. 28-11",
    "controle": "Zijn de wetenschapsblog-claims naar de formuleringsregel omgezet?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#a248abc5": {
-   "bewijs": "geen tennis/padel-specifieke artikelen in de huidige articles-lijst, nog niet gemaakt",
+   "bewijs": "geen tennis/padel-specifiek artikel in de huidige 6-artikelenlijst van /blogs/hi-grip, nog niet gemaakt",
    "controle": "Zijn de nieuwe tennis/padel-artikelen gemaakt?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#a2c621ef": {
-   "bewijs": "er is geen apart blessureblog-artikel in de huidige articles-lijst (blogstructuur sinds 19-11 gewijzigd), niet te controleren",
+   "bewijs": "niet te controleren: geen apart blessureblog-artikel in de huidige 6-artikelenlijst van /blogs/hi-grip",
    "controle": "Is de blessureblog herschreven met bronnen per claim?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#a40f4929": {
-   "bewijs": "er is geen apart pilatesblog-artikel in de huidige articles-lijst (blogstructuur sinds 19-11 gewijzigd), niet te controleren",
+   "bewijs": "niet te controleren: er is geen apart pilatesblog-artikel in de huidige articles-lijst (blogstructuur sinds 19-11 gewijzigd), ongewijzigd",
    "controle": "Is de pilatesblog opgefrist?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2206,23 +2206,23 @@
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#b56317d8": {
-   "bewijs": "gripsokken-de-toekomst-van-jouw-sportoutfit staat niet in de huidige articles-lijst (blogstructuur sinds 19-11 gewijzigd); wat-zijn-gripsokken bestaat wel, samenvoeging niet vast te stellen",
-   "controle": "Zijn wat-zijn-gripsokken en gripsokken-de-toekomst-van-jouw-sportoutfit samengevoegd?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/blogs/hi-grip/wat-zijn-gripsokken bestaat nog als eigen artikel (titel 'HÏ Grip | Wat zijn gripsokken? Waarom gripsokken dragen?'), /blogs/hi-grip/gripsokken-de-toekomst-van-jouw-sportoutfit geeft 404 (blogstructuur sinds 19-11 gewijzigd) - samenvoeging niet vast te stellen, ongewijzigd",
+   "controle": "Zijn wat-zijn-gripsokken en gripsokken-de-toekomst-van-jouw-sportoutfit samengevoegd in waarom-hi-grip-gripsokken",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#bcecbd1c": {
-   "bewijs": "titels zijn nu 'HÏ Grip | Trendblogs' / 'HÏ Grip | Algemene blogs' (niet meer letterlijk Trends/Algemeen, maar nog geen zoekwoord); H1 op beide nog de generieke slogan, ongewijzigd t.o.v. 27-11",
+   "bewijs": "titels nog 'HÏ Grip | Trendblogs' / 'HÏ Grip | Algemene blogs', H1 op beide nog 'Ga door waar anderen stoppen' (generieke slogan), gedeelde intro is circa 24 woorden zonder zoekwoord; /blogs/trends toont vandaag 'Nog geen artikelen in deze blog', ongewijzigd t.o.v. 28-11",
    "controle": "Hebben /blogs/trends en /blogs/hi-grip titel/H1 met zoekwoord en een intro van 100-150 woorden?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-12-blogs-stappenplan#debc3db4": {
-   "bewijs": "/pages/gripsokken-voor-rugby bestaat al, maar er is nog geen rugby-specifiek blogartikel in de articles-lijst",
+   "bewijs": "geen rugby-specifiek artikel in de huidige 6-artikelenlijst van /blogs/hi-grip, ongewijzigd t.o.v. 28-11",
    "controle": "Is de rugbyblog gemaakt nu /pages/gripsokken-voor-rugby bestaat?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2249,9 +2249,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-12-blogs-stappenplan#f73bcbeb": {
-   "bewijs": "meta description van /blogs/hi-grip/wat-zijn-gripsokken bevat nog 'komt u alles te weten' (u-vorm), feitencheck niet volledig doorgevoerd, ongewijzigd t.o.v. 27-11",
+   "bewijs": "meta description van /blogs/hi-grip/wat-zijn-gripsokken bevat nog 'komt u alles te weten' (u-vorm) en 'hoe-zorg-ik-voor-mijn-gripsokken' nog 'kan u terecht'/'uw gripsokken', ongewijzigd t.o.v. 28-11",
    "controle": "Is de feitencheck (incl. overal je-vorm) per artikel doorgevoerd?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2317,7 +2317,7 @@
   "2026-10-13-homepage-redesign#4867b36b": {
    "bewijs": "snippets/faq-schema.liquid bevat faq_a4 nog met 'Was uw gripsokken...', ongewijzigd",
    "controle": "Zijn FAQ-antwoorden 4 en 7 in zowel de sectie als faq-schema.liquid van 'uw' naar 'je'?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2410,14 +2410,14 @@
   "2026-10-13-homepage-redesign#f2c44e5d": {
    "bewijs": "bestand blijft NOT_FOUND in thema 201133490503, ongewijzigd",
    "controle": "Bestaat templates/page.home-nieuw.json in werkthema 201133490503?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-13-homepage-redesign#ff235e99": {
-   "bewijs": "https://www.higrip.nl/ toont nog 8x 3500+ en 0x 3000+; /pages/over-ons toont nog beide naast elkaar, ongewijzigd t.o.v. 27-11",
+   "bewijs": "https://www.higrip.nl/ toont nog 8x 3500+ en 0x 3000+; /pages/over-ons toont nog beide naast elkaar (1x elk), ongewijzigd",
    "controle": "Is '3500+ sporters' gecorrigeerd naar 3000+ in announcementbar en over-ons?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -2431,7 +2431,7 @@
   "2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan#3f7d8e91": {
    "bewijs": "snippets/fonts.liquid bestaat nog niet; layout/theme.liquid genereert nu wel @font-face voor 800 italic naast 900 italic, maar preload blijft beperkt tot de hero-font (900 italic) - niet via het gevraagde bestand opgelost",
    "controle": "Is Poppins 800 italic gepreload in snippets/fonts.liquid?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2464,9 +2464,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan#953fb3ba": {
-   "bewijs": "fd-product-groups en section-store block-cart staan nog volledig disabled:true sitewide in settings_data.json, geen template-scoping aanwezig, ongewijzigd",
+   "bewijs": "fd-product-groups en section-store block-cart staan nog volledig disabled:true sitewide in settings_data.json van het live thema (205415153991), geen template-scoping aanwezig, ongewijzigd",
    "controle": "Zijn de app-embeds beperkt tot product- en cartpagina's?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2538,9 +2538,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-19-productpagina-2-0-inspiratie-en-prototype#f4f1b984": {
-   "bewijs": "geen apart specificatieoverzicht gevonden buiten de oorspronkelijke onderzoeksnotitie, ongewijzigd t.o.v. 27-11",
+   "bewijs": "geen apart specificatieoverzicht; Feiten & Actuele Staat.md en Performance Grip Socks 2.0.md noemen 1.0 alleen losjes (maten, verpakkingsprijzen), ongewijzigd",
    "controle": "Is er een apart 1.0-specificatieoverzicht in de vault vastgelegd?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -2820,9 +2820,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-27-seo-audit-higrip-nl#908f0c6a": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
-   "controle": "Is de koopintentie van page collection versus collections gripsokken met Search Console onderzocht",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
+   "controle": "Is de koopintentie van /pages/collection versus /collections/gripsokken met Search Console onderzocht",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
@@ -2863,37 +2863,37 @@
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#022f2841": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Zijn de pieken van 26-27 oktober onderzocht",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#05a4ba78": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is de SERP-intentie voor gripsokken en grip socks gecontroleerd",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#0f8f7d4a": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Zijn key events en consent gecontroleerd",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#131b4d5e": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is het VS-verkeer zonder aankopen onderzocht",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#3cdf2d8b": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Zijn GA4-filters voor intern verkeer ingesteld",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
@@ -2905,37 +2905,37 @@
    "uitkomst": "handmatig"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#70e252f5": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is de herkomst van het EN-verkeer uitgezocht",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#88ab2246": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is het onderzoek na 4 weken herhaald",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#bf42d05d": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is GA4 tegen Shopify-orders gevalideerd",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#c6898431": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC/GA4) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is het redirect-/URL-verschil tussen GSC en GA4 nagegaan",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "2026-10-28-ga4-seo-conversie-audit-higrip-nl#ca3f2800": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is een branded versus non-branded rapport gemaakt",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
@@ -2955,9 +2955,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-29-ads-funnel-en-snelheid-productpagina#4e776330": {
-   "bewijs": "niet te controleren: section-store block-cart staat nog op disabled met lege settings, glans-effect is app-eigen, ongewijzigd",
+   "bewijs": "niet te controleren: section-store block-cart staat nog op disabled:true met lege settings ({}), glans-effect is app-eigen, ongewijzigd",
    "controle": "Is het glans-effect op de bundelbadge uitgezet?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -2970,9 +2970,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-29-ads-funnel-en-snelheid-productpagina#8dc8b275": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: het analytics-hulpscript (google_data.py) wordt deze run opnieuw geweigerd door de sandbox-privacyplugin (client-identiteit/e-mailcheck) - ongewijzigd t.o.v. 28-11",
    "controle": "Is GA4 op alle themaversies gekoppeld",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
@@ -2984,9 +2984,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-29-ads-funnel-en-snelheid-productpagina#b36f0e48": {
-   "bewijs": "Essential A/B Testing en FD Combined Listings staan nog in appInstallations (19 apps); alleen Bundler is weg, ongewijzigd",
+   "bewijs": "appInstallations (19 apps) toont nog 'FD Combined Listings' en 'Essential A/B Testing'; alleen Bundler is weg, ongewijzigd",
    "controle": "Zijn FD Product Groups, Bundler en Essential A/B Testing uit de Shopify-admin verwijderd?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3020,16 +3020,16 @@
    "uitkomst": "handmatig"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#05ca9962": {
-   "bewijs": "niet te controleren: abonnementsgegevens zijn app-eigen en niet via GraphQL op te vragen; CWILL(SendWILL) Popup Email staat nog actief in appInstallations, ongewijzigd",
+   "bewijs": "niet te controleren: abonnementsgegevens zijn app-eigen en niet via GraphQL op te vragen; CWILL(SendWILL) Popup Email staat nog actief in appInstallations (19 apps), ongewijzigd",
    "controle": "Is het EcomSend/SendWILL-abonnement gecontroleerd op de inschrijverslimiet?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#337d9d57": {
-   "bewijs": "niet te controleren: knopstijl is app-eigen, niet via GraphQL op te vragen, ongewijzigd",
+   "bewijs": "niet te controleren: knopstijl is app-eigen (EcomSend), niet via GraphQL op te vragen, ongewijzigd",
    "controle": "Is de popupknop merkconform (pill/chevron, wit op zwart)?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3057,14 +3057,14 @@
   "2026-10-30-e-mailpopup-wat-converteert-het-best#96bc6d33": {
    "bewijs": "niet te controleren: popup-frequentie is app-eigen, niet via GraphQL op te vragen, ongewijzigd",
    "controle": "Is de popup-frequentie teruggebracht naar 1x per 7 dagen?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#c3b10d02": {
    "bewijs": "niet te controleren: doelgroepinstelling is app-eigen, niet via GraphQL op te vragen, ongewijzigd",
    "controle": "Wordt de popup alleen aan nieuwe bezoekers getoond?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3128,9 +3128,9 @@
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#5000cc68": {
-   "bewijs": "sections/hp-05-features.liquid en hp-13-footer.liquid bestaan nog als losse secties in het live thema; build.py blijft een vault-bestand, niet via de connector te meten, ongewijzigd",
+   "bewijs": "sections/hp-05-features.liquid en hp-13-footer.liquid bestaan nog als losse secties in het live thema (205415153991); build.py blijft een vault-bestand, niet via de connector te meten, ongewijzigd",
    "controle": "Is build.py gebouwd en zijn hp-05/hp-13 uit de bundel?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3142,9 +3142,9 @@
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#66ac6df4": {
-   "bewijs": "layout/theme.liquid rendert nog chat-drawer; hp-07-kies-je-sport.liquid heeft nog hp-07-wave; hpLightbox komt nu 3x voor in hp-home.js (was 4x); hp-urltest.webp bestaat nog - deels opgeruimd, nog niet klaar",
+   "bewijs": "layout/theme.liquid rendert nog {% render 'chat-drawer' %}; sections/hp-07-kies-je-sport.liquid heeft nog hp-07-wave; hpLightbox komt weer 4x voor in assets/hp-home.js (was 3x op 28-11, schommelt); assets/hp-urltest.webp bestaat nog (0 referenties in hp-home.js) - niet opgeruimd",
    "controle": "Is de dode code opgeruimd (chat-drawer, hpLightbox, hp-07-wave, hp-urltest.webp)?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3195,9 +3195,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-30-snelheid-code-audit-homepage#9955ab84": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
-   "controle": "Is PSI mobiel en desktop opnieuw gedraaid na livegang",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: geen PageSpeed Insights-tool beschikbaar in deze fork om een nieuwe PSI-score te meten",
+   "controle": "Is PSI mobiel en desktop opnieuw gedraaid na livegang en vergeleken met de nulmeting (mobiel 76, desktop 60)?",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
@@ -3367,16 +3367,16 @@
    "uitkomst": "handmatig"
   },
   "2026-11-02-video-edit-en-stijl-onderzoek#dc4aa633": {
-   "bewijs": "geen treffer voor 'hook-eerst' buiten de oorspronkelijke onderzoeksnotitie, ongewijzigd t.o.v. 27-11",
+   "bewijs": "geen treffer voor 'hook-eerst' buiten de oorspronkelijke onderzoeksnotitie 2026-11-02-video-edit-en-stijl-onderzoek.md, ongewijzigd",
    "controle": "Staat de hook-eerst-regel in de stijlgids naast de cuttempo-tabel?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-11-02-video-edit-en-stijl-onderzoek#e04d3741": {
-   "bewijs": "geen treffer voor 'match-cut' buiten de oorspronkelijke onderzoeksnotitie, ongewijzigd t.o.v. 27-11",
+   "bewijs": "geen treffer voor 'match-cut' buiten de oorspronkelijke onderzoeksnotitie, ongewijzigd",
    "controle": "Staat match-cut als derde uitzondering benoemd in de stijlgids?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -3432,16 +3432,16 @@
    "uitkomst": "gedaan"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#6b972637": {
-   "bewijs": "hi-site.css bestaat nog niet in het live thema (205415153991); de 3 losse CSS-bestanden staan er nog naast elkaar, ongewijzigd",
+   "bewijs": "assets/hi-site.css bestaat nog niet (NOT_FOUND) in het live thema (205415153991); hi-sale-price.css bestaat nog los (339 tekens) en layout/theme.liquid laadt nog los hi-headings.css/hi-app-fixes.css - ongewijzigd",
    "controle": "Zijn hi-sale-price.css/hi-headings.css/hi-app-fixes.css samengevoegd tot hi-site.css?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#9ceb0075": {
-   "bewijs": "product-LCP p75 (28 dagen) nu 940ms (vergelijkbaar met eerder), geen apart diepteonderzoek als afgeronde wijziging vastgelegd",
+   "bewijs": "product-LCP p75 (28 dagen, alle producttypes samen) is nu 938ms; web_performance groepeert alleen op page_type, geen aparte meting voor productpagina 2.0 specifiek en geen diepteonderzoek als afgeronde notitie gevonden - ongewijzigd",
    "controle": "Is productpagina 2.0 apart doorgelicht op FCP/LCP?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3460,9 +3460,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#e7a00e37": {
-   "bewijs": "niet te controleren: vereist een browser-rendertest; settings_data.json heeft nog geen apart cookiebanner-app-embed-blok, ongewijzigd",
+   "bewijs": "niet te controleren: vereist een browser-rendertest, niet via de connector; cart-LCP p75 is nu 492ms (laagste van alle paginatypes) maar dat zegt niets specifiek over het cookiebanner-element",
    "controle": "Rendert de cookiebanner sneller op winkelwagen/contact?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3521,9 +3521,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-03-snelheid-werkthema-02#aacd5803": {
-   "bewijs": "sinds de laatste themawissel zijn nog geen 30 vergelijkbare dagen verstreken, volledige voor/na-vergelijking nog niet mogelijk",
+   "bewijs": "sinds de laatste themawissel (recente wisselingen tot en met eind november) zijn nog geen 30 vergelijkbare dagen verstreken, volledige voor/na-vergelijking nog niet mogelijk",
    "controle": "Is er een 30-dagen voor/na-vergelijking van LCP/INP per paginatype?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3544,7 +3544,7 @@
   "2026-11-03-snelheid-werkthema-02#f19dbfa6": {
    "bewijs": "snippets/cart-drawer.liquid van het live thema (205415153991) bevat geen HI30, ongewijzigd",
    "controle": "Heeft de nieuwe winkelwagen (Section Store-stijl) de HI30-actiecode?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3620,9 +3620,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-04-snelheid-vergelijking-andere-webshops#8ba73351": {
-   "bewijs": "geen treffer voor de genoemde doelwaarden (PageSpeed 80+, TBT <300ms, LCP <2,5s) buiten de oorspronkelijke onderzoeksnotitie, ongewijzigd t.o.v. 27-11",
-   "controle": "Is het snelheidsdoel vastgelegd in de werkthema-notitie?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "de doelwaarden staan alleen in de oorspronkelijke onderzoeksnotitie 02_Dashboard/Website-techniek/2026-11-04-snelheid-vergelijking-andere-webshops.md zelf, geen apart werkthema-notitie met deze doelsectie gevonden - ongewijzigd",
+   "controle": "Is het snelheidsdoel (PageSpeed mobiel 80+, TBT <300ms, lab-LCP <2,5s) vastgelegd in de werkthema-notitie?",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -3697,9 +3697,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-05-meta-opbouw-getoetst-start-6-november#fa630e90": {
-   "bewijs": "beide 2.0-pagina's (zwart en wit) tonen nog de blaren-claim zonder nuancering of bronvermelding - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/products/performance-gripsokken-2-0-zwart toont nog 'Naadloze afwerking, geen blaren' zonder nuancering of bronvermelding, ongewijzigd",
    "controle": "Geen blaren-claim toetsen aan claimregels",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -3898,7 +3898,7 @@
   "2026-11-05-winkelwagen-section-store-weer-actief#05e08e33": {
    "bewijs": "kop op /cart is al Nederlands ('Je winkelwagen is leeg'); de wagen is leeg zonder producten, dus de dubbele-prijsregel is niet te verifiëren via curl - ongewijzigd",
    "controle": "Cart-kop naar Nederlands en dubbele prijs",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -3926,7 +3926,7 @@
   "2026-11-05-winkelwagen-section-store-weer-actief#7deeb4bb": {
    "bewijs": "niet te controleren: knopstyling is pas na JS-rendering in de browser zichtbaar, ongewijzigd",
    "controle": "Cookiebanner-knoppen volgevuld",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -4121,9 +4121,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-09-ads-live-check-website#5ce01a10": {
-   "bewijs": "voetbal-landingspagina toont nog 'Geen doorglijden', 'Je voet staat vast' en 5x '19,95' - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/pages/gripsokken-voor-voetbal toont nog 1x 'Geen doorglijden', 1x 'Je voet staat vast' en 5x '19,95' - ongewijzigd",
    "controle": "Landingspaginas claims omzetten en doorgestreepte 19,95 controleren",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -4149,23 +4149,23 @@
    "uitkomst": "handmatig"
   },
   "2026-11-09-ads-live-check-website#a8aa19f2": {
-   "bewijs": "slogan 'Meer grip. Meer controle. Meer winnen.' staat nog op de productpagina; Trustpilot-link bestaat als footer-/reviewlink maar niet als directe bronvermelding bij de sterren-claim - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/products/performance-gripsokken toont nog de slogan 'Meer grip. Meer controle. Meer winnen.' en een ★★★★-sterrensymbool met '4,5' zonder directe bronvermelding bij de claim (Trustpilot alleen als losse link elders op de pagina) - ongewijzigd",
    "controle": "Sterren en slogan controleren tegen Feiten",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-11-09-ads-live-check-website#ec609e8b": {
-   "bewijs": "voorraad 2.0 nog negatief: zwart -6/-27/-37, wit -10/-18/-35, geen verklaring beschikbaar via de connector",
+   "bewijs": "voorraad 2.0 nog negatief: zwart -6/-28/-37, wit -10/-19/-35 (vrijwel ongewijzigd t.o.v. vorige run), geen verklaring beschikbaar via de connector",
    "controle": "Is de negatieve 2.0-voorraad verklaard?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-11-09-ads-plan-voetbal-rugby-psychologie#03f1fb1e": {
-   "bewijs": "'Geen doorglijden', 'Je voet staat vast' en 'Je voet blijft staan' staan nog letterlijk op https://www.higrip.nl/pages/gripsokken-voor-voetbal - ongewijzigd",
+   "bewijs": "'Geen doorglijden', 'Je voet staat vast' en 'Je voet blijft staan' staan nog letterlijk op https://www.higrip.nl/pages/gripsokken-voor-voetbal, ongewijzigd",
    "controle": "Landing Geen doorglijden en Je voet staat vast omzetten",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -4254,9 +4254,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-09-ads-plan-voetbal-rugby-psychologie-v2#132aaefd": {
-   "bewijs": "niet te controleren: ongewijzigd t.o.v. 27-11, Meta Events Manager-cijfers alleen zichtbaar in Meta Ads Manager",
+   "bewijs": "niet te controleren: Meta Events Manager-cijfers alleen zichtbaar in Meta Ads Manager, geen toegang in deze routine",
    "controle": "Is het LPV/ViewContent-verschil verklaard via de Events Manager-checklist?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -4613,9 +4613,9 @@
    "uitkomst": "dubbel"
   },
   "2026-11-09-regressiecheck-handmatig#0d5d5f82": {
-   "bewijs": "beide pagina's (titel 'Gripsokken 2.0-' en 'Gripsokken 2.0.') nog steeds zonder meta description en zonder meta robots - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/pages/gripsokken-2-0 en /pages/gripsokken-2-1 geven 200 maar nog steeds geen <meta name=\"description\"> en geen <meta name=\"robots\"> - ongewijzigd",
    "controle": "Meta description en robots gripsokken-2-0 en 2-1 bevestigen tijdelijk of permanent",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -4651,16 +4651,16 @@
    "uitkomst": "dubbel"
   },
   "2026-11-09-search-console-handmatig#b57358d7": {
-   "bewijs": "titel nog generiek 'Grip Socks | Maximum Grip for Every Sport | HÏ Grip', maar er is nu wel een meta description aanwezig ('Prevent slipping...') - deels gedaan, titel zelf nog niet herschreven, blijft open",
+   "bewijs": "titel is nog generiek 'Grip Socks | Maximum Grip for Every Sport | HÏ Grip', meta description is wel aanwezig ('Prevent slipping in your shoes...') - deels gedaan, titel zelf nog niet herschreven, ongewijzigd",
    "controle": "Titel/meta /en/products/performance-gripsokken herschrijven",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-11-09-search-console-handmatig#c24ec193": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC-positiedata) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is de positieval van de homepage een blijvende terugval",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
@@ -4841,9 +4841,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-10-ads-plan-bereik-conversie-sales#571cd3d3": {
-   "bewijs": "niet te controleren: ongewijzigd t.o.v. 27-11, lokale MCP-instelling buiten deze repository, niet zichtbaar vanuit een cloudsessie",
+   "bewijs": "niet te controleren: lokale MCP-instelling buiten deze repository, niet zichtbaar vanuit een cloudsessie - ongewijzigd t.o.v. 28-11",
    "controle": "Is de vault-MCP-toegestane map aangepast?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -4912,9 +4912,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-10-ads-plan-bereik-conversie-sales#d0f685d6": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
-   "controle": "Stuurt het bundelblok bij een 3-pack een AddToCart met waarde 44,95",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: google_data.py (ga4) is deze run geweigerd door de sandbox-privacyplugin, zelfde blokkade als 23-11/28-11",
+   "controle": "Stuurt het bundelblok bij een 3-pack een AddToCart met waarde €44,95?",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
@@ -5144,9 +5144,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-16-ads-funnel-trio-rugby-voetbal#d8950a1e": {
-   "bewijs": "niet te controleren: ongewijzigd t.o.v. 27-11, betreft een link in een Meta-advertentie, niet op te vragen via de Shopify-connector",
+   "bewijs": "niet te controleren: betreft een link in een Meta-advertentie, niet op te vragen via de Shopify-connector",
    "controle": "Landt de link van de onderlaag-ads al direct op het 3-pack?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5230,9 +5230,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-16-horizon-4-5-update-check#417115ae": {
-   "bewijs": "collectie-LCP p75 (28 dagen) nu 760ms, maar 5 losse Lighthouse-labruns zijn niet via de connector vast te leggen, ongewijzigd",
-   "controle": "Is de LCP-winst van de collectiepagina met 5 losse runs bevestigd?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: 5 losse lab-runs (Lighthouse) zijn niet via de Shopify-connector uit te voeren; collectie-LCP p75 (28 dagen, web_performance) is nu 760ms, vergelijkbaar met de vorige meting",
+   "controle": "Is de LCP-winst van de collectiepagina met 5 losse Lighthouse-runs bevestigd?",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -5265,9 +5265,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-16-lokale-bestanden-inventaris#b461ff30": {
-   "bewijs": "niet te controleren: ongewijzigd t.o.v. 27-11, lokale mediamappen niet bereikbaar vanuit deze cloudsessie",
+   "bewijs": "niet te controleren: lokale mediamappen (<media>/_Output, Ads-Workflow) niet bereikbaar vanuit deze cloudsessie, ongewijzigd t.o.v. 28-11",
    "controle": "Bevatten de lokale mediamappen dezelfde v6-ads?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5286,9 +5286,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-16-lokale-bestanden-inventaris#c52cc499": {
-   "bewijs": "output/ heeft nu 121 losse bestanden (was 131 op 27-11), nog geen domeinmap of volledige opruiming",
+   "bewijs": "output/ heeft nog 121 losse bestanden, ongewijzigd t.o.v. 28-11, nog geen domeinmap of volledige opruiming",
    "controle": "Zijn de output/-bestanden naar een domeinmap verplaatst of uit de vault gehaald?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -5420,37 +5420,37 @@
    "uitkomst": "handmatig"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#3b9dc834": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
-   "controle": "Is GA4 op alle themaversies gekoppeld met een vaste UTM-structuur",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: google_data.py (ga4) is deze run geweigerd door de sandbox-privacyplugin (cc-plugin-privacy, e-mailadres-check), zelfde blokkade als 23-11/28-11",
+   "controle": "Is GA4 op alle themaversies gekoppeld met een vaste UTM-structuur, intern verkeer/spam uitgesloten?",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#738ef51d": {
-   "bewijs": "niet te controleren: ongewijzigd t.o.v. 27-11, geen Meta Ads-connector beschikbaar in deze routine",
+   "bewijs": "niet te controleren: geen Meta Ads-connector beschikbaar in deze routine",
    "controle": "Is Meta-targeting op landen/Instagram-tablet gecontroleerd en zijn de uitgaven opnieuw opgehaald?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#7612c2d9": {
-   "bewijs": "geen aanwijzing van per-kanaal-landingspagina's op https://www.higrip.nl/products/performance-gripsokken, staat nog op de standaard productpagina - ongewijzigd",
-   "controle": "Aparte landingspagina per advertentiekanaal",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/products/performance-gripsokken toont geen per-kanaal-variatie (geen utm_/data-channel-hints in de HTML), staat nog op de standaard productpagina - ongewijzigd",
+   "controle": "Is er een aparte landingspagina per advertentiekanaal die bij de creative past?",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#9cfdf4f5": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
-   "controle": "Is Organic Search verder uitgebouwd",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: google_data.py (ga4) is deze run geweigerd door de sandbox-privacyplugin, zelfde blokkade als 23-11/28-11",
+   "controle": "Is Organic Search verder uitgebouwd?",
+   "gecontroleerd": "2026-11-29",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#fb38efd9": {
-   "bewijs": "productpagina (https://www.higrip.nl/products/performance-gripsokken) toont nog 'profiteert u van gratis verzending' (u-vorm); /cart is leeg dus de vrije-verzendbalk in de regel is niet te verifiëren - nog niet aantoonbaar op beide plekken",
-   "controle": "Verzendkosten en gratis vanaf 35 euro tonen op productpagina en in de wagen",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/products/performance-gripsokken toont 'gratis verzending'/'vanaf €35' (nog in u-vorm, 'profiteert u'); https://www.higrip.nl/cart is leeg (geen items in sessie) dus de vrije-verzendbalk daar niet te verifiëren - zelfde situatie als 28-11",
+   "controle": "Worden verzendkosten en 'gratis vanaf €35' getoond op productpagina en in de wagen?",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -5504,9 +5504,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-23-meta-campagnerapport#9db5381e": {
-   "bewijs": "niet te controleren: ongewijzigd t.o.v. 27-11, vereist Meta Ads Manager en is een doorlopende taak",
+   "bewijs": "niet te controleren: vereist Meta Ads Manager, doorlopende taak, geen Meta Ads-toegang in deze routine",
    "controle": "Wordt attributie '7 dagen na klikken' wekelijks naast Shopify gelegd?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5621,9 +5621,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-26-productpagina-2-0-onderzoek-en-prototype#95522d57": {
-   "bewijs": "niet te controleren: ongewijzigd t.o.v. 27-11, vereist vergelijking met het fysieke productlabel, geen toegang vanuit deze sessie",
+   "bewijs": "niet te controleren: vereist vergelijking met het fysieke productlabel, geen toegang vanuit deze sessie, ongewijzigd",
    "controle": "Is de demping/wasvoorschrift-beschrijving tegen het fysieke label gecontroleerd?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5665,9 +5665,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-landingspaginas-ads-effectmeting-dag-1#e13b5071": {
-   "bewijs": "nog niet van toepassing: datum (3 december) nog niet bereikt",
+   "bewijs": "nog niet van toepassing: datum (3 december) nog niet bereikt, vandaag 29 november",
    "controle": "Is de effectmeting op 3 december herhaald?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5721,10 +5721,10 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-meta-black-friday-klikken-vs-paginaweergaven#d182ff0e": {
-   "bewijs": "nog niet herhaald; vereist Shopify-sessies per utm_id en Meta Events Manager, geen eenmalige afronding vanuit deze routine",
+   "bewijs": "geen vervolgnotitie na 2026-11-27-meta-black-friday-klikken-vs-paginaweergaven gevonden in 02_Dashboard; nog niet herhaald",
    "controle": "Is het rapport op 28-11 met een volle dag herhaald?",
-   "gecontroleerd": "2026-11-28",
-   "methode": "geen",
+   "gecontroleerd": "2026-11-29",
+   "methode": "vault",
    "uitkomst": "open"
   },
   "2026-11-27-meta-black-friday-klikken-vs-paginaweergaven#d371d150": {
@@ -5756,9 +5756,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-meta-campagne-diagnose-rugby-voetbal-product#44fd8518": {
-   "bewijs": "doorlopende onderzoeksinstructie voor een volgende Ads-run, geen eenmalige afronding om af te vinken",
-   "controle": "Worden hook rate/ThruPlay/kwaliteitsrankings al meegenomen?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: doorlopende onderzoeksinstructie voor een volgende Ads-run, geen Meta Ads-toegang in deze routine",
+   "controle": "Worden hook rate/ThruPlay/kwaliteitsrankings al meegenomen in het volgende Ads-rapport?",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5784,9 +5784,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-meta-campagne-diagnose-rugby-voetbal-product#7c9af936": {
-   "bewijs": "doorlopende meetinstructie voor een volgende Ads-run, geen eenmalige afronding om af te vinken",
+   "bewijs": "niet te controleren: doorlopende meetinstructie, vereist Meta-ROAS uit Ads Manager waar deze routine geen toegang tot heeft",
    "controle": "Wordt MER per week naast Meta-ROAS gemeten?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5812,9 +5812,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-meta-campagne-diagnose-rugby-voetbal-product#e92ac1cd": {
-   "bewijs": "mensenwerk: creatieve productie door Design Agent/Lars, doorlopende wekelijkse taak",
+   "bewijs": "niet te controleren: creatieve productie door Design Agent/Lars, geen Meta Ads-toegang in deze routine om te verifiëren",
    "controle": "Zijn er deze week 2 nieuwe conceptadvertenties aangeleverd?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5826,23 +5826,23 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-meta-campagne-diagnose-rugby-voetbal-product#fcc8bcd5": {
-   "bewijs": "nog niet opgesteld; creatieve briefing is mensenwerk/Design Agent, geen eenmalige check",
+   "bewijs": "geen brief gevonden in de vault (gezocht op 'brief'/'design' in 02_Dashboard en 04_Social_Agent); nog niet opgesteld",
    "controle": "Is de brief aan Design over de video al opgesteld?",
-   "gecontroleerd": "2026-11-28",
-   "methode": "geen",
+   "gecontroleerd": "2026-11-29",
+   "methode": "vault",
    "uitkomst": "open"
   },
   "backlog#01dc4258": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: geen tool voor het Search Console AI Overviews-rapport beschikbaar in deze routine (naast dat het analytics-hulpscript ook geblokkeerd is)",
    "controle": "Is het AI Overviews-impressierapport bekeken",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "backlog#072e2482": {
-   "bewijs": "/pages/gripsokken-2-0 en /pages/gripsokken-2-1 geven 200, titel aanwezig, geen name=\"description\" en geen name=\"robots\" meta-tag gevonden - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/pages/gripsokken-2-0 en /pages/gripsokken-2-1 geven 200, titel aanwezig, geen name=\"description\" en geen name=\"robots\" meta-tag - ongewijzigd",
    "controle": "Meta description en robots-meta op gripsokken-2-0 en 2-1",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -5861,9 +5861,9 @@
    "uitkomst": "handmatig"
   },
   "backlog#14c6ceb5": {
-   "bewijs": "/pages/onderzoek en /pages/waarom-hi-grip-werkt geven beide nog 404 - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/pages/onderzoek en /pages/waarom-hi-grip-werkt geven beide nog 404 - ongewijzigd",
    "controle": "Bewijspagina rond eigen meetdata",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -5882,16 +5882,16 @@
    "uitkomst": "open"
   },
   "backlog#32925dba": {
-   "bewijs": "/blogs/intern geeft 200, titel \"INTERN - HÏ Grip\", geen name=\"robots\" meta-tag; sitemap_blogs_1.xml bevat nog de loc voor /blogs/intern - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/blogs/intern geeft 200, titel \"INTERN - HÏ Grip\", geen name=\"robots\" meta-tag; sitemap_blogs_1.xml bevat nog de loc voor blogs/intern - ongewijzigd",
    "controle": "/blogs/intern publiek zonder noindex in sitemap",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#380ede66": {
-   "bewijs": "niet te controleren: geen Admin GraphQL-veld voor Catalog-geschiktheid of het agent-kennisbestand, ongewijzigd",
-   "controle": "Is er een nieuw Admin GraphQL-veld voor Catalog-geschiktheid?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "niet te controleren: geen Admin GraphQL-veld voor Catalog-geschiktheid of Agentic controls-kennisbestand gevonden, ongewijzigd",
+   "controle": "Is er een nieuw Admin GraphQL-veld voor Shopify Catalog-geschiktheid of het agent-kennisbestand?",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -5910,30 +5910,30 @@
    "uitkomst": "handmatig"
   },
   "backlog#49691d90": {
-   "bewijs": "/collections/all geeft 200, titel \"Producten - HÏ Grip\", robots=\"noindex, nofollow\" aanwezig maar geen name=\"description\" meta-tag - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/collections/all geeft 200, titel \"Producten - HÏ Grip\", robots=\"noindex, nofollow\" aanwezig maar geen name=\"description\" meta-tag - ongewijzigd",
    "controle": "Meta description op /collections/all",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#4ec33dde": {
-   "bewijs": "beide 200 met correcte titels, geen meta description op https://www.higrip.nl/pages/early-access en /pages/early-access-bedankt - ongewijzigd",
-   "controle": "Meta description /pages/early-access en bedankt",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "beide geven 200 met correcte titels (\"Early access HÏ Performance Days\" / \"Early access bedankt\"), geen name=\"description\" meta-tag op geen van beide - ongewijzigd",
+   "controle": "Meta description /pages/early-access en /pages/early-access-bedankt",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#5d65bfbd": {
-   "bewijs": "descriptionHtml van /collections/gripsokken bevat weer tekst maar nog geen <a>-link naar sportpagina's; seo.title is nog 61 tekens (1 te lang), ongewijzigd t.o.v. 23-11",
-   "controle": "Zijn de collectiebeschrijving en interne links terug, en is de SEO-titel ingekort?",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "descriptionHtml van /collections/gripsokken bevat weer tekst (nu met expliciete vermelding van padel/voetbal/tennis/rugby) maar nog geen <a>-link naar de sportpagina's; seo.title is nog 61 tekens (1 te lang) - ongewijzigd",
+   "controle": "Zijn de collectiebeschrijving en interne links terug op /collections/gripsokken, en is de SEO-titel ingekort?",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "backlog#886d413d": {
-   "bewijs": "/blogs/trends/de-twee-grootste-problemen-... geeft nog 404; /blogs/trends geeft 200 met eigen titel en meta description, maar 0 artikel-links op de pagina - blijft leeg van artikelen",
+   "bewijs": "https://www.higrip.nl/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters geeft nog 404 zonder 301; /blogs/trends geeft 200 (titel 'HÏ Grip | Trendblogs') maar 0 artikellinks op de pagina - ongewijzigd",
    "controle": "Blog-404 en lege /blogs/trends",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -5946,16 +5946,16 @@
    "uitkomst": "gedaan"
   },
   "backlog#8d435a25": {
-   "bewijs": "301-redirect naar /blogs/hi-grip/wat-zijn-gripsokken; eindpagina-titel en meta description bevatten nog u-vorm en 'witte gripsokken' - ongewijzigd",
+   "bewijs": "301-redirect naar /blogs/hi-grip/wat-zijn-gripsokken; eindpagina-titel \"HÏ Grip | Wat zijn gripsokken? Waarom gripsokken dragen?\" (merk vooraan) en meta description bevat nog u-vorm (\"komt u... te weten\") en \"witte gripsokken\" - ongewijzigd",
    "controle": "Titel/meta blog 'waarom HÏ Grip gripsokken' herschrijven",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#8f8db388": {
-   "bewijs": "/collections/gripsokken en /collections/all geven beide 200 met een zelfverwijzende canonical - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/collections/gripsokken heeft canonical naar zichzelf en https://www.higrip.nl/collections/all ook naar zichzelf - geen consolidatie, ongewijzigd",
    "controle": "Grip socks consolideren, vier URLs concurreren",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -5967,16 +5967,16 @@
    "uitkomst": "handmatig"
   },
   "backlog#91b14a85": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC-positiedata) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is de positieval van de NL-homepage uitgezocht",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "backlog#927dc23c": {
-   "bewijs": "niet te controleren: het analytics-hulpscript is deze run geblokkeerd door de sandbox-privacyplugin, geen poging per actie herhaald",
+   "bewijs": "niet te controleren: analytics-hulpscript (GSC-positiedata) geblokkeerd door de sandbox-privacyplugin, ongewijzigd t.o.v. 28-11",
    "controle": "Is de positieval op de voetbalpagina uitgezocht",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "gsc",
    "uitkomst": "open"
   },
@@ -5991,7 +5991,7 @@
   "backlog#a2e3406d": {
    "bewijs": "/products/performance-gripsokken: 0 treffers voor 'per paar' of '/paar' - ongewijzigd",
    "controle": "Prijs per paar naast de pack-selector",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -6010,37 +6010,37 @@
    "uitkomst": "handmatig"
   },
   "backlog#b1876b36": {
-   "bewijs": "geen <code>-tag meer in de 3 productpagina's; tennis komt voor in de zichtbare sportgalerij, padel alleen in meta-tags (niet zichtbaar), rugby komt in geen van de 3 productpagina's voor - nog steeds open",
-   "controle": "Productbeschrijvingen missen padel/tennis/rugby en code-tag",
-   "gecontroleerd": "2026-11-28",
-   "methode": "site",
+   "bewijs": "seo.description van performance-gripsokken-2-0-zwart/-wit noemt nog alleen voetbal/padel/tennis, geen rugby; 1.0-product (performance-gripsokken) noemt nog geen rugby in de seo-description - ongewijzigd (geen <code>-tag meer teruggevonden in de opgehaalde velden)",
+   "controle": "Productbeschrijvingen 1.0/2.0 op padel/tennis/rugby en code-tag",
+   "gecontroleerd": "2026-11-29",
+   "methode": "shopify",
    "uitkomst": "open"
   },
   "backlog#b34063f3": {
-   "bewijs": "Bundler staat niet in appInstallations (19 apps); settings_data.json van het live thema (205415153991) heeft geen Trustpilot-app-embed-blok, ongewijzigd",
+   "bewijs": "Bundler niet in appInstallations (19 apps) en 0 treffers 'bundler'/'var urls' op de homepage-broncode (Bundler-deel nu voltooid); settings_data.json van het live thema (205415153991) heeft nog geen Trustpilot-app-embed-blok (wel 12x Trustpilot-content op de pagina, dus niet via embed) - Trustpilot-deel nog niet gedaan",
    "controle": "Is Bundler weg en heeft Trustpilot een app-embed-blok?",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "backlog#b81d4226": {
-   "bewijs": "/products/performance-gripsokken: geen <video>-tag en geen youtube/vimeo-verwijzing - ongewijzigd",
-   "controle": "Productvideo 30-60 sec op productpagina",
-   "gecontroleerd": "2026-11-28",
+   "bewijs": "https://www.higrip.nl/products/performance-gripsokken: geen <video>-tag en geen youtube/vimeo-verwijzing - ongewijzigd t.o.v. 28-11",
+   "controle": "Staat er een productvideo (30-60 sec) op de productpagina?",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#bf53be16": {
-   "bewijs": "titel 'HÏ Grip | Ontdek Jouw Sport' (merk nog vooraan) met meta description aanwezig - ongewijzigd, nog geen zoekwoord-eerst herschrijving",
+   "bewijs": "titel nog altijd \"HÏ Grip | Ontdek Jouw Sport\" (merk vooraan), meta description aanwezig maar generiek - ongewijzigd, nog geen zoekwoord-eerst herschrijving",
    "controle": "Titel/meta /pages/ontdek-jouw-sport herschrijven",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#c51a9579": {
-   "bewijs": "titel is nog 'Betalingsbeleid | HÏ Grip', nog steeds geen meta description op https://www.higrip.nl/pages/terugbetalingsbeleid - ongewijzigd",
+   "bewijs": "titel is al \"Betalingsbeleid | HÏ Grip\" (niet meer \"American Express\"), maar nog steeds geen meta description op https://www.higrip.nl/pages/terugbetalingsbeleid - titel-deel al gedaan, meta description nog niet dus actie blijft open",
    "controle": "Titel en meta description /pages/terugbetalingsbeleid",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -6066,9 +6066,9 @@
    "uitkomst": "handmatig"
   },
   "backlog#d6d843f3": {
-   "bewijs": "/pages/teamorder geeft 200, titel \"Teamorder - HÏ Grip\", geen name=\"description\" meta-tag - ongewijzigd",
+   "bewijs": "https://www.higrip.nl/pages/teamorder geeft 200, titel \"Teamorder - HÏ Grip\", geen name=\"description\" meta-tag - ongewijzigd",
    "controle": "Meta description op /pages/teamorder",
-   "gecontroleerd": "2026-11-28",
+   "gecontroleerd": "2026-11-29",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -6125,7 +6125,6 @@
   }
  },
  "runs": [
-  "2026-11-13",
   "2026-11-14",
   "2026-11-15",
   "2026-11-18",
@@ -6138,7 +6137,8 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
  "volgende_run": "dagelijks 05:00"
 }

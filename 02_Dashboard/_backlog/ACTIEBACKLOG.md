@@ -5,7 +5,7 @@
 **Dit is het enige bestand dat je dagelijks hoeft te openen.**
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
-Laatst bijgewerkt: 29 november 2026 (actiecontrole)
+Laatst bijgewerkt: 29 november 2026 (growth-radar)
 Open: 35 · Afgerond: 20
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
@@ -331,6 +331,11 @@ Niet zelf samengevoegd — ter beoordeling Lars via het dashboard.
 Toegang tot de dashboard-database werkte deze run (alle 7 collecties leeg, dus niets te importeren uit stap B).
 
 **22 nov 2026:** 35 open punten (backlog, geen dubbel) — nog steeds boven de 15 uit de vuistregel, hoger dan de 30 van 8 nov door vijf nieuwe regressie-/search-console-punten sinds dan. Vijf P1-punten stonden al drie weken of langer zonder beweging: de drie regressiepunten (terugbetalingsbeleid-titel, verzend/retour/beleidspagina's, SEO-schema-thema) stonden alle sinds 19 oktober (34 dagen) en zijn verlaagd naar P2 — geen van de drie is geblokkeerd, het is werk dat gewoon nog niet is opgepakt. Punt 10 (CAPI) stond sinds 30 oktober (23 dagen) en is **niet** verlaagd: de advertentiecampagne is al gestart, dus het blijft P1, maar is nu expliciet als blokkade gemarkeerd (mensenwerk in Meta Events Manager). Punt 2 (reviewapp) staat al sinds 11 oktober als blokkade gemarkeerd — ongewijzigd. De samenvoegkandidaat uit alle vorige weekchecks (27 sep t/m 8 nov) staat nog open:
+- **Punt 8 + 13 + 9**: drie losse P2/P3-punten die nog op dezelfde kanaal-/budgetkeuze wachten (VS-verzending resp. TikTok Shop NL), ongewijzigd.
+Niet zelf samengevoegd — ter beoordeling Lars via het dashboard.
+Toegang tot de dashboard-database werkte deze run (alle 7 collecties leeg, dus niets te importeren uit stap B).
+
+**29 nov 2026:** 35 open punten (backlog, geen dubbel) — ongewijzigd t.o.v. 22 nov, nog steeds boven de 15 uit de vuistregel. Geen P1-punt staat al drie weken zonder beweging: de twee recentste P1-punten (negatieve voorraad, collectiebeschrijving `/collections/gripsokken`) zijn op 23 november bevestigd (6 dagen); punt 10 (CAPI) en punt 2 (reviewapp) staan al als blokkade gemarkeerd (resp. sinds 22 okt en 11 okt) — geen nieuwe actie nodig. De samenvoegkandidaat uit alle vorige weekchecks (27 sep t/m 22 nov) staat nog open:
 - **Punt 8 + 13 + 9**: drie losse P2/P3-punten die nog op dezelfde kanaal-/budgetkeuze wachten (VS-verzending resp. TikTok Shop NL), ongewijzigd.
 Niet zelf samengevoegd — ter beoordeling Lars via het dashboard.
 Toegang tot de dashboard-database werkte deze run (alle 7 collecties leeg, dus niets te importeren uit stap B).

@@ -83,7 +83,7 @@ Veilig: knieën op 90 graden, opgeven mag altijd, papier mag van de schoot
 ### V4 · reactietest · alle kernsporten · gebruikt 2026-11-28 (als fris tegen na 30 burpees, 8 DEC)
 `HOE SNEL REAGEER JIJ ECHT? | REEL | <vrije dag>`. Liniaaltest: iemand laat een liniaal vallen, jij vangt. Centimeters omrekenen naar milliseconden (tabel op beeld), ranking van het team, slechtste doet 20 push-ups, kijker wordt uitgedaagd om het thuis te doen en zijn score te commenten. [CHECK] de omrekentabel vóór gebruik (valformule, geen merkclaim).
 
-### V5 · serie · algemeen · open, eerst akkoord vragen
+### V5 · serie · algemeen · gebruikt 2026-11-29 (start 4 JAN, voornemens; wie het draagt nog kiezen)
 `0 NAAR 100 PUSH-UPS: DAG 1 | REEL | <maandag>`. Eén founder belooft publiekelijk in 30 dagen 100 push-ups aan één stuk te halen; elke paar dagen een clip van 15 s met de teller in beeld. Doorzetten in zijn puurste vorm en mensen komen terug voor het vervolg. Vraagt een vaste commitment van één founder: in het eindbericht expliciet vragen wie dit wil dragen.
 
 ### V6 · trend · algemeen · open, alleen met beeldmateriaal
@@ -106,3 +106,5 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-11-28 | controle | voetbal | WAAROM KNIPPEN PROFS GATEN IN HUN SOKKEN? | REEL | 28 NOV | inplannen, datum verschoven | Tigo zette de titel op "DEC/JAN?" en het staat nog in Nog inplannen: niet op 28 nov geplaatst, hook dan "Gezien bij de Klassieker?"
 2026-11-28 | greenscreen | rugby | WAAROM TAPEN RUGBYSPELERS HUN DIJEN? | REEL | 3 DEC | open | nieuw, zelfde soort als het goedgekeurde sokkenidee (gewoonte van profs, met bron Rugby World); afsluiter noemt zaterdag, check of er dan rugby is (Buffer-ID 6b0a98584a32ee9f5a6bdf37)
 2026-11-28 | kantoorchallenge | alle kernsporten | HOE SNEL REAGEER JIJ NA 30 BURPEES? | REEL | 8 DEC | open | uit voorraad V4, serieus gebracht als test fris tegen kapot (Buffer-ID 6b0a985971b16c854c6ff11e)
+2026-11-29 | greenscreen | voetbal | WAAROM DRAGEN VOETBALLERS EEN SPORT-BH? | REEL | 5 DEC | open | nieuw, zelfde soort als het goedgekeurde sokkenidee (uitrusting van profs: GPS-vest, bron Catapult en Goal), hook op de Klassieker van 29 nov (Buffer-ID 6b0c3d8c9de6499d388bf633)
+2026-11-29 | serie | algemeen | 0 NAAR 100 PUSH-UPS: DAG 1 | REEL | 4 JAN | open | uit voorraad V5, gekoppeld aan goede voornemens; alle maandagen in december bezet; wie het draagt nog kiezen (Buffer-ID 6b0c3d8c95a904b42263254b)

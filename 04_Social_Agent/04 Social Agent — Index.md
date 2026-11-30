@@ -34,6 +34,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Posting Frequentie per Platform]]
 
 ### Visuele Productie
+- [[2026-12-04 Reel rugby verdient meer aandacht]]
 - [[Ads Bouwboek — bewezen elementen]]
 - [[Brand Sound]]
 - [[Creatieve brief — Grip-demo rugby (2026-11)]]

@@ -1,7 +1,7 @@
 ---
 id: 2026-11-30-ad-landingspaginas-ab-test-v4
 titel: "Ad-landingspagina's A/B-test v4: compacte productpagina-volgorde (Stox-structuur), product en sfeer direct, knop in eerste scherm"
-kerntitel: "Drie HTML-previews v4 (A merkgevoel, B puur product, C hybride) in dezelfde compacte volgorde"
+kerntitel: "Drie previews v4 (A merkgevoel, B puur product, C hybride) in dezelfde compacte volgorde"
 datum: 2026-11-30
 bron: los
 routine: ""
@@ -10,6 +10,9 @@ status: nieuw
 prioriteit: P1
 samenvatting: "v4 na Lars' oordeel 'de volgorde is dramatisch'. Volgorde nu: galerij met peek (product en sfeer in beeld), naam, subtitel, sterren, 2 regels, kleur, bundel, maat, knop, uitklappers, uitleg-beeld, gedragen door sporters, zekerheden, service. Paginalengte 390 px: A 2194, B 2362, C 2159 (v3: A 6166, B 3419, C 3421). Knop onderkant 785 tot 803 px op 390x844. Sweep: 0 overlappingen op 90 metingen. Alleen lokale HTML, niets in Shopify. Onafhankelijke QA nog niet gedaan."
 gerelateerd: [2026-11-30-ad-landingspaginas-ab-test-v3, 2026-11-30-ad-landingspaginas-ab-test, 2026-11-30-opzet-ad-landingspaginas-ab-test]
+vervangt: []
+bronbestand: ""
+deadline: ""
 ---
 # Ad-landingspagina's A/B-test v4
 

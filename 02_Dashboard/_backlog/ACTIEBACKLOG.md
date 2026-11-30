@@ -6,7 +6,7 @@
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
 Laatst bijgewerkt: 30 november 2026 (seo)
-Open: 39 · Afgerond: 20
+Open: 40 · Afgerond: 20
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
 

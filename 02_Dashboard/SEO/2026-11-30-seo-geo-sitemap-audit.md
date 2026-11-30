@@ -31,7 +31,7 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 
 ## Acties
 
-- [ ] P1 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de 16 gewijzigde bestanden live overnemen; het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
+- [ ] P1 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de 14 gewijzigde bestanden live overnemen; het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
 - [ ] P1 · Na het einde van Black Friday de homepage-H1 terugzetten naar een zoekwoordkop ("Performance gripsokken voor voetbal, tennis, padel en rugby"); actiekoppen voortaan als H2
 - [ ] P2 · Productfoto's van de 2.0-productpagina uit de thema-assets naar Shopify Bestanden zetten en laden met image_url en srcset (PageSpeed: 429 KB besparing, LCP 6,4 s)
 - [ ] P2 · Actie-hero's een vaste minimale hoogte geven zodat de homepage niet verspringt (CLS 0,449 door `.pdh__copy`)
@@ -55,7 +55,7 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 Organization (KvK, btw, sameAs), WebSite met SearchAction, BreadcrumbList, ProductGroup met gtin, sku, maat, kleur, MerchantReturnPolicy en OfferShippingDetails, FAQPage en BlogPosting. Gebreken (alle opgelost in het testthema): verzend- en retourschema alleen voor NL terwijl er naar 9 landen verzonden wordt; productomschrijving zonder spaties tussen alinea's ("€35.Blijf"); op de 2.0-landingspagina's een tweede ProductGroup via `structured_data` met relatieve URL's; schema-URL's via `shop.url` in plaats van het bezochte domein.
 
 ### Op de pagina
-14 pagina's zonder eigen meta description (7 NL + 7 EN). Titels in twee volgordes ("HÏ Grip | X" en "X | HÏ Grip"), veel te kort; titels met een harde enter erin. `/pages/retail` en `/pages/pilates` zonder H1. De homepage-H1 is tijdens Black Friday "Wij verdubbelen jouw order." Alt-teksten: de lege alts zijn grotendeels terecht decoratief; 4 foto's in de teamorder-sectie op de homepage missen een omschrijving.
+14 pagina's zonder eigen meta description (7 NL + 7 EN). Titels in twee volgordes ("HÏ Grip | X" en "X | HÏ Grip"), veel te kort; titels met een harde enter erin. `/pages/retail` en `/pages/pilates` zonder H1 (op 30-11 door Timo offline gehaald: die pagina's hoorden niet online; beide geven nu 404 en staan niet meer in de sitemap). De homepage-H1 is tijdens Black Friday "Wij verdubbelen jouw order." Alt-teksten: de lege alts zijn grotendeels terecht decoratief; 4 foto's in de teamorder-sectie op de homepage missen een omschrijving.
 
 ### Snelheid (PageSpeed, mobiel, 30-11 12:05)
 Homepage: prestaties 65, LCP 4,4 s, CLS 0,449 (0,445 van `.pdh__copy`, de Black Friday-hero), 1,2 s renderblokkering. Productpagina 2.0 zwart: prestaties 70, LCP 6,4 s, CLS 0, afbeeldingen 429 KB te zwaar. Google heeft nog geen velddata (CrUX): te weinig bezoekers.
@@ -70,7 +70,7 @@ Op "beste gripsokken voetbal kopen Nederland" noemt het AI-antwoord Prostec, Fit
 Draait als tweede Markets-domein voor AT, BE, CH, DE, FR, GB, IT, LU, PL, PT, RO met alleen `en` en `nl`. Bezoekers uit Nederland krijgen een 302 naar higrip.nl (geo-omleiding van Markets, normaal). De sitemap van .com bevat dezelfde 82 pagina's. Voor de overstap ontbreken talen; stappenplan staat in het rapport.
 
 ### Wat in het testthema is aangepast
-`snippets/meta-tags.liquid` (titel zonder enters, fallback-beschrijving, noindex op blog intern en de bedankpagina), `snippets/hi-product-schema.liquid` (verzending per land, retourlanden, spaties), 10 schema-snippets (`shop.url` → `request.origin`), `sections/featured-product*.liquid` en `sections/hg-ab-product.liquid` (productschema alleen nog op productpagina's met eigen template), `templates/page.retail.json` en `page.pilates.json` (H2 → H1). Gecontroleerd in de preview: titels, beschrijvingen, robots-meta en geldige JSON-LD.
+`snippets/meta-tags.liquid` (titel zonder enters, fallback-beschrijving, noindex op blog intern en de bedankpagina), `snippets/hi-product-schema.liquid` (verzending per land, retourlanden, spaties), 10 schema-snippets (`shop.url` → `request.origin`), `sections/featured-product*.liquid` en `sections/hg-ab-product.liquid` (productschema alleen nog op productpagina's met eigen template). Gecontroleerd in de preview: titels, beschrijvingen, robots-meta en geldige JSON-LD.
 
 ## Wat niet lukte
 

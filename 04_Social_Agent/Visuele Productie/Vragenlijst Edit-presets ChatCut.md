@@ -67,55 +67,34 @@ datum:
 
 ## Deel B: per content pillar
 
-> Vul per pilaar in. Weet je het voor een pilaar niet, sla hem over.
+> We werken met de 3 pilaren uit Buffer. Vul ze alle drie in.
 
-### B1. Performance (actie, sokken in actie, winnaars-edits)
+### B1. Performance / Lifestyle / Influencer (sport in actie, winnaars-edits, humor, stunts, collabs)
 - Tempo: [ ] heel snel, op de beat [ ] gemiddeld [ ] slow-mo momenten
 - Slow-motion of speed ramps: [ ] ja [ ] nee
 - Ondertitels: [ ] alleen hook en claim [ ] volledig [ ] geen
+- Geluidseffecten (whoosh, boom): [ ] veel [ ] af en toe [ ] nee
 - Muziek: [ ] hard/hype [ ] trending sound [ ] drill/hiphop [ ] elektronisch → voorbeeld:
 - Close-up van de sok/grip verplicht? [ ] ja [ ] nee
+- Content van creators: [ ] niks aanpassen, alleen endcard [ ] onze ondertitels erop [ ] volledig in HÏ Grip-stijl
 - AI-beelden toegestaan als aanvulling? [ ] ja [ ] nee
 - Ideale lengte: → sec
-- → Voorbeeldvideo('s):
 
-### B2. Humor / Viral (sketch, meme, fake interview)
-- Tempo: [ ] snelle jump cuts [ ] laat de grap ademen
-- Ondertitels: [ ] woord voor woord, groot [ ] alleen de punchline
-- Geluidseffecten (boom, record scratch, etc.): [ ] ja, veel [ ] af en toe [ ] nee
-- Muziek: [ ] trending sound [ ] geen, alleen spraak
-- Mag het er "lelijk"/amateur uitzien? [ ] ja, hoort erbij [ ] nee, wel netjes
-- Ideale lengte: → sec
-- → Voorbeeldvideo('s):
-
-### B3. Story / Series (HÏ LIGHTS OF THE WEEK, day in the life)
+### B2. Persoonlijke content (HÏ LIGHTS OF THE WEEK, achter de schermen, day in the life)
 - Vaste intro voor de serie? [ ] ja → hoe: [ ] nee
 - Tempo: [ ] rustig [ ] gemiddeld
 - Ondertitels van wat er gezegd wordt: [ ] ja, volledig [ ] alleen kernzinnen
 - Voice-over: [ ] wij spreken zelf in [ ] alleen origineel geluid [ ] AI-stem mag
 - Muziek: [ ] rustig onder de spraak [ ] lo-fi [ ] geen
-- Datum/weeknummer in beeld? [ ] ja [ ] nee
+- Mag het rauw/amateur ogen? [ ] ja, hoort erbij [ ] nee, wel netjes
 - Ideale lengte: → sec
-- → Voorbeeldvideo('s):
 
-### B4. Influencer (collab, get ready with me)
-- Hoeveel passen wij aan? [ ] niks, alleen endcard [ ] onze ondertitels erop [ ] volledig in HÏ Grip-stijl
-- Naam/handle van de creator in beeld? [ ] ja [ ] nee
-- → Opmerking:
-
-### B5. Guerilla (stunts, QR-actie, campusstunt)
-- Opbouw: [ ] aanloop, stunt, reactie (documentaire) [ ] meteen de stunt
-- Tekstkaarten tussendoor ("Dag 1", "Toen gebeurde dit"): [ ] ja [ ] nee
-- Muziek: [ ] spanning opbouwen [ ] trending sound
-- Reacties van mensen ondertitelen? [ ] ja [ ] nee
-- Ideale lengte: → sec
-- → Voorbeeldvideo('s):
-
-### B6. Announcement (launch, restock, actie)
+### B3. Announcement (launch, restock, actie)
 - Stijl: [ ] strakke motion graphics [ ] product in actie met tekst [ ] persoon die het vertelt
 - AI-beelden (productshots) toegestaan? [ ] ja [ ] nee
 - Ideale lengte: → sec
-- → Voorbeeldvideo('s):
+
+> Voorbeeldvideo's per pilaar gaan in de Drive-map *Inspiratie - HÏ Grip > Video's* (zie [[Productieproces video ChatCut]]).
 
 ---
 

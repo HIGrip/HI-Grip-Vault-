@@ -50,17 +50,14 @@ Alle voorbeelden komen in de gedeelde Drive-map **Inspiratie - HÏ Grip > Video'
 
 | Submap | Aantal | Stand 30-11-2026 |
 |---|---|---|
-| `Performance content/` | 5 tot 8 | 9 aanwezig, is al geanalyseerd in [[Inspiratie Video-stijlanalyse]] |
-| `Persoonlijke content/` (Story / Series) | 5 tot 8 | 1 aanwezig |
-| `Humor - Viral/` | 5 tot 8 | nog aanmaken |
-| `Guerilla/` | 3 tot 5 | nog aanmaken |
-| `Influencer/` | 3 tot 5 | nog aanmaken |
+| `Performance content/` (incl. lifestyle, humor, stunts, influencer) | 5 tot 8 | 9 aanwezig, is al geanalyseerd in [[Inspiratie Video-stijlanalyse]] |
+| `Persoonlijke content/` | 5 tot 8 | 1 aanwezig |
 | `Announcement/` | 3 tot 5 | nog aanmaken |
 | `Effecten/` | 1 korte clip per effect (wel én niet), ± 6 tot 10 | nog aanmaken |
 | `Ondertitels/` | 2 tot 3 | nog aanmaken |
 | `Eigen video's/` | 3 beste + 2 slechtste | nog aanmaken |
 
-Kleur hoeft niet apart: die is al bevestigd (donker, hoog contrast, warm alleen als licht of accent). Zet bij elke video een korte reden in de bestandsnaam, bijvoorbeeld `hook-snelle-zoom.mp4` of `NIET-te-veel-glitch.mp4`. Totaal: zo'n 40 tot 55 voorbeelden. Meer dan 8 per pilaar voegt weinig toe. Het gaat om duidelijke, consistente voorbeelden.
+Kleur hoeft niet apart: die is al bevestigd (donker, hoog contrast, warm alleen als licht of accent). Zet bij elke video een korte reden in de bestandsnaam, bijvoorbeeld `hook-snelle-zoom.mp4` of `NIET-te-veel-glitch.mp4`. Totaal: zo'n 25 tot 35 voorbeelden. Meer dan 8 per pilaar voegt weinig toe. Het gaat om duidelijke, consistente voorbeelden.
 
 ## Export en plaatsen
 

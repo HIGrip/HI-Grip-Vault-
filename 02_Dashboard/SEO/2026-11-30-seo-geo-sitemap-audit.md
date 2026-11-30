@@ -3,7 +3,7 @@ id: 2026-11-30-seo-geo-sitemap-audit
 titel: "SEO-, GEO- en sitemapaudit higrip.nl + voorbereiding higripsportswear.com"
 kerntitel: "Techniek staat, maar AI-zichtbaarheid, mobiele snelheid en .com-talen lopen achter"
 datum: 2026-11-30
-bron: losse-vraag
+bron: los
 routine: ""
 categorie: SEO
 status: nieuw

@@ -24,7 +24,7 @@ bijgewerkt: 2026-11-30
 | 14 jan | TEAMORDER: DE AANVOERDER EN DE GROEPSAPP | sketch, herkenning bij de koper | `6b0d535dbdd9468b6a8ab8da` |
 | 21 jan | TEAMORDER: WIE TRAINT ER NOG BIJ 2 GRADEN? | founders bezorgen een teamorder bij een avondtraining | `6b0d535dc6b4f38a90f5740a` |
 | 28 jan | TEAMORDER: TEAM VAN DE WEEK | wekelijkse serie met clips van teams die bestelden | `6b0d535d72c541c42c4e703b` |
-| 2 feb | ONZE ATHLETES IN DE INTERLANDPERIODE (LinkedIn, met uitnodiging aan jeugdclubs) | announcement | `6b0dd3a8ce32cd8df0092af3` |
+| 2 feb | DE HELE CLUB OP HÏ GRIP, MET EIGEN LOGO (LinkedIn, afsluiter teamorders, HÏ Grip Zakelijk) | announcement | `6b0dd470160e927b475e7426` |
 | 4 feb | HGA: VAN MINI-RUGBY NAAR ORANJE | oud tegen nu, twee dagen voor de thuisinterland van 6 feb | `6b0d542b955dde61d53287ac` |
 | 9 feb | HGA: 10 KINDEREN VS 1 INTERNATIONAL | touwtrekken op een jeugdtraining, tussen de twee thuisinterlands | `6b0d542cbdd9468b6a8accf0` |
 | 11 feb | HGA: JEUGDSPELERS INTERVIEWEN EEN INTERNATIONAL | kinderinterview, zelfde opnamedag, twee dagen voor de thuisinterland van 13 feb | `6b0d542c72c541c42c4e8d2f` |

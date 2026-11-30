@@ -1,7 +1,5 @@
 # Timer-worker kortingscode-verloopt
 
-> Map: [[INVENTARIS]]
-
 Een Cloudflare Worker die een **aftellende GIF** maakt voor de mail `kortingscode-verloopt`: "Je code is nog geldig tot <datum>" met vakken DAGEN, UREN, MIN en SEC. Elke keer dat iemand de mail opent, rekent de worker opnieuw en telt hij 60 seconden af. Daarna blijft het beeld stilstaan. Na de einddatum staat er "Deze code is verlopen". Geen SVG (Gmail toont dat niet), geen fonts van buiten (Poppins is vooraf omgezet naar letterbeelden in `src/glyphs.js`).
 
 Status 26-11-2026: lokaal gebouwd en getest. **Niet gedeployd.** Geen Cloudflare-account gebruikt, geen DNS aangepast, niets in SendWILL of Shopify.
@@ -69,3 +67,5 @@ Uitslag 26-11-2026: `TOTAAL: OK`. Groottes 77 KB (aftellen) en 10 KB (verlopen),
 ## Niet getest
 
 Echte Cloudflare-omgeving (`wrangler dev`/`deploy` is niet gedraaid, want niet ingelogd), CPU-tijd op Cloudflare, Gmail-proxy, Outlook, Apple Mail, echte verzending via SendWILL.
+
+> Map: [[06 Website Agent — Index]]

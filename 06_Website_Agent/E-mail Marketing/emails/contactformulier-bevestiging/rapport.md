@@ -7,8 +7,6 @@ status: concept, niets opgeslagen, geactiveerd of geïnstalleerd
 
 # Rapport contactformulier-bevestiging
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: klant verstuurt het contactformulier op higrip.nl.
 - Doel: bevestigen dat het bericht binnen is en dat antwoord per mail komt.
@@ -106,3 +104,5 @@ V3: `FINAL.html` is nieuw (familie V2/optie D): logo, kop "WE HEBBEN JE BERICHT 
 Testgevallen: met bericht (met HTML in de tekst), lang bericht zonder naam, zonder gegevens; 0 testmeldingen. Geen knop (niet gevraagd).
 **Score V3:** Herkenning 5, Actie 5, Doel 5, Logica 5, Feiten 3, Design 5, Tekst 5, Psychologie 5. **Totaal 38/40.** Feiten 3: verzendsysteem en variabelen onbekend, footer-[CHECK]s.
 Gebouwd met `_build/bouw_final_nieuw.py` (opbouw in `_build/mails/final_<mail>.py`), footer V3 uit `_build/footer_v3.py`. check.py 0 fouten; `render_final.py` zonder regressievergelijking (inhoud is bewust anders): elke testmelding telt als fout, testwaarden in `testdata/<mail>.py` dict `FINAL`. Screenshots `screenshots/FINAL--*--390.png` en `--800.png` zelf bekeken. Footer-checks als in fase 1: [CHECK: URL TikTok] [CHECK: URL Facebook] [CHECK: afmeldlink]. Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, render in Shopify. Niets geüpload of in Shopify gezet. Score (dronken-oma, max 40) door de maker zelf; Website-QA bestaat nog niet, dus de onafhankelijke toets ontbreekt.
+
+> Map: [[06 Website Agent — Index]]

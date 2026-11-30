@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd
 
 # Rapport retour-ontvangen
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 Het retourpakket is binnen bij HÏ Grip. **[CHECK] Shopify heeft hiervoor geen standaard klantmelding** (wel Return approved, Return declined en Refund). Deze mail moet dus verstuurd worden door de tool die het retourpakket registreert (Sendcloud, MyParcel of Shopify Flow) [CHECK welke]. Doel: de open vraag "is mijn pakket aangekomen?" sluiten, zeggen dat de klant niets meer hoeft te doen en dat de terugbetaling een eigen mail krijgt.
 
@@ -112,3 +110,5 @@ Bestand: `FINAL.html`, gebouwd met `_build/mails/final_retour-ontvangen.py` via 
 
 ### Getest FINAL (26-11-2026)
 `fase2b_final.py`: check.py 0 fouten op `FINAL.html`; 2 cases gerenderd, 0 testmeldingen, footerregels en Volt-Ï zichtbaar. Screenshots `screenshots/FINAL--twee-artikelen--390.png`, `--800.png`, `FINAL--geen-naam-geen-foto--390.png`, `--800.png` zelf bekeken. Geen nieuwe beelden (live tekst); kop-logo is `higrip-orderbev-logo-wit.png` van de A-familie, dat op de CDN een 404 gaf (zie fase 1, [BESLISSING LARS]); in de screenshot staat het geüploade jpg-logo. Niet getest: clients, afbeeldingen uit, render in Shopify. Niets geüpload of in Shopify gezet.
+
+> Map: [[06 Website Agent — Index]]

@@ -68,7 +68,35 @@ GA4 `476032345` (lokaal via analytics-mcp), week 23-29 november tegen 16-22 nove
 2. **Winkelwagen naar checkout (14 weg).** De helft haakt af in de wagen. Hypothese: het x2-aanbod is in de wagen niet duidelijk genoeg, of de totaalprijs valt tegen.
 3. **Checkout naar verzendgegevens (6 weg).** Wie gegevens invult, koopt bijna altijd. Het lek na de verzendgegevens van vorige meting is deze week kleiner.
 
+## Paid Social per advertentie (Meta Ads)
+
+Bron: Meta Ads, 23-29 november, alleen lezen. Meta telt aankopen met eigen attributie (ook na kijken of later terugkomen), GA4 last click. Daarom ziet Meta 5 aankopen waar GA4 er 0 aan Paid Social toekent. Beide zijn geen harde waarheid.
+
+**Totaal:** €730,94 uitgegeven, 5 aankopen volgens Meta (€193,55), Meta-ROAS ongeveer 0,26.
+
+| Campagne | Uitgaven | Linkklikken | In wagen | Checkout | Aankopen (Meta) |
+|---|---|---|---|---|---|
+| Black Friday campagne (5 advertenties) | €153,32 | 369 | 0 | 0 | 0 |
+| NL Rugby, Voetbal, Product (9 advertenties) | €317,45 | 246 | 35 | 5 | 2 |
+| NL gewone sok vs HÏ Grip, 3-pack (5 advertenties) | €184,52 | 166 | 11 | 3 | 1 |
+| BE Gripsok vs Sportsok (2 advertenties) | €46,56 | 120 | 1 | 0 | 0 |
+| NL Early Access (1 advertentie) | €29,09 | 6 | 18 | 12 | 2 |
+
+**Advertenties die kopers opleverden:**
+- *Wat houd je tegen AD product*: €37,24, 19 klikken, 5 in de wagen, 2 aankopen (€89,75).
+- *Early Access AD*: €29,09, maar maar 6 klikken en wel 18 keer in de wagen en 2 aankopen (€58,85). Waarschijnlijk mensen die via de early-access-mail kwamen en eerder de advertentie zagen.
+- *More Grip, Better Performance AD*: €37,07, 30 klikken, 1 aankoop (€44,95).
+
+**Advertenties met veel klikken en niets erna:**
+- *Black Friday campagne*: €153,32 en 369 klikken, maar 0 keer in de wagen. Goedkope klikken (€0,28 tot €0,54), geen kopers. *Stuur dit naar je moeder* (134 klikken) en *Wasmachine AD* (83 klikken) trekken het meeste verkeer.
+- *3 pack korting*: grootste uitgave (€106,06), 108 klikken, 7 in de wagen, 0 aankopen.
+- *Founders AD rugby*: €82,14, 75 klikken, 7 in de wagen, 0 aankopen.
+- *Sportsokken* (België): 111 klikken voor €36,95, 1 in de wagen, 0 aankopen.
+
+**Conclusie:** het Paid Social-volume komt vooral uit advertenties die klikken trekken maar geen kopers. De Black Friday-campagne levert verkeer zonder koopintentie. De advertenties die wel verkopen (*Wat houd je tegen*, *More Grip*) kregen samen maar €74 van de €731.
+
 ## Acties
-- [ ] P1 · Paid Social-verkeer van 23-29 nov uitsplitsen per advertentie en landingspagina (Meta Ads) om te zien welke advertenties kijkers maar geen kopers opleveren, vóór het budget na de Performance Days wordt verlengd
+- [ ] P1 · Besluit: budget na de Performance Days verschuiven naar de advertenties die kopers leverden (*Wat houd je tegen AD product*, *More Grip, Better Performance AD*) en de Black Friday-campagne niet verlengen (€153 voor 369 klikken en 0 keer in de wagen)
+- [ ] P2 · *3 pack korting* (€106, 0 aankopen) en *Founders AD rugby* (€82, 0 aankopen) beoordelen: landingspagina en aanbod laten aansluiten, of pauzeren
 - [ ] P2 · E-mail als hoofdkanaal voor de volgende actie inplannen: 16 checkouts op 29 sessies, het sterkste kanaal per bezoeker
 - [ ] P2 · Productpagina en ad-landingspagina's toetsen op de stap naar de winkelwagen (7,9%): x2-aanbod, prijs per paar en knop boven de vouw op mobiel

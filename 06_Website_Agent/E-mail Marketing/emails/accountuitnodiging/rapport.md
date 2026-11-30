@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport accountuitnodiging
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: een medewerker maakt een klantaccount aan en stuurt de uitnodiging (Shopify Admin > Klanten > klant > Accountuitnodiging versturen).
 - Doel: klant activeert zijn account met één knop.
@@ -110,3 +108,5 @@ Onderwerp "Je account staat klaar, nog één stap" (36 tekens). Preheader 69 tek
 
 ## V3 (26-11-2026)
 V3: `FINAL.html` = V2 + footer V3 (`_build/footer_v3.py`, referentie `_referentie/footer-lars-2026-11-25.png`); verder niets veranderd (`bouw_final.py` bouwt V2 eerst byte-gelijk na). check.py 0 fouten; `render_final.py` 3 cases, 0 nieuwe fouten tegenover V2, CTA als href, footerregels en Volt-Ï zichtbaar; screenshots `screenshots/FINAL--*--390.png` en `--800.png` zelf bekeken. [CHECK: URL TikTok] [CHECK: URL Facebook] [CHECK: afmeldlink] (Shopify-transactiemail, geen gedocumenteerde afmeldvariabele). Uploaden (mens): `_build/footer_v3_assets/higrip-footer-instagram.png`, `-tiktok.png`, `-facebook.png`. Lage prioriteit (wordt bijna nooit verstuurd). Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, render in Shopify. Niets geüpload of in Shopify gezet.
+
+> Map: [[06 Website Agent — Index]]

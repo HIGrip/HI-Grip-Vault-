@@ -16,9 +16,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-11-05-briefing-performance-days]]
 - [[Agent Werk & Kwaliteit Overzicht]]
 - [[Compliance To-Do Lijst]]
-- [[08_Operations_Agent/Feedback & Iteratie Log|08_Operations_Agent/Feedback & Iteratie Log]]
-- [[08_Operations_Agent/Feedback & Iteratie Log|08_Operations_Agent/Feedback & Iteratie Log]]
-- [[08_Operations_Agent/Feedback & Iteratie Log|08_Operations_Agent/Feedback & Iteratie Log]]
+- [[Feedback & Iteratie Log]]
 - [[Leerregels per Agent]]
 - [[Stappenplan — Verdere Bouw]]
 - [[Sterrenbeoordeling]]
@@ -31,6 +29,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 ### Vault-controle
 - [[2026-11-19]]
+- [[2026-11-25]]
 
 ### Vault-onderhoud
 - [[2026-11-10]]

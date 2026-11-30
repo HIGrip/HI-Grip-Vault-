@@ -1,7 +1,5 @@
 # Bouwbasis klantmails HÏ Grip
 
-> Map: [[E-mail Marketing]]
-
 Eén basis voor alle 21 transactionele klantmails, zodat ze familie zijn van de referentie `orderbevestiging/optie-d-statusbalk.html`. Fase 2 gebruikt precies deze bestanden; geen eigen kleuren, knoppen, koppen of footers.
 
 ## Bestanden
@@ -215,3 +213,5 @@ V4 staat ook in: afhaalklaar, bestelling-geannuleerd, accountuitnodiging, wachtw
 - `[CHECK: jaartal]`: het copyright is een beeld met 2026 (in V3 Liquid). In januari een nieuw beeld met `gedeeld_v4.py`.
 - De V4-beelden staan nog niet op de CDN: tot ze zijn geüpload (`../_upload/UPLOADLIJST.md`) zijn ze in Shopify kapot. Niet in Shopify zetten vóór de upload.
 - Niet getest: echte Gmail (iOS, Android, web), Outlook, Apple Mail, een Shopify-testmelding.
+
+> Map: [[06 Website Agent — Index]]

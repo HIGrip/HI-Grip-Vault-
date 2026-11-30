@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport retourlabel
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 Shopify > Instellingen > Meldingen > Klantmeldingen > Retouren > **Return request approved** (Retour goedgekeurd) [CHECK: exacte Nederlandse naam in de admin]. Gaat uit als HÏ Grip een retouraanvraag goedkeurt. Doel: de klant weet in één keer wat hij moet doen (label printen, inpakken, wegbrengen) en waar het label is. Is er nog geen label, dan zegt de mail dat eerlijk en vraagt hij niets wat nog niet kan.
 
@@ -105,3 +103,5 @@ Bestand: `V2.html`, gebouwd met `_build/mails/v2_retourlabel.py` en `_build/reto
 vervallen, opgegaan in retour-aangevraagd (Lars 25-11)
 
 Geen FINAL.html voor deze mail. Het label staat nu in `retour-aangevraagd/FINAL.html` (zie dat rapport, sectie V3); de testcases van deze mail (`_build/testdata/retourlabel.py`) worden daar hergebruikt.
+
+> Map: [[06 Website Agent — Index]]

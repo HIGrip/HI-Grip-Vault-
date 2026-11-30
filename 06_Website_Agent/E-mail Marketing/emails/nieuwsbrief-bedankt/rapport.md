@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify of SendWILL
 
 # Rapport nieuwsbrief-bedankt
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: klant meldt zich aan voor de nieuwsbrief op higrip.nl (automatiseringsmail, geen campagne; scope-uitbreiding Lars 24-11-2026).
 - Doel: welkom, bevestigen dat de aanmelding binnen is, verwachting zetten (elke drie weken één waardevolle mail, Feiten "Nieuwsbrief") en, alleen als die bij aanmelding hoort, de kortingscode tonen.
@@ -175,3 +173,5 @@ Gmail, Outlook, Apple Mail, iOS Mail; dark mode in een echte client (de mail hee
 ### Wat ik mis of kan beter
 - De hero is een foto met kleur uit de klei; een echte atleet-uitsnede is niet gemaakt: de 18 bestaande cutouts in `HiGripMedia/_Output/design/early-access-v3/cut/` tonen meestal geen voeten of sokken en de automatische uitsnede van de TVB-foto's gaf kleirand. Daarom verweef ik de uitgeknipte productsokken (schone alpha) met de tekst en niet een atleet.
 - Echte tekst achter een uitgeknipte atleet kan pas met een handmatig vrijgestelde uitsnede (fotograaf of Photoshop). Voorstel voor Lars, kost tijd of een tool.
+
+> Map: [[06 Website Agent — Index]]

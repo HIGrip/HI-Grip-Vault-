@@ -48,6 +48,6 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-09-24-upfront-bestelvolume-schatting]]
 - [[Aanpak]]
 - [[Doelen]]
-- [[Overzicht]]
+- [[05_Partnership_Agent/Strategie/Overzicht|Strategie/Overzicht]]
 
 > Map: [[Home]]

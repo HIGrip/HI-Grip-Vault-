@@ -8,8 +8,6 @@ verdict: CORRIGEER
 
 # Toets verlaten checkout
 
-> Map: [[E-mail Marketing]]
-
 Kaart t_98945361 toetst bouw van t_79905dec. Niets gebouwd, opgeslagen of verstuurd. Eigen renders stonden alleen in de scratchmap.
 
 ## Verdict: CORRIGEER (4 punten, 3 kleinere)
@@ -40,3 +38,5 @@ Kaart t_98945361 toetst bouw van t_79905dec. Niets gebouwd, opgeslagen of verstu
 ## Open, geen blokkade
 - Variant `nil` (python-liquid): "Maat" zonder waarde in A en C, B toont dezelfde kop. In Shopify is nil gelijk aan blank, dus waarschijnlijk geen echt probleem. [CHECK in editorpreview].
 - Niet getest: Gmail, Outlook, Apple Mail, echte Shopify- of SendWILL-render.
+
+> Map: [[06 Website Agent — Index]]

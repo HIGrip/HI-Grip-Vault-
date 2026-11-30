@@ -6,8 +6,6 @@ eigenaar: Denzel naar Website Agent
 
 # Briefing klantmails V4: alles gebouwd zoals de orderbevestiging
 
-> Map: [[E-mail Marketing]]
-
 Opdracht van Lars, 25-11-2026: "Bouw alle mails op zoals deze orderbevestiging. Veel moet als afbeelding vanwege de Google-donkere modus." Inhoud, keuzes en teksten uit V3 en uit de onderwerpen-kaart blijven staan. Alleen de BOUW verandert. Deze briefing geldt naast de eerdere briefings (`_BRIEFING.md`, `_BRIEFING-V2.md`, `_BRIEFING-V3.md`). Bij twijfel geldt deze.
 
 ## Mal
@@ -39,3 +37,5 @@ Geparkeerd, niet aanraken: nieuwsbrief-bedankt, onderweg. Klaar, niet aanraken: 
 
 ## Verificatie
 Render elke mail op 390 en 800 px, ook in een gesimuleerde Gmail-donkere modus (kleuren omdraaien op live tekst en achtergrondkleuren, afbeeldingen ongemoeid laten). Bekijk de beelden zelf. Draai `_build/maak_preview.py`.
+
+> Map: [[06 Website Agent — Index]]

@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport cadeaubon
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: er wordt een cadeaubon aangemaakt (gekocht in de winkel, of uitgegeven via Shopify Admin > Producten > Cadeaubonnen).
 - Doel: de ontvanger kan code en saldo direct gebruiken, en weet waar en hoe.
@@ -122,3 +120,5 @@ Bestand: `V2.html`, gebouwd met `_build/mails/v2_cadeaubon.py` en `_build/retour
 
 ### Getest V2
 `beelden_v2.py`, `bouw_v2.py` (0 fouten), `render_v2.py` (4 cases, exit 0: namen, bedragen, NL-datum, bericht, code, titel-tak, Wallet alleen waar meegegeven). 8 screenshots 390/800 zelf bekeken. Niet getest: clients, afbeeldingen uit, echte `gift_card`-data in Shopify. Niets geüpload of opgeslagen.
+
+> Map: [[06 Website Agent — Index]]

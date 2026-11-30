@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify of Sendcloud
 
 # Rapport onderweg
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: vervoerder meldt "out for delivery" (Shopify Out for delivery). Shopify stuurt deze mail niet bij lokale levering.
 - Doel: klant weet dat het pakket vandaag komt en mist het niet.
@@ -160,3 +158,5 @@ Bestand: `FINAL.html`, gebouwd met `_build/mails/final_onderweg.py` via `_build/
 
 ### Getest FINAL (26-11-2026)
 `fase2b_final.py`: check.py 0 fouten op `FINAL.html`; 4 cases gerenderd, 0 testmeldingen (ZICHTBAAR, NIET_IN_BEELD met "Volg je pakket" nergens meer, NOOIT, CTA als href, geen Liquid-resten, geen "Hoi ,"), footerregels en Volt-Ï zichtbaar. Screenshots `screenshots/FINAL--<case>--390.png` en `--800.png` (6) zelf bekeken, scrollWidth 390 en 800, geen kapotte beelden. `_PREVIEW.html` bijgewerkt. Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, afbeeldingen uit, render in Shopify, de vragenpagina (bestaat niet). Niets geüpload of in Shopify gezet.
+
+> Map: [[06 Website Agent — Index]]

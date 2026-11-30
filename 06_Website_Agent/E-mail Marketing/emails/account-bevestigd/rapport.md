@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport account-bevestigd
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: klant activeert zijn account.
 - Doel: welkom heten en laten zien wat het account oplevert.
@@ -130,3 +128,5 @@ Actie 4: foto en schemarijen zijn ook klikbaar, al is "Naar de shop" de enige kn
 
 ## V3 (26-11-2026)
 V3: `FINAL.html` = A + footer V3 (`_build/footer_v3.py`, referentie `_referentie/footer-lars-2026-11-25.png`); verder niets veranderd (`bouw_final.py` bouwt A eerst byte-gelijk na). check.py 0 fouten; `render_final.py` 2 cases, 0 nieuwe fouten tegenover A, CTA als href, footerregels en Volt-Ï zichtbaar; screenshots `screenshots/FINAL--*--390.png` en `--800.png` zelf bekeken. [CHECK: URL TikTok] [CHECK: URL Facebook] [CHECK: afmeldlink] (Shopify-transactiemail, geen gedocumenteerde afmeldvariabele). Uploaden (mens): `_build/footer_v3_assets/higrip-footer-instagram.png`, `-tiktok.png`, `-facebook.png`. [CHECK] Het kop-logo van A (`higrip-orderbev-logo-wit.png`) geeft 404 op de CDN; in de screenshot staat het geüploade `higrip-orderbev-logo.jpg`. In Shopify kapot tot upload of keuze voor het jpg-logo [BESLISSING LARS]. Lars vroeg 'heel simpel houden': A is ongewijzigd gelaten (opdracht: alleen de footer). Moet A nog verder versimpeld worden, dan is dat een aparte ronde [BESLISSING LARS]. Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, render in Shopify. Niets geüpload of in Shopify gezet.
+
+> Map: [[06 Website Agent — Index]]

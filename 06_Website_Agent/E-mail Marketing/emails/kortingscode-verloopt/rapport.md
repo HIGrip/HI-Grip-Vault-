@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify of SendWILL
 
 # Rapport kortingscode-verloopt
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: een klant heeft een kortingscode die nog niet gebruikt is en binnenkort verloopt (automatiseringsmail; scope-uitbreiding Lars 24-11-2026). [CHECK] wanneer precies (bv. X dagen voor de einddatum) bepaalt het verzendsysteem.
 - Doel: eerlijke herinnering dat de code nog geldig is tot de echte einddatum. Geen nepschaarste, geen nepdeadline, geen aftelklok, geen "laatste kans".
@@ -157,3 +155,5 @@ De statische timer in `FINAL.html` is vervangen door een **aftellende GIF** van 
 - [CHECK] timer-subdomein (na deploy invullen), [CHECK] echte merge-tag voor `hg_einddatum_iso`. URL bevat alleen de datum, geen code, naam of e-mailadres.
 - Getest: `_timer-worker/test/lokaal.mjs` (echte Worker-handler, 40 controles OK), voorbeelden 3 dagen voor, 2 uur voor, na einddatum (77 KB, 77 KB, 10 KB). `fase2b_final.py`: 5 cases, 0 testmeldingen; screenshots 390 en 800 px zelf bekeken, met het lokaal gemaakte timerbeeld. Niet getest: echte Cloudflare-omgeving, Gmail-proxy, Outlook, Apple Mail.
 - Opmerking: de einddatum staat nu drie keer (intro, beeldkop, live regel). Zo gevraagd; de beeldkop kan eruit als Lars het te veel vindt.
+
+> Map: [[06 Website Agent — Index]]

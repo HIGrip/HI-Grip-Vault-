@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify of Sendcloud
 
 # Inventaris automatische klantmails HÏ Grip
 
-> Map: [[E-mail Marketing]]
-
 Briefing: [[_BRIEFING]]. Bouwbasis: `_build/README.md`. Per mail komt een map `<mailnaam>/` met `A.html`, `B.html`, `C.html`, `rapport.md`.
 
 ## Afbakening (Lars, 24-11-2026)
@@ -65,3 +63,5 @@ Alleen uit `00_Brand_Core/Feiten & Actuele Staat.md`:
 - Domein https://www.higrip.nl (sectie "Webshop").
 - Prijzen 2.0: 1-pack €17,95, 3-pack €44,95, 5-pack €69,95 (sectie "Producten en prijzen"); alleen gebruikt in verzonnen testdata.
 - [CHECK] Contactadres info@higrip.nl en Instagram `@higrip.nl` staan niet in het feitenbestand; ze komen uit de goedgekeurde referentie-orderbevestiging.
+
+> Map: [[06 Website Agent — Index]]

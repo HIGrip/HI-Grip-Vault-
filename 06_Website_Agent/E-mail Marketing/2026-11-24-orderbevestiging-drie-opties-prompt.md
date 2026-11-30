@@ -7,8 +7,6 @@ status: klaar om door te zetten
 
 # Prompt: orderbevestiging, drie ontwerpopties
 
-> Map: [[E-mail Marketing]]
-
 ## Routering (Denzel)
 
 | Stap | Wie | Skills |
@@ -120,3 +118,5 @@ Afkeuren bij één van deze:
 - Drie opties die hetzelfde skelet hebben.
 - Een cijfer, claim of belofte zonder bron in het feitenbestand.
 - Meer dan één merkzin, of een CTA die iets anders doet dan de bestelling tonen.
+
+> Map: [[06 Website Agent — Index]]

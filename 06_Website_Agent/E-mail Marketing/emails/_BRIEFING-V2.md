@@ -6,8 +6,6 @@ eigenaar: Denzel naar Website Agent
 
 # Briefing klantmails ronde 2 (V2)
 
-> Map: [[E-mail Marketing]]
-
 Opdracht van Lars, 25-11-2026: "Allemaal kunnen ze echt 2-3 stappen beter. Nu niet slecht, maar kan beter." Geldt naast `_BRIEFING.md`. Harde grenzen, feitenbron en dronken-oma-test blijven ongewijzigd en gaan voor.
 
 ## Nieuwe gouden standaard
@@ -33,3 +31,5 @@ Nieuwe jpg's komen in `<mail>/assets/` met dezelfde naamgeving (`higrip-<mail>-<
 
 ## Previews
 Lars wil beelden, geen code. Render elke V2 op 390 px en op 800 px als `<mail>/screenshots/V2--*.png` en bekijk ze zelf. Denzel verwerkt ze in `_PREVIEW.html`.
+
+> Map: [[06 Website Agent — Index]]

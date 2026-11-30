@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport orderbevestiging
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: klant rondt de checkout af op higrip.nl.
 - Doel: zekerheid dat de bestelling binnen is, wat er nu gebeurt en waar je hem volgt.
@@ -103,3 +101,5 @@ Feiten 4: contact en Instagram staan niet in het feitenbestand. Design 4: logo-U
 - Renderen in Shopify zelf (echte `money`, `date`, `img_url`-filters en echte orderdata): niet gedaan; de filters zijn nagebootst in `render.py`. Niets is in Shopify geplakt of opgeslagen, ook geen testmail.
 - Logo in de mail: renders gebruiken een lokale kopie omdat de CDN-URL 404 geeft.
 - Gemengde zending (deels afhalen, deels verzenden) en meerdere kortingscodes tegelijk: niet als case getest.
+
+> Map: [[06 Website Agent — Index]]

@@ -7,8 +7,6 @@ status: voorstel
 
 # Uploadlijst klantmails V4
 
-> Map: [[E-mail Marketing]]
-
 Alle beelden in deze map moeten naar **Shopify Admin, Content, Files**, met exact deze bestandsnaam. Shopify zet ze dan op
 `https://cdn.shopify.com/s/files/1/0935/0918/9959/files/<bestandsnaam>`; die URL staat al in de FINAL.html-bestanden. Uploaden doet een mens (Lars of Timo); er is niets geüpload.
 Gemaakt met `_build/upload_v4.py` (HEAD-check op de CDN per bestand). Na het uploaden: `py -3.12 _build/upload_v4.py` opnieuw;
@@ -133,3 +131,5 @@ Totaal te uploaden: **94** (11 gedeeld, 83 per mail). Al op de CDN en hergebruik
 - `higrip-mail-footer-copyright.jpg` bevat het jaartal 2026. In januari een nieuw beeld maken met `_build/gedeeld_v4.py`.
 - De footer-iconen staan nu als JPG op #0A0A0A (`higrip-mail-icoon-*.jpg`); de PNG's van V3 (`higrip-footer-*.png`) zijn voor V4 niet nodig.
 - Productfoto's komen live uit Shopify (`img_url`) en staan hier niet in.
+
+> Map: [[06 Website Agent — Index]]

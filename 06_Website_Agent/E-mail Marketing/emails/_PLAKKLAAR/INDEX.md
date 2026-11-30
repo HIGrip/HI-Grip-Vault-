@@ -7,8 +7,6 @@ status: voorstel, niets in Shopify gezet, niets geüpload
 
 # Plakklare HTML klantmails V4
 
-> Map: [[E-mail Marketing]]
-
 Opdracht van Lars, 25-11-2026: "Maak voor alle andere mails HTML-codes". Elk bestand in deze map is een exacte kopie (sha256 gelijk) van `../<mail>/FINAL.html` (V4, 26-11-2026). Wijzig nooit hier: de bron is de map van de mail en `_build/`. Na een nieuwe build deze map opnieuw vullen.
 Niet in deze map (bewust): orderbevestiging en verzendbevestiging (klaar), nieuwsbrief-bedankt en onderweg (geparkeerd), cadeaubon en retourlabel (vervallen).
 
@@ -59,3 +57,5 @@ Niet in deze map (bewust): orderbevestiging en verzendbevestiging (klaar), nieuw
 - Niet getest: echte Gmail (iOS, Android, web), Outlook, Apple Mail, Sendcloud, SendWILL. De gesimuleerde Gmail-donkere modus en de renders op 390/800 px komen uit de bouwfases (zie `../_PREVIEW.html` en `screenshots/` per mail).
 - De Nederlandse namen van de meldingen in de Shopify-admin zijn niet in de admin gecontroleerd; de Engelse namen komen uit help.shopify.com (zie [INVENTARIS](../INVENTARIS.md)).
 - Niets in Shopify gezet, niets geüpload, live niet aangeraakt.
+
+> Map: [[06 Website Agent — Index]]

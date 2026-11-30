@@ -7,8 +7,6 @@ status: voorstel
 
 # Klantmails: afzender en onderwerpen (een mail van Lars)
 
-> Map: [[E-mail Marketing]]
-
 **[ACTIE LARS: afzendernaam instellen in Shopify-meldingen, Sendcloud en SendWILL]** Voorstel: `Lars van HÏ Grip`. Dit is een instelling in die systemen en staat niet in de HTML. Een mens zet hem; agents zetten niets in Shopify, Sendcloud of SendWILL.
 
 Opdracht van Lars, 25-11-2026 (`_BRIEFING-V3.md`, sectie "Afzender en onderwerp"): elke mail moet voelen als een mail van Lars, met een pakkend onderwerp. Het gekozen onderwerp staat als `<!-- ONDERWERP: -->` op regel 2 van elke `FINAL.html`. Bron van onderwerp, preheader en de live-tekstopening: `_build/onderwerpen.py` (de bouwscripts lezen dat bestand, nooit met de hand in FINAL.html wijzigen). Tussen haakjes: aantal tekens zoals `check.py` telt (Liquid-variabelen met voorbeeldlengte, langste tak). Grens: onderwerp 50, preheader 90.
@@ -59,3 +57,5 @@ Layout en footer zijn niet veranderd (diff per FINAL.html: alleen regel 2 en 3, 
 - [CHECK: uploaden naar Shopify Files] drie nieuwe of gewijzigde tekstbeelden: `higrip-verlaten-checkout-final-intro.jpg` (inhoud veranderd), `higrip-onderweg-final-intro.jpg` (nieuw), `higrip-nieuwsbrief-bedankt-final-intro.jpg` (nieuw).
 - [CHECK: onderwerpveld] In Shopify staat het onderwerp in een apart veld. Variabelen die de mail zelf in de prelude aanmaakt (`terug`, `einddatum`) bestaan daar niet; daarom gebruiken de gekozen onderwerpen alleen standaardvariabelen (`name`, `order.name`, `return`) of geen. Het alternatief "Je code werkt nog tot {{ einddatum }}" werkt alleen met de echte SendWILL-merge-tag.
 - [CHECK] retour-aangevraagd: de keuze met of zonder label in het onderwerp gebruikt de bestaande voorwaarde op `return.deliveries.first.return_label.public_file_url`. In de lokale test (python-liquid) valt de zonder-label-test toch in de label-tak; in Shopify is een lege waarde gelijk aan `blank`. Bevestigen in de Shopify-editor.
+
+> Map: [[06 Website Agent — Index]]

@@ -7,8 +7,6 @@ status: concept, niets opgeslagen, geactiveerd of verstuurd in Shopify, Sendclou
 
 # Overzicht klantmails redesign
 
-> Map: [[E-mail Marketing]]
-
 Briefing: [[_BRIEFING]]. Inventaris: [[INVENTARIS]]. Bron van dit overzicht: de 23 `rapport.md`-bestanden, `verlaten-checkout/toets.md` en de mechanische controle onderaan. Mails zijn niet gewijzigd. Live niet aangeraakt.
 
 ## Eerst: wat ontbreekt of openstaat
@@ -109,3 +107,5 @@ Alle 23 rapporten bevelen B aan. Bij nieuwsbrief-bedankt is dat bij een gelijke 
 | wachtwoord-resetten | 0 (0) | 0 (0) | 0 (0) |
 
 Totaal: 69 bestanden, 0 fouten, 0 waarschuwingen. Het script toetst tags, attributen, verboden tekens en woorden, volt-gebruik, onderwerp- en preheaderlengte en externe domeinen. Inhoudelijke fouten zoals de ontbrekende afmeldlink in verlaten-checkout ziet het niet, en het vervangt geen clienttest.
+
+> Map: [[06 Website Agent — Index]]

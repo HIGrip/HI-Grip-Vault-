@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport wachtwoord-resetten
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: klant vraagt een nieuw wachtwoord aan (Wachtwoord vergeten op de inlogpagina).
 - Doel: klant zet in één klik een nieuw wachtwoord. Geen promo, één CTA.
@@ -98,3 +96,5 @@ Onderwerp "Nieuw wachtwoord aangevraagd" (28 tekens). Preheader 75 tekens.
 
 ## V3 (26-11-2026)
 V3: `FINAL.html` = V2 + footer V3 (`_build/footer_v3.py`, referentie `_referentie/footer-lars-2026-11-25.png`); verder niets veranderd (`bouw_final.py` bouwt V2 eerst byte-gelijk na). check.py 0 fouten; `render_final.py` 2 cases, 0 nieuwe fouten tegenover V2, CTA als href, footerregels en Volt-Ï zichtbaar; screenshots `screenshots/FINAL--*--390.png` en `--800.png` zelf bekeken. [CHECK: URL TikTok] [CHECK: URL Facebook] [CHECK: afmeldlink] (Shopify-transactiemail, geen gedocumenteerde afmeldvariabele). Uploaden (mens): `_build/footer_v3_assets/higrip-footer-instagram.png`, `-tiktok.png`, `-facebook.png`. De V2-footer liet Instagram hier bewust weg; de footer V3 staat op verzoek van Lars in ALLE mails, dus ook hier de drie iconen. De NOOIT-test 'instagram' geldt nu voor de inhoud buiten de footer. Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, render in Shopify. Niets geüpload of in Shopify gezet.
+
+> Map: [[06 Website Agent — Index]]

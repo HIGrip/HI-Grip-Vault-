@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport besteloverzicht
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: een medewerker maakt in Shopify een conceptorder en verstuurt de factuur (vaak B2B of een bestelling op maat).
 - Doel: de klant ziet in één oogopslag wat er is samengesteld en rekent met één knop af.
@@ -148,3 +146,5 @@ V3: `FINAL.html` volgt de opbouw van de orderbevestiging (`orderbevestiging/opti
 Testgevallen: korting + reservering, zakelijk zonder naam/foto met aanbetaling; 0 testmeldingen, CTA 1x als href. Statusbalk is 335 px breed, smaller dan de panelen (zoals in V2 en de orderbevestiging).
 **Score V3:** Herkenning 5, Actie 5, Doel 5, Logica 5, Feiten 4, Design 5, Tekst 5, Psychologie 4. **Totaal 38/40.** Psychologie 4: geen eigen beeld; Feiten 4: footer-[CHECK]s.
 Gebouwd met `_build/bouw_final_nieuw.py` (opbouw in `_build/mails/final_<mail>.py`), footer V3 uit `_build/footer_v3.py`. check.py 0 fouten; `render_final.py` zonder regressievergelijking (inhoud is bewust anders): elke testmelding telt als fout, testwaarden in `testdata/<mail>.py` dict `FINAL`. Screenshots `screenshots/FINAL--*--390.png` en `--800.png` zelf bekeken. Footer-checks als in fase 1: [CHECK: URL TikTok] [CHECK: URL Facebook] [CHECK: afmeldlink]. Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, render in Shopify. Niets geüpload of in Shopify gezet. Score (dronken-oma, max 40) door de maker zelf; Website-QA bestaat nog niet, dus de onafhankelijke toets ontbreekt.
+
+> Map: [[06 Website Agent — Index]]

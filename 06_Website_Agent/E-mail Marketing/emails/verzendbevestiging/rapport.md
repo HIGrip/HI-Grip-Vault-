@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify of Sendcloud
 
 # Rapport verzendbevestiging
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: bestelling (deels) gefulfild in Shopify.
 - Doel: melden dat het pakket de deur uit is en waar je het volgt.
@@ -130,3 +128,5 @@ Bestand: `V2.html`, gebouwd met `_build/mails/v2_verzendbevestiging.py` en de ge
 | `maak_preview.py` | `_PREVIEW.html` bijgewerkt, V2 staat vooraan |
 
 Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, weergave met afbeeldingen uit, renderen in Shopify of Sendcloud. Niets geüpload, in Shopify of Sendcloud gezet of opgeslagen.
+
+> Map: [[06 Website Agent — Index]]

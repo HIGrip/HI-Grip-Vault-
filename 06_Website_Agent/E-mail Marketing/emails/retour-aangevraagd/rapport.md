@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport retour-aangevraagd
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 Shopify > Instellingen > Meldingen > Klantmeldingen > Retouren > **Return request received** (Retouraanvraag ontvangen) [CHECK: exacte Nederlandse naam in de admin]. Gaat uit als een klant via zijn account een retour aanvraagt (self-serve returns). Doel: bevestigen dat de aanvraag binnen is, en vooral: **de klant hoeft nog niets te doen**, het label en de instructies komen in de volgende mail (retourlabel / Return request approved).
 
@@ -132,3 +130,5 @@ Nieuw: `higrip-retour-aangevraagd-final-titel-label.jpg`, `-final-titel-geen-lab
 
 ### Getest FINAL (26-11-2026)
 `fase2b_final.py`: check.py 0 fouten op `FINAL.html`; 2 cases (de testcases van retourlabel: met label en trackcode, zonder label en zonder naam) gerenderd, 0 testmeldingen, footerregels en Volt-Ï zichtbaar. Screenshots `screenshots/FINAL--label-trackcode--390.png`, `--800.png`, `FINAL--zonder-label--390.png`, `--800.png` zelf bekeken; na de eerste screenshot de rand van de labelkaart lichter gemaakt (#55565A naar #909194) zodat het label de held is. Niet getest: Gmail, Outlook, Apple Mail, afbeeldingen uit, render in Shopify, een echte labelbijlage. Niets geüpload of in Shopify gezet.
+
+> Map: [[06 Website Agent — Index]]

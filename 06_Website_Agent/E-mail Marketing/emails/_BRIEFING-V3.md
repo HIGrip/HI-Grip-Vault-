@@ -6,8 +6,6 @@ eigenaar: Denzel naar Website Agent en Design Agent
 
 # Briefing klantmails ronde 3 (feedback Lars)
 
-> Map: [[E-mail Marketing]]
-
 Feedback van Lars op V2, 25-11-2026. Deze briefing geldt naast `_BRIEFING.md` en `_BRIEFING-V2.md`. Harde grenzen gaan voor: niets in Shopify, Sendcloud of SendWILL zetten, niets uploaden en niets versturen.
 
 ## Nieuwe footer voor ALLE mails
@@ -63,3 +61,5 @@ Draai daarna `python "_build/maak_preview.py"`. Lars kijkt alleen naar `_PREVIEW
 - nieuwsbrief-bedankt: moet veel beter, maar die is lastiger dan een standaardmail. Komt later, nu niet aan werken.
 - onderweg (track & trace via de vragenpagina): Lars stelt dit later zelf in, want het is ingewikkeld. Nu niet aan werken.
 - kortingscode-verloopt: de timer komt via een Cloudflare Worker (aparte kaart). Lars deployt zelf.
+
+> Map: [[06 Website Agent — Index]]

@@ -6,8 +6,6 @@ eigenaar: Denzel naar Website Agent
 
 # Briefing klantmails redesign
 
-> Map: [[E-mail Marketing]]
-
 Opzet: [[2026-11-24-opzet-klantmails-redesign]]
 
 WAT IS AF (QA toetst hier letterlijk tegen)
@@ -57,3 +55,5 @@ Bovenaan elk rapport.md de navigatieregel `> Map: [[E-mail Marketing]]`.
 TOOLS: lees met read_file/search_files, schrijf met write_file/patch. Terminal/python alleen voor bouwen, tellen, parsen en renderen binnen OUTPUT en scratch. Een geweigerde tool is geen reden om te stoppen: ga verder met de andere tools en noteer het. Delegeren aan sub-agents mag binnen je mandaat (geef ze dezelfde grenzen; webonderzoek-children geen schrijf- of terminalrechten).
 
 AFRONDEN: kanban_complete met in `summary` per afgeronde mail één regel `✅ <mailnaam>: A x/40, B x/40, C x/40, aanbevolen <X>` en in metadata de lijst geschreven paden. Max ~400 woorden. Geen bestandsinhoud terugkopiëren.
+
+> Map: [[06 Website Agent — Index]]

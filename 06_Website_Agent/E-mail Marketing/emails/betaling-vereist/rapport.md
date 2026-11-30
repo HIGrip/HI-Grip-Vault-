@@ -7,8 +7,6 @@ status: concept, niets opgeslagen of geactiveerd in Shopify
 
 # Rapport betaling vereist
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: een order met betaaltermijn (bv. zakelijk, "betalen binnen x dagen") heeft nog een openstaand bedrag; Shopify stuurt een herinnering.
 - Doel: de klant betaalt alsnog, met één duidelijke knop, zonder dat de mail streng of dreigend klinkt.
@@ -121,3 +119,5 @@ Testgevallen: op tijd, te laat zakelijk zonder naam met deelbetaling; 0 testmeld
 Kanttekening ontwerp: de statusbalk heeft de V2-stijl (volt voor de huidige stap) in een A-mail; Lars vroeg dit zo. Logo bovenin: `higrip-orderbev-logo-wit.png` geeft 404 op de CDN (al vóór V3) [BESLISSING LARS].
 **Score V3:** Herkenning 5, Actie 5, Doel 5, Logica 5, Feiten 4, Design 4, Tekst 5, Psychologie 5. **Totaal 38/40.** Design 4: A-logo 404 en twee stijlen samen; Feiten 4: footer-[CHECK]s.
 Gebouwd met `_build/bouw_final_nieuw.py` (opbouw in `_build/mails/final_<mail>.py`), footer V3 uit `_build/footer_v3.py`. check.py 0 fouten; `render_final.py` zonder regressievergelijking (inhoud is bewust anders): elke testmelding telt als fout, testwaarden in `testdata/<mail>.py` dict `FINAL`. Screenshots `screenshots/FINAL--*--390.png` en `--800.png` zelf bekeken. Footer-checks als in fase 1: [CHECK: URL TikTok] [CHECK: URL Facebook] [CHECK: afmeldlink]. Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, render in Shopify. Niets geüpload of in Shopify gezet. Score (dronken-oma, max 40) door de maker zelf; Website-QA bestaat nog niet, dus de onafhankelijke toets ontbreekt.
+
+> Map: [[06 Website Agent — Index]]

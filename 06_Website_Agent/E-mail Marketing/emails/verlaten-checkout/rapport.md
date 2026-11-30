@@ -7,8 +7,6 @@ status: concept, correctieronde 1 na toets.md verwerkt; niets opgeslagen of geac
 
 # Rapport verlaten checkout
 
-> Map: [[E-mail Marketing]]
-
 ## Trigger en doel
 - Trigger: een klant vult in de checkout zijn e-mailadres in en rekent niet af; er volgt automatisch een herinnering.
 - Doel: de klant terug naar zijn eigen mandje brengen, zonder druk, nepdeadline, verzonnen schaarste of korting (kaartgrens).
@@ -179,3 +177,5 @@ V3: `FINAL.html` = V2, met de toon die Lars vroeg: kop "HÉ, JE BENT IETS VERGET
 Testgevallen: onder drempel 1 artikel, boven drempel zonder naam, zonder maat; 0 testmeldingen, CTA 1x als href.
 **Score V3:** Herkenning 5, Actie 5, Doel 5, Logica 5, Feiten 4, Design 5, Tekst 5, Psychologie 5. **Totaal 39/40.** Feiten 4: afmeldlink en sociale URL's nog [CHECK].
 Gebouwd met `_build/bouw_final_nieuw.py` (opbouw in `_build/mails/final_<mail>.py`), footer V3 uit `_build/footer_v3.py`. check.py 0 fouten; `render_final.py` zonder regressievergelijking (inhoud is bewust anders): elke testmelding telt als fout, testwaarden in `testdata/<mail>.py` dict `FINAL`. Screenshots `screenshots/FINAL--*--390.png` en `--800.png` zelf bekeken. Footer-checks als in fase 1: [CHECK: URL TikTok] [CHECK: URL Facebook] [CHECK: afmeldlink]. Niet getest: Gmail, Outlook, Apple Mail, iOS Mail, render in Shopify. Niets geüpload of in Shopify gezet. Score (dronken-oma, max 40) door de maker zelf; Website-QA bestaat nog niet, dus de onafhankelijke toets ontbreekt.
+
+> Map: [[06 Website Agent — Index]]

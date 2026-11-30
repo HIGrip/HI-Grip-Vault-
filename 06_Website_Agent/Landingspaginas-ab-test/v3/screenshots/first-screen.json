@@ -63,7 +63,7 @@
  "a-1280": {
   "vh": 800,
   "vw": 1280,
-  "docH": 5978,
+  "docH": 6001,
   "hscroll": false,
   "mainBtn": {
    "top": 3621,
@@ -103,8 +103,8 @@
   },
   "koop": {
    "top": 2995,
-   "bottom": 4069,
-   "h": 1073,
+   "bottom": 4091,
+   "h": 1096,
    "w": 1280
   },
   "topband": null,
@@ -180,7 +180,7 @@
  "b-1280": {
   "vh": 800,
   "vw": 1280,
-  "docH": 3806,
+  "docH": 3828,
   "hscroll": false,
   "mainBtn": {
    "top": 727,
@@ -220,8 +220,8 @@
   },
   "koop": {
    "top": 102,
-   "bottom": 1175,
-   "h": 1073,
+   "bottom": 1197,
+   "h": 1096,
    "w": 1280
   },
   "topband": null,
@@ -302,7 +302,7 @@
  "c-1280": {
   "vh": 800,
   "vw": 1280,
-  "docH": 3950,
+  "docH": 3972,
   "hscroll": false,
   "mainBtn": {
    "top": 871,
@@ -342,8 +342,8 @@
   },
   "koop": {
    "top": 246,
-   "bottom": 1319,
-   "h": 1073,
+   "bottom": 1341,
+   "h": 1096,
    "w": 1280
   },
   "topband": {

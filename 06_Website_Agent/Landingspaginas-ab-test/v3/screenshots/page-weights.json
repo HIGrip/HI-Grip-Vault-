@@ -1,0 +1,260 @@
+{
+ "a-390": {
+  "eerste_scherm_bytes": {
+   "total": 743064,
+   "images": 632464,
+   "fonts_google": 58807,
+   "html_css_js": 51793,
+   "n": 26
+  },
+  "volledig_bytes": {
+   "total": 1370770,
+   "images": 1260170,
+   "fonts_google": 58807,
+   "html_css_js": 51793,
+   "n": 37
+  },
+  "grootste_volledig": [
+   [
+    288220,
+    "sp-hardlopen.webp"
+   ],
+   [
+    197112,
+    "ft-grip.webp"
+   ],
+   [
+    109686,
+    "sp-voetbal.webp"
+   ],
+   [
+    108828,
+    "pack3-wit.webp"
+   ],
+   [
+    102228,
+    "sp-voetbal2.webp"
+   ],
+   [
+    84934,
+    "oranje-team-a.webp"
+   ]
+  ],
+  "docH": 6166
+ },
+ "a-1280": {
+  "eerste_scherm_bytes": {
+   "total": 834805,
+   "images": 725318,
+   "fonts_google": 57694,
+   "html_css_js": 51793,
+   "n": 26
+  },
+  "volledig_bytes": {
+   "total": 1957493,
+   "images": 1848006,
+   "fonts_google": 57694,
+   "html_css_js": 51793,
+   "n": 39
+  },
+  "grootste_volledig": [
+   [
+    288220,
+    "sp-hardlopen.webp"
+   ],
+   [
+    284010,
+    "v-trap.webp"
+   ],
+   [
+    210972,
+    "vb-zool-bal.webp"
+   ],
+   [
+    197112,
+    "ft-grip.webp"
+   ],
+   [
+    166528,
+    "hero-a-1400.webp"
+   ],
+   [
+    109686,
+    "sp-voetbal.webp"
+   ]
+  ],
+  "docH": 6001
+ },
+ "b-390": {
+  "eerste_scherm_bytes": {
+   "total": 639763,
+   "images": 540972,
+   "fonts_google": 48916,
+   "html_css_js": 49875,
+   "n": 29
+  },
+  "volledig_bytes": {
+   "total": 639763,
+   "images": 540972,
+   "fonts_google": 48916,
+   "html_css_js": 49875,
+   "n": 29
+  },
+  "grootste_volledig": [
+   [
+    197112,
+    "ft-grip.webp"
+   ],
+   [
+    108828,
+    "pack3-wit.webp"
+   ],
+   [
+    76620,
+    "p-wit-achter.webp"
+   ],
+   [
+    42384,
+    "d-wit-grip.webp"
+   ],
+   [
+    33194,
+    "ft-mesh.webp"
+   ],
+   [
+    24640,
+    "lp.css"
+   ]
+  ],
+  "docH": 3419
+ },
+ "b-1280": {
+  "eerste_scherm_bytes": {
+   "total": 1134745,
+   "images": 1035954,
+   "fonts_google": 48916,
+   "html_css_js": 49875,
+   "n": 31
+  },
+  "volledig_bytes": {
+   "total": 1134745,
+   "images": 1035954,
+   "fonts_google": 48916,
+   "html_css_js": 49875,
+   "n": 31
+  },
+  "grootste_volledig": [
+   [
+    284010,
+    "v-trap.webp"
+   ],
+   [
+    210972,
+    "vb-zool-bal.webp"
+   ],
+   [
+    197112,
+    "ft-grip.webp"
+   ],
+   [
+    108828,
+    "pack3-wit.webp"
+   ],
+   [
+    76620,
+    "p-wit-achter.webp"
+   ],
+   [
+    42384,
+    "d-wit-grip.webp"
+   ]
+  ],
+  "docH": 3828
+ },
+ "c-390": {
+  "eerste_scherm_bytes": {
+   "total": 786926,
+   "images": 687696,
+   "fonts_google": 48916,
+   "html_css_js": 50314,
+   "n": 30
+  },
+  "volledig_bytes": {
+   "total": 786926,
+   "images": 687696,
+   "fonts_google": 48916,
+   "html_css_js": 50314,
+   "n": 30
+  },
+  "grootste_volledig": [
+   [
+    197112,
+    "ft-grip.webp"
+   ],
+   [
+    146724,
+    "oranje-team.webp"
+   ],
+   [
+    108828,
+    "pack3-wit.webp"
+   ],
+   [
+    76620,
+    "p-wit-achter.webp"
+   ],
+   [
+    42384,
+    "d-wit-grip.webp"
+   ],
+   [
+    33194,
+    "ft-mesh.webp"
+   ]
+  ],
+  "docH": 3421
+ },
+ "c-1280": {
+  "eerste_scherm_bytes": {
+   "total": 1281929,
+   "images": 1182678,
+   "fonts_google": 48937,
+   "html_css_js": 50314,
+   "n": 32
+  },
+  "volledig_bytes": {
+   "total": 1281929,
+   "images": 1182678,
+   "fonts_google": 48937,
+   "html_css_js": 50314,
+   "n": 32
+  },
+  "grootste_volledig": [
+   [
+    284010,
+    "v-trap.webp"
+   ],
+   [
+    210972,
+    "vb-zool-bal.webp"
+   ],
+   [
+    197112,
+    "ft-grip.webp"
+   ],
+   [
+    146724,
+    "oranje-team.webp"
+   ],
+   [
+    108828,
+    "pack3-wit.webp"
+   ],
+   [
+    76620,
+    "p-wit-achter.webp"
+   ]
+  ],
+  "docH": 3972
+ }
+}

@@ -1,0 +1,6 @@
+exec(open('prep.py',encoding='utf-8').read().split('# 1 GRIP')[0])
+im=Image.open(R+'TENNIS/Zwart 2.0/IMG_1407.JPG').convert('RGB').crop((150,0,3350,4000)).resize((1080,1350),Image.LANCZOS)
+im=ImageEnhance.Contrast(im).enhance(1.15); bl=zoomblur(im,0.40,0.78,n=18,s=0.12)
+im=Image.composite(im,bl,sharp_mask(im.size,(120,800,900,1350),80)); im.save(O+'r1.jpg',quality=92)
+im=Image.open(R+'VOETBAL/IMG_1976.JPG').convert('RGB').crop((2400,0,5600,4000)).resize((1080,1350),Image.LANCZOS)
+bw(im,1.4).save(O+'r2.jpg',quality=92)

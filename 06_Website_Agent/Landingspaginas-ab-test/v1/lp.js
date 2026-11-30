@@ -32,7 +32,7 @@ var form=$('#buy');
 function sync(){
   var p=P[S.pack],ship=p.price>=FREE?'Gratis verzonden':'+ €4,50 verzending';
   $$('[data-sum-t]').forEach(function(n){n.textContent=p.l+' · '+eur(p.price)});
-  $$('[data-sum-s]').forEach(function(n){n.textContent=ship+' · maat nog kiezen'});
+  $$('[data-sum-s]').forEach(function(n){n.textContent=ship+(S.size?' · maat '+S.size:'')});
   $$('[data-price]').forEach(function(n){n.textContent=eur(p.price)});
   $$('[data-end-t]').forEach(function(n){n.innerHTML=p.pairs+' paar <b>'+eur(p.price)+'</b>'});
   $$('[data-end-s]').forEach(function(n){n.textContent=(p.pairs>1?eur(p.price/p.pairs)+' per paar · ':'')+ship});
@@ -75,7 +75,7 @@ $$('[data-open-cart]').forEach(function(b){b.addEventListener('click',openDrawer
 document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
 $('#sheetS').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
-  S.size=b.dataset.s;var r=$('input[name=size][value="'+S.size+'"]');if(r)r.checked=true;form.classList.remove('err');
+  S.size=b.dataset.s;var r=$('input[name=size][value="'+S.size+'"]');if(r)r.checked=true;form.classList.remove('err');sync();
   open.classList.remove('on');open=null;ov.classList.remove('on');document.body.classList.remove('lock');sheet.setAttribute('aria-hidden','true');
   add();
 });

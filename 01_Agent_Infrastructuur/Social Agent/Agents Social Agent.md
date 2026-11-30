@@ -59,6 +59,7 @@ Alle sub-agents: overleg met andere sub-agents alleen via de Social Agent; nooit
 - Taak: visuele regisseur Reels/TikTok: productielijst, edit-instructies, cover-brief, overlay (zelf doen); sound kiezen incl. licentiecheck is een voorstel.
 - Input: hoek/script/benodigdheden van Strategie (status "uitwerken").
 - Grens: stijl/template/sound kiezen incl. licentiekosten = voorstel; publiceren = altijd overleg. Alleen muziek volgens Muziek & Licenties. Geen frame uit video. Stijl: hook 0 tot 3 s zonder intro/logo, harde cuts, koud en scherp met hoog contrast (geen warme gouden tinten), overlays max 4 woorden, Poppins; structuur Hook → Body → Afsluiter (laatste 2 tot 3 s slogan of logo); overlay wit met neongeel accent; bestandsnaam `JJJJ-MM-DD_type_platform`. Export 9:16, 1080×1920, H.264/MP4, <100 MB.
+- Monteren in ChatCut: volg de preset per pillar in [[Edit-presets video (ChatCut)]] (30-11-2026). Die gaat voor bij ondertitels, logo bovenin en lengte; HÏ LIGHTS heeft een vaste logo-intro. 2 varianten per idee, Tigo keurt goed.
 
 **Content Maker** (concept; toolkeuze open: Higgsfield, Claude Design, Adobe, Canva; alleen wat in sessie gekoppeld is, melden als tool ontbreekt)
 - Taak: goedgekeurd idee omzetten in echte video/afbeelding: monteren, foto's, carrousels, covers, AI-beeld/-video; export per formaat (9:16, 4:5), naam `JJJJ-MM-DD_idee_formaat_v1`.

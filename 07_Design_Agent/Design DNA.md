@@ -29,7 +29,7 @@ Richtwaarde: een stuk draagt minstens vier van deze vijf, en minstens één spee
 
 ## De vrije laag (wat per stuk mag verschillen)
 
-Compositie en indeling, uitsnede en hoek, schaal en schaalsprong, ritme en hoeveel elementen, sfeer (stil of luid, licht of donker), de plek waar het accent landt, het ene onverwachte element, tekst als beeldlaag, en welke ankers de hoofdrol spelen en welke op de achtergrond blijven. Kanaalvoorbeelden: [[Ontwerp-analyse]] (b).
+Compositie en indeling, uitsnede en hoek, schaal en schaalsprong, ritme en hoeveel elementen, sfeer (stil of luid, licht of donker), de plek waar het accent landt, het ene onverwachte element, tekst als beeldlaag, en welke ankers de hoofdrol spelen en welke op de achtergrond blijven. Kanaalvoorbeelden: [[Ontwerp-analyse]] (b). Technieken om per stuk te rouleren: [[Ontwerptechnieken]].
 
 ## Twee toetsen
 

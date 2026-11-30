@@ -11,7 +11,7 @@ bron: taak t_856f7143 (herschrijving na correctie Lars 19-11-2026; niets geactiv
 > **Geldend sinds 30-11-2026.** Vervangt de meetgestuurde ronde in [[WORKFLOW]]. Kijken stuurt; metingen vangen alleen harde fouten. Stuurmiddel zijn de twee toetsen uit [[Design DNA]].
 
 1. **Lezen (klein houden).** [[Design DNA]], 3 referenties uit [[Ontwerp-analyse]] bij kanaal en idee, brief en copy. Niet de hele regelstapel.
-2. **Drie concepten.** Drie duidelijk verschillende richtingen (andere held, indeling of onverwacht element; geen kleurvarianten), elk met een grove thumbnail. Kies één en schrijf waarom. Kijk wat de recente stukken deden en kies bewust een andere indeling dan de laatste.
+2. **Drie concepten.** Drie duidelijk verschillende richtingen (andere held, indeling of onverwacht element; geen kleurvarianten), elk met een grove thumbnail. Kies één en schrijf waarom. Kijk wat de recente stukken deden en kies bewust een andere indeling en een andere techniek uit [[Ontwerptechnieken]] dan de laatste.
 3. **Bouwen.** Skills per stap: `design-taste-frontend` en `high-end-visual-design` voor compositie en anti-sjabloon, `gpt-taste` en `stitch-design-taste` voor een tweede smaakblik op de drie concepten, `impeccable` (`critique` om te keuren, `bolder` als het te veilig is), `higgsfield-product-photoshoot` voor productbeeld met de echte sok als referentie (kost credits: eerst akkoord). Bij elk concept: wat is het scroll-stop-idee in één zin?
    Daarna: HTML/CSS plus headless Chrome voor ads en social; Canva alleen lezen. `claude-design` helpt bij compositie en slop-diagnose.
 4. **Kijken met `vision_analyze`.** Render op volledige grootte en op klein formaat. Doe beide toetsen:

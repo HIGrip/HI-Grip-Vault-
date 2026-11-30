@@ -18,7 +18,7 @@ deadline: ""
 
 > Map: [[Waar staat wat]]
 
-GA4 `476032345` (lokaal via analytics-mcp), week 23-29 november tegen 16-22 november. Shopify als controle: 11 echte bestellingen en €348,72 (testorders #1062, #1063, #1068 t/m #1071 eruit). GA4 telt 7 aankopen en €213,76; daar zitten waarschijnlijk testorders in en GA4 mist een deel van de orders. Kleine aantallen: lees het als richting, niet als bewijs.
+GA4 `476032345` (lokaal via analytics-mcp), week 23-29 november tegen 16-22 november. Shopify als controle: 11 echte bestellingen en €348,72 (testorders #1062, #1063, #1068 t/m #1071 eruit). GA4 telt 7 aankopen en €213,76: allemaal echte orders, geen testorders (zie "Datakwaliteit"). GA4 mist 4 van de 11 orders. Kleine aantallen: lees het als richting, niet als bewijs.
 
 ## In het kort
 - Het verkeer verdubbelde: 617 sessies tegen 307 vorige week. Bijna alle groei komt uit Paid Social (377 tegen 100).
@@ -50,7 +50,28 @@ GA4 `476032345` (lokaal via analytics-mcp), week 23-29 november tegen 16-22 nove
 
 - **Paid Social** bracht het volume, niet de kopers. 43% betrokken is gelijk aan vorige week; het extra budget kocht dus vooral meer van hetzelfde verkeer.
 - **E-mail** is het sterkste kanaal per sessie: 16 checkouts op 29 sessies. De Performance Days-mailing werkte.
-- **Direct** en **cross-network** bevatten mogelijk testorders (de bedragen €17,95 en €35,90 komen overeen met testorders). Niet hard te maken in GA4.
+- **Direct** (#1072) en **cross-network** (#1067) zijn echte orders. Shopify noemt #1067 Google en #1061 direct; GA4 noemt ze cross-network en organic search.
+
+## Datakwaliteit: waarom GA4 en Meta afwijken van Shopify
+
+Gecontroleerd op 30 november door elke GA4-aankoop op tijd en bedrag aan een Shopify-order te koppelen.
+
+| GA4 | Shopify | Kanaal GA4 | Kanaal Shopify |
+|---|---|---|---|
+| 23 nov 12u, €17,95 | #1056 (€22,95) | E-mail | E-mail |
+| 23 nov 15u, €35,90 | #1059 | E-mail | E-mail |
+| 24 nov 09u, €44,95 | #1060 | Organic Search | Google |
+| 24 nov 14u, €44,95 | #1061 | Organic Search | Direct |
+| 25 nov 17u, €16,16 | #1065 (€21,16) | Referral | Linktree |
+| 29 nov 00u, €35,90 | #1067 | Cross-network | Google |
+| 29 nov 23u, €17,95 | #1072 (€22,95) | Direct | Direct |
+
+1. **Testorders zitten niet in GA4.** De testorders zijn conceptorders uit de admin; die sturen geen aankoop naar GA4. Alleen Shopify-rapporten moeten ze eruit filteren.
+2. **GA4 mist 4 van de 11 orders (36%):** #1057 en #1058 (e-mail), #1064 en #1066 (ook in Shopify zonder bezoekbron). Oorzaak: GA4 draait via de Shopify-pixel van de Google-app en meet pas na "Accepteren" in de cookiebanner. Vóór toestemming gaat er niets naar Google (gecontroleerd op de live site). Wie weigert of een adblocker heeft, bestaat niet voor GA4.
+3. **GA4-omzet is zonder verzendkosten.** Het verschil van €5 per order (#1056, #1065, #1072) is verzending.
+4. **Meta claimt omzet die via e-mail binnenkwam.** Geen van de 11 orders had een Meta-advertentie als laatste bezoek. Meta telt toch 5 aankopen, waarvan 2 via de *Early Access AD*: dat zijn e-mailkopers die de advertentie eerder zagen. Op laatste klik leverde Paid Social deze week 0 orders.
+
+**Werkregel:** Shopify (zonder conceptorders) is de bron voor omzet en kanaal. GA4 alleen voor de funnel, als ondergrens (ongeveer twee derde van de werkelijkheid). Meta-aankopen nooit optellen bij Shopify.
 
 ## Waar lopen we klanten mis
 
@@ -99,4 +120,6 @@ Bron: Meta Ads, 23-29 november, alleen lezen. Meta telt aankopen met eigen attri
 - [ ] P1 · Besluit: budget na de Performance Days verschuiven naar de advertenties die kopers leverden (*Wat houd je tegen AD product*, *More Grip, Better Performance AD*) en de Black Friday-campagne niet verlengen (€153 voor 369 klikken en 0 keer in de wagen)
 - [ ] P2 · *3 pack korting* (€106, 0 aankopen) en *Founders AD rugby* (€82, 0 aankopen) beoordelen: landingspagina en aanbod laten aansluiten, of pauzeren
 - [ ] P2 · E-mail als hoofdkanaal voor de volgende actie inplannen: 16 checkouts op 29 sessies, het sterkste kanaal per bezoeker
+- [ ] P2 · In de Google & YouTube-app nagaan of Consent Mode v2 (cookieloze pings) aan staat, zodat GA4 geweigerde bezoekers modelleert in plaats van mist
+- [ ] P2 · Routines en weekoverzicht: omzet en kanaal uit Shopify halen en `sourceName: shopify_draft_order` uitsluiten, GA4 alleen voor de funnel
 - [ ] P2 · Productpagina en ad-landingspagina's toetsen op de stap naar de winkelwagen (7,9%): x2-aanbod, prijs per paar en knop boven de vouw op mobiel

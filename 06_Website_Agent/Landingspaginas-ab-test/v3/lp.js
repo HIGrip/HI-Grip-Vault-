@@ -129,6 +129,6 @@ function qUpd(){if(!pend){pend=true;requestAnimationFrame(updSticky)}}
 window.addEventListener('scroll',qUpd,{passive:true});window.addEventListener('resize',qUpd);
 /* levertijd bij de knop (zoals v1.8): vandaag besteld gaat uiterlijk de eerstvolgende werkdag de deur uit (vr: maandag, za: dinsdag, zo: dinsdag). Feiten: binnen 1 werkdag verzonden */
 (function(){var dn=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'],d=new Date(),wd=d.getDay(),add=wd===5?3:wd===6?3:wd===0?2:1,n=new Date(d);n.setDate(d.getDate()+add);
-  var s=$('#shipLine');if(s)s.innerHTML='Bestel je nu, dan gaat je pakket <b>uiterlijk '+dn[n.getDay()]+'</b> de deur uit'})();
+  var s=$('#shipLine');if(s)s.innerHTML='Bestel je nu, dan gaat je pakket <b>uiterlijk '+dn[n.getDay()]+'</b> de deur uit en heb je ze snel in huis'})();
 buildGal();sync();renderCart();updSticky();
 })();

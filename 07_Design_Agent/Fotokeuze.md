@@ -45,7 +45,13 @@ De catalogus legt per foto feiten vast, geen oordeel. Filter eerst op de harde r
 | status Lars | ✅ goedgekeurd / ❌ + reden / nog niet beoordeeld |
 | gebruikt in | lijst van designs (tegen herhaling) |
 
-Catalogus: `Ads-Workflow/Foto-catalogus.csv` (nog te bouwen: per sportmap een contactvel maken, elke foto labelen, daarna één keer laten keuren door Lars). Zolang een sport nog niet in de catalogus staat: maak eerst een contactvel van de hele Drive-map en kies niet op bestandsnaam.
+Catalogus: `Ads-Workflow/Foto-catalogus.csv` (puntkomma-gescheiden, opent in Excel). Stand 30-11-2026: **rugby** (273 foto's, `RB-000` t/m `RB-272`); overige sporten nog te bouwen.
+- Kolommen: `id`, `bestand` (relatief aan `Content - HÏ Grip/Sporten/`), `bron` (echt / AI / web / eigen-post), `serie` (burst van dezelfde opname), `moment`, `actie`, `sok_zichtbaar`, `gezicht_herkenbaar`, `ander_merk`, `orientatie`, `scherpte` (gemeten), `rustige_vlakken` (gemeten: grootste rustige band per zijde in %), `licht_rustige_vlakken`, `bruikbaar`, `voorkeur_in_serie`, `held_bbox` (vul je pas bij gebruik, met `Tools/gridsheet.py`), `status_lars`, `gebruikt_in`, `notitie`.
+- `bruikbaar = nee` (AI-beeld, van internet zonder rechten, te donker of te bewogen) valt altijd af.
+- Lars keurt per serie (de foto met `voorkeur_in_serie = ja` staat voor zijn serie); zijn oordeel geldt voor de hele serie tenzij hij een losse foto noemt.
+- Nieuwe sport toevoegen: kleine versies en metingen maken, contactvellen per 20 foto's bekijken, labels per serie, CSV aanvullen, keurvel met één foto per serie aan Lars.
+
+Zolang een sport nog niet in de catalogus staat: maak eerst een contactvel van de hele Drive-map en kies niet op bestandsnaam.
 
 ## Stap 3: top 3 voor Lars
 - Kies de 3 best passende foto's die aan de fotobrief voldoen. Voorkeur voor ✅-foto's en foto's die nog niet (vaak) gebruikt zijn.

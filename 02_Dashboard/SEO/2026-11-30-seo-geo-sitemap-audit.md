@@ -9,7 +9,7 @@ categorie: SEO
 status: nieuw
 prioriteit: P1
 samenvatting: "De technische basis van higrip.nl is sterk (alle 83 sitemap-URL's geven 200, robots.txt en structured data in orde), maar HÏ Grip komt niet voor in AI-antwoorden op 'beste gripsokken', de mobiele laadtijd is 4-6 s en het .com-domein heeft nog geen Duitse of Franse versie. Acht fixes staan klaar in testthema 205822394695 (niet live)."
-gerelateerd: [2026-11-16-seo-plan-nummer-1-gripsokken, 2026-11-30-regressiecheck, 2026-11-30-growth-radar-seo-technisch]
+gerelateerd: [2026-11-16-seo-plan-nummer-1-gripsokken, 2026-11-30-regressiecheck, 2026-11-30-growth-radar-seo-technisch, 2026-11-30-seo-url-wissel-1-0-naar-2-0]
 vervangt: []
 bronbestand: "https://claude.ai/artifact/SiG8TCDqWuJuarSKZmUn2V"
 deadline: ""

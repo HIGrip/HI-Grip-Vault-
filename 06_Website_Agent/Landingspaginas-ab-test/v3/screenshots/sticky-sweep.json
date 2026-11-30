@@ -1,0 +1,2782 @@
+{
+ "a-390": {
+  "viewport": "390x844",
+  "docH": 6166,
+  "steps": 62,
+  "stkVisibleSteps": 31,
+  "violations": 0,
+  "overlapSteps": 0,
+  "log": [
+   {
+    "y": 0,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 4050,
+    "mainBtnBottom": 4102,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3950,
+    "mainBtnBottom": 4002,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3850,
+    "mainBtnBottom": 3902,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3750,
+    "mainBtnBottom": 3802,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3650,
+    "mainBtnBottom": 3702,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3550,
+    "mainBtnBottom": 3602,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3450,
+    "mainBtnBottom": 3502,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3350,
+    "mainBtnBottom": 3402,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3250,
+    "mainBtnBottom": 3302,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3150,
+    "mainBtnBottom": 3202,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3050,
+    "mainBtnBottom": 3102,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2950,
+    "mainBtnBottom": 3002,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2850,
+    "mainBtnBottom": 2902,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2750,
+    "mainBtnBottom": 2802,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2650,
+    "mainBtnBottom": 2702,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2550,
+    "mainBtnBottom": 2602,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2450,
+    "mainBtnBottom": 2502,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2350,
+    "mainBtnBottom": 2402,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2250,
+    "mainBtnBottom": 2302,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2150,
+    "mainBtnBottom": 2202,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2050,
+    "mainBtnBottom": 2102,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1950,
+    "mainBtnBottom": 2002,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1850,
+    "mainBtnBottom": 1902,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1750,
+    "mainBtnBottom": 1802,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1650,
+    "mainBtnBottom": 1702,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1550,
+    "mainBtnBottom": 1602,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1450,
+    "mainBtnBottom": 1502,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1350,
+    "mainBtnBottom": 1402,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1250,
+    "mainBtnBottom": 1302,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1150,
+    "mainBtnBottom": 1202,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1050,
+    "mainBtnBottom": 1102,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 950,
+    "mainBtnBottom": 1002,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 850,
+    "mainBtnBottom": 902,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 750,
+    "mainBtnBottom": 802,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 650,
+    "mainBtnBottom": 702,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 550,
+    "mainBtnBottom": 602,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 450,
+    "mainBtnBottom": 502,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 350,
+    "mainBtnBottom": 402,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 250,
+    "mainBtnBottom": 302,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 150,
+    "mainBtnBottom": 202,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 50,
+    "mainBtnBottom": 102,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -50,
+    "mainBtnBottom": 2,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -150,
+    "mainBtnBottom": -98,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -250,
+    "mainBtnBottom": -198,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -350,
+    "mainBtnBottom": -298,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -450,
+    "mainBtnBottom": -398,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -550,
+    "mainBtnBottom": -498,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -650,
+    "mainBtnBottom": -598,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -750,
+    "mainBtnBottom": -698,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -850,
+    "mainBtnBottom": -798,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -950,
+    "mainBtnBottom": -898,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5100,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1050,
+    "mainBtnBottom": -998,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5200,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1150,
+    "mainBtnBottom": -1098,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5300,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1250,
+    "mainBtnBottom": -1198,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5322,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1272,
+    "mainBtnBottom": -1220,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   }
+  ]
+ },
+ "a-1280": {
+  "viewport": "1280x800",
+  "docH": 6001,
+  "steps": 61,
+  "stkVisibleSteps": 30,
+  "violations": 0,
+  "overlapSteps": 0,
+  "log": [
+   {
+    "y": 0,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3621,
+    "mainBtnBottom": 3679,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3521,
+    "mainBtnBottom": 3579,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3421,
+    "mainBtnBottom": 3479,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3321,
+    "mainBtnBottom": 3379,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3221,
+    "mainBtnBottom": 3279,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3121,
+    "mainBtnBottom": 3179,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 3021,
+    "mainBtnBottom": 3079,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2921,
+    "mainBtnBottom": 2979,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2821,
+    "mainBtnBottom": 2879,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2721,
+    "mainBtnBottom": 2779,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2621,
+    "mainBtnBottom": 2679,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2521,
+    "mainBtnBottom": 2579,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2421,
+    "mainBtnBottom": 2479,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2321,
+    "mainBtnBottom": 2379,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2221,
+    "mainBtnBottom": 2279,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2121,
+    "mainBtnBottom": 2179,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 2021,
+    "mainBtnBottom": 2079,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1921,
+    "mainBtnBottom": 1979,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1821,
+    "mainBtnBottom": 1879,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1721,
+    "mainBtnBottom": 1779,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1621,
+    "mainBtnBottom": 1679,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": 1521,
+    "mainBtnBottom": 1579,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1421,
+    "mainBtnBottom": 1479,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1321,
+    "mainBtnBottom": 1379,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1221,
+    "mainBtnBottom": 1279,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1121,
+    "mainBtnBottom": 1179,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 1021,
+    "mainBtnBottom": 1079,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 921,
+    "mainBtnBottom": 979,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 821,
+    "mainBtnBottom": 879,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 721,
+    "mainBtnBottom": 779,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 621,
+    "mainBtnBottom": 679,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 521,
+    "mainBtnBottom": 579,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 421,
+    "mainBtnBottom": 479,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 321,
+    "mainBtnBottom": 379,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 221,
+    "mainBtnBottom": 279,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 121,
+    "mainBtnBottom": 179,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 21,
+    "mainBtnBottom": 79,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -79,
+    "mainBtnBottom": -21,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -179,
+    "mainBtnBottom": -121,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -279,
+    "mainBtnBottom": -221,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -379,
+    "mainBtnBottom": -321,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -479,
+    "mainBtnBottom": -421,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -579,
+    "mainBtnBottom": -521,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -679,
+    "mainBtnBottom": -621,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -779,
+    "mainBtnBottom": -721,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -879,
+    "mainBtnBottom": -821,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -979,
+    "mainBtnBottom": -921,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1079,
+    "mainBtnBottom": -1021,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1179,
+    "mainBtnBottom": -1121,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 4900,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1279,
+    "mainBtnBottom": -1221,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5000,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1379,
+    "mainBtnBottom": -1321,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5100,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1479,
+    "mainBtnBottom": -1421,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5200,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1579,
+    "mainBtnBottom": -1521,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 5201,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1580,
+    "mainBtnBottom": -1522,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   }
+  ]
+ },
+ "b-390": {
+  "viewport": "390x844",
+  "docH": 3419,
+  "steps": 35,
+  "stkVisibleSteps": 11,
+  "violations": 0,
+  "overlapSteps": 0,
+  "log": [
+   {
+    "y": 0,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 774,
+    "mainBtnBottom": 826,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 674,
+    "mainBtnBottom": 726,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 574,
+    "mainBtnBottom": 626,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 474,
+    "mainBtnBottom": 526,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 374,
+    "mainBtnBottom": 426,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 274,
+    "mainBtnBottom": 326,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 174,
+    "mainBtnBottom": 226,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 74,
+    "mainBtnBottom": 126,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -26,
+    "mainBtnBottom": 26,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -126,
+    "mainBtnBottom": -74,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -226,
+    "mainBtnBottom": -174,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -326,
+    "mainBtnBottom": -274,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -426,
+    "mainBtnBottom": -374,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -526,
+    "mainBtnBottom": -474,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -626,
+    "mainBtnBottom": -574,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -726,
+    "mainBtnBottom": -674,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -826,
+    "mainBtnBottom": -774,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -926,
+    "mainBtnBottom": -874,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1026,
+    "mainBtnBottom": -974,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1126,
+    "mainBtnBottom": -1074,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1226,
+    "mainBtnBottom": -1174,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1326,
+    "mainBtnBottom": -1274,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1426,
+    "mainBtnBottom": -1374,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2300,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1526,
+    "mainBtnBottom": -1474,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2400,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1626,
+    "mainBtnBottom": -1574,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2500,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1726,
+    "mainBtnBottom": -1674,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2575,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   }
+  ]
+ },
+ "b-1280": {
+  "viewport": "1280x800",
+  "docH": 3828,
+  "steps": 39,
+  "stkVisibleSteps": 16,
+  "violations": 0,
+  "overlapSteps": 0,
+  "log": [
+   {
+    "y": 0,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 727,
+    "mainBtnBottom": 785,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 627,
+    "mainBtnBottom": 685,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 527,
+    "mainBtnBottom": 585,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 427,
+    "mainBtnBottom": 485,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 327,
+    "mainBtnBottom": 385,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 227,
+    "mainBtnBottom": 285,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 127,
+    "mainBtnBottom": 185,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 27,
+    "mainBtnBottom": 85,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -73,
+    "mainBtnBottom": -15,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -173,
+    "mainBtnBottom": -115,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -273,
+    "mainBtnBottom": -215,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -373,
+    "mainBtnBottom": -315,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -473,
+    "mainBtnBottom": -415,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -573,
+    "mainBtnBottom": -515,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -673,
+    "mainBtnBottom": -615,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -773,
+    "mainBtnBottom": -715,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -873,
+    "mainBtnBottom": -815,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -973,
+    "mainBtnBottom": -915,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1073,
+    "mainBtnBottom": -1015,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1173,
+    "mainBtnBottom": -1115,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1273,
+    "mainBtnBottom": -1215,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1373,
+    "mainBtnBottom": -1315,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1473,
+    "mainBtnBottom": -1415,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1573,
+    "mainBtnBottom": -1515,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1673,
+    "mainBtnBottom": -1615,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1773,
+    "mainBtnBottom": -1715,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1873,
+    "mainBtnBottom": -1815,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1973,
+    "mainBtnBottom": -1915,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2800,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2073,
+    "mainBtnBottom": -2015,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2900,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2173,
+    "mainBtnBottom": -2115,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3000,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2273,
+    "mainBtnBottom": -2215,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3028,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   }
+  ]
+ },
+ "c-390": {
+  "viewport": "390x844",
+  "docH": 3421,
+  "steps": 35,
+  "stkVisibleSteps": 11,
+  "violations": 0,
+  "overlapSteps": 0,
+  "log": [
+   {
+    "y": 0,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 776,
+    "mainBtnBottom": 828,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 676,
+    "mainBtnBottom": 728,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 576,
+    "mainBtnBottom": 628,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 476,
+    "mainBtnBottom": 528,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 376,
+    "mainBtnBottom": 428,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 276,
+    "mainBtnBottom": 328,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 176,
+    "mainBtnBottom": 228,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 76,
+    "mainBtnBottom": 128,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -24,
+    "mainBtnBottom": 28,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -124,
+    "mainBtnBottom": -72,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -224,
+    "mainBtnBottom": -172,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -324,
+    "mainBtnBottom": -272,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -424,
+    "mainBtnBottom": -372,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -524,
+    "mainBtnBottom": -472,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -624,
+    "mainBtnBottom": -572,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -724,
+    "mainBtnBottom": -672,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -824,
+    "mainBtnBottom": -772,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -924,
+    "mainBtnBottom": -872,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1024,
+    "mainBtnBottom": -972,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1124,
+    "mainBtnBottom": -1072,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1224,
+    "mainBtnBottom": -1172,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1324,
+    "mainBtnBottom": -1272,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1424,
+    "mainBtnBottom": -1372,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2300,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1524,
+    "mainBtnBottom": -1472,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2400,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1624,
+    "mainBtnBottom": -1572,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2500,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1724,
+    "mainBtnBottom": -1672,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2577,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -1801,
+    "mainBtnBottom": -1749,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   }
+  ]
+ },
+ "c-1280": {
+  "viewport": "1280x800",
+  "docH": 3972,
+  "steps": 40,
+  "stkVisibleSteps": 15,
+  "violations": 0,
+  "overlapSteps": 0,
+  "log": [
+   {
+    "y": 0,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 871,
+    "mainBtnBottom": 929,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 771,
+    "mainBtnBottom": 829,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 671,
+    "mainBtnBottom": 729,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 571,
+    "mainBtnBottom": 629,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 400,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 471,
+    "mainBtnBottom": 529,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 500,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 371,
+    "mainBtnBottom": 429,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 600,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 271,
+    "mainBtnBottom": 329,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 700,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 171,
+    "mainBtnBottom": 229,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 800,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": 71,
+    "mainBtnBottom": 129,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 900,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -29,
+    "mainBtnBottom": 29,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1000,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -129,
+    "mainBtnBottom": -71,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1100,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -229,
+    "mainBtnBottom": -171,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1200,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -329,
+    "mainBtnBottom": -271,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1300,
+    "stkVisible": false,
+    "koopInView": true,
+    "mainBtnTop": -429,
+    "mainBtnBottom": -371,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -529,
+    "mainBtnBottom": -471,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -629,
+    "mainBtnBottom": -571,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -729,
+    "mainBtnBottom": -671,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -829,
+    "mainBtnBottom": -771,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -929,
+    "mainBtnBottom": -871,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 1900,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1029,
+    "mainBtnBottom": -971,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2000,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1129,
+    "mainBtnBottom": -1071,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2100,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1229,
+    "mainBtnBottom": -1171,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2200,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1329,
+    "mainBtnBottom": -1271,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2300,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1429,
+    "mainBtnBottom": -1371,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2400,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1529,
+    "mainBtnBottom": -1471,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2500,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1629,
+    "mainBtnBottom": -1571,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2600,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1729,
+    "mainBtnBottom": -1671,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2700,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1829,
+    "mainBtnBottom": -1771,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2800,
+    "stkVisible": true,
+    "koopInView": false,
+    "mainBtnTop": -1929,
+    "mainBtnBottom": -1871,
+    "endBtnInView": false,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 2900,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2029,
+    "mainBtnBottom": -1971,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3000,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2129,
+    "mainBtnBottom": -2071,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3100,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2229,
+    "mainBtnBottom": -2171,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   },
+   {
+    "y": 3172,
+    "stkVisible": false,
+    "koopInView": false,
+    "mainBtnTop": -2301,
+    "mainBtnBottom": -2243,
+    "endBtnInView": true,
+    "overlaps": [],
+    "violation": false
+   }
+  ]
+ }
+}

@@ -1,12 +1,12 @@
 ---
 type: kennis
 gebied: brand-core
-bijgewerkt: 2026-10-20
+bijgewerkt: 2026-11-30
 ---
 
 # Beachhead Strategie — HÏ Grip
 
-> **Bron (leidend sinds 30-9-2026):** Canva-document *MERK & STRATEGIE — HÏ Grip*, hoofdstuk 12 · De uitvoering: https://canva.link/a48n60z2ay1g7bp.
+> **Bron (leidend sinds 30-9-2026):** Canva-document *MERK & STRATEGIE — HÏ Grip*, hoofdstuk 12 · De uitvoering: https://canva.link/a48n60z2ay1g7bp. Laatste export (30-11-2026): `00_Brand_Core/MERK & STRATEGIE - HÏ Grip.pdf`.
 
 ## Van 3 sporten naar all-round sportmerk
 
@@ -16,9 +16,9 @@ Onze doelgroep is de **prestatiegerichte sporter** (zie [[Doelgroep & Persona's]
 |---|---|---|
 | **Tennis / padel** | 40.000–60.000 actieve sporters per maand | Timo en Tigo op tennis-/padelretailers en tennis- en padelclubs · Lars op de tennis-/padelinfluencers |
 | **Voetbal** | 10.000–50.000 actieve sporters in Nederland | Timo en Tigo op voetbalretailers en voetbalclubs · Lars op de voetbalinfluencers |
-| **Rugby** | 17.000 actieve sporters bij 101 rugbyclubs in NL | Timo en Tigo op rugbyretailers en rugbyclubs (rugbyspecialist, NL-rugbyteam) · Lars op de rugby-influencers (spelers NL-rugby, Eyes on Rugby-account) |
+| **Rugby** | 17.000 actieve sporters bij 100+ rugbyclubs in NL | Volgorde van inzet: influencers > ads > organisaties > retail |
 
-**Volgorde van inzet per kernsport:** influencers > ads > organisaties > retail.
+De volgorde influencers > ads > organisaties > retail geldt sinds de versie van 30-11-2026 alleen voor rugby; bij tennis/padel en voetbal gaan retail en clubs (Timo en Tigo) en influencers (Lars) tegelijk.
 
 Beachhead-theorie (Moore, *Crossing the Chasm*) ondersteunt deze keuze: win eerst volledig één smalle, goed gedefinieerde markt voordat je verbreedt. Hieronder staat per sport eerst wat het Canva-document vastlegt, daarna de verdieping met het vragenkader.
 
@@ -68,8 +68,8 @@ Voor elke beachhead-doelgroep beantwoorden we dezelfde 10 vragen. De eerste 3 zi
 **Waarom:** het product is bekend, maar er is amper concurrentie. Timo heeft er een netwerk, de sport groeit en doorzetten zit al in de cultuur.
 **Wie is hier de HÏ Grip sporter:** presterende rugbyers die vast willen staan bij scrum en sidestep, geen blaren willen en bij de club willen horen.
 **Waar:** clubdeals, studentenclubs, de rugbyspecialist, retail en toernooien. Online via rugby.nl en Instagram-community's.
-**Voor nu:** Timo en Tigo op rugbyretailers en rugbyclubs (rugbyspecialist, NL-rugbyteam); Lars op de rugby-influencers (spelers NL-rugby, Eyes on Rugby-account).
-**Omvang (Canva):** 17.000 actieve sporters bij 101 rugbyclubs in NL. *Het onderzoek hieronder telt ruim 19.000 leden bij 100 clubs; voor communicatie geldt het Canva-cijfer.*
+**Voor nu:** influencers > ads > organisaties > retail.
+**Omvang (Canva):** 17.000 actieve sporters bij 100+ rugbyclubs in NL. *Het onderzoek hieronder telt ruim 19.000 leden bij 100 clubs; voor communicatie geldt het Canva-cijfer.*
 
 > Verdieping ingevuld 21-9-2026 op basis van [[2026-09-21-beachhead-rugby]] (05_Research) — daar staan de cijfers, bronnen en de rekensom. Kern: rugby is klein (100 clubs, ruim 19.000 leden, 54% van de clubs in ZH/NH/NB), gripsokken zijn op elk niveau toegestaan, er is geen Nederlands gripsokkenmerk op rugby en de winkels zijn in herenmaten uitverkocht. Een geloofwaardigheids-beachhead (dominantie haalbaar), geen volume-beachhead (dominantie ≈ € 50–70k/jaar).
 

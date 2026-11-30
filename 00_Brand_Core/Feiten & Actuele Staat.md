@@ -112,7 +112,7 @@ Bron: besluit van Lars van 25 sep 2026, vastgelegd in [[Performance Grip Socks 2
 > Merk, strategie en doelen volgen sinds 30-9-2026 het Canva-document *MERK & STRATEGIE — HÏ Grip* (https://canva.link/a48n60z2ay1g7bp). Uitwerking: [[Strategische Keuzes]] en [[Beachhead Strategie]].
 
 - **Doelgroep:** de prestatiegerichte sporter (de HÏ Grip sporter, zie [[Doelgroep & Persona's]]).
-- **Kernsporten (beachheads):** tennis/padel (één beachhead), voetbal, rugby. We testen op alle drie en kiezen er daarna één. Omvang volgens het Canva-document: tennis/padel 40.000–60.000 actieve sporters per maand · voetbal 10.000–50.000 · rugby 17.000 bij 101 clubs.
+- **Kernsporten (beachheads):** tennis/padel (één beachhead), voetbal, rugby. We testen op alle drie en kiezen er daarna één. Omvang volgens het Canva-document: tennis/padel 40.000–60.000 actieve sporters per maand · voetbal 10.000–50.000 · rugby 17.000 bij 100+ clubs.
 - **Team:** drie founders, naast hun studie. Rollen (o.a., niet uitputtend; de rollen in het Canva-document zijn verouderd):
   - **Lars:** finance · AI · website · e-mailmarketing
   - **Tigo:** sales · B2B · marketing · content
@@ -140,6 +140,7 @@ Bron: besluit van Lars van 25 sep 2026, vastgelegd in [[Performance Grip Socks 2
 
 ## Wijzigingslog
 
+- 2026-11-30 — Nieuwe export *MERK & STRATEGIE* (35 pagina's) in `00_Brand_Core/` gezet en Brand Core gelijkgetrokken: rugby 100+ clubs, trigger en entry point weer open, nieuwe distinctive brand assets, social-accounts per sport als doel 2031, designprincipes. Sportersaantal blijft 3500+ (Canva noemt nog 3000+); teamrollen blijven zoals hierboven.
 - 2026-11-30 — December sale (2+1 gratis, besluit, nog niet live) en sectie Teamorder (live gecontroleerd op /pages/teamorder) toegevoegd.
 - 2026-11-30 — Testorders #1062, #1063, #1068-#1071 vastgelegd (bevestigd door Lars); routines laten ze weg uit omzetcijfers.
 - 2026-11-27 — Claim "Gedragen door spelers van Oranje" toegevoegd (bevestigd door Team HÏ Grip). Materiaal 2.0 volgens de live productpagina: 30% Coolmax · 28% katoen · 25% polyester · 14% nylon · 3% spandex (nog niet tegen het label gecontroleerd).

@@ -35,6 +35,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 ### Visuele Productie
 - [[2026-12-04 Reel rugby verdient meer aandacht]]
+- [[2026-12-15 Productexplainer 2.0 vier reels]]
 - [[Ads Bouwboek — bewezen elementen]]
 - [[Brand Sound]]
 - [[Creatieve brief — Grip-demo rugby (2026-11)]]

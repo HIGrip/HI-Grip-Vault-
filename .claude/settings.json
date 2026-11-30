@@ -2,12 +2,12 @@
   "enabledPlugins": {
     "frontend-design@claude-plugins-official": true,
     "watch@claude-video": true,
-    "superpowers@claude-plugins-official": true,
     "claude-seo@agricidaniel-claude-seo": true,
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
     "agent-orchestration@claude-code-workflows": true,
     "ab-test-playbook@ab-test-playbook": true,
-    "great-web-copy@great-web-copy": true
+    "great-web-copy@great-web-copy": true,
+    "superpowers@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "claude-video": {

@@ -1,14 +1,14 @@
 ---
 id: 2026-11-30-weekoverzicht
 titel: "Denzel Weekoverzicht — 2026-11-30 (omzetherstel na drie nul-weken, maar vier besluiten stilletjes verloren bij de notitie-opruiming)"
-kerntitel: "Notitie-opruiming verwijderde 4 besluiten (incl. B2B-outreach); omzet herstelt naar €456"
+kerntitel: "Notitie-opruiming verwijderde 4 besluiten (incl. B2B-outreach); omzet herstelt naar €349"
 datum: 2026-11-30
 bron: routine
 routine: "denzel-week"
 categorie: Compliance
 status: nieuw
 prioriteit: P1
-samenvatting: "Shopify meldt voor 23-29 november 17 bestellingen en €456,42 omzet — een duidelijk herstel na drie nul-omzetweken, maar dezelfde run bracht ook aan het licht dat de zondag-opruiming van 29 november minstens vier nog onbeoordeelde besluiten (waaronder het B2B-outreach-besluit, al 50 dagen open) definitief heeft verwijderd zonder dat de migratie-regel van 16 november is toegepast. Voor higrip.nl betekent dit dat de omzetdaling van de afgelopen weken vermoedelijk tijdelijk was, maar dat het vangnet voor openstaande besluiten in de vault aantoonbaar niet werkt en op korte termijn een structurele oplossing nodig heeft, los van deze routine."
+samenvatting: "Shopify meldt voor 23-29 november 11 echte bestellingen en €348,72 omzet (zonder 6 testorders) — een duidelijk herstel na drie nul-omzetweken, maar dezelfde run bracht ook aan het licht dat de zondag-opruiming van 29 november minstens vier nog onbeoordeelde besluiten (waaronder het B2B-outreach-besluit, al 50 dagen open) definitief heeft verwijderd zonder dat de migratie-regel van 16 november is toegepast. Voor higrip.nl betekent dit dat de omzetdaling van de afgelopen weken vermoedelijk tijdelijk was, maar dat het vangnet voor openstaande besluiten in de vault aantoonbaar niet werkt en op korte termijn een structurele oplossing nodig heeft, los van deze routine."
 gerelateerd: [2026-11-23-weekoverzicht, 2026-11-23-regressiecheck, 2026-11-23-seo-conversietest-run-9, 2026-11-25-growth-radar-ai-search, 2026-11-27-growth-radar-social, 2026-11-30-growth-radar-seo-technisch, 2026-11-27-landingspaginas-ads-effectmeting-dag-1, 2026-11-27-meta-ads-verblijftijd-productpagina, 2026-11-27-meta-black-friday-klikken-vs-paginaweergaven, 2026-11-27-meta-campagne-diagnose-rugby-voetbal-product, 2026-11-24-landingspaginas-live-ads-message-match, 2026-11-26-productpagina-2-0-onderzoek-en-prototype]
 vervangt: []
 bronbestand: ""
@@ -20,12 +20,12 @@ deadline: ""
 
 ## In het kort
 
-Shopify meldt voor de week van 23-29 november **17 bestellingen en €456,42 omzet** — na drie nul-omzetweken in vijf weken (19-25 okt, 2-8 nov, 16-22 nov) is dit het eerste duidelijke herstel, samenvallend met de livegang van de drie ad-landingspagina's (26-11) en de lopende Meta-campagne en HÏ Performance Days-actie (eindigt vanavond 23:59). GA4 kon **voor de derde week op rij** niet opgehaald worden: dezelfde sandbox/privacyregel van de cloudsessie blokkeerde `google_data.py check` opnieuw, dus sessies, kanalen en de funnel ontbreken wederom — dit is nu een structureel, niet langer incidenteel probleem (zie Vooruitblik). Belangrijker dan de cijfers: bij het doorlopen van stap 6b (notities die binnenkort verdwijnen) bleek dat de zondag-opruiming van 29 november minstens **vier nog onbeoordeelde P1/P2-besluiten definitief heeft verwijderd** — waaronder het **B2B-outreach-besluit** (sinds 11 oktober open, herhaaldelijk "het belangrijkste besluit van de maand" genoemd) — zonder dat de migratieregel die op 16 november in het Feedback & Iteratie Log is vastgelegd, is toegepast. Het weekoverzicht van 23 november meldde zelfs ten onrechte dat deze besluiten al in de backlog stonden. Ik heb vandaag vier besluiten met de nog beschikbare restinformatie in `ACTIEBACKLOG.md` herbouwd, maar minstens 15-18 andere notities in dezelfde situatie (met naar schatting 80-90 openstaande acties) staan nú op de lijst om aankomende zondag (6 december) te verdwijnen — een volledige, betrouwbare migratie van al die acties binnen deze run was niet haalbaar; zie Vooruitblik voor een aanbevolen structurele aanpak. Partnership: 3 nieuwe B2B-kandidaten (2 outreach-klaar, beide rugbyclubs), Events 0 nieuwe kandidaten. Social: nieuw content-voorstel voor week 30-11 (de stapelrem was sowieso niet meer van toepassing, omdat het voorstel van 2 november hetzelfde lot trof als hierboven).
+Shopify meldt voor de week van 23-29 november **11 echte bestellingen en €348,72 omzet** (gecorrigeerd: #1062, #1063 en #1068 t/m #1071 waren testorders, samen €107,70) — na drie nul-omzetweken in vijf weken (19-25 okt, 2-8 nov, 16-22 nov) is dit het eerste duidelijke herstel, samenvallend met de livegang van de drie ad-landingspagina's (26-11) en de lopende Meta-campagne en HÏ Performance Days-actie (eindigt vanavond 23:59). GA4 kon **voor de derde week op rij** niet opgehaald worden: dezelfde sandbox/privacyregel van de cloudsessie blokkeerde `google_data.py check` opnieuw, dus sessies, kanalen en de funnel ontbreken wederom — dit is nu een structureel, niet langer incidenteel probleem (zie Vooruitblik). Belangrijker dan de cijfers: bij het doorlopen van stap 6b (notities die binnenkort verdwijnen) bleek dat de zondag-opruiming van 29 november minstens **vier nog onbeoordeelde P1/P2-besluiten definitief heeft verwijderd** — waaronder het **B2B-outreach-besluit** (sinds 11 oktober open, herhaaldelijk "het belangrijkste besluit van de maand" genoemd) — zonder dat de migratieregel die op 16 november in het Feedback & Iteratie Log is vastgelegd, is toegepast. Het weekoverzicht van 23 november meldde zelfs ten onrechte dat deze besluiten al in de backlog stonden. Ik heb vandaag vier besluiten met de nog beschikbare restinformatie in `ACTIEBACKLOG.md` herbouwd, maar minstens 15-18 andere notities in dezelfde situatie (met naar schatting 80-90 openstaande acties) staan nú op de lijst om aankomende zondag (6 december) te verdwijnen — een volledige, betrouwbare migratie van al die acties binnen deze run was niet haalbaar; zie Vooruitblik voor een aanbevolen structurele aanpak. Partnership: 3 nieuwe B2B-kandidaten (2 outreach-klaar, beide rugbyclubs), Events 0 nieuwe kandidaten. Social: nieuw content-voorstel voor week 30-11 (de stapelrem was sowieso niet meer van toepassing, omdat het voorstel van 2 november hetzelfde lot trof als hierboven).
 
 ## Kerncijfers
 
-- **17** · bestellingen (Shopify, 23-29 nov) · vorige week 0
-- **€456,42** · omzet (Shopify, 23-29 nov) · vorige week €0
+- **11** · bestellingen zonder testorders (Shopify, 23-29 nov) · vorige week 0
+- **€348,72** · omzet zonder testorders (Shopify, 23-29 nov) · vorige week €0
 - **3e → herstel** · na drie nul-omzetweken in vijf weken, nu de eerste duidelijke stijging
 - **4** · P1/P2-besluiten deze week teruggevonden en gemigreerd naar de backlog nadat hun bronnotitie al verwijderd was
 
@@ -101,10 +101,10 @@ Geen `*verbanden*`-notitie gevonden deze week (zelfde als vorige week).
 
 | Periode | Bestellingen | Omzet |
 |---|---|---|
-| 23-29 nov (deze week) | 17 | €456,42 |
+| 23-29 nov (deze week) | 11 | €348,72 |
 | 16-22 nov (vorige week) | 0 | €0 |
 
-Productverdeling: Performance Gripsokken 2.0 Wit €265,82 (11 orders), 2.0 Zwart €170,60 (7 orders), plus 7 gratis actieparen (Verdubbel je order). Referrer-verdeling: 15 van de 17 bestellingen zonder herkenbare referrer-bron, 2 via "search" (€80,85) — consistent met het al bekende beeld dat Meta-verkeer in Shopify's eigen attributie nauwelijks zichtbaar is.
+Let op: de verdeling hieronder telt de 6 testorders nog mee. Productverdeling: Performance Gripsokken 2.0 Wit €265,82 (11 orders), 2.0 Zwart €170,60 (7 orders), plus 7 gratis actieparen (Verdubbel je order). Referrer-verdeling: 15 van de 17 bestellingen zonder herkenbare referrer-bron, 2 via "search" (€80,85) — consistent met het al bekende beeld dat Meta-verkeer in Shopify's eigen attributie nauwelijks zichtbaar is.
 
 ### Openstaande beslissingen voor Lars
 

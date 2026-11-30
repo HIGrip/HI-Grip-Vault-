@@ -1099,7 +1099,7 @@ window.HI_RESEARCH = {
    "dubbel": 22,
    "gedaan": 32,
    "handmatig": 288,
-   "ongecontroleerd": 36,
+   "ongecontroleerd": 39,
    "open": 64
   },
   "vandaag_gedaan": [],
@@ -2242,7 +2242,7 @@ window.HI_RESEARCH = {
    "toegepast": 0
   }
  },
- "gebouwd": "2026-11-30T08:00:37+00:00",
+ "gebouwd": "2026-11-30T08:03:57+00:00",
  "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 33 notities\n- B2B-en-leveranciers: 2 notities\n- Growth-radar: 17 notities\n- Onderzoek: 8 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 1 notities\n- Routines: 16 notities\n- SEO: 14 notities\n- Social-en-video: 1 notities\n- Website-CRO: 5 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 4 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
   {
@@ -2490,6 +2490,87 @@ window.HI_RESEARCH = {
    "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-30-growth-radar-seo-technisch.md",
    "vervangt": [],
    "wat_niet_lukte": "Geen toegangsproblemen."
+  },
+  {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-11-30-funnel-ga4-week-23-29-nov#666ed582",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Paid Social-verkeer van 23-29 nov uitsplitsen per advertentie en landingspagina (Meta Ads) om te zien welke advertenties kijkers maar geen kopers opleveren, vóór het budget na de Performance Days wordt verlengd",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-11-30-funnel-ga4-week-23-29-nov#8d4f5e7f",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "E-mail als hoofdkanaal voor de volgende actie inplannen: 16 checkouts op 29 sessies, het sterkste kanaal per bezoeker",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-11-30-funnel-ga4-week-23-29-nov#b48f9d84",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Productpagina en ad-landingspagina's toetsen op de stap naar de winkelwagen (7,9%): x2-aanbod, prijs per paar en knop boven de vouw op mobiel",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# Funnel en verkeersbronnen week 23-29 november\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\nGA4 `476032345` (lokaal via analytics-mcp), week 23-29 november tegen 16-22 november. Shopify als controle: 11 echte bestellingen en €348,72 (testorders #1062, #1063, #1068 t/m #1071 eruit). GA4 telt 7 aankopen en €213,76; daar zitten waarschijnlijk testorders in en GA4 mist een deel van de orders. Kleine aantallen: lees het als richting, niet als bewijs.\n\n## In het kort\n- Het verkeer verdubbelde: 617 sessies tegen 307 vorige week. Bijna alle groei komt uit Paid Social (377 tegen 100).\n- Paid Social leverde opnieuw 0 aankopen op: 16 keer in de wagen, 5 checkouts, 0 kopers.\n- De omzet kwam uit e-mail (2 aankopen, 57 keer in de wagen op 29 sessies), zoeken (2 aankopen, €89,90) en direct, referral en cross-network (elk 1).\n- De grootste lek is nu productpagina naar winkelwagen: van 329 gebruikers met een productweergave legt 7,9% iets in de wagen.\n- Na de checkout gaat het beter dan vorige meting: van 6 met verzendgegevens kopen er 4.\n\n## Kerncijfers\n- **617** · sessies GA4 · vorige week 307\n- **377** · sessies Paid Social, 0 aankopen · vorige week 100\n- **7,9%** · productpagina naar winkelwagen (26 van 329)\n- **€348,72** · omzet Shopify zonder testorders · vorige week €0\n\n## Waar komt het verkeer vandaan\n\n| Kanaal | Sessies | Vorige week | Betrokken | Cart | Checkout | Aankopen GA4 | Omzet GA4 |\n|---|---|---|---|---|---|---|---|\n| Paid Social | 377 | 100 | 43% | 16 | 5 | 0 | €0 |\n| Direct | 81 | 87 | 25% | 14 | 9 | 1 | €17,95 |\n| Organic Search | 53 | 40 | 55% | 30 | 5 | 2 | €89,90 |\n| Organic Social | 38 | 10 | 45% | 11 | 3 | 0 | €0 |\n| E-mail | 29 | 18 | 62% | 57 | 16 | 2 | €53,85 |\n| Referral | 14 | 11 | 79% | 1 | 1 | 1 | €16,16 |\n| Paid Other | 9 | 0 | 56% | 1 | 0 | 0 | €0 |\n| Cross-network | 8 | 0 | 63% | 2 | 1 | 1 | €35,90 |\n| Niet toegewezen | 6 | 40 | 17% | 0 | 0 | 0 | €0 |\n| AI Assistant | 2 | 1 | 100% | 0 | 0 | 0 | €0 |\n\n- **Paid Social** bracht het volume, niet de kopers. 43% betrokken is gelijk aan vorige week; het extra budget kocht dus vooral meer van hetzelfde verkeer.\n- **E-mail** is het sterkste kanaal per sessie: 16 checkouts op 29 sessies. De Performance Days-mailing werkte.\n- **Direct** en **cross-network** bevatten mogelijk testorders (de bedragen €17,95 en €35,90 komen overeen met testorders). Niet hard te maken in GA4.\n\n## Waar lopen we klanten mis\n\n| Stap | Gebruikers | Doorstroom | Verlies |\n|---|---|---|---|\n| Sessie | 497 | | |\n| Productpagina bekeken | 329 | 66% | 168 |\n| In winkelwagen | 26 | 7,9% | 303 |\n| Checkout gestart | 12 | 46% | 14 |\n| Verzendgegevens | 6 | 50% | 6 |\n| Betaalgegevens | 5 | 83% | 1 |\n| Aankoop | 4 | 80% | 1 |\n\n1. **Productpagina naar winkelwagen (303 weg).** Meer mensen zien nu een product (66% tegen 44% op 23-11), waarschijnlijk door de ad-landingspagina's. Maar de stap naar de wagen blijft op 8%. Vooral Paid Social-bezoekers kijken en gaan weg.\n2. **Winkelwagen naar checkout (14 weg).** De helft haakt af in de wagen. Hypothese: het x2-aanbod is in de wagen niet duidelijk genoeg, of de totaalprijs valt tegen.\n3. **Checkout naar verzendgegevens (6 weg).** Wie gegevens invult, koopt bijna altijd. Het lek na de verzendgegevens van vorige meting is deze week kleiner.\n\n## Acties\n- [ ] P1 · Paid Social-verkeer van 23-29 nov uitsplitsen per advertentie en landingspagina (Meta Ads) om te zien welke advertenties kijkers maar geen kopers opleveren, vóór het budget na de Performance Days wordt verlengd\n- [ ] P2 · E-mail als hoofdkanaal voor de volgende actie inplannen: 16 checkouts op 29 sessies, het sterkste kanaal per bezoeker\n- [ ] P2 · Productpagina en ad-landingspagina's toetsen op de stap naar de winkelwagen (7,9%): x2-aanbod, prijs per paar en knop boven de vouw op mobiel",
+   "bron": "los",
+   "bronbestand": "",
+   "bronbestand_url": null,
+   "categorie": "CRO",
+   "datum": "2026-11-30",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-11-23-funnel-ga4-verkeersbronnen",
+    "2026-11-30-weekoverzicht"
+   ],
+   "id": "2026-11-30-funnel-ga4-week-23-29-nov",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "sessies GA4",
+     "verschil": "vorige week 307",
+     "waarde": "617"
+    },
+    {
+     "label": "sessies Paid Social, 0 aankopen",
+     "verschil": "vorige week 100",
+     "waarde": "377"
+    },
+    {
+     "label": "productpagina naar winkelwagen (26 van 329)",
+     "verschil": "",
+     "waarde": "7,9%"
+    },
+    {
+     "label": "omzet Shopify zonder testorders",
+     "verschil": "vorige week €0",
+     "waarde": "€348,72"
+    }
+   ],
+   "kerntitel": "Verkeer x2 door Paid Social, maar 0 aankopen; e-mail en zoeken verdienen",
+   "prioriteit": "P1",
+   "routine": "",
+   "samenvatting": "In de Performance Days-week verdubbelde het verkeer naar 617 sessies, vooral door Paid Social (377), maar dat kanaal leverde weer 0 aankopen op. De aankopen kwamen uit e-mail, zoeken en direct. De grootste lek blijft productpagina naar winkelwagen: 329 mensen zien een product, 26 leggen iets in de wagen.",
+   "status": "nieuw",
+   "titel": "Funnel en verkeersbronnen week 23-29 november (Performance Days)",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-30-funnel-ga4-week-23-29-nov.md",
+   "vervangt": [],
+   "wat_niet_lukte": ""
   },
   {
    "acties": [
@@ -14983,13 +15064,13 @@ window.HI_RESEARCH = {
  ],
  "stats": {
   "open_per_prioriteit": {
-   "P1": 164,
-   "P2": 189,
+   "P1": 165,
+   "P2": 191,
    "P3": 41
   },
   "per_categorie": {
    "B2B": 1,
-   "CRO": 17,
+   "CRO": 18,
    "Compliance": 1,
    "Merk": 1,
    "Product": 1,
@@ -15054,12 +15135,12 @@ window.HI_RESEARCH = {
     "week": "2026-W48"
    },
    {
-    "aantal": 4,
+    "aantal": 5,
     "start": "2026-11-30",
     "week": "2026-W49"
    }
   ],
-  "totaal_notities": 102
+  "totaal_notities": 103
  },
  "vault_branch": "HÏ-Grip-Vault-obsidian"
 };

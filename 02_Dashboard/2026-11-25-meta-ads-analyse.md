@@ -16,7 +16,7 @@ deadline: "2026-11-26"
 ---
 # Meta-ads 26-10 t/m 24-11 en 25-11 tot peil: kosten, opbrengst en vijf besluiten
 
-> Map: [[Waar staat wat]] · Update op [[2026-11-23-meta-campagnerapport]]
+> Map: [[Waar staat wat]]
 
 ## In het kort
 **Peilmoment:** Meta-gegevens opgehaald op 25-11-2026 via de alleen-lezen koppeling `meta-ads`, ca. 09:50 (tijd is een schatting uit de kaartvolgorde; de koppeling geeft geen tijdstip). GA4 is door Website opgehaald op 25-11 om 09:44. **Twee aparte periodes, nooit bij elkaar opgeteld in één kopcijfer:**

@@ -15,7 +15,7 @@ deadline: ""
 ---
 # Bijlage Meta-ads-analyse 25-11: cijfers per advertentie en GA4-herkomst
 
-> Map: [[Waar staat wat]] · Hoort bij [[2026-11-25-meta-ads-analyse]]
+> Map: [[Waar staat wat]]
 
 ### Cijfers per advertentie (bron: meta_insights, niveau advertentie, 26-10 t/m 24-11 (volledig))
 Aankopen en omzet staan alleen bij advertenties waar Meta ze toekent; "0" betekent: geen aankoop gemeld. Bij elke rij geldt hetzelfde attributievoorbehoud als hierboven.

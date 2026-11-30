@@ -21,6 +21,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Logo & Kleurenpalet]]
 - [[Regelvoorstel Design DNA]]
 - [[Smaakkompas]]
+- [[Verbeterplan Design Agent]]
 
 ### Ads-Workflow
 - [[Foto-index]]

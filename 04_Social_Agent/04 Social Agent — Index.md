@@ -40,6 +40,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Editing Stijl Gids Video]]
 - [[Geluidseffecten Bibliotheek]]
 - [[Muziek & Licenties]]
+- [[Productieproces video ChatCut]]
 - [[Reel & TikTok Format Gids]]
 - [[Stock Bronnen]]
 - [[Tekst-overlay Gids]]
@@ -47,6 +48,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[TikTok-referenties e-mail en copy (19-11-2026)]]
 - [[Video Productie Checklist]]
 - [[Video-agent Nulmeting]]
+- [[Vragenlijst Edit-presets ChatCut]]
 
 ### Visuele Productie/Campagne-ads-2026-11-15
 - [[04_Social_Agent/Visuele Productie/Campagne-ads-2026-11-15/COPY|Campagne-ads-2026-11-15/COPY]]

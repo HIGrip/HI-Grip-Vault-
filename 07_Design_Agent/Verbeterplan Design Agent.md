@@ -44,6 +44,11 @@ bijgewerkt: 2026-11-30
 - **Onafhankelijke smaak-QA:** een ander profiel legt het stuk naast de referentieset en geeft per stuk "zou in een premium sportfeed passen: ja/nee + waarom". Regel-QA (D1 t/m D13) blijft, maar beslist niet over smaak.
 - **Rolgrens vastleggen:** Design ontwerpt alle stilstaand beeld (ads, posts, carrousels, covers, e-mail); Content Maker alleen AI-beeld/video generatie op een Design-brief; Video-agent de edit.
 
+### Vaste eisen en skills (Lars, 30-11-2026)
+- **Atleet of sok altijd centraal** en **altijd origineel, kunst die de scroll stopt**: vastgelegd in [[Design DNA]].
+- Skills die al geïnstalleerd zijn en nu verplicht in [[Creatieve loop]] stap 3 staan: `design-taste-frontend`, `high-end-visual-design`, `gpt-taste`, `stitch-design-taste`, `higgsfield-product-photoshoot`.
+- Nieuwe skills gevonden (30-11, nog niet geïnstalleerd, eerst code lezen): Lex1slt/anti-slop-design (ook posters en social cards), Studio-Groei/anti-slop (inspiratiebibliotheek, brede iteratie), prathameshagrawal/design-anti-slop (auditmodus om bestaand werk te keuren). Geen van alle is specifiek voor ads; de auditmodus past bij de smaak-QA.
+
 ## Succes meten
 - Aantal correctierondes per stuk tot akkoord van Lars (nulmeting: e-mail E5 ruim 20, ads 17-11 afgekeurd). Doel: max 2.
 - Aandeel eerste opzetten dat Lars "bijna goed" noemt.

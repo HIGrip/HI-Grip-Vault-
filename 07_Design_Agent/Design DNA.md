@@ -12,6 +12,11 @@ bron: taak t_856f7143 (herschrijving na correctie Lars 19-11-2026; niets geactiv
 
 **Over de bronnen (Lars, 19/20-11-2026).** Voorbeelden van andere merken (mails, ads, video's) zijn referentie voor opbouw, compositie, mechanisme en creatieve keuzes, nooit voor kleur of branding: dat is de branding van dat merk en geen maatstaf voor HÏ Grip. Blauwe, gele of donkerblauwe voorbeeldmails zijn dus geen tegenspraak met anker 2.
 
+## Twee vaste eisen (Lars, 30-11-2026)
+
+1. **De atleet of de sok staat altijd centraal.** Elk stuk heeft één held: een echte sporter in actie of de Performance Grip Sock. Tekst, vlakken en effecten dienen die held en vechten er nooit mee. Zie je de held niet binnen één seconde, dan is het geen HÏ Grip-design.
+2. **Altijd origineel: kunst die de scroll stopt.** Geen sjabloon, geen herhaling van het vorige stuk, geen "nette" standaard-ad. Elk stuk heeft één onverwacht idee (uitsnede, perspectief, typografie die het beeld wordt, beweging, schaal) waardoor iemand stopt met scrollen. Toets: zou iemand dit opslaan of doorsturen omdat het mooi is, niet omdat het een aanbieding is? Zo niet: terug naar de drie concepten in [[Creatieve loop]].
+
 ## Herkenningsankers (de vaste laag)
 
 Richtwaarde: een stuk draagt minstens vier van deze vijf, en minstens één speelt de hoofdrol. Dit is geen harde regel; het helpt bij de herkenningstest. Elk anker heeft zijn bron.

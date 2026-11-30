@@ -1,0 +1,51 @@
+---
+type: proces
+gebied: social-agent
+bijgewerkt: 2026-11-30
+---
+
+# Productieproces video in ChatCut
+
+> Werkwijze zoals bij een videobureau: eerst de opbouw goedkeuren, daarna pas afwerken. Wat al is afgewerkt, gaat niet meer terug naar een eerdere fase. Zo verspillen we geen tijd aan kleur en effecten op een versie die nog verandert.
+> Stijl per pilaar: [[Vragenlijst Edit-presets ChatCut]] (later: Edit-recepten per pilaar).
+
+## De vier fases en de vier controles
+
+| Fase | Wie maakt | Wat er af is | Wat er bewust nog NIET is | Controle door Team HÏ Grip |
+|---|---|---|---|---|
+| **0. Brief** | Content Strategie & Video Agent | Idee uit Buffer, pilaar, hook, shotlist, lengte, muzieksfeer | Geen montage | **Check 1 · Brief:** klopt het idee, de hook en de boodschap? (2 min) |
+| **1. Ruwe montage** (rough cut) | Video Agent in ChatCut | Volgorde van de shots, hook, timing, lengte, tijdelijke muziek | Geen kleurcorrectie, effecten, definitieve ondertitels of endcard | **Check 2 · Verhaal (de belangrijkste):** pakt de hook? klopt de volgorde? te lang? de goede beelden? |
+| **2. Fijne montage** (fine cut) | Video Agent + Design + Caption & Copy | Ondertitels in de preset, tekst in beeld, definitieve muziek op de beat, effecten (zooms, speed ramps, geluidseffecten), endcard | Geen kleurcorrectie, geen eindmix | **Check 3 · Stijl en tekst:** ondertitels foutloos? effecten passend? voelt het als HÏ Grip? |
+| **3. Afwerking** (finishing) | Video Agent + Design | Kleurcorrectie (LUT per pilaar), audiomix (muziek onder spraak, geen pieken), export in 9:16 | Er verandert niets meer aan de inhoud | Eerst **Content-QA** (merkregels, claims), dan **Check 4 · Eindcontrole** door een mens. Daarna gaat de video naar Buffer en publiceert een mens hem |
+
+## Spelregels
+
+- **Maximaal 2 feedbackrondes per check.** Is het daarna nog niet goed, dan zat het probleem waarschijnlijk in de brief. Dan gaan we terug naar Check 1.
+- **Feedback met tijdcode:** `0:03 · deze shot eruit` of `0:07–0:09 · tekst te snel`. Vage feedback ("maak het vetter") werkt pas als je er een voorbeeld bij geeft.
+- **Niet terug in fase.** Na Check 2 wijzigen we de volgorde niet meer, na Check 3 de tekst niet meer. Een uitzondering geldt alleen bij een fout (verkeerde claim, typefout).
+- **Varianten maken we in fase 1.** Twee hooks testen kost weinig in de ruwe montage, maar veel nadat de video is afgewerkt.
+- **Elke check levert een preview op:** een korte MP4 of stills, met de vraag erbij welke punten je moet controleren.
+
+## Wat de agent bij elke check meelevert
+
+1. Een preview (een MP4 uit ChatCut met lage resolutie, of een contactsheet)
+2. De vragen voor deze check (zie de tabel)
+3. Wat er veranderd is sinds de vorige ronde
+4. Wat nog bewust ontbreekt, zodat niemand feedback geeft op iets wat nog komt
+
+## Wat de agent nodig heeft om goed te editen
+
+| Soort voorbeeld | Waarom | Waar laten |
+|---|---|---|
+| **Referentievideo's per pilaar** (3 tot 5 per stuk, van andere merken mag) | Tempo, opbouw en de manier van monteren nadoen | Vragenlijst, deel B |
+| **Effectenlijst met voorbeelden**: welke zooms, speed ramps, shakes, flashes, glitches wel en welke niet | Effecten zijn het makkelijkst te ver te trekken | Map `Referenties/Effecten/` of links |
+| **Ondertitelvoorbeeld** dat jullie mooi vinden | De preset daarop bouwen | Vragenlijst, A2 |
+| **Kleurreferentie**: 2 of 3 stills met de gewenste look | Een LUT per pilaar maken | `Referenties/Kleur/` |
+| **Onze eigen beste en slechtste video's**, met waarom | Leren wat bij HÏ Grip werkt | Links met één zin uitleg |
+| **Geluid**: tracks of trending sounds die passen, en wat niet past | Muzieksfeer per pilaar | Vragenlijst, deel B |
+
+## Leren van feedback
+
+Na elke video komt de feedback van Check 2, 3 en 4 kort in het geheugen van de Video Agent (`02_Dashboard/_geheugen/`). Feedback die drie keer terugkomt, wordt een vaste regel in de preset van die pilaar.
+
+> Map: [[04 Social Agent — Index]]

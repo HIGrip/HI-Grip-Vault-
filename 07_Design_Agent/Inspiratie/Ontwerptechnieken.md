@@ -47,6 +47,7 @@ Stap 1, 3 en 4 zijn het merk. **Wissel per nieuw stuk stap 2 en 5.** Zo wordt de
 | 6 | **Beweging en imperfectie** | Motion blur, lichtsporen, ghosting, grain: het oog blijft zoeken. | Panningshots, oranje runner | Blur als fotografisch effect, nooit als kleurverloop in vlakken. |
 | 7 | **Harde snit** | Tekst loopt van het canvas, onderwerp strak afgesneden, extreme hoek (kikvors, vogelvlucht, smal lichtvlak in zwart). | STEEL GREY, DO THE WORK | Goede regelbreuk voor stap 5. |
 | 8 | **Menselijke laag** | Eén ruw element (krabbel, stickerstrook, grain) breekt het perfecte grid. | Krul naast RUN CLUB | Goede regelbreuk voor stap 5; maximaal één. |
+| 9 | **Kleur op zwart-wit** | Sporter uitgeknipt in scherpe kleur, de rest strak zwart-wit; de sok is het lichtste punt, in een dun accentkader. Sporter springt eruit zonder effecten. | Eigen voorbeeld: `Ontwerpbestanden/Social-ads-2026-11-30/T5_tennis_gadoor_4x5.jpg` (30-11-2026) | Optie, geen standaardstijl (Lars 30-11-2026). Uitknippen met rembg (isnet-general-use); diepe zwarten, geen halo, geen retro-filmlook. |
 
 ## Harde punten voor HÏ Grip
 

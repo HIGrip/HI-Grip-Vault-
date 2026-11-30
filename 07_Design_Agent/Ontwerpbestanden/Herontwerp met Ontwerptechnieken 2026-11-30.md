@@ -22,6 +22,13 @@ Bestanden: gedeelde Drive > _Output > design > herontwerp-technieken-2026-11-30 
 
 Vijf verschillende technieken; geen twee stukken na elkaar dezelfde.
 
+## Ronde 1 (30-11-2026, na onafhankelijke QA; v1 ongewijzigd, nieuwe bestanden met suffix `_r1` in dezelfde map)
+- **1 Voetbal:** witte halo van de uitsnede langs de sok weggehaald (kleur van de randpixels vervangen door de binnenkant, rand 2 px ingekort), contactschaduw onder de teen, overgang zwart naar gras als zachte fotorand (geen vlakverloop). Of de splinter volledig weg is, is gemeten (lichte randpixels minder) en niet door een mens bekeken.
+- **2 Product:** claims '15–20 mmHg' en 'voert vocht af' eruit. Alleen nog 30% Coolmax (Feiten; label niet gecontroleerd), maten 35–47 (Feiten) en 'gripzones op de zool' (benaming, niet in Feiten; Lars of Website Agent bevestigt). Callouts 40 px zonder nummers; prijs, 'per paar' en knop op dezelfde 40 px; totaal twee tekstschalen (124 en 40).
+- **3 Rugby:** ONDERAAN. en BIJ HOUVAST. liggen met vluchtpunt op het veldvlak (zijkanten convergeren naar het midden, verkorting, graskorrel door de letters). Foto 240 px omhoog, alle tekst boven y=1662, onderste 250 px leeg zwart. Links geen verloopstrook meer gemeten in de nieuwe render; de bron laat hem ook niet zien.
+- **5 Early Access:** drie kopregels lopen de fotorand in, de fotozijde schuift 24 px omlaag (harde snit); Volt-punt direct na BIJ; aanhef 'Hoi [INVUL: voornaam],' terug uit het origineel (placeholder zoals in v3); hoogte van 650 naar 560.
+- Stuk 4 ongewijzigd. Leerpunt: claims bij productposters alleen uit Feiten, niet uit de productnotitie; getoetste beelden via een beeldmodel zijn onbetrouwbaar, dus meten (pixels) en een mens laten kijken.
+
 ## Wat uit het werk volgt
 - Een schone uitsnede is de poort voor techniek 1. Alleen de sok heeft een echte alfa-uitsnede; de mappen met sporteruitsneden bevatten fotocrops met achtergrond, geen vrijgestelde sporters. Kopwoord achter een sporter kan dus nog niet.
 - Microtekst die op 390 px niet leesbaar is (callouts in 2, kleine regels in 1, 4 en 5) is een afweging: editorial-gevoel tegen telefoonleesbaarheid.

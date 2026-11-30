@@ -1,14 +1,14 @@
 ---
 type: merkregel
 gebied: design-agent
-status: concept
-bijgewerkt: 2026-11-20
+status: geldend (besluit Lars 30-11-2026: werkwijze van 20-11 is leidend)
+bijgewerkt: 2026-11-30
 bron: taak t_856f7143 (herschrijving na correctie Lars 19-11-2026; niets geactiveerd)
 ---
 
 # Design DNA: één familie, elke keer anders
 
-> **Concept.** Elke post, mail en ad ziet er anders uit; samen herkent men de HÏ Grip-stijl. Een familie, geen sjabloon. Basis: [[Ontwerp-analyse]]. Maten en details staan in [[Logo & Kleurenpalet]] en [[Design Elementen]]; hier staan alleen de principes.
+> **Geldend sinds 30-11-2026.** Elke post, mail en ad ziet er anders uit; samen herkent men de HÏ Grip-stijl. Een familie, geen sjabloon. Basis: [[Ontwerp-analyse]]. Maten en details staan in [[Logo & Kleurenpalet]] en [[Design Elementen]]; hier staan alleen de principes.
 
 **Over de bronnen (Lars, 19/20-11-2026).** Voorbeelden van andere merken (mails, ads, video's) zijn referentie voor opbouw, compositie, mechanisme en creatieve keuzes, nooit voor kleur of branding: dat is de branding van dat merk en geen maatstaf voor HÏ Grip. Blauwe, gele of donkerblauwe voorbeeldmails zijn dus geen tegenspraak met anker 2.
 

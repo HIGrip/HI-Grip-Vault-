@@ -1,10 +1,12 @@
 ---
 type: werkwijze
 bijgewerkt: 2026-11-16
-status: actueel (ads v6)
+status: vervangen als werkwijze (besluit Lars 30-11-2026: werkwijze van 20-11 is leidend); alleen nog vangnet voor harde fouten
 ---
 
 # Ads-workflow v6: sjabloonregels en stappen
+
+> **Let op (30-11-2026):** de werkwijze is nu [[Creatieve loop]] met [[Design DNA]] en [[Smaakkompas]]. Uit dit bestand gelden alleen nog de harde vangnetregels: echt product, claim klopt, leesbaar op klein scherm, safe zones, HÏ Grip met trema. Stijlmaten en layout-klassen hieronder zijn richtwaarden, geen eisen.
 
 Alleen HTML/CSS + headless Chrome (Canva is niet voor AI-agents; Canva alleen lezen). Uitvoer komt in de werkmap buiten de vault (zie `Tools/config.py`), niets uploaden of publiceren. Dit is de v6-stand (iteratie op v5). Waarom elke regel er is: [[Leerregels-Ads-Design]].
 

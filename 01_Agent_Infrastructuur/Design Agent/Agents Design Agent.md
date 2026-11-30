@@ -103,6 +103,7 @@ Verdict met bewijs en altijd "niet gecontroleerd"; correctierondes en escalatie 
 
 ## 6. Open punten
 
+- **30-11-2026 (Lars):** de designpauze van 17-11 is opgeheven; werkwijze van 20-11 ([[Creatieve loop]], [[Design DNA]], [[Smaakkompas]]) is leidend, de meetregels uit WORKFLOW zijn alleen vangnet.
 - Design-QA bestaat en toetst volgens D1 t/m D13 (vastgesteld door Lars, 16-11-2026), via een kanbankaart; de toetser is een ander profiel dan de maker.
 - Autonomie en het blok 'Voorstel, nog te bevestigen' in sectie 1 zijn afgeleid; bevestigen.
 - Map 07_Design_Agent/Referenties is nieuw en nog leeg; beheerder en inhoud bepalen.

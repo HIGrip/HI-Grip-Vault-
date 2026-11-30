@@ -1,14 +1,14 @@
 ---
 type: voorstel
 gebied: design-agent
-status: concept
-bijgewerkt: 2026-11-20
+status: geldend (besluit Lars 30-11-2026: werkwijze van 20-11 is leidend)
+bijgewerkt: 2026-11-30
 bron: taak t_856f7143 (herschrijving na correctie Lars 19-11-2026; originelen ongewijzigd)
 ---
 
 # Regelvoorstel Design DNA
 
-> **Concept.** Niets is gewijzigd of verwijderd; kopieën van de vorige stand staan in `_archief/` ('(vóór Design DNA)'). Principe: stijlmaten sturen niet meer, twee toetsen wel ([[Design DNA]], [[Creatieve loop]]). Meetregels blijven alleen als vangnet voor harde zaken. Lars keurt de richting goed of af; regel-voor-regel hoeft niet.
+> **Geldend sinds 30-11-2026.** Niets is gewijzigd of verwijderd; kopieën van de vorige stand staan in `_archief/` ('(vóór Design DNA)'). Principe: stijlmaten sturen niet meer, twee toetsen wel ([[Design DNA]], [[Creatieve loop]]). Meetregels blijven alleen als vangnet voor harde zaken. Lars keurt de richting goed of af; regel-voor-regel hoeft niet.
 
 ## Wat blijft als vangnet (hard)
 

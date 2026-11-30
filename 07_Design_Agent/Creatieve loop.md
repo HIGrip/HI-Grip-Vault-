@@ -1,14 +1,14 @@
 ---
 type: werkwijze
 gebied: design-agent
-status: concept
-bijgewerkt: 2026-11-20
+status: geldend (besluit Lars 30-11-2026: werkwijze van 20-11 is leidend)
+bijgewerkt: 2026-11-30
 bron: taak t_856f7143 (herschrijving na correctie Lars 19-11-2026; niets geactiveerd)
 ---
 
 # Creatieve loop
 
-> **Concept.** Vervangt na goedkeuring de meetgestuurde ronde in [[WORKFLOW]]. Kijken stuurt; metingen vangen alleen harde fouten. Stuurmiddel zijn de twee toetsen uit [[Design DNA]].
+> **Geldend sinds 30-11-2026.** Vervangt de meetgestuurde ronde in [[WORKFLOW]]. Kijken stuurt; metingen vangen alleen harde fouten. Stuurmiddel zijn de twee toetsen uit [[Design DNA]].
 
 1. **Lezen (klein houden).** [[Design DNA]], 3 referenties uit [[Ontwerp-analyse]] bij kanaal en idee, brief en copy. Niet de hele regelstapel.
 2. **Drie concepten.** Drie duidelijk verschillende richtingen (andere held, indeling of onverwacht element; geen kleurvarianten), elk met een grove thumbnail. Kies één en schrijf waarom. Kijk wat de recente stukken deden en kies bewust een andere indeling dan de laatste.

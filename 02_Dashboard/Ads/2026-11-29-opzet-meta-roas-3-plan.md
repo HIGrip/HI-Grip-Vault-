@@ -30,11 +30,11 @@ Eén notitie `02_Dashboard/2026-11-29-meta-roas-3-plan.md`, geschreven door de A
 6. Beslisregels per fase met drempels en maximaal budget.
 
 ## Fasen
-| Fase | Maker | QA | Resultaat | Stop |
-|---|---|---|---|---|
-| 1 Marktonderzoek | Denzel (web-children, alleen lezen) | Denzel controleert bronnen | `2026-11-29-roas-benchmarks-gripsokken.md` | geen bronnen: eerlijk melden |
-| 2 Plan | Ads Agent (kaart) | onafhankelijke read-only QA (2 children) | plannotitie | max 2 correctierondes |
-| 3 Oplevering | Denzel | - | rapport aan Lars | - |
+| Fase             | Maker                               | QA                                       | Resultaat                                  | Stop                         |
+| ---------------- | ----------------------------------- | ---------------------------------------- | ------------------------------------------ | ---------------------------- |
+| 1 Marktonderzoek | Denzel (web-children, alleen lezen) | Denzel controleert bronnen               | `2026-11-29-roas-benchmarks-gripsokken.md` | geen bronnen: eerlijk melden |
+| 2 Plan           | Ads Agent (kaart)                   | onafhankelijke read-only QA (2 children) | plannotitie                                | max 2 correctierondes        |
+| 3 Oplevering     | Denzel                              | -                                        | rapport aan Team HÏ Grip                   | -                            |
 
 ## Buiten scope
 Creatives zelf maken (Design, aparte kaart na akkoord), iets live zetten, budget wijzigen, tracking wijzigen (Website).

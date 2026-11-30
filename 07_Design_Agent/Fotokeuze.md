@@ -1,13 +1,16 @@
 ---
 type: werkwijze
 gebied: design-agent
-status: geldend (besluit Lars 30-11-2026: Lars kiest de foto's, de Design Agent bewerkt)
+status: geldend (besluit Lars 30-11-2026: twee routes, Lars keurt altijd vóór er gezocht of gebouwd wordt)
 bijgewerkt: 2026-11-30
 ---
 
 # Fotokeuze
 
-> **Besluit Lars 30-11-2026: Lars kiest de foto's zelf; de Design Agent bewerkt ze** (uitsnede, grading, compositie met tekst). De agent kiest dus niet zelf een foto. Geeft Lars geen foto mee, vraag erom. De catalogus en de stappen hieronder zijn alleen een hulpmiddel als Lars vraagt om voorstellen (bijv. "geef me opties").
+> **Besluit Lars 30-11-2026: twee routes. De Design Agent bewerkt de foto altijd (uitsnede, grading, compositie met tekst).**
+> - **Route A: Lars kiest de foto.** Hij geeft de foto mee; jij bewerkt hem.
+> - **Route B: eerst de fotobrief.** Geeft Lars geen foto mee, schrijf dan eerst een duidelijke fotobrief: wat moet er te zien zijn (zie stap 1 hieronder). Leg die aan Lars voor en **zoek pas als hij akkoord is**. Daarna zoek je in de catalogus (stap 2), leg je de best passende foto's voor (stap 3) en bewerk je de gekozen foto.
+> Nooit zelf een foto kiezen en meteen bouwen zonder akkoord van Lars op de foto of op de fotobrief.
 
 Geldt voor **elk ontwerp met een foto**: social, ads, website en e-mail. Hoort bij [[Creatieve loop]] stap 2. Doel: per design de foto kiezen die doet wat de kop zegt én ruimte laat voor de tekst die erop moet. Een foto is niet goed of slecht; hij past wel of niet bij deze opdracht.
 
@@ -26,10 +29,10 @@ Geldt voor **elk ontwerp met een foto**: social, ads, website en e-mail. Hoort b
 - Lever de bewerking op naast het origineel, met wat je hebt gedaan.
 - Gebruikte foto: `gebruikt_in` in de catalogus aanvullen (als hij erin staat).
 
-## Alleen op verzoek: voorstellen doen
+## Route B: fotobrief, akkoord, zoeken
 
-## Stap 1: fotobrief (vóór je zoekt)
-Schrijf per design in een paar regels op wat de foto moet kunnen:
+## Stap 1: fotobrief (vóór je zoekt, eerst akkoord van Lars)
+Schrijf per design een duidelijke omschrijving van wat er te zien moet zijn: sport, moment, wat de sok doet, standpunt (close-up/totaal), sfeer en licht, en waar de tekst komt. Kort, concreet, zodat Lars ja of nee kan zeggen:
 1. **Onderwerp-eis**, afgeleid van de kop. Welk moment beeldt de kop uit? Bijvoorbeeld "Je draait. Je voet niet." = draai met zichtbaar standbeen en sok; "3.500+ sporters" = groep of team; "Ga door" = sprint of doorzetten.
 2. **Tekst-eis**, afgeleid van hoeveel tekst erop moet en de indeling:
    - Hoeveel tekst (alleen kop, kop + blok, kop + blok + bewijsregel).

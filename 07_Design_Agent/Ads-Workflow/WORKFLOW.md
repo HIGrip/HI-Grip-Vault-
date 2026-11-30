@@ -57,7 +57,7 @@ Meting (R14, notext-versie, Volt-pixels uitgesloten): licht = relatieve luminant
 
 ## 4. Stappen per ad
 1. Brief/copy lezen. Claims alleen uit `00_Brand_Core/Feiten & Actuele Staat.md`; 95% alleen met de verplichte formulering (staat in `Tools/ads.json` onder PROOF) + vlag "juridisch laten toetsen". Review alleen letterlijk uit een echte bron.
-2. Foto van Lars gebruiken en bewerken volgens [[Fotokeuze]]; bron is de gedeelde Google Drive. Gekozen foto in [[Foto-index]]. Held-bbox bepalen met `python Tools/gridsheet.py <foto> <uit.jpg>` (10%-raster). Zet foto, bbox en copy in `Tools/ads.json`; kies klasse in `LAYOUT` (variatieregel).
+2. Foto van Lars, of fotobrief met akkoord en dan zoeken; bewerken volgens [[Fotokeuze]]; bron is de gedeelde Google Drive. Gekozen foto in [[Foto-index]]. Held-bbox bepalen met `python Tools/gridsheet.py <foto> <uit.jpg>` (10%-raster). Zet foto, bbox en copy in `Tools/ads.json`; kies klasse in `LAYOUT` (variatieregel).
 3. `python Tools/build.py [id ...] [--fmt 4x5|9x16] [--layout P|K|S|F] [-v]`: grade, HTML, render, pass 2 (gradient volgt de gemeten kop), notext-versie, check.py. Met `--layout` naar `out/pilot/` (A/B-vergelijking).
 4. `python Tools/check.py --set` (variatie); `python Tools/sheet.py 4x5|9x16 <uit.jpg>` (contactsheet; rij 1 voetbal, rij 2 rugby).
 5. Zelfcontrole: minimaal 2 rondes (wijziging + nieuwe meting + kijken). Vision-modellen zijn onbetrouwbaar (verzinnen ad-namen, noemen verschillende ads identiek): altijd PIL-meting of rects (`Tools/probe.py`) als tweede bewijs.

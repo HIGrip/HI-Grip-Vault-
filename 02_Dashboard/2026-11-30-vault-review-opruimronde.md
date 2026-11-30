@@ -8,7 +8,7 @@ routine: ""
 categorie: Techniek
 status: nieuw
 prioriteit: P1
-samenvatting: "De vault telt 464 notities (561 .md inclusief .claude) en 7.837 bestanden (685 MB); de grootste winst zit in tool-output uit git halen, de vervallen Partnership Agent overal opruimen, contactgegevens van derden verwijderen en vijf te grote logs splitsen. Er is niets gewijzigd: opruimen gebeurt pas na akkoord van Lars, in kleine commits per soort."
+samenvatting: "De vault telt 464 notities (561 .md inclusief .claude) en 7.837 bestanden (685 MB); de grootste winst zit in tool-output uit git halen, de vervallen Partnership Agent overal opruimen, contactgegevens van derden verwijderen en vijf te grote logs splitsen. Er is niets opgeruimd: opruimen gebeurt pas na akkoord van Lars, in kleine commits per soort."
 gerelateerd: [2026-11-30-vault-review-opruimronde-bijlage]
 vervangt: []
 bronbestand: ""
@@ -19,7 +19,7 @@ deadline: ""
 > Map: [[Waar staat wat]]
 
 ## In het kort
-Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en de root. 119 bevindingen (tabel in `2026-11-30-vault-review-opruimronde-bijlage`). Per soort (een bevinding kan meer soorten hebben): 1 dubbel 26 · 2 tegenspraak 27 · 3 verouderd 44 · 4 onnodig 20 · 5 structuur 31 · 6 gebroken 20. Automatische scan daarnaast: 55 wezen volgens `vault_nav.py`, 38 notities met computerpaden, 85 notities boven 15 KB, 117 .md zonder frontmatter. Niets verwijderd, verplaatst of samengevoegd; Brand Core en het feitenbestand niet aangeraakt.
+Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en de root. 119 bevindingen (tabel in `2026-11-30-vault-review-opruimronde-bijlage`). Per soort (een bevinding kan meer soorten hebben): 1 dubbel 26 · 2 tegenspraak 27 · 3 verouderd 44 · 4 onnodig 20 · 5 structuur 31 · 6 gebroken 20. Automatische scan daarnaast: 55 wezen volgens `vault_nav.py`, 38 notities met computerpaden, 85 notities boven 15 KB, 117 .md zonder frontmatter. Niets verwijderd, verplaatst of samengevoegd; Brand Core en het feitenbestand niet aangeraakt. Wel gewijzigd: `vault_nav.py` zette 2 automatische indexregels bij (Waar staat wat, Design-index) en de kerntitel van `2026-11-30-ad-landingspaginas-ab-test` is ingekort omdat die de build brak.
 
 ## Kerncijfers
 - **464** · Notities volgens vault_nav.py
@@ -35,7 +35,7 @@ Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en
 - [ ] P1 · Besluit: Brand Core Performance Grip Socks 2.0 bijwerken (klantenaantal 3000+ naar 3500+ volgens Feiten, verzending en retour als verwijzing, kleur tennis)
 - [ ] P2 · Besluit: feitenbestand bijwerken (dode paden 05_Research naar 02_Dashboard, verlopen Performance Days-actie per 1-12 weg, wijzigingslog ouder dan 2 weken naar archief)
 - [ ] P2 · .gitignore: regel 05_Research/_data/agenda.json omzetten naar 02_Dashboard/_data/agenda.json voordat de agenda gekoppeld wordt (AVG)
-- [ ] P2 · Partnership-verwijzingen bijwerken in CLAUDE.md, SCHEMA.md, Home.md, Agents Operations Agent, Agents Social Agent, Agents en het dashboard, Toetsregels, Claude Code installeren-prompt en .claude/skills/denzel
+- [ ] P2 · Besluit: Partnership-verwijzingen bijwerken (CLAUDE.md alleen met akkoord van Lars) in CLAUDE.md, SCHEMA.md, Home.md, Agents Operations Agent, Agents Social Agent, Agents en het dashboard, Toetsregels, Claude Code installeren-prompt en .claude/skills/denzel
 - [ ] P2 · Ads-status gelijktrekken in user.md, Agent Hiërarchie, Routeringsgids en 09-index; Agents Ads Agent is leidend
 - [ ] P2 · Grote logs splitsen in actueel plus _archief: Agent Werk & Kwaliteit Overzicht (130 KB), _geheugen/actiecontrole (117 KB), Feedback & Iteratie Log (57 KB), Leerregels per Agent (41 KB), _geheugen/seo en growth-radar
 - [ ] P2 · PROCEDURE.md, Waar staat wat, Routines/README, _geheugen/README, Actiecontrole.md en Routine-basisregels gelijktrekken (routinepad, bewaartermijn met vasthouden open P1/P2, backlog 67 KB, Video-ideeën)

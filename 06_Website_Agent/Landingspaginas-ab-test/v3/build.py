@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bouwt de 3 A/B-previews v2 (A merk eerst, B puur product, C product + merkbeeld) uit gedeelde blokken.
+"""Bouwt de 3 A/B-previews v3 (A merk eerst, B puur product, C product + merkbeeld) uit gedeelde blokken.
 Het koopblok (galerij, naam, kleur, bundel, maat, knop, levertijd, zekerheden, betaalicoontjes, mini-FAQ) is voor alle drie byte-identiek:
 dat bewaakt dit script met een hash. Test-as: alleen de merklaag verschilt.
   A = merk eerst (hero, sporters, waarom wij, stemmen), daarna het koopblok
@@ -9,7 +9,7 @@ Draai: python build.py (in deze map). Alleen lokaal, geen Shopify."""
 import hashlib, pathlib, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-V = '2'
+V = '3'
 
 # ---- Trustpilot: EEN variabele. Feiten & Actuele Staat r.103: 4,6 (21 reviews op 5-11). Live toonde 30-11: 4,5 · 14 = open besluit Lars.
 TP_SCORE = 4.6
@@ -42,7 +42,7 @@ TICK = '<svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg>'
 FONT = 'https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,300;1,900&display=swap'
 
 
-def head(title, preload=''):
+def head(title, preload='', cls=''):
     return f'''<!doctype html>
 <html lang="nl">
 <head>
@@ -55,7 +55,7 @@ def head(title, preload=''):
 {preload}<link rel="stylesheet" href="{FONT}">
 <link rel="stylesheet" href="lp.css">
 </head>
-<body>
+<body class="{cls}">
 '''
 
 
@@ -120,8 +120,6 @@ CLUBS = 'Gedragen bij onder meer <b>V.V. Lyra</b>, <b>V.V. Spirit</b>, <b>SVS</b
 ATHLETES = [
     ('Vikas Meijer', 'Flyhalf · Oranje', 'Vind het super fijne sokken. Ze zitten lekker en veel grip.', 'atleet-1.webp', 'Portret van rugbyspeler Vikas Meijer in een oranje shirt', (560, 700)),
     ('Mike Hansen', 'Voorwaarts · Cardiff Met, Oranje', 'Ik heb ze tegen Roemenië gebruikt en vond ze heel prettig zitten!', 'atleet-2.webp', 'Portret van rugbyspeler Mike Hansen in een oranje shirt', (480, 600)),
-    ('Daan van der Avoird', "Vleugel · RC 't Gooi, Oranje", 'Ze bevallen erg goed. Ik heb ze ook al aangeraden bij teamgenoten.', '', '', None),
-    ('Juun Pieters', 'Rugby', 'Het zit erg goed.', '', '', None),
 ]
 
 
@@ -197,21 +195,21 @@ def footer_and_ui(variant_label):
 
 # ---------------------------------------------------------------- A: merk eerst, product pas later
 def page_a():
-    hero = f'''<section class="hero" aria-label="Introductie">{header(True)}<img class="hero__img" src="assets/hero-a-800.webp" srcset="assets/hero-a-800.webp 800w, assets/hero-a-1400.webp 1400w" sizes="100vw" alt="Sporter in zwarte kleding in een snelle afzet over het veld" fetchpriority="high" decoding="async" width="800" height="1000"><div class="wrap hero__t"><h1 class="hl"><em>Ga door</em>waar anderen<br>stoppen.</h1></div></section>'''
-    sports = '''<section class="sec mf" aria-label="Sporters in actie"><div class="wrap"><h2 class="hl h2 sec__h">Sportswear mag nooit<br>in de weg zitten.</h2>
-<div class="mf__g"><figure class="mf__w"><img src="assets/sp-voetbal.webp" alt="Voetballer raakt de bal op het veld" loading="lazy" decoding="async" width="1000" height="667"></figure><figure><img src="assets/sp-rugby.webp" alt="Witte HÏ Grip-sokken met gripzones onder de voet, naast een rugbybal" loading="lazy" decoding="async" width="800" height="1200"></figure><figure><img src="assets/sp-padel.webp" alt="Padelspelers in actie op de baan" loading="lazy" decoding="async" width="1000" height="667"></figure></div>
-<p class="mf__p">Voetbal. Rugby. Padel. Overal waar jouw voet moet blijven staan.</p></div></section>'''
-    why = f'''<section class="sec dk why" aria-label="Waarom HÏ Grip"><div class="wrap why__w"><p class="why__n"><span>{SPORTERS}</span>sporters gingen je voor.</p><div class="why__t"><h2 class="hl h2">Eén sok waar we<br>alles in stoppen.</h2><p>Drie founders die naast hun studie een sportmerk bouwen. Gestart vanuit passie voor sporten en presteren, met één geloof: sportswear mag nooit een obstakel zijn.</p></div></div></section>'''
+    hero = f"""<section class="hero" aria-label="Introductie">{header(True)}<img class="hero__img" src="assets/hero-a-800.webp" srcset="assets/hero-a-800.webp 800w, assets/hero-a-1400.webp 1400w" sizes="100vw" alt="Voetballer in zwarte HÏ Grip-kleding en witte sokken tijdens een snelle actie op het veld" fetchpriority="high" decoding="async" width="800" height="1000"><div class="wrap hero__t"><h1 class="hl"><em>Ga door</em>waar anderen<br>stoppen.</h1></div></section>"""
+    sports = """<section class="sec mf" aria-label="Sporters in actie"><div class="wrap"><h2 class="hl h2 sec__h">Sportswear mag nooit in de weg zitten.</h2>
+<div class="mf__g"><figure class="mf__w"><img src="assets/sp-voetbal.webp" alt="Voetballer in zwart shirt en witte sokken controleert de bal op het veld" loading="lazy" decoding="async" width="1200" height="800"></figure><figure><img src="assets/sp-hardlopen.webp" alt="Hardloper in zwart shirt en witte sokken tijdens een training" loading="lazy" decoding="async" width="900" height="1125"></figure><figure><img src="assets/sp-voetbal2.webp" alt="Voetballer in een explosieve beweging op het veld" loading="lazy" decoding="async" width="900" height="1125"></figure></div>
+<p class="mf__p">Voetbal. Rugby. Padel. Overal waar jouw voet moet blijven staan.</p></div></section>"""
+    why = f"""<section class="sec dk why" aria-label="Waarom HÏ Grip"><div class="wrap why__w"><p class="why__n"><span>{SPORTERS}</span>sporters gingen je voor.</p><div class="why__t"><h2 class="hl h2">Één sok waar we<br>alles in stoppen.</h2><p>Drie founders die naast hun studie een sportmerk bouwen. Gestart vanuit passie voor sporten en presteren, met één geloof: sportswear mag nooit een obstakel zijn.</p></div></div></section>"""
     ath = ''.join(f'<figure class="vo__a"><img src="assets/{i}" alt="{al}" loading="lazy" decoding="async" width="{wh[0]}" height="{wh[1]}"><figcaption><q>{q}</q><b>{n}</b><span>{r}</span></figcaption></figure>' for n, r, q, i, al, wh in ATHLETES if i)
-    more = ''.join(f'<li><q>{q}</q><b>{n}</b><span>{r}</span></li>' for n, r, q, i, al, wh in ATHLETES if not i)
-    voices = ''.join(f'<figure class="vo__r"><q>{q}</q><figcaption><b>{n}</b> · Trustpilot</figcaption></figure>' for q, n, d in [REVIEWS[2], REVIEWS[5], REVIEWS[4], REVIEWS[3]])
-    vo = f'''<section class="sec sand vo" aria-label="Stemmen van sporters"><div class="wrap"><h2 class="hl h2 sec__h">Gedragen door<br>spelers van Oranje.</h2>
-<div class="vo__ag">{ath}</div><ul class="vo__m">{more}</ul><p class="vo__n">Onze athletes krijgen producten van HÏ Grip.</p>
+    team = '<figure class="vo__t"><img src="assets/oranje-team-a.webp" alt="Rugbyspelers van Oranje in oranje shirts op het veld" loading="lazy" decoding="async" width="800" height="1000"><figcaption>Teamfoto: Rugby-Shots</figcaption></figure>'
+    voices = ''.join(f'<figure class="vo__r"><q>{q}</q><figcaption><b>{n}</b> · Trustpilot</figcaption></figure>' for q, n, d in [REVIEWS[2], REVIEWS[5], REVIEWS[4]])
+    vo = f"""<section class="sec sand vo" aria-label="Stemmen van sporters"><div class="wrap"><h2 class="hl h2 sec__h">Gedragen door spelers van Oranje.</h2>
+<div class="vo__ag">{team}{ath}</div><p class="vo__n">Onze sporters krijgen producten van HÏ Grip.</p>
 <div class="vo__rs">{voices}</div>
-<p class="vo__sc">{STARS}<span><b>{TP_TXT}</b> op Trustpilot · {TP_COUNT} reviews</span></p><p class="rv__clubs">{CLUBS}</p></div></section>'''
+<p class="vo__sc">{STARS}<span><b>{TP_TXT}</b> op Trustpilot · {TP_COUNT} reviews</span></p><p class="rv__clubs">{CLUBS}</p></div></section>"""
     pre = '<link rel="preload" as="image" href="assets/hero-a-800.webp" imagesrcset="assets/hero-a-800.webp 800w, assets/hero-a-1400.webp 1400w" imagesizes="100vw" fetchpriority="high">\n'
     body = BAR + hero + sports + why + vo + buy_block() + features() + science() + faq() + closing()
-    return head('HÏ Grip Performance Gripsokken 2.0 | Ga door waar anderen stoppen', pre) + body + footer_and_ui('A merk eerst')
+    return head('HÏ Grip Performance Gripsokken 2.0 | Ga door waar anderen stoppen', pre, 'v-a') + body + footer_and_ui('A merk eerst')
 
 
 PRE_BUY = '<link rel="preload" as="image" href="assets/pack3-wit.webp" fetchpriority="high">\n'
@@ -220,14 +218,17 @@ PRE_BUY = '<link rel="preload" as="image" href="assets/pack3-wit.webp" fetchprio
 # ---------------------------------------------------------------- B: puur product
 def page_b():
     body = BAR + header() + '<h1 class="sr">Performance Gripsokken 2.0 | HÏ Grip</h1>' + buy_block() + features() + reviews() + science() + faq() + closing()
-    return head('HÏ Grip Performance Gripsokken 2.0 | Siliconen gripzones', PRE_BUY) + body + footer_and_ui('B puur product')
+    return head('HÏ Grip Performance Gripsokken 2.0 | Siliconen gripzones', PRE_BUY, 'v-b') + body + footer_and_ui('B puur product')
 
 
-# ---------------------------------------------------------------- C: koopblok zoals B + direct daaronder merkbeeld en kort verhaal
+# ---------------------------------------------------------------- C: smalle merkband BOVEN het koopblok (header erop), daarna koopblok zoals B
 def page_c():
-    band = '''<section class="band" aria-label="Het merk"><img src="assets/oranje-team.webp" alt="Rugbyspelers van Oranje in oranje shirts op het veld" loading="lazy" decoding="async" width="1600" height="1000"><div class="wrap band__t"><h2 class="hl h2">Gedragen door<br>spelers van Oranje.</h2><p>Drie founders die naast hun studie een sportmerk bouwen. Eén sok waar we alles in stoppen.</p></div></section>'''
-    body = BAR + header() + '<h1 class="sr">Performance Gripsokken 2.0 | HÏ Grip</h1>' + buy_block() + band + features() + reviews() + science() + faq() + closing()
-    return head('HÏ Grip Performance Gripsokken 2.0 | Gedragen door spelers van Oranje', PRE_BUY) + body + footer_and_ui('C product + merkbeeld')
+    band = ('<section class="topband" aria-label="Het merk">' + header(True)
+            + '<img src="assets/oranje-team.webp" alt="Rugbyspelers van Oranje in oranje shirts op het veld" fetchpriority="high" decoding="async" width="1600" height="1000">'
+            + '<div class="wrap topband__t"><h2 class="hl">Gedragen door spelers van Oranje.</h2></div></section><p class="credit">Teamfoto: Rugby-Shots</p>')
+    pre = '<link rel="preload" as="image" href="assets/oranje-team.webp" fetchpriority="high">\n' + PRE_BUY.replace(' fetchpriority="high"', '')
+    body = BAR + band + '<h1 class="sr">Performance Gripsokken 2.0 | HÏ Grip</h1>' + buy_block() + features() + reviews() + science() + faq() + closing()
+    return head('HÏ Grip Performance Gripsokken 2.0 | Gedragen door spelers van Oranje', pre, 'v-c') + body + footer_and_ui('C product + merkband')
 
 
 def main():

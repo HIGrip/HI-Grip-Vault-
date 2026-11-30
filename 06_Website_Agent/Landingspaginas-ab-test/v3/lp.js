@@ -1,4 +1,4 @@
-/* HÏ Grip ad-landingspagina A/B-test v1: gedrag (preview). Gesimuleerde winkelmand, geen Shopify. */
+/* HÏ Grip ad-landingspagina A/B-test v3: gedrag (preview). Gesimuleerde winkelmand, geen Shopify. */
 (function(){
 'use strict';
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -106,21 +106,23 @@ $('#drwB').addEventListener('click',function(e){
   renderCart();
 });
 
-/* ---------- vaste knop ----------
-   Regels (QA ronde 1):
+/* ---------- vaste knop (v3) ----------
+   Regels (QA ronde 2):
+   - nooit zichtbaar zolang enig deel van #koop in beeld is (IntersectionObserver op #koop, plus een directe rect-check als vangnet)
    - nooit zichtbaar zolang een echte koopknop (hoofdknop of afsluiterknop) in beeld is
-   - mobiel: nooit over het 3-pack of de badge "Meest gekozen" heen (de balk verdwijnt zodra dat kaartje de onderste balkhoogte raakt)
-   - desktop (>=960 px): alleen als het koopblok helemaal uit beeld is
-   - A (koopmoment staat laag): de balk staat vanaf het eerste scherm, buiten het koopblok */
-var stk=$('#stk'),pend=false;
+   - A (merk eerst): vanaf het eerste scherm zichtbaar, verdwijnt zodra #koop het scherm binnenkomt
+   - B en C: pas nadat de hoofdknop boven uit beeld is gescrold (en #koop dus helemaal voorbij is)
+   - verdwijnt direct (geen slide-out), zodat hij nooit even over het koopblok hangt */
+var stk=$('#stk'),pend=false,koopEl=$('#koop'),koopIO=false,isA=!!document.querySelector('.hero');
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){koopIO=es[es.length-1].isIntersecting;updSticky()},{threshold:0}).observe(koopEl)}
 function stickyShould(){
   if(open)return false;
-  var h=window.innerHeight,bh=stk.offsetHeight||72,mains=$$('[data-main]');
+  var h=window.innerHeight,k=koopEl.getBoundingClientRect();
+  if(koopIO||(k.bottom>0&&k.top<h))return false;
+  var mains=$$('[data-main]');
   for(var i=0;i<mains.length;i++){var r=mains[i].getBoundingClientRect();if(r.bottom>0&&r.top<h)return false}
-  if(window.innerWidth>=960){var k=$('#koop').getBoundingClientRect();return k.bottom<=0||k.top>=h}
-  var card=$('#p3'),c=card&&card.parentNode.getBoundingClientRect();
-  if(c&&c.bottom>h-bh-8&&c.top-12<h)return false;  /* badge steekt 9 px boven de kaart uit */
-  return true;
+  if(isA)return true;
+  return $('#mainBtn').getBoundingClientRect().bottom<=0;
 }
 function updSticky(){pend=false;var on=stickyShould();stk.classList.toggle('on',on);stk.setAttribute('aria-hidden',on?'false':'true');$('button',stk).tabIndex=on?0:-1}
 function qUpd(){if(!pend){pend=true;requestAnimationFrame(updSticky)}}

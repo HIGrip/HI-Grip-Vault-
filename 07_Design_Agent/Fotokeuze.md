@@ -1,7 +1,7 @@
 ---
 type: werkwijze
 gebied: design-agent
-status: geldend (besluit Lars 30-11-2026)
+status: proef (besluit Lars 30-11-2026: stappenplan uitproberen)
 bijgewerkt: 2026-11-30
 ---
 
@@ -13,7 +13,7 @@ Hoort bij [[Creatieve loop]] stap 2. Doel: per design de foto kiezen die doet wa
 - Alleen echte foto's van de gedeelde Drive: `G:/Gedeelde drives/HÏ GRIP WORKSPACE/Content - HÏ Grip/Sporten/`. De lokale kopie `HiGripMedia` is verouderd (de rugbymap RC EEMLAND ontbreekt daar).
 - Geen AI-beelden als er een echte foto is (ook niet de `HG2_*`-rugbybestanden).
 - Alleen kernsporten als held: voetbal, rugby, tennis, padel, futsal, basketbal. Geen hardlopen als held.
-- Geen herkenbaar gezicht als held, geen bal of logo van een ander merk in beeld (anders vlaggen).
+- Liever geen herkenbaar gezicht en geen bal of logo van een ander merk in beeld. Geen harde regel (besluit Lars 30-11-2026): bij gelijke foto's wint de foto zonder; kies je er toch een, meld het bij de top 3.
 - Een bewegingskop ("Ga door", "Alles beweegt") vraagt echte actie in de foto; geen stilstaand beeld, geen nagemaakte blur.
 
 ## Stap 1: fotobrief (vóór je zoekt)

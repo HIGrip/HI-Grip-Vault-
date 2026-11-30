@@ -12,6 +12,8 @@ bijgewerkt: 2026-10-29
 
 ## Harde regel — theme-ID's (nooit negeren)
 
+> **Toegevoegd 2026-11-30 (SEO-audit, `theme list`):** live is nog steeds **`205415153991` "BLACK FRIDAY werkthema 24-11-2026"**. Nieuw testthema **`205822394695` "SEO-audit fixes 30-11-2026"** (unpublished, kopie van live op 30-11; lokale kopie met git: `<gebruikersmap>\Werk	heme-seo-audit`) met de SEO-fixes uit [[2026-11-30-seo-geo-sitemap-audit]]. Ook `205814956359` "PDP 2.8 test 30-11-2026" bestaat (unpublished).
+
 > **Bijgewerkt 2026-11-26 (`theme list`):** live is nu **`205415153991` "BLACK FRIDAY werkthema 24-11-2026"**. `204874187079` "Live website 23-11-2026" en `205362889031` "Kopie van Live website 23-11-2026" zijn unpublished.
 
 > **Toegevoegd 2026-11-24 (Lars, in chat: "het werkthema black Friday"):** Black Friday-werk gebeurt in **`205415153991` "BLACK FRIDAY werkthema 24-11-2026"** (unpublished, gezien met `theme list` op 24-11; lokale kopie met git: `<gebruikersmap>\Downloads\theme-bf-2411`). `205342998855` blijft het algemene werkthema. Live: `204874187079` "Live website 23-11-2026".

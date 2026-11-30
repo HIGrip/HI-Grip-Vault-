@@ -43,7 +43,7 @@ Zoek gericht; lees dit niet in zijn geheel.
 - Onderzoek: 8 notities
 - Onderzoeksnotities (datum-id in de bestandsnaam): 9 notities
 - Routines: 16 notities
-- SEO: 14 notities
+- SEO: 15 notities
 - Social-en-video: 1 notities
 - Website-CRO: 5 notities
 - Website-techniek: 7 notities

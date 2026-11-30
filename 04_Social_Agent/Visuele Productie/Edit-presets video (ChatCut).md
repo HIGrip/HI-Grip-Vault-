@@ -70,6 +70,21 @@ Alles onder `HÏ GRIP WORKSPACE/Content - HÏ Grip/Designen/LOGO SYSTEM/LOGO SYS
 
 Voorbeeldvideo's per pillar: Google Drive, map Inspiratie - HÏ Grip > Video's.
 
+## Stijlreferentie: day-in-the-life reel (30-11-2026)
+
+Referentie van Tigo voor overgangen, SFX en sfeer: [reel @maxryman](https://www.instagram.com/p/DfpjCzfyP0o/) ("pov: you vlog your boring day", 16,6 s). Vooral voor Persoonlijk (HÏ LIGHTS, day in the life); de overgangen, SFX en sfeer gelden voor alle pilaren.
+
+- **Opbouw:** liggend beeldvenster (±4:3) in het midden van 9:16 met grote zwarte balken. Boven het venster één vaste hookregel die de hele video blijft staan. Bij HÏ Grip: wit logo helemaal bovenin, hookregel eronder, Poppins.
+- **Hoofdstukken:** de dag in stukken met een klein label in HOOFDLETTERS midden in beeld (bijv. QUICK CHECKUP, GET TO WORK, SNACK TIME, END). Een nieuw label komt binnen met een krabbel- of glitch-tekstovergang.
+- **Intro:** titel links, rol rechts, onthuld met een wegschuivend wit blokje en een krabbel die zich tekent. Bij HÏ LIGHTS: het HÏ LIGHTS-logo zo laten binnenkomen.
+- **Tempo:** shots van 0,5 tot 1,5 s, 1 of 2 shots per hoofdstuk, op de beat.
+- **Overgangen (afwisselen):** whip pan met bewegingsonscherpte, body- of objectwipe langs de lens, push-in/zoom blur in een object, RGB-glitch bij schermbeelden, een rustig shot als ademruimte.
+- **Handgetekende accenten:** 1 tot 3 witte lijnanimaties (hartje, sparkle, kringeltje stoom), klein en snel, nooit over het product.
+- **Sfeer:** cinematic, iets gedempte kleuren, zachte contrasten, natuurlijk licht, golden hour als slot; handheld met POV, selfie, groothoek, kikvorsperspectief en een schaduwshot.
+- **Geluid:** doorlopend hard gemixt muziekbed zonder stilte; korte dip en riser vlak voor een nieuw hoofdstuk, dan een drop; een SFX op elke overgang (whoosh, glitch, pop, krasgeluid). Losse SFX zijn niet apart uit de mix gemeten.
+- **Einde:** emotionele payoff met het label END, daarna de vaste endcard van 3 s.
+- **Grens:** bij een HÏ LIGHTS van ±2 min geldt dit voor de stijl, niet voor de lengte. Ondertitels van spraak blijven volgens Deel A, in de onderste balk.
+
 ## Deel C: werkwijze
 
 - **Beelden:** Google Drive, map Content. Per video geeft het team aan in welke submap de beelden staan (Lars, 30-11-2026).

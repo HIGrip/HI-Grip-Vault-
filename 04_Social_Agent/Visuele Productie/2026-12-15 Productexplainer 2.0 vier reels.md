@@ -24,62 +24,65 @@ De 2.0 heeft **7 features**. Daarom hebben video 2, 3 en 4 er twee en gaat video
 
 **Vaste afsluiter** (elke video): endcard met logo-animatie, 3 s. Elke video werkt los, de volgorde is niet nodig om hem te snappen.
 
-## Video 1: Grip
+## Video 1: Grip (di 15 dec)
 
 | Tijd | Tigo zegt | In beeld |
 |---|---|---|
-| 0:00 | "Je schoen staat stil. Maar je voet schuift nog door." | Slowmo wending, dan Tigo met de schoen. **JE VOET SCHUIFT** |
-| 0:05 | "Rond 2000 liep een Amerikaanse oud-voetballer daar zo op vast, dat hij aan gripsokken begon te werken. Zelfs ziekenhuissokken kwamen voorbij." | Tigo houdt een gewone sok omhoog. **± 2000** |
-| 0:15 | "En het werkt. Wetenschappelijk aangetoond: gripsokken geven 95% meer grip dan gewone sokken, gemeten als statische wrijving." | Macro zool. **95% MEER GRIP** met bronregel |
-| 0:24 | "Daarom heeft onze 2.0 siliconen zones die je voet vasthouden in je schoen. **[BEVESTIG]** Want kracht die je verliest in je schoen, krijg je niet terug." | Vinger langs de zones, sprint en afremmen |
-| 0:34 | "Ga door waar anderen stoppen." | Endcard |
+| 0:00 | "Je schoen staat stil. Maar je voet schuift nog door." | Slowmo wending. **JE VOET SCHUIFT** |
+| 0:05 | "In 2022 testten onderzoekers uit Engeland en Cyprus dat. Met gripsokken schoof de voet bij het afremmen minder in de schoen, en sporters waren sneller op een slalomparcours." | Tigo houdt een gewone sok omhoog, daarna afremmen en slalom. **ONDERZOEK 2022** |
+| 0:17 | "Wetenschappelijk aangetoond: gripsokken geven 95% meer grip dan gewone sokken, gemeten als statische wrijving." | Macro zool. **95% MEER GRIP** met bronregel |
+| 0:25 | "Daarom heeft onze 2.0 siliconen zones die je voet vasthouden in je schoen. **[BEVESTIG]** Want kracht die je verliest in je schoen, krijg je niet terug." | Vinger langs de zones, sprint |
+| 0:35 | "Ga door waar anderen stoppen." | Endcard |
 
 **Hook B:** "Je traint op je sprint. Maar wat doet je voet ín je schoen?"
-**Bronregel in beeld:** *Gripsokken in het algemeen: statische wrijvingscoëfficiënt 0,60 naar 1,17 (Apps et al. 2022)*
-**B-roll:** wending laag standpunt 120 fps, afremmen, macro zool, sok in de schoen, veters strikken.
+**Bronregel in beeld:** *Gripsokken in het algemeen: statische wrijvingscoëfficiënt 0,60 naar 1,17 (Apps et al. 2022, Journal of Sports Sciences)*
+**B-roll:** wending laag standpunt 120 fps, afremmen, slalom met pionnen, macro zool, veters strikken.
 **Caption:** Je schoen staat stil, maar je voet ook? 🧦 Dit doet grip. #higrip #gripsokken #performance #sporter
 
-## Video 2: Coolmax en ademend vermogen
+## Video 2: Coolmax en ademend vermogen (vr 18 dec)
 
 | Tijd | Tigo zegt | In beeld |
 |---|---|---|
 | 0:00 | "Natte voeten na tien minuten? Luister even." | Tigo trekt een schoen uit. **NATTE VOETEN?** |
-| 0:04 | "Rond 1986 ontwikkelde chemiebedrijf DuPont Coolmax. Dat is polyester met groefjes in de vezel. Daarlangs trekt vocht weg van je huid, zodat het kan verdampen." | Getekende doorsnede van een vezel, druppel loopt door de groef. **1986 · COOLMAX** |
-| 0:17 | "In onze 2.0 zit 30% Coolmax. En bovenop de voet zit een open structuur, zodat je voet kan ademen." | Macro bovenkant, lamp erachter zodat de open structuur zichtbaar is. **30% COOLMAX** · **ADEMEND** |
-| 0:27 | "**[BEVESTIG]** Dat deden we omdat jij bezig moet zijn met je wedstrijd, niet met klamme voeten." | Intensieve warming-up, zweet |
+| 0:04 | "Coolmax bestaat sinds 1986. Het is polyester met een vezel die niet rond is. Zo heeft hij meer oppervlak, en daarlangs wordt vocht van je huid weggeleid." | Getekende niet-ronde doorsnede met druppel. **1986 · COOLMAX** |
+| 0:17 | "In onze 2.0 zit 30% Coolmax. En bovenop de voet zit een open structuur, zodat je voet kan ademen." | Macro bovenkant, lamp erachter. **30% COOLMAX** · **ADEMEND** |
+| 0:27 | "**[BEVESTIG]** Dat deden we omdat jij bezig moet zijn met je wedstrijd, niet met klamme voeten." | Intensieve warming-up |
 | 0:33 | "Ga door waar anderen stoppen." | Endcard |
 
-**Hook B:** "Er zitten groefjes in je sok. En die zie je niet."
-**B-roll:** druppel water op de stof (alleen als eigen echte opname, geen test of vergelijking suggereren), macro bovenkant, interval, sok uittrekken.
+**Hook B:** "De vezel in deze sok is niet rond."
+**B-roll:** macro bovenkant, interval, sok uittrekken. Geen druppeltest die een vergelijking suggereert.
 **Caption:** Er zit meer in een vezel dan je denkt 💧 Heb jij snel warme voeten? #higrip #gripsokken #coolmax #sporter
 
-## Video 3: Naadloos en versterkte hiel
+## Video 3: Naadloos en versterkte hiel (wo 23 dec)
 
 | Tijd | Tigo zegt | In beeld |
 |---|---|---|
-| 0:00 | "Twee plekken van je sok merk je pas als het misgaat: je tenen en je hiel." | Tigo wijst beide aan. **TENEN + HIEL** |
-| 0:05 | "Van oudsher kwam een sok vaak als open buis van de machine. De teen werd daarna dichtgemaakt, en zo'n naad kan schuren. Bij ons is die er niet: de 2.0 is rondom gebreid, met een naadloze teenzone." | Sok binnenstebuiten, macro tenen. **NAADLOOS** |
-| 0:19 | "En die hiel? Vroeger stopte je het gat met naald en draad. In de jaren 30 kreeg je al het advies om je hielen vooraf te versterken. Wij breien daar extra dikte in, precies onder je hiel." | Stopnaald en oude sok, dan macro hiel. **VERSTERKTE HIEL** |
-| 0:32 | "**[BEVESTIG]** Zo kun jij doorgaan zonder aan je sok te denken. Ga door waar anderen stoppen." | Sprint, hiellanding, endcard |
+| 0:00 | "Meer dan 1.600 jaar geleden maakten mensen in Egypte al sokken met een gevormde hiel." | Tigo wijst zijn hiel aan. **1.600+ JAAR** |
+| 0:06 | "Met een aparte grote teen, voor in sandalen. En die twee plekken tellen nog steeds: je tenen en je hiel." | Eigen tekening van een sok met gedeelde teen. **TENEN + HIEL** |
+| 0:14 | "Bij het maken van een sok wordt de teen vaak apart dichtgemaakt, en zo'n randje kun je voelen. Onze 2.0 is rondom gebreid zonder stiksels, met een naadloze teenzone." | Gewone sok binnenstebuiten, daarna de 2.0. **NAADLOOS** |
+| 0:27 | "En precies onder je hiel zit extra dikte. **[BEVESTIG]** Zo kun jij doorgaan zonder aan je sok te denken." | Macro hiel, hiellanding. **VERSTERKTE HIEL** |
+| 0:36 | "Ga door waar anderen stoppen." | Endcard |
 
-**Hook B:** "Je oma stopte dit nog met naald en draad."
-**B-roll:** naald en draad door een oude sok, macro teenzone binnenkant, hiellanding.
-**Let op:** zeg niet dat je er nooit blaren van krijgt of dat de hiel nooit slijt.
+**Hook B:** "Wat heeft een sok uit het oude Egypte met jouw sportsok te maken?"
+**B-roll:** teen van een gewone sok binnenstebuiten, macro teenzone 2.0, hiellanding. Een eigen tekening is veiliger dan een museumfoto; die alleen volgens de voorwaarden van het V&A.
+**Let op:** zeg niet "de oudste sokken ooit" of "gebreid": ze zijn met één naald gemaakt (nålbinding). Zeg niet dat je nooit blaren krijgt of dat de hiel nooit slijt.
 **Caption:** Tenen en hiel: de twee plekken die je pas merkt als het misgaat 👀 Waar gaat jouw sok als eerste kapot? #higrip #gripsokken #sportsokken #sporter
 
-## Video 4: Compressie en demping
+## Video 4: Compressie en demping (ma 28 dec)
 
 | Tijd | Tigo zegt | In beeld |
 |---|---|---|
-| 0:00 | "Dit idee begon niet op het sportveld, maar bij zieke benen." | Tigo trekt de sok strak omhoog. **NIET VOOR SPORT** |
-| 0:05 | "Benen zwachtelen deden ze al in de oudheid. Rond 1950 ontwikkelde Conrad Jobst, die zelf last had van zijn aderen, drukkousen. Het idee kreeg hij naar eigen verhaal in een zwembad, waar het water tegen zijn benen drukte." | Zwembadshot, zwachtel. **± 1950** |
-| 0:18 | "Onze 2.0 geeft 15 tot 20 mmHg compressie, en die ondersteunt je doorbloeding tijdens het sporten." | Sok om de voet, **15–20 mmHg** (in beeld als "15 TOT 20 MMHG") |
-| 0:26 | "Dan demping. Begin jaren 80 kwamen sokken per sport, met extra stof waar je voet het zwaar heeft. Wij hebben dempingzones onder je voet. **[BEVESTIG]** Omdat elke sprong ergens landt." | Slowmo landing, macro onderkant. **DEMPING** |
+| 0:00 | "Dit idee begon niet op het sportveld." | Tigo trekt de sok strak omhoog. **NIET VOOR SPORT** |
+| 0:03 | "In 1949 vroeg Conrad Jobst patent aan op een medische kous met de meeste druk onderaan, bedoeld om het bloed in je aderen te helpen." | Eigen graphic: been met druk die naar boven afneemt. **PATENT 1949** |
+| 0:13 | "Onze 2.0 geeft 15 tot 20 millimeter kwikdruk compressie, en die ondersteunt je doorbloeding tijdens het sporten." | Sok om de voet. **15 TOT 20 MMHG** |
+| 0:21 | "Dan demping. In 1989 testten onderzoekers speciaal gevoerde sokken bij mensen met diabetes: de piekdruk onder de voorvoet ging omlaag." | **ONDERZOEK 1989** met regel eronder |
+| 0:30 | "Wij hebben dempingzones onder je voet. **[BEVESTIG]** Omdat elke sprong ergens landt." | Slowmo landing, macro onderkant. **DEMPING** |
 | 0:37 | "Ga door waar anderen stoppen." | Endcard |
 
-**Hook B:** "Deze druk in je sok komt uit de medische wereld."
-**B-roll:** zwembadwater rond benen (eigen opname of rechtenvrije stock), sok strak trekken, sprong en landing 120 fps.
-**Let op:** onze sok is geen medische steunkous. Geen woorden over herstel, blessures of aandoeningen. Spreek "mmHg" uit als "millimeter kwikdruk". De omschrijving van de demping moet Lars nog bevestigen. Video 4 komt boven de 40 s als je rustig praat: schrap dan de zin over de oudheid.
+**Hook B:** "Wat heeft een patent uit 1949 met jouw sportsok te maken?"
+**Regel in beeld bij 1989:** *27 mensen met diabetes, andere sokken dan de onze (Veves et al. 1989, Diabetes Care)*
+**B-roll:** sok strak trekken, sprong en landing 120 fps, macro onderkant.
+**Let op:** onze sok is geen medische steunkous. Zeg niet dat de druk bij ons naar boven afneemt; dat staat niet vast. Geen woorden over herstel, prestatie door compressie, blessures of aandoeningen. De omschrijving van de demping moet Lars nog bevestigen. Kom je boven de 40 s, schrap dan de eerste zin en open met de patentzin.
 **Caption:** Van medische kous naar sportsok 🧦 Wist jij dit? #higrip #gripsokken #compressie #sporter
 
 ## Opname in één sessie (±75 min)
@@ -92,6 +95,13 @@ De 2.0 heeft **7 features**. Daarom hebben video 2, 3 en 4 er twee en gaat video
 
 ## Plaatsing
 
-Het Buffer-idee staat op 15 december, dus video 1 kan daar. De data voor 2 tot en met 4 kiest Tigo in de kalender. Alle vier vallen in december: noem de 2+1-actie alleen in de caption, en alleen als hij dan live is en voor de 2.0 geldt.
+| Video | Datum | Tijd |
+|---|---|---|
+| 1 Grip | di 15 dec | 12:00 |
+| 2 Coolmax en ademend | vr 18 dec | 12:00 |
+| 3 Naadloos en versterkte hiel | wo 23 dec | 12:00 |
+| 4 Compressie en demping | ma 28 dec | 12:00 |
+
+Ze staan als ideeën in Buffer, niet als ingeplande posts: er is nog geen video. Alle vier vallen in december: noem de 2+1-actie alleen in de caption, en alleen als hij dan live is en voor de 2.0 geldt.
 
 > Map: [[04 Social Agent — Index]]

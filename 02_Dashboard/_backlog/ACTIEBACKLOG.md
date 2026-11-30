@@ -5,8 +5,8 @@
 **Dit is het enige bestand dat je dagelijks hoeft te openen.**
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
-Laatst bijgewerkt: 26 november 2026 (actiecontrole)
-Open: 35 · Afgerond: 16 (4 afgevinkt, wordt zondag verplaatst naar AFGEROND.md)
+Laatst bijgewerkt: 30 november 2026 (seo)
+Open: 40 · Afgerond: 20
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
 
@@ -34,17 +34,23 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Let op:** Zodra die beslissing valt, CAPI vanaf dag 1 inrichten — niet pas toevoegen als de eerste campagnes al lopen.
 **Inspanning:** half dagdeel (pixel + CAPI), zodra het ads-platform gekozen is
 
-### [ ] Besluit: negatieve voorraad op alle zes 2.0-varianten ondanks InStock-schema (nieuw 16 nov 2026, bevestigd 23 nov 2026)
-**Waarom:** Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -6, PGSZ202 -23, PGSZ203 -30, PGSW201 -8, PGSW202 -15, PGSW203 -24 (cijfers 23 nov, ongewijzigd t.o.v. 16 nov). `totalInventory` toont per product 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.
-**Waar:** Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit; Product-schema (`availability`)
+### [ ] Besluit: negatieve voorraad op alle zes 2.0-varianten ondanks InStock-schema (nieuw 16 nov 2026, bevestigd 23 + 30 nov 2026)
+**Waarom:** Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -7, PGSZ202 -28, PGSZ203 -37, PGSW201 -10, PGSW202 -20, PGSW203 -36 (cijfers 30 nov; op 23 nov nog -6/-23/-30/-8/-15/-24 — het tekort loopt op, niet af, passend bij de Black Friday-piek in sessies/orders deze week). Ook de twee "Gratis actiepaar"-producten (verdubbel-app) op de 2.0-varianten staan licht negatief (-1 tot -4). `totalInventory` toont per hoofdproduct nog 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.
+**Waar:** Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit (+ de twee gratis-actiepaar-producten); Product-schema (`availability`)
 **Wat:** Team HÏ Grip bevestigt de echte voorraadstatus (backorder toestaan, bijbestellen, of verkoop pauzeren) en past de voorraad en/of het schema daarop aan. Claude wijzigt geen voorraad of instellingen.
-**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])
+**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verder verslechterd 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]
 
-### [ ] [conversietest] Collectiebeschrijving en interne links op /collections/gripsokken verdwenen (nieuw 16 nov 2026, bevestigd 23 nov 2026)
-**Waarom:** De collectiebeschrijving van 222 woorden (RUN 2, 28 sep, bevestigd live 19 okt) staat niet meer op `/collections/gripsokken`, en de pagina linkt niet meer intern naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina — vermoedelijk nam de volledige thema-wissel van begin november dit contentblok niet over. SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind. De huidige SEO-titel is bovendien 61 tekens (1 te lang). Dit viel samen met het verdwijnen van de positieverbetering die RUN 2 liet zien (12,1 → 7,6 in Search Console).
-**Waar:** `/collections/gripsokken` — Shopify admin
-**Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept: als los contentblok of als `descriptionHtml` teruggezet, afhankelijk van hoe het huidige thema collectiebeschrijvingen rendert — een mens kiest en plakt.
-**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])
+### [ ] [conversietest] Collectiebeschrijving op /collections/gripsokken: oude versie live, geen interne links, verouderde "3000+ sporters" (nieuw 16 nov 2026, bijgewerkt 30 nov 2026)
+**Waarom:** De collectiebeschrijving staat op 30 nov wél weer op `/collections/gripsokken` (circa 190 woorden, bevestigd via `descriptionHtml` én op de live pagina) — dat corrigeert de eerdere melding dat ze "verdwenen" was. Het is echter niet de aangeleverde versie: de tekst mist nog steeds elke interne link naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina, en bevat het verouderde "3000+ sporters" terwijl de bevestigde waarde sinds 11 okt 3500+ is (de homepage gebruikt zelf al correct 3500+). SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind; de titel is nog steeds 61 tekens (1 te lang).
+**Waar:** `/collections/gripsokken` — Shopify admin, `descriptionHtml` + SEO-titel
+**Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links en 3500+) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept blijft open: een mens kiest en plakt de definitieve tekst in `descriptionHtml`.
+**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verduidelijkt 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]
+
+### [ ] Besluit: B2B-outreach weer aanzetten (stil sinds 30 sep 2026) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie — kritiek verlies)
+**Waarom:** Dit is sinds de koersbepaling van 11 oktober 2026 herhaaldelijk het belangrijkste openstaande besluit genoemd (o.a. geheugenregel 12-10: "B2B-koersbepaling van 11-10 (83% van de omzet uit B2B, outreach stil sinds 30-09) staat nog open bij Lars — belangrijkste besluit van de maand"). De dragende notitie `2026-10-11-omzetgroei-koersbepaling` (8 open acties) is op 29 november 2026 door de bewaartermijn-opruiming verwijderd zónder migratie naar deze backlog — ondanks dat de Denzel-weekoverzicht-routine van 23 november ten onrechte meldde dat dit al als los backlogpunt stond. Van de 8 oorspronkelijke acties zijn er via het weekoverzicht van 23-11 nog 5 bekend (zie hieronder); 3 andere zijn niet meer te achterhalen.
+**Waar:** B2B-outreach (Partnership Agent, Pipeline Tracker)
+**Wat:** Team HÏ Grip besluit: (1) B2B-outreach weer aanzetten, met als doel 40 clubs/winkels benaderd vóór 31-12-2026; (2) de 2.0-voorraad van −67 paar in Shopify bevestigen en de datum van de volgende batch; (3) een herhaalorder-ronde bij de 8 bestaande B2B-klanten als voorstel laten uitwerken (Partnership Agent → B2B Klanten Agent); (4) vóór 1-1-2027 één beachhead kiezen op basis van B2B-omzet per sport, niet op marktomvang; (5) de omzetdoelen 2026/2027 in Strategische Keuzes (€100k/€200k) gelijktrekken met het financiële plan. 3 verdere acties uit de oorspronkelijke notitie zijn onherstelbaar verloren.
+**Gevonden op:** 11 oktober 2026 (koersbepaling), gemigreerd 30 november 2026 uit [[2026-11-23-weekoverzicht]] en `02_Dashboard/_geheugen/denzel-week.md`, nadat de brondetails al verloren waren
 
 ---
 
@@ -73,6 +79,7 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waarom:** Grens is 12; het gaat om echte product-/sfeerfoto's (o.a. `hp-sh-sok-10`, `hp-sh-sok-20-zwart`, `IMG_0269`, `IMG_0231`, `IMG_0252`, `IMG_0258`, elk 2×), waarschijnlijk door een dubbele `<img>/<source>`-render — niet om decoratieve iconen.
 **Waar:** Homepage, de 6 betrokken afbeeldingen
 **Wat:** Beschrijvende alt-tekst toevoegen (bv. "HÏ Grip gripsokken 2.0 zwart in actie").
+**Update 30 nov 2026 (regressiecheck):** telling nu 12× `alt=""` op de homepage — weer binnen de grens. Niet zelf afgevinkt (dat doet de actiecontrole); mogelijk door de Black Friday-campagnewisseling verdwenen in plaats van bewust opgelost.
 **Gevonden op:** 9 november 2026 (regressiecheck)
 
 ### [ ] [merchant] Merchant Center koppelen aan de servicesleutel (nieuw 2 nov 2026)
@@ -87,17 +94,16 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Wat:** 1.0: "Geschikt voor padel, voetbal, hockey, fitness en meer" → "Geschikt voor padel, voetbal, tennis, rugby, hockey, fitness en meer". 2.0 (zwart én wit): `<code>`-tag verwijderen en de zin aanvullen tot "Gripsok met grip, ook perfect voor padel, tennis, rugby, basketbal, fitness en pilates". Volledige voor/na-HTML in het Shopify-logboek `seo-routine-logboek`, RUN 5.
 **Gevonden op:** 19 oktober 2026 (SEO- en conversietest, auditblok B)
 
+### [ ] [conversietest] Productafbeeldingen Performance Gripsokken (1.0): 1 lege alt-tekst + 4× dezelfde keyword-stuffing-alt (nieuw 30 nov 2026)
+**Waarom:** Via de Shopify Admin API (`media.alt`) heeft het 1.0-product één lege alt-tekst en vier afbeeldingen met exact dezelfde tekst "HÏ Grip Gripsokken HÏ Grip" (geen beschrijving van de foto, herhaling van de merknaam). Dat steekt schril af tegen de 2.0-varianten (zwart en wit), die wél unieke, beschrijvende alt-teksten per foto hebben (bijv. "Sporter draagt zwarte HÏ Grip gripsokken tijdens het voetballen") — vermoedelijk is de alt-tekstverbetering uit RUN 2 (28 sep) destijds alleen op de 2.0-producten toegepast, niet op het 1.0-product.
+**Waar:** Shopify admin → media van het product Performance Gripsokken (1.0, handle `performance-gripsokken`)
+**Wat:** Per foto een unieke, beschrijvende alt-tekst schrijven (bv. "HÏ Grip Performance Gripsokken, vooraanzicht", "Sporter draagt HÏ Grip gripsokken tijdens het padellen"), naar het voorbeeld van de 2.0-producten; de lege alt-tekst invullen.
+**Gevonden op:** 30 november 2026 (SEO- en conversietest, auditblok B)
+
 ### [ ] Besluit: iDEAL als betaalmethode op de productpagina (nieuw 9 nov 2026)
 **Waarom:** SEO- en conversietest (auditblok D, conversie): de betaalicoon-rij op de productpagina toont Amex, Apple Pay, Google Pay, Klarna, Maestro, PayPal en Visa — geen iDEAL, geen Wero. Voor een Nederlandse webshop is iDEAL normaal de meest gebruikte betaalmethode; het ontbreken van het icoon (of van de methode zelf) is een gemiste vertrouwenscue op het conversiemoment.
 **Waar:** Shopify Payments-instellingen; de betaalicoon-rij op de productpagina (thema)
 **Wat:** Vaststellen of iDEAL (en Wero) actief staan in Shopify Payments; zo ja, het icoon toevoegen aan de betaalrij, zo nee, besluiten of dat gewenst is. Dit valt buiten de grens van deze routine (betaalinstellingen zijn mensenwerk).
-**Gevonden op:** 9 november 2026 (SEO- en conversietest, auditblok D)
-
-### [x] [conversietest] Waardebalk-concept (`hi-pack-value-bar.liquid`) herbouwen in het huidige testthema (nieuw 9 nov 2026)
-**Bevestigd:** 24 november 2026 door actiecontrole — het blok bestaat (4646 tekens) en staat gekoppeld als blok 'hi_pack_value_bar_seoconv4' in block_order van templates/product.json.
-**Waarom:** Het Waardebalk-blok (gratis-verzenddrempel + prijs per paar, gebouwd in RUN 3/4 van deze routine) staat alleen nog in het oude, losstaande testthema `200249901383` ("SEO TEST") — niet in de huidige unpublished kopie van het live thema (`204029296967`). Het MAIN-thema is sinds begin november volledig vervangen door een andere lijn (`203954520391`, bijgewerkt vanaf "Live website 04-11-2026"). Zonder herbouw gaat dit concept stilletjes verloren als het oude testthema ooit gepubliceerd wordt of simpelweg vergeten raakt.
-**Waar:** Shopify-thema `204029296967` (huidige unpublished kopie); bron: `blocks/hi-pack-value-bar.liquid` in testthema `200249901383`
-**Wat:** Het blok overzetten naar het huidige unpublished testthema en opnieuw koppelen aan `templates/product.json`, zodat het testplan (evaluatie 4 weken na publicatie) nog uitvoerbaar blijft zodra de eigenaar het live zet.
 **Gevonden op:** 9 november 2026 (SEO- en conversietest, auditblok D)
 
 ### [ ] [regressie] `/blogs/intern` staat publiek en zonder noindex in de sitemap (nieuw 19 okt 2026)
@@ -177,13 +183,6 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Wat:** SERP-titel en meta description herschrijven zodat ze de zoekintentie dekken (waarschijnlijk een sportkeuze-/overzichtspagina); nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft.
 **Gevonden op:** 30 september 2026 (Search Console & rankings)
 
-### [x] 21. [search-console] Titel/meta van de blog "hoe zorg ik voor mijn gripsokken" herschrijven, NL en EN (nieuw 8 okt 2026)
-**Bevestigd:** 24 november 2026 door actiecontrole — NL: titel 'HÏ Grip | Hoe was ik mijn gripsokken? Op hoeveel graden?' met meta over wastemperatuur/binnenstebuiten; EN: titel 'HÏ Grip | How do I wash my grip socks? What temperature?' met bijpassende meta — beide in vraagvorm die de zoekintentie direct dekt, consistent met de CTR-verbetering (1,x% → 3,33%/2,08%) die de Search Console-notitie van 2 nov al signaleerde.
-**Waarom:** Search Console-meting (routine "Search Console & rankings", derde run): de NL-blogpagina rankt goed — gemiddelde positie 4,7 over 28 dagen — maar trok daarbij maar 1,0% CTR op 200 vertoningen. De EN-versie rankt met positie 7,8 over 154 vertoningen en trok in 28 dagen geen enkele klik (0% CTR). Net als bij `/pages/ontdek-jouw-sport` (punt 19) wijst een goede positie met vrijwel geen klikken op een titel/omschrijving die niet aansluit bij de zoekintentie.
-**Waar:** `/blogs/hi-grip/hoe-zorg-ik-voor-mijn-gripsokken` en `/en/blogs/hi-grip/hoe-zorg-ik-voor-mijn-gripsokken` — titel en meta description via Shopify admin
-**Wat:** SERP-titel en meta description herschrijven voor beide taalversies zodat ze de zoekintentie dekken; nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft.
-**Gevonden op:** 8 oktober 2026 (Search Console & rankings)
-
 ### [ ] 22. [search-console] Titel/meta van de blog "waarom HÏ Grip gripsokken" herschrijven (nieuw 8 okt 2026)
 **Waarom:** Search Console-meting (routine "Search Console & rankings", derde run): de pagina rankt op gemiddelde positie 7,2 over 28 dagen, met 189 vertoningen en maar 1,06% CTR.
 **Waar:** `/blogs/hi-grip/waarom-hi-grip-gripsokken` — titel en meta description via Shopify admin
@@ -198,14 +197,7 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Update 2 november 2026:** positie herstelde naar 11,6 (was 15,7), op vergelijkbaar volume (41 vertoningen/7 dagen). Eerste verbetering na drie weken van verval — nog geen duidelijke oorzaak gevonden, blijft open ter bevestiging volgende week.
 **Update 9 november 2026:** positie verbetert een derde meting op rij, naar 9,7 (was 11,6), op afnemend volume (18 vertoningen/7 dagen). Herstel lijkt bevestigd; oorzaak nog niet gevonden. Blijft open, geen nieuwe actie nodig.
 **Update 16 nov 2026 (Growth Radar, SEO-technisch):** Google startte 10 nov 2026 een brede kernupdate, naar schatting tot ~24 nov in rollout — de volgende meting van dit herstel valt middenin die periode en is dus extra onzeker (zie [[2026-11-16-growth-radar-seo-technisch]]).
-
-### [x] [search-console] Titel/meta van `/en` (EN-homepage) herschrijven (nieuw 2 nov 2026)
-**Bevestigd:** 24 november 2026 door actiecontrole — Titel is nu 'HÏ Grip | Performance Grip Socks for Athletes' en de meta description noemt expliciet 'Performance grip socks ... football, tennis, padel and rugby', wat de zoekterm 'grip socks' direct dekt; de Search Console-notitie van 9 nov meldt al een CTR-verbetering (1,88% → 3,49%) voor deze pagina.
-**Waarom:** Search Console-meting (routine "Search Console & rankings"): `/en` staat op positie 7,8 met 266 vertoningen (7 dagen) maar slechts 1,88% CTR — ruim onder wat op die positie en dat volume haalbaar is, en de laagste CTR van alle pagina's in de top-15 op klikken deze week.
-**Waar:** `/en` — titel en meta description via Shopify admin (Online Store → Voorkeuren, Engelse taalinstelling)
-**Wat:** SERP-titel en meta description voor de Engelse zoekintentie herschrijven; nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft (overwegend "grip socks", positie 8,7 op 106 vertoningen).
-**Gevonden op:** 2 november 2026 (Search Console & rankings)
-**Update 9 november 2026:** CTR verbetert verder naar 3,49% (was 1,88%) op positie 8,2, 172 vertoningen (7 dagen) — duidelijke verbetering, nog niet afsluiten.
+**Update 30 nov 2026 (Growth Radar, SEO-technisch):** de novemberkernupdate is afgerond (10–24 nov 2026, Search Status Dashboard), maar direct erna startte op 24 nov 2026 een nieuwe decemberkernupdate, nog in rollout. Schrijf metingen van de komende weken dus nog steeds niet toe aan een technische oorzaak op deze pagina (zie [[2026-11-30-growth-radar-seo-technisch]]).
 
 ### [ ] [search-console] Positieval NL-homepage (`/`) uitzoeken (nieuw 9 nov 2026)
 **Waarom:** Search Console-meting (routine "Search Console & rankings", zevende run): de gemiddelde positie van de NL-homepage verslechtert in beide vensters — 7 dagen van 9,1 naar 14,0 (−4,9), 28 dagen van 8,4 naar 11,5 (−3,1) — terwijl de CTR nog steeds hoog is (7,41% resp. 11,38%) en het aantal vertoningen vergelijkbaar blijft (243 resp. 659). Dat wijst op een reëel positieverlies, niet op een meetartefact.
@@ -213,6 +205,7 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Wat:** Nagaan of er rond deze periode een technische of content-wijziging op de homepage is geweest (het live thema wisselde begin november van ID, zie de regressiecheck van vandaag) die de positie kan verklaren; zo niet, blijven volgen op de volgende meting.
 **Gevonden op:** 9 november 2026 (Search Console & rankings)
 **Update 16 nov 2026 (Growth Radar, SEO-technisch):** Google startte 10 nov 2026 een brede kernupdate, naar schatting tot ~24 nov in rollout — overlapt met de volgende meting van deze positieval. Schrijf schommelingen in deze periode niet toe aan een technische oorzaak; wacht met een conclusie tot na de rollout (+1 week, zie [[2026-11-16-growth-radar-seo-technisch]]).
+**Update 30 nov 2026 (Growth Radar, SEO-technisch):** de novemberkernupdate is afgerond (10–24 nov 2026, Search Status Dashboard), maar op 24 nov 2026 begon direct een nieuwe decemberkernupdate, nog in rollout. De "wacht tot na de rollout"-conclusie blijft dus nog even uitstaan (zie [[2026-11-30-growth-radar-seo-technisch]]).
 
 ### [ ] 20. Shopify conversieratio-meetbreuk (21-23 sep 2026) meewegen vóór je volgende CRO-test (nieuw 1 okt 2026)
 **Waarom:** Shopify's sessiemeting-update telt sessies en `checkout_started` sinds 21-23 september 2026 anders (geen cutoff meer om middernacht UTC maar bij 30 minuten inactiviteit, sessies zonder pageview tellen nu mee, bot-sessies worden gefilterd). Shopify zelf meldt dat "Reached checkout rate" en "Checkout conversion rate" hierdoor kunnen verschuiven zonder dat bestellingen of klantgedrag veranderen. Dat valt vlak vóór de geplande pack-prijs-/verzenddrempeltest (punt 1/12, zelfde sectie `snippets/product-information-content.liquid`): een voor-/na-vergelijking via Shopify Analytics riskeert de meetbreuk aan te zien voor testeffect.
@@ -279,16 +272,29 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Wat:** Bevestigen of dit tijdelijke campagnepagina's zijn (dan `noindex,nofollow`, zoals de bekende `-a`/`-b`-testpagina's) of dat ze een meta description moeten krijgen voor de duur van de campagne.
 **Gevonden op:** 23 november 2026 (regressiecheck)
 
+### [ ] Besluit: homepage-herontwerp (hero-kop, hoofd-CTA-doel, 360°-sectie, kleur bewijssectie) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie)
+**Waarom:** 24 losse besluitpunten over het homepage-herontwerp stonden alleen in de notities `2026-10-13-homepage-redesign` en `2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan`. Beide notities zijn op 29 november 2026 door de bewaartermijn-opruiming verwijderd zónder dat deze beslissing eerder naar deze backlog was gemigreerd — de 23-11-weekoverzicht-routine meldde ten onrechte dat dit al als los backlogpunt stond. De 24 losse besluitpunten zelf zijn daardoor niet meer te raadplegen; alleen deze samenvatting (uit [[2026-11-09-weekoverzicht]], die zelf over enkele dagen ook verdwijnt) is behouden.
+**Waar:** Homepage, werkthema
+**Wat:** Team HÏ Grip kiest een richting voor het homepage-herontwerp (hero-kop, hoofd-CTA-doel, 360°-sectie, kleur van de bewijssectie); zonder nieuwe keuze blijft dit punt liggen. Een nieuw prototype moet mogelijk opnieuw opgebouwd worden, omdat de eerdere afwegingen niet meer gedetailleerd beschikbaar zijn.
+**Gevonden op:** 13-14 oktober 2026 (Website Agent/Design Agent), gemigreerd 30 november 2026 nadat de brondetails al verloren waren
+
+### [ ] Besluit: Blog-SEO-stappenplan (goedgekeurd 2 okt 2026) alsnog uitvoeren (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie)
+**Waarom:** 26 concrete acties (redirects, kapotte links, CTA-wijziging) stonden alleen in de notitie `2026-10-12-blogs-stappenplan`, die op 29 november 2026 door de bewaartermijn-opruiming is verwijderd zonder migratie naar deze backlog (zelfde oorzaak als het punt hierboven). Het plan was al door Lars goedgekeurd (2 okt 2026, zie [[Agent Werk & Kwaliteit Overzicht]]); de uitvoering ligt bij Lars/Shopify-kant en is nooit bevestigd als gedaan.
+**Waar:** Shopify admin (blog-editor, redirects)
+**Wat:** De 26 acties uit het goedgekeurde blog-SEO-plan uitvoeren. De exacte lijst is niet meer te raadplegen (bron verwijderd); alleen het hoofdgids-besluit (`waarom-hi-grip-gripsokken`) en de kernkeuzes staan nog in [[Agent Werk & Kwaliteit Overzicht]], rij 2 oktober 2026. Mogelijk moet de SEO Agent de lijst opnieuw opstellen.
+**Gevonden op:** 2-12 oktober 2026 (Website Agent/SEO Agent, goedgekeurd door Lars 2-10), gemigreerd 30 november 2026 nadat de brondetails al verloren waren
+
+### [ ] Besluit: identiteit van de voordelenpagina vastleggen (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie)
+**Waarom:** Drie besluitpunten (blijft de URL "Wat zijn de voordelen van gripsokken?"; mag "geen blaren" als voordeel-taal blijven staan; sportpagina's alleen linken als ze live staan) stonden alleen in de notitie `2026-10-12-voordelenpagina-analyse`, die op 29 november 2026 door de bewaartermijn-opruiming is verwijderd zonder migratie naar deze backlog (zelfde oorzaak als de twee punten hierboven).
+**Waar:** De voordelenpagina (URL en inhoud nog te bevestigen)
+**Wat:** Team HÏ Grip bevestigt: (1) blijft de huidige URL/titel "Wat zijn de voordelen van gripsokken?"; (2) mag "geen blaren"/"minder kans op blaren" als voordeel-taal blijven staan; (3) sportpagina's vanaf de voordelenpagina alleen linken zodra ze live staan (rugby gaf destijds nog een 404).
+**Gevonden op:** 12 oktober 2026 (Website Agent), gemigreerd 30 november 2026 nadat de brondetails al verloren waren
+
+**Niet gemigreerd, want inmiddels feitelijk afgesloten:** het besluit "EK rugby U18/U20 (Praag)" uit [[2026-11-09-weekoverzicht]] vraagt geen actie meer — het toernooi (7-15 nov 2026) is voorbij en er is nooit een besluit genomen; [[2026-10-27-ek-rugby-u18-u20-plan]] kan als afgesloten beschouwd worden zonder nieuw backlogpunt.
+
 ---
 
 ## P3 — Op de radar
-
-### [x] [conversietest] Terugbetalingsbeleid-conceptteksten controleren en plakken (nieuw 9 nov 2026)
-**Bevestigd:** 24 november 2026 door actiecontrole — het beleidsveld bevat volledige retour- en betalingstekst, inclusief iDEAL, creditcard, Klarna, Bancontact en Apple Pay als betaalmethoden; de conceptteksten staan geplakt in de paginainstellingen.
-**Waarom:** SEO- en conversietest (RUN 7): concept-SEO-titel en meta description voor `/pages/terugbetalingsbeleid` staan klaar in het logboek (sluit het al openstaande punt over de ontbrekende meta description af naar concrete tekst). De tekst bevat een `[CHECK]`: ze gaat ervan uit dat iDEAL een actieve betaalmethode is, wat nog niet bevestigd is (zie het Besluit-punt over iDEAL hierboven).
-**Waar:** Shopify-pagina `seo-routine-logboek`, sectie 8.1; live pagina `/pages/terugbetalingsbeleid`
-**Wat:** Eerst de iDEAL-vraag beantwoorden, dan de conceptteksten controleren en in de paginainstellingen plakken.
-**Gevonden op:** 9 november 2026 (SEO- en conversietest, auditblok D)
 
 ### [ ] 23. Handmatige factcheck verplichten voor AI-gegenereerde teksten vóór publicatie (nieuw 13 okt 2026)
 **Waarom:** Google's Search Central-documentatie noemt het sinds 1 oktober 2026 "critical" om AI-gegenereerde content handmatig te factchecken op juistheid en betrouwbaarheid vóór publicatie — titels, meta descriptions, structured data en alt-tekst vallen daaronder. Reden: generatieve modellen voorspellen waarschijnlijke woordreeksen in plaats van feiten op te halen, en kunnen daardoor hallucineren. Geen nieuwe rankingfactor of penalty aangekondigd, wel een scherpere verwachting voor wie AI gebruikt bij het schrijven van content.
@@ -360,6 +366,11 @@ Niet zelf samengevoegd — ter beoordeling Lars via het dashboard.
 Toegang tot de dashboard-database werkte deze run (alle 7 collecties leeg, dus niets te importeren uit stap B).
 
 **22 nov 2026:** 35 open punten (backlog, geen dubbel) — nog steeds boven de 15 uit de vuistregel, hoger dan de 30 van 8 nov door vijf nieuwe regressie-/search-console-punten sinds dan. Vijf P1-punten stonden al drie weken of langer zonder beweging: de drie regressiepunten (terugbetalingsbeleid-titel, verzend/retour/beleidspagina's, SEO-schema-thema) stonden alle sinds 19 oktober (34 dagen) en zijn verlaagd naar P2 — geen van de drie is geblokkeerd, het is werk dat gewoon nog niet is opgepakt. Punt 10 (CAPI) stond sinds 30 oktober (23 dagen) en is **niet** verlaagd: de advertentiecampagne is al gestart, dus het blijft P1, maar is nu expliciet als blokkade gemarkeerd (mensenwerk in Meta Events Manager). Punt 2 (reviewapp) staat al sinds 11 oktober als blokkade gemarkeerd — ongewijzigd. De samenvoegkandidaat uit alle vorige weekchecks (27 sep t/m 8 nov) staat nog open:
+- **Punt 8 + 13 + 9**: drie losse P2/P3-punten die nog op dezelfde kanaal-/budgetkeuze wachten (VS-verzending resp. TikTok Shop NL), ongewijzigd.
+Niet zelf samengevoegd — ter beoordeling Lars via het dashboard.
+Toegang tot de dashboard-database werkte deze run (alle 7 collecties leeg, dus niets te importeren uit stap B).
+
+**29 nov 2026:** 35 open punten (backlog, geen dubbel) — ongewijzigd t.o.v. 22 nov, nog steeds boven de 15 uit de vuistregel. Geen P1-punt staat al drie weken zonder beweging: de twee recentste P1-punten (negatieve voorraad, collectiebeschrijving `/collections/gripsokken`) zijn op 23 november bevestigd (6 dagen); punt 10 (CAPI) en punt 2 (reviewapp) staan al als blokkade gemarkeerd (resp. sinds 22 okt en 11 okt) — geen nieuwe actie nodig. De samenvoegkandidaat uit alle vorige weekchecks (27 sep t/m 22 nov) staat nog open:
 - **Punt 8 + 13 + 9**: drie losse P2/P3-punten die nog op dezelfde kanaal-/budgetkeuze wachten (VS-verzending resp. TikTok Shop NL), ongewijzigd.
 Niet zelf samengevoegd — ter beoordeling Lars via het dashboard.
 Toegang tot de dashboard-database werkte deze run (alle 7 collecties leeg, dus niets te importeren uit stap B).

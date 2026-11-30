@@ -37,19 +37,18 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 Zoek gericht; lees dit niet in zijn geheel.
 
-- Ads: 35 notities
-- B2B-en-leveranciers: 3 notities
-- Growth-radar: 14 notities
-- Onderzoek: 4 notities
-- Onderzoeksnotities (datum-id in de bestandsnaam): 9 notities
-- Routines: 15 notities
-- SEO: 16 notities
+- Ads: 33 notities
+- B2B-en-leveranciers: 2 notities
+- Growth-radar: 17 notities
+- Onderzoek: 8 notities
+- Onderzoeksnotities (datum-id in de bestandsnaam): 1 notities
+- Routines: 16 notities
+- SEO: 14 notities
 - Social-en-video: 1 notities
-- Strategie-en-concurrentie: 3 notities
-- Website-CRO: 8 notities
-- Website-techniek: 8 notities
+- Website-CRO: 5 notities
+- Website-techniek: 7 notities
 - Weekoverzichten: 4 notities
 - _backlog: 2 notities
 - _build: 1 notities
-- _geheugen: 13 notities
+- _geheugen: 14 notities
 - _uitvoer: 4 notities

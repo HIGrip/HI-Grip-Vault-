@@ -9,7 +9,7 @@ routine: "seo-regressiecheck"
 categorie: SEO
 status: nieuw
 prioriteit: P2
-gerelateerd: [2026-11-02-regressiecheck, 2026-11-09-search-console, 2026-10-27-seo-audit-higrip-nl]
+gerelateerd: [2026-11-02-regressiecheck, 2026-11-09-search-console]
 vervangt: []
 bronbestand: ""
 deadline: ""

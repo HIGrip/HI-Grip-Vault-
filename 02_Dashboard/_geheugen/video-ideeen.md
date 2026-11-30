@@ -19,6 +19,8 @@
 
 - 2026-11-27 | Challenges moeten volwassen en sportief voelen, zoals sporters die serieus de strijd aangaan. Geen kinderachtige gimmicks (chocoladeletter als prijs, spullen op schoot, quizjes als straf). | Tigo vond WALL SIT VOOR DE CHOCOLADELETTER kinderachtig, saai en raar
 - 2026-11-27 | Werkt wel: greenscreen die uitlegt waarom profs iets doen, met echte informatie en een link naar grip. Meer van dit soort (gewoontes, uitrusting en rituelen van profs in de kernsporten), altijd met bron. | Tigo keurde WAAROM KNIPPEN PROFS GATEN IN HUN SOKKEN? goed
+- 2026-11-30 | De winnende greenscreen gaat over iets wat **iedereen ziet en kent, maar bijna niemand snapt**: zichtbaar bij elke wedstrijd van een grote sport (voetbal) en makkelijk op te nemen. Iets wat je niet ziet (te kleine schoenen) of wat alleen kenners zien (tape bij rugby) haalt het niet. "Op zich leuk" is niet genoeg: lever liever één idee dat echt goed is dan twee middelmatige. | Tigo zette alleen WAAROM DRAGEN SPORTERS EEN SPORT-BH? door; vijf andere ideeën waren op zich leuk maar niet goed genoeg
+- 2026-11-30 | Kantoorchallenges zijn nu vijf keer afgewezen (streep, wall sit, burpees, stork test, ook de push-up-serie). Stel er alleen nog een voor als hij duidelijk sterker is dan de vorige; anders liever geen challenge die dag. | patroon uit de log, niet letterlijk door Tigo gezegd
 
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
@@ -80,10 +82,10 @@ Veilig: knieën op 90 graden, opgeven mag altijd, papier mag van de schoot
 ### V3 · kantoorchallenge · algemeen · afgevallen 2026-11-27 (te kinderachtig, zelfde soort als V2)
 `PLANK, MAAR WIE LACHT VERLIEST | REEL | <vrije dag>`. Eén founder in plank, de andere twee proberen hem binnen 60 s te laten lachen (zonder aanraken). Lukt het, dan wisselen. Humor plus doorzetten, nul props. Alleen gebruiken als V2 al gebruikt is (te dicht bij elkaar op dezelfde week).
 
-### V4 · reactietest · alle kernsporten · gebruikt 2026-11-28 (als fris tegen na 30 burpees, 8 DEC)
+### V4 · reactietest · alle kernsporten · gebruikt 2026-11-28, verwijderd door Tigo 2026-11-30 (niet goed genoeg)
 `HOE SNEL REAGEER JIJ ECHT? | REEL | <vrije dag>`. Liniaaltest: iemand laat een liniaal vallen, jij vangt. Centimeters omrekenen naar milliseconden (tabel op beeld), ranking van het team, slechtste doet 20 push-ups, kijker wordt uitgedaagd om het thuis te doen en zijn score te commenten. [CHECK] de omrekentabel vóór gebruik (valformule, geen merkclaim).
 
-### V5 · serie · algemeen · gebruikt 2026-11-29 (start 4 JAN, voornemens; wie het draagt nog kiezen)
+### V5 · serie · algemeen · gebruikt 2026-11-29, verwijderd door Tigo 2026-11-30 (niet goed genoeg)
 `0 NAAR 100 PUSH-UPS: DAG 1 | REEL | <maandag>`. Eén founder belooft publiekelijk in 30 dagen 100 push-ups aan één stuk te halen; elke paar dagen een clip van 15 s met de teller in beeld. Doorzetten in zijn puurste vorm en mensen komen terug voor het vervolg. Vraagt een vaste commitment van één founder: in het eindbericht expliciet vragen wie dit wil dragen.
 
 ### V6 · trend · algemeen · open, alleen met beeldmateriaal
@@ -110,3 +112,9 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-11-29 | serie | algemeen | 0 NAAR 100 PUSH-UPS: DAG 1 | REEL | 4 JAN | open | uit voorraad V5, gekoppeld aan goede voornemens; alle maandagen in december bezet; wie het draagt nog kiezen (Buffer-ID 6b0c3d8c95a904b42263254b)
 2026-11-30 | greenscreen | voetbal | WAAROM DRAGEN PROFS HUN SCHOENEN TE KLEIN? | REEL | 12 DEC | open | nieuw, zelfde soort als het goedgekeurde sokkenidee (uitrusting van profs, bron Nike-maatgids en Bleacher Report); voorraad leeg op V6/V7 na, beide alleen op verzoek (Buffer-ID 6b0d252e9de6499d38914e6d)
 2026-11-30 | kantoorchallenge | padel, tennis, voetbal | STORK TEST: WIE STAAT HET LANGST MET OGEN DICHT? | REEL | 18 DEC | open | nieuw, serieuze balanstest met falen in beeld; 12 en 18 dec waren de enige vrije data; Buffer staat nu op 100/100 ideeën (Buffer-ID 6b0d252e620ec5ec0a0750dc)
+2026-11-30 | feedback | voetbal | WAAROM DRAGEN VOETBALLERS EEN SPORT-BH? | REEL | 5 DEC | inplannen, datum DEC/JAN | Tigo: leuk concept, makkelijk te maken en interessant voor sporters, want iedereen kent en ziet het maar weinigen weten waarvoor het is; door Tigo hernoemd naar WAAROM DRAGEN SPORTERS EEN SPORT-BH? | REEL | DEC/JAN (Buffer-ID 6b0c3d8c9de6499d388bf633)
+2026-11-30 | feedback | rugby | WAAROM TAPEN RUGBYSPELERS HUN DIJEN? | REEL | 3 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0a98584a32ee9f5a6bdf37)
+2026-11-30 | feedback | alle kernsporten | HOE SNEL REAGEER JIJ NA 30 BURPEES? | REEL | 8 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0a985971b16c854c6ff11e)
+2026-11-30 | feedback | algemeen | 0 NAAR 100 PUSH-UPS: DAG 1 | REEL | 4 JAN | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0c3d8c95a904b42263254b)
+2026-11-30 | feedback | voetbal | WAAROM DRAGEN PROFS HUN SCHOENEN TE KLEIN? | REEL | 12 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0d252e9de6499d38914e6d)
+2026-11-30 | feedback | padel, tennis, voetbal | STORK TEST: WIE STAAT HET LANGST MET OGEN DICHT? | REEL | 18 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0d252e620ec5ec0a0750dc)

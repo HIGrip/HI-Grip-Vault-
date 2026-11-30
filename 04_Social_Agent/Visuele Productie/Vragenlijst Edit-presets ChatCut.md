@@ -101,7 +101,7 @@ datum:
 ## Deel C: werkwijze
 
 **C1. Waar staan de beelden per idee?**
-- [ ] Gedeelde map (welke?) →
+- [x] Gedeelde map → Google Drive, map **Content**. Per video geeft het team aan in welke submap de beelden staan (ingevuld door Lars, 30-11-2026)
 - [ ] In Buffer bij het idee
 - [ ] Ik stuur ze los
 

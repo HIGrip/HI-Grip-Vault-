@@ -352,6 +352,11 @@ def open_acties_regels(tekst: str) -> list:
     return regels
 
 
+def heeft_open_p1p2(p) -> bool:
+    tekst = p.read_text(encoding="utf-8").replace("\r\n", "\n")
+    return any(r.startswith(("P1", "P2")) for r in open_acties_regels(tekst))
+
+
 def alle_notitiepaden() -> list:
     root = br.RESEARCH_DIR
     paden = [p for p in root.glob("*.md") if NOTITIE_RE.match(p.name)]
@@ -391,13 +396,14 @@ def ruim_verwijzingen_op(weg_ids: set) -> int:
 
 
 def onderhoud_notities(vandaag: date, droog: bool = False, overzicht: bool = False):
-    """Sorteren en opruimen. Strikte bewaartermijn (besluit Lars, 26-10-2026): geen uitzonderingen.
+    """Sorteren en opruimen. Bewaartermijn (besluit Lars, 26-10-2026), met één uitzondering
+    (besluit 30-11-2026): notities met open P1/P2-acties blijven staan tot die gemigreerd zijn.
 
     De voorwaarschuwing (`overzicht`) toont wat uiterlijk de eerstvolgende zondag verdwijnt, met de
     open acties erbij, zodat een mens ze kan redden (naar de backlog of een domeinmap) voordat ze weg zijn.
     """
     root = br.RESEARCH_DIR
-    weg, sorteer, waarschuw = [], [], []
+    weg, sorteer, waarschuw, vastgehouden = [], [], [], []
     tot_zondag = (6 - vandaag.weekday()) % 7
     for p in alle_notitiepaden():
         try:
@@ -408,6 +414,11 @@ def onderhoud_notities(vandaag: date, droog: bool = False, overzicht: bool = Fal
         soort = notitie_soort(p.stem)
         grens = BEWAAR_WEEKOVERZICHT if soort == "Weekoverzichten" else BEWAAR_ONDERZOEK
         if leeftijd > grens:
+            # Vangnet (besluit 30-11-2026): een notitie met open P1/P2-acties wordt nooit verwijderd.
+            # Ze blijft staan tot de acties naar de backlog zijn gemigreerd of afgevinkt.
+            if heeft_open_p1p2(p):
+                vastgehouden.append(p)
+                continue
             weg.append(p)
             continue
         if leeftijd + tot_zondag > grens:
@@ -419,9 +430,16 @@ def onderhoud_notities(vandaag: date, droog: bool = False, overzicht: bool = Fal
         # voorwaarschuwing = opruimen op de komende zondag; `weg` geldt vandaag al als te oud
         nu_weg = weg + waarschuw
         print("## Notities die binnenkort verdwijnen")
-        if not nu_weg:
+        if not nu_weg and not vastgehouden:
             print("\nGeen: alle notities zitten binnen de bewaartermijn.")
+        for p in vastgehouden:
+            n = len(open_acties_regels(p.read_text(encoding="utf-8").replace("\r\n", "\n")))
+            print(f"\n- `{p.stem}` — VASTGEHOUDEN voorbij de bewaartermijn: {n} open actie(s) met P1/P2; "
+                  f"migreer ze naar de backlog of vink ze af, dan ruimt de zondag-opruiming hem op")
         for p in nu_weg:
+            if heeft_open_p1p2(p):
+                print(f"\n- `{p.stem}` — blijft staan na de bewaartermijn zolang er open P1/P2-acties in staan")
+                continue
             acties = open_acties_regels(p.read_text(encoding="utf-8").replace("\r\n", "\n"))
             print(f"\n- `{p.stem}` — weg op de eerstvolgende zondag-opruiming; {len(acties)} open actie(s)")
             for a in acties[:5]:
@@ -446,8 +464,10 @@ def onderhoud_notities(vandaag: date, droog: bool = False, overzicht: bool = Fal
         refs = ruim_verwijzingen_op({p.stem for p in weg})
     for p in weg:
         print(f"notities: {voor}weg (bewaartermijn): {p.name}")
+    for p in vastgehouden:
+        print(f"notities: {voor}VASTGEHOUDEN (open P1/P2-acties, eerst migreren): {p.name}")
     print(f"notities: {voor}{verplaatst} gesorteerd, {len(weg)} opgeruimd, {refs} verwijzingen opgeschoond; "
-          f"{len(waarschuw)} verdwijnen uiterlijk de komende zondag")
+          f"{len(vastgehouden)} vastgehouden (open P1/P2), {len(waarschuw)} verdwijnen uiterlijk de komende zondag")
 
 
 def cmd_notities(args):

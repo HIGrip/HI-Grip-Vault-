@@ -17,6 +17,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Design DNA]]
 - [[Design Elementen]]
 - [[Fotografie & Art-Direction]]
+- [[Fotokeuze]]
 - [[Iconografie]]
 - [[Logo & Kleurenpalet]]
 - [[Regelvoorstel Design DNA]]

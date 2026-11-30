@@ -11,7 +11,7 @@ bijgewerkt: 2026-11-17
 Deze kwaliteiten moet elke mail hebben. Hoe je ze invult, verschilt per mail.
 1. **Eén sterk idee.** De mail heeft een concept dat je in één zin kunt zeggen en dat bij deze boodschap hoort, geen verzameling losse blokken.
 2. **Ontworpen beeld, geen stapel.** Tekst, beeld en product vormen samen een compositie. Een blok tekst met een losse foto eronder is niet genoeg.
-3. **Echt art-directen.** Echte HÏ Grip-foto's, bewust uitgesneden, gegradeerd en in kleur. Sporters in actie, per sectie een ander beeld. Product altijd scherp en mooi (packshots).
+3. **Echt art-directen.** Echte HÏ Grip-foto's, bewust uitgesneden, gegradeerd en in kleur. Sporters in actie, per sectie een ander beeld. Foto's kies je per sectie via [[Fotokeuze]] (fotobrief, catalogus, top 3). Product altijd scherp en mooi (packshots).
 4. **Typografie met lef.** Een groot, uitgesproken display-type, rustige kleine details en Volt alleen waar het betekenis draagt.
 5. **Rust en focus.** Maximaal 5 secties, één actie en een knop die je niet kunt missen. Alles wat niet naar die actie leidt, gaat eruit.
 6. **Merkgevoel.** Energiek, direct en zelfverzekerd ("Ga door waar anderen stoppen"). Het voelt als een sportmerk, niet als een webshopmail.

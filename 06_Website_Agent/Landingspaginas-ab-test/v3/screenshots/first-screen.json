@@ -124,54 +124,54 @@
  "b-390": {
   "vh": 844,
   "vw": 390,
-  "docH": 3483,
+  "docH": 3419,
   "hscroll": false,
   "mainBtn": {
-   "top": 838,
-   "bottom": 890,
+   "top": 774,
+   "bottom": 826,
    "h": 52,
    "w": 350
   },
   "gal": {
    "top": 90,
-   "bottom": 390,
-   "h": 300,
+   "bottom": 326,
+   "h": 236,
    "w": 390
   },
   "name": {
-   "top": 398,
-   "bottom": 418,
+   "top": 334,
+   "bottom": 354,
    "h": 21,
    "w": 350
   },
   "rate": {
-   "top": 421,
-   "bottom": 459,
+   "top": 357,
+   "bottom": 395,
    "h": 38,
    "w": 350
   },
   "bundle": {
-   "top": 542,
-   "bottom": 751,
+   "top": 478,
+   "bottom": 687,
    "h": 209,
    "w": 350
   },
   "sizes": {
-   "top": 784,
-   "bottom": 828,
+   "top": 720,
+   "bottom": 764,
    "h": 44,
    "w": 350
   },
   "koop": {
    "top": 90,
-   "bottom": 1242,
-   "h": 1152,
+   "bottom": 1178,
+   "h": 1088,
    "w": 390
   },
   "topband": null,
   "credit": null,
   "hero": null,
-  "mainBtnBottomInViewport": 890,
+  "mainBtnBottomInViewport": 826,
   "btnBg": "rgb(10, 10, 10)",
   "stkBg": "rgb(255, 255, 255)",
   "font": "Poppins, system-ui, -apple-sys",
@@ -236,64 +236,64 @@
  "c-390": {
   "vh": 844,
   "vw": 390,
-  "docH": 3477,
+  "docH": 3421,
   "hscroll": false,
   "mainBtn": {
-   "top": 832,
-   "bottom": 884,
+   "top": 776,
+   "bottom": 828,
    "h": 52,
    "w": 350
   },
   "gal": {
-   "top": 184,
-   "bottom": 384,
-   "h": 200,
+   "top": 156,
+   "bottom": 328,
+   "h": 172,
    "w": 390
   },
   "name": {
-   "top": 392,
-   "bottom": 412,
+   "top": 336,
+   "bottom": 356,
    "h": 21,
    "w": 350
   },
   "rate": {
-   "top": 415,
-   "bottom": 453,
+   "top": 359,
+   "bottom": 397,
    "h": 38,
    "w": 350
   },
   "bundle": {
-   "top": 536,
-   "bottom": 745,
+   "top": 480,
+   "bottom": 689,
    "h": 209,
    "w": 350
   },
   "sizes": {
-   "top": 778,
-   "bottom": 822,
+   "top": 722,
+   "bottom": 766,
    "h": 44,
    "w": 350
   },
   "koop": {
-   "top": 184,
-   "bottom": 1236,
-   "h": 1052,
+   "top": 156,
+   "bottom": 1180,
+   "h": 1024,
    "w": 390
   },
   "topband": {
    "top": 34,
-   "bottom": 162,
-   "h": 128,
+   "bottom": 134,
+   "h": 100,
    "w": 390
   },
   "credit": {
-   "top": 162,
-   "bottom": 184,
+   "top": 134,
+   "bottom": 156,
    "h": 22,
    "w": 390
   },
   "hero": null,
-  "mainBtnBottomInViewport": 884,
+  "mainBtnBottomInViewport": 828,
   "btnBg": "rgb(10, 10, 10)",
   "stkBg": "rgb(255, 255, 255)",
   "font": "Poppins, system-ui, -apple-sys",

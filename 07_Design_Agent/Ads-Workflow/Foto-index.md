@@ -5,7 +5,7 @@ bijgewerkt: 2026-11-30
 
 # Foto-index ads v6
 
-Welke bronfoto bij welke ad hoort. **Bron: de gedeelde Google Drive `G:/Gedeelde drives/HÏ GRIP WORKSPACE/`**, daar staat alle content; de foto's staan onder `Content - HÏ Grip/Sporten/<SPORT>/` en zijn NIET in de vault gekopieerd. De oude lokale kopie HiGripMedia is verouderd (o.a. RUGBY/RC EEMLAND ontbreekt) en geen bron meer. Pad = relatief aan `MEDIA_ROOT` (standaard de Drive; te overschrijven met `HIGRIP_MEDIA_ROOT`). Een nieuwe foto kiezen gaat via [[Fotokeuze]]. Het resultaat reproduceer je met `python Tools/build.py <id>`; de bron staat ook in `Tools/ads.json`. Regels: [[WORKFLOW]].
+Welke bronfoto bij welke ad hoort. **Bron: de gedeelde Google Drive `<Drive>/HÏ GRIP WORKSPACE/`** (`<Drive>` = map "Gedeelde drives" van Google Drive voor desktop), daar staat alle content; de foto's staan onder `Content - HÏ Grip/Sporten/<SPORT>/` en zijn NIET in de vault gekopieerd. De oude lokale kopie HiGripMedia is verouderd (o.a. RUGBY/RC EEMLAND ontbreekt) en geen bron meer. Pad = relatief aan `MEDIA_ROOT` (standaard de Drive; te overschrijven met `HIGRIP_MEDIA_ROOT`). Een nieuwe foto kiezen gaat via [[Fotokeuze]]. Het resultaat reproduceer je met `python Tools/build.py <id>`; de bron staat ook in `Tools/ads.json`. Regels: [[WORKFLOW]].
 
 | Ad | Klasse | Drive-submap | Bestandsnaam | Held-bbox (x0,y0,x1,y1) | Doel 4:5 | Doel 9:16 | Kop | Blok | Bewijs |
 |---|---|---|---|---|---|---|---|---|---|

@@ -7,10 +7,10 @@ bijgewerkt: 2026-11-30
 
 # Fotokeuze
 
-Hoort bij [[Creatieve loop]] stap 2. Doel: per design de foto kiezen die doet wat de kop zegt én ruimte laat voor de tekst die erop moet. Een foto is niet goed of slecht; hij past wel of niet bij deze opdracht.
+Geldt voor **elk ontwerp met een foto**: social, ads, website en e-mail. Hoort bij [[Creatieve loop]] stap 2. Doel: per design de foto kiezen die doet wat de kop zegt én ruimte laat voor de tekst die erop moet. Een foto is niet goed of slecht; hij past wel of niet bij deze opdracht.
 
 ## Harde regels
-- Alleen echte foto's van de gedeelde Drive: `G:/Gedeelde drives/HÏ GRIP WORKSPACE/Content - HÏ Grip/Sporten/`. De lokale kopie `HiGripMedia` is verouderd (de rugbymap RC EEMLAND ontbreekt daar).
+- Alleen echte foto's van de gedeelde Google Drive: `<Drive>/HÏ GRIP WORKSPACE/Content - HÏ Grip/Sporten/` (`<Drive>` = de map "Gedeelde drives" van Google Drive voor desktop; zie [[Mediabibliotheek HiGripMedia]]). De lokale kopie `HiGripMedia` is verouderd (de rugbymap RC EEMLAND ontbreekt daar) en geen bron meer.
 - Geen AI-beelden als er een echte foto is (ook niet de `HG2_*`-rugbybestanden).
 - Alleen kernsporten als held: voetbal, rugby, tennis, padel, futsal, basketbal. Geen hardlopen als held.
 - Liever geen herkenbaar gezicht en geen bal of logo van een ander merk in beeld. Geen harde regel (besluit Lars 30-11-2026): bij gelijke foto's wint de foto zonder; kies je er toch een, meld het bij de top 3.

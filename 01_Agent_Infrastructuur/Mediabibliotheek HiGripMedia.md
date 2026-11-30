@@ -2,7 +2,7 @@
 type: kennis
 gebied: agent-infrastructuur
 status: concept
-bijgewerkt: 2026-11-05
+bijgewerkt: 2026-11-30
 ---
 
 # Mediabibliotheek (lokale kopie van de gedeelde Drive)
@@ -10,6 +10,8 @@ bijgewerkt: 2026-11-05
 > Concept door Denzel, op verzoek van Lars (5-11-2026). Geldt voor: Social (`content`), Design, Ads en Website. Elke agent gebruikt het beeld op zijn eigen manier, voor het visuele ID van HÏ Grip.
 
 ## Waar
+
+> **Besluit Lars 30-11-2026:** de bron voor alle content is de **gedeelde Google Drive** `<Drive>/HÏ GRIP WORKSPACE/` (`<Drive>` = de map "Gedeelde drives" van Google Drive voor desktop). De lokale kopie hieronder is verouderd (o.a. `Sporten/RUGBY/RC EEMLAND` ontbreekt) en geen bron meer; alleen `_Output` voor bewerkt werk blijft lokaal. Foto's kiezen: [[Fotokeuze]].
 
 `<HiGripMedia>/` = de map `HiGripMedia` in je eigen gebruikersmap (op elke computer anders; in de vault schrijven we alleen deze plaatshouder, nooit een computerpad).
 

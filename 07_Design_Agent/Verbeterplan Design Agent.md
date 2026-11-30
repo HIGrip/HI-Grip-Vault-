@@ -47,7 +47,7 @@ bijgewerkt: 2026-11-30
 ### Vaste eisen en skills (Lars, 30-11-2026)
 - **Atleet of sok altijd centraal** en **altijd origineel, kunst die de scroll stopt**: vastgelegd in [[Design DNA]].
 - Skills die al geïnstalleerd zijn en nu verplicht in [[Creatieve loop]] stap 3 staan: `design-taste-frontend`, `high-end-visual-design`, `gpt-taste`, `stitch-design-taste`, `higgsfield-product-photoshoot`.
-- Nieuwe skills gevonden (30-11, nog niet geïnstalleerd, eerst code lezen): Lex1slt/anti-slop-design (ook posters en social cards), Studio-Groei/anti-slop (inspiratiebibliotheek, brede iteratie), prathameshagrawal/design-anti-slop (auditmodus om bestaand werk te keuren). Geen van alle is specifiek voor ads; de auditmodus past bij de smaak-QA.
+- **Impeccable** (pbakaus/impeccable, 119k sterren, Apache 2.0) geïnstalleerd 30-11-2026 op akkoord Lars; code gelezen: browserscripts praten alleen met localhost, de engine wordt van GitHub-releases gehaald en tegen een sha256-lijst gecontroleerd. Gebruik: `/impeccable critique` en `bolder` als smaaktoets en om saai werk gedurfder te maken. Overige gevonden anti-slop-skills (1 tot 5 sterren) bewust niet geïnstalleerd.
 
 ## Succes meten
 - Aantal correctierondes per stuk tot akkoord van Lars (nulmeting: e-mail E5 ruim 20, ads 17-11 afgekeurd). Doel: max 2.

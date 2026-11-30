@@ -6,10 +6,10 @@ datum: 2026-11-23
 bron: routine
 routine: "denzel-week"
 categorie: CRO
-status: nieuw
+status: verwerkt
 prioriteit: P1
 samenvatting: "Shopify meldt voor 16-22 november opnieuw 0 bestellingen en €0 omzet — de derde nul-week in 5 weken, terwijl de Meta-advertentieproef al sinds 7 november stilligt op de accountlimiet en de evaluatie van 21 november nergens is vastgelegd. Voor higrip.nl betekent dit dat het patroon van terugkerende nul-weken niet langer als ruis kan worden afgedaan en dat GA4 nu twee weken op rij niet beschikbaar was, waardoor sessies en funnel voor de tweede keer ontbreken."
-gerelateerd: [2026-11-16-weekoverzicht, 2026-11-09-regressiecheck, 2026-11-09-search-console, 2026-11-09-seo-conversietest-run-7, 2026-11-16-seo-gsc-nulmeting-gripsokken, 2026-11-16-seo-plan-nummer-1-gripsokken, 2026-11-16-horizon-4-5-update-check, 2026-11-10-ads-plan-bereik-conversie-sales, 2026-11-15-ads-campagne-zes-foto-ads-merkstijl, 2026-11-15-ads-tien-losse-ads-rugby-voetbal, 2026-11-23-growth-radar-seo-technisch, 2026-11-18-growth-radar-ai-search]
+gerelateerd: [2026-11-16-weekoverzicht, 2026-11-09-regressiecheck, 2026-11-09-search-console, 2026-11-09-seo-conversietest-run-7, 2026-11-16-seo-gsc-nulmeting-gripsokken, 2026-11-16-seo-plan-nummer-1-gripsokken, 2026-11-16-horizon-4-5-update-check, 2026-11-10-ads-plan-bereik-conversie-sales, 2026-11-15-ads-campagne-zes-foto-ads-merkstijl, 2026-11-15-ads-tien-losse-ads-rugby-voetbal, 2026-11-23-growth-radar-seo-technisch, 2026-11-18-growth-radar-ai-search, 2026-11-30-weekoverzicht]
 vervangt: []
 bronbestand: ""
 deadline: ""

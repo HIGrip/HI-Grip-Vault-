@@ -53,4 +53,10 @@ Format: `JJJJ-MM-DD | thema | onderwerp | notitie-id`
 2026-11-23 | partnerships | Beide kandidatenlijsten 14 dagen oud, nieuwe zoekronde (geen WebFetch beschikbaar deze sessie) — geen nieuwe outreach-klare kandidaat, één onbevestigd signaal (Just Padel) genoteerd | 2026-11-23-weekoverzicht
 2026-11-23 | content | Stapelrem houdt nog net stand — voorstel 2-11 exact 3 weken open (de grens van de regel), geen nieuw voorstel | 2026-11-23-weekoverzicht
 2026-11-23 | AI | Gemini zelfstandig afrekenen nu ook in Canada (sinds 4-11) binnen Search AI Mode — GEO-signaal, Nederland/EU nog niet genoemd | 2026-11-23-weekoverzicht
-2026-11-23 | systeem | GA4 (google_data.py) nu 2 weken op rij geblokkeerd door sandboxregel in de cloudsessie — zie Feedback & Iteratie Log | 2026-11-23-weekoverzicht
+2026-11-23 | systeem | GA4 (google_data.py) nu 2 weken op rij geblokkeerd door sandboxregel in de cloudsessie — zie Feedback & Iteratie Log
+2026-11-30 | omzet | Herstel na drie nul-omzetweken: 17 bestellingen/€456,42 (23-29 nov, Shopify), samenvallend met livegang ad-landingspagina's en lopende Performance Days/Meta-campagne | 2026-11-30-weekoverzicht
+2026-11-30 | systeem | GA4 nu 3 weken op rij geblokkeerd (zelfde sandboxregel) — niet opnieuw geprobeerd met workaround, structureel beslispunt toegevoegd | 2026-11-30-weekoverzicht
+2026-11-30 | koers | Kritieke ontdekking: zondag-opruiming 29-11 verwijderde minstens 4 onbeoordeelde P1/P2-besluiten (incl. B2B-outreach, 50 dagen open) zonder de migratieregel van 16-11 toe te passen; 4 besluiten hersteld in ACTIEBACKLOG.md met restinformatie, ~17 andere notities (80-90 acties) nog niet doorgelicht — zie Feedback & Iteratie Log en Vooruitblik | 2026-11-30-weekoverzicht
+2026-11-30 | website | Geen nieuwe regressiecheck/Search Console/conversietest sinds 23-11; kant-en-klare noindex-fix voor early-access-pagina's uitgeschreven | 2026-11-30-weekoverzicht
+2026-11-30 | partnerships | Nieuwe zoekronde: B2B 3 nieuwe kandidaten (2 outreach-klaar, rugby), Events 0 nieuwe kandidaten | 2026-11-30-weekoverzicht
+2026-11-30 | content | Nieuw content-voorstel week 30-11 (5 ideeën); voorstel van 2-11 definitief verloren bij de notitie-opruiming vóór beoordeling, stapelrem daardoor niet van toepassing | 2026-11-30-weekoverzicht | 2026-11-23-weekoverzicht

@@ -5,8 +5,8 @@
 **Dit is het enige bestand dat je dagelijks hoeft te openen.**
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
-Laatst bijgewerkt: 30 november 2026 (growth-radar)
-Open: 35 · Afgerond: 20
+Laatst bijgewerkt: 30 november 2026 (denzel-week)
+Open: 39 · Afgerond: 20
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
 
@@ -45,6 +45,12 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waar:** `/collections/gripsokken` — Shopify admin
 **Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept: als los contentblok of als `descriptionHtml` teruggezet, afhankelijk van hoe het huidige thema collectiebeschrijvingen rendert — een mens kiest en plakt.
 **Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])
+
+### [ ] Besluit: B2B-outreach weer aanzetten (stil sinds 30 sep 2026) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie — kritiek verlies)
+**Waarom:** Dit is sinds de koersbepaling van 11 oktober 2026 herhaaldelijk het belangrijkste openstaande besluit genoemd (o.a. geheugenregel 12-10: "B2B-koersbepaling van 11-10 (83% van de omzet uit B2B, outreach stil sinds 30-09) staat nog open bij Lars — belangrijkste besluit van de maand"). De dragende notitie `2026-10-11-omzetgroei-koersbepaling` (8 open acties) is op 29 november 2026 door de bewaartermijn-opruiming verwijderd zónder migratie naar deze backlog — ondanks dat de Denzel-weekoverzicht-routine van 23 november ten onrechte meldde dat dit al als los backlogpunt stond. Van de 8 oorspronkelijke acties zijn er via het weekoverzicht van 23-11 nog 5 bekend (zie hieronder); 3 andere zijn niet meer te achterhalen.
+**Waar:** B2B-outreach (Partnership Agent, Pipeline Tracker)
+**Wat:** Team HÏ Grip besluit: (1) B2B-outreach weer aanzetten, met als doel 40 clubs/winkels benaderd vóór 31-12-2026; (2) de 2.0-voorraad van −67 paar in Shopify bevestigen en de datum van de volgende batch; (3) een herhaalorder-ronde bij de 8 bestaande B2B-klanten als voorstel laten uitwerken (Partnership Agent → B2B Klanten Agent); (4) vóór 1-1-2027 één beachhead kiezen op basis van B2B-omzet per sport, niet op marktomvang; (5) de omzetdoelen 2026/2027 in Strategische Keuzes (€100k/€200k) gelijktrekken met het financiële plan. 3 verdere acties uit de oorspronkelijke notitie zijn onherstelbaar verloren.
+**Gevonden op:** 11 oktober 2026 (koersbepaling), gemigreerd 30 november 2026 uit [[2026-11-23-weekoverzicht]] en `02_Dashboard/_geheugen/denzel-week.md`, nadat de brondetails al verloren waren
 
 ---
 
@@ -258,6 +264,26 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waar:** `/pages/early-access`, `/pages/early-access-bedankt` — Shopify admin
 **Wat:** Bevestigen of dit tijdelijke campagnepagina's zijn (dan `noindex,nofollow`, zoals de bekende `-a`/`-b`-testpagina's) of dat ze een meta description moeten krijgen voor de duur van de campagne.
 **Gevonden op:** 23 november 2026 (regressiecheck)
+
+### [ ] Besluit: homepage-herontwerp (hero-kop, hoofd-CTA-doel, 360°-sectie, kleur bewijssectie) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie)
+**Waarom:** 24 losse besluitpunten over het homepage-herontwerp stonden alleen in de notities `2026-10-13-homepage-redesign` en `2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan`. Beide notities zijn op 29 november 2026 door de bewaartermijn-opruiming verwijderd zónder dat deze beslissing eerder naar deze backlog was gemigreerd — de 23-11-weekoverzicht-routine meldde ten onrechte dat dit al als los backlogpunt stond. De 24 losse besluitpunten zelf zijn daardoor niet meer te raadplegen; alleen deze samenvatting (uit [[2026-11-09-weekoverzicht]], die zelf over enkele dagen ook verdwijnt) is behouden.
+**Waar:** Homepage, werkthema
+**Wat:** Team HÏ Grip kiest een richting voor het homepage-herontwerp (hero-kop, hoofd-CTA-doel, 360°-sectie, kleur van de bewijssectie); zonder nieuwe keuze blijft dit punt liggen. Een nieuw prototype moet mogelijk opnieuw opgebouwd worden, omdat de eerdere afwegingen niet meer gedetailleerd beschikbaar zijn.
+**Gevonden op:** 13-14 oktober 2026 (Website Agent/Design Agent), gemigreerd 30 november 2026 nadat de brondetails al verloren waren
+
+### [ ] Besluit: Blog-SEO-stappenplan (goedgekeurd 2 okt 2026) alsnog uitvoeren (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie)
+**Waarom:** 26 concrete acties (redirects, kapotte links, CTA-wijziging) stonden alleen in de notitie `2026-10-12-blogs-stappenplan`, die op 29 november 2026 door de bewaartermijn-opruiming is verwijderd zonder migratie naar deze backlog (zelfde oorzaak als het punt hierboven). Het plan was al door Lars goedgekeurd (2 okt 2026, zie [[Agent Werk & Kwaliteit Overzicht]]); de uitvoering ligt bij Lars/Shopify-kant en is nooit bevestigd als gedaan.
+**Waar:** Shopify admin (blog-editor, redirects)
+**Wat:** De 26 acties uit het goedgekeurde blog-SEO-plan uitvoeren. De exacte lijst is niet meer te raadplegen (bron verwijderd); alleen het hoofdgids-besluit (`waarom-hi-grip-gripsokken`) en de kernkeuzes staan nog in [[Agent Werk & Kwaliteit Overzicht]], rij 2 oktober 2026. Mogelijk moet de SEO Agent de lijst opnieuw opstellen.
+**Gevonden op:** 2-12 oktober 2026 (Website Agent/SEO Agent, goedgekeurd door Lars 2-10), gemigreerd 30 november 2026 nadat de brondetails al verloren waren
+
+### [ ] Besluit: identiteit van de voordelenpagina vastleggen (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie)
+**Waarom:** Drie besluitpunten (blijft de URL "Wat zijn de voordelen van gripsokken?"; mag "geen blaren" als voordeel-taal blijven staan; sportpagina's alleen linken als ze live staan) stonden alleen in de notitie `2026-10-12-voordelenpagina-analyse`, die op 29 november 2026 door de bewaartermijn-opruiming is verwijderd zonder migratie naar deze backlog (zelfde oorzaak als de twee punten hierboven).
+**Waar:** De voordelenpagina (URL en inhoud nog te bevestigen)
+**Wat:** Team HÏ Grip bevestigt: (1) blijft de huidige URL/titel "Wat zijn de voordelen van gripsokken?"; (2) mag "geen blaren"/"minder kans op blaren" als voordeel-taal blijven staan; (3) sportpagina's vanaf de voordelenpagina alleen linken zodra ze live staan (rugby gaf destijds nog een 404).
+**Gevonden op:** 12 oktober 2026 (Website Agent), gemigreerd 30 november 2026 nadat de brondetails al verloren waren
+
+**Niet gemigreerd, want inmiddels feitelijk afgesloten:** het besluit "EK rugby U18/U20 (Praag)" uit [[2026-11-09-weekoverzicht]] vraagt geen actie meer — het toernooi (7-15 nov 2026) is voorbij en er is nooit een besluit genomen; [[2026-10-27-ek-rugby-u18-u20-plan]] kan als afgesloten beschouwd worden zonder nieuw backlogpunt.
 
 ---
 

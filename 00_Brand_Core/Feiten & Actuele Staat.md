@@ -117,8 +117,11 @@ Bron: besluit van Lars van 25 sep 2026, vastgelegd in [[Performance Grip Socks 2
 | Meta (Ads, Ad Library, pixel) | Meta-koppeling op het info@-account |
 | Live site | Direct ophalen (curl/WebFetch); de cloudomgeving moet netwerktoegang tot higrip.nl hebben |
 
+**Testorders in Shopify** (niet als `test` gemarkeerd, wel tests): #1062, #1063 en #1068 t/m #1071. Laat ze weg uit omzet en bestellingen.
+
 ## Wijzigingslog
 
+- 2026-11-30 — Testorders #1062, #1063, #1068-#1071 vastgelegd (bevestigd door Lars); routines laten ze weg uit omzetcijfers.
 - 2026-11-27 — Claim "Gedragen door spelers van Oranje" toegevoegd (bevestigd door Team HÏ Grip). Materiaal 2.0 volgens de live productpagina: 30% Coolmax · 28% katoen · 25% polyester · 14% nylon · 3% spandex (nog niet tegen het label gecontroleerd).
 - 2026-11-26 — Sectie "Lopende actie" toegevoegd: HÏ Performance Days, "Verdubbel je order" (x2), tot 30-11-2026 23:59, plus de ad-landingspagina's.
 - 2026-11-10 — Packprijzen 2.0 toegevoegd uit de live productpagina: 3-pack €44,95 en 5-pack €69,95, met gratis verzending. Stonden nog niet in dit bestand terwijl ze sinds begin november live zijn.

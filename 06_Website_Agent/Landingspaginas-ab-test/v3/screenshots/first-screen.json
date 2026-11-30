@@ -1,0 +1,368 @@
+{
+ "a-390": {
+  "vh": 844,
+  "vw": 390,
+  "docH": 6166,
+  "hscroll": false,
+  "mainBtn": {
+   "top": 4050,
+   "bottom": 4102,
+   "h": 52,
+   "w": 350
+  },
+  "gal": {
+   "top": 3302,
+   "bottom": 3602,
+   "h": 300,
+   "w": 390
+  },
+  "name": {
+   "top": 3610,
+   "bottom": 3630,
+   "h": 21,
+   "w": 350
+  },
+  "rate": {
+   "top": 3633,
+   "bottom": 3671,
+   "h": 38,
+   "w": 350
+  },
+  "bundle": {
+   "top": 3754,
+   "bottom": 3963,
+   "h": 209,
+   "w": 350
+  },
+  "sizes": {
+   "top": 3996,
+   "bottom": 4040,
+   "h": 44,
+   "w": 350
+  },
+  "koop": {
+   "top": 3302,
+   "bottom": 4454,
+   "h": 1152,
+   "w": 390
+  },
+  "topband": null,
+  "credit": null,
+  "hero": {
+   "top": 34,
+   "bottom": 845,
+   "h": 811,
+   "w": 390
+  },
+  "mainBtnBottomInViewport": 4102,
+  "btnBg": "rgb(10, 10, 10)",
+  "stkBg": "rgb(255, 255, 255)",
+  "font": "Poppins, system-ui, -apple-sys",
+  "fontsOk": true
+ },
+ "a-1280": {
+  "vh": 800,
+  "vw": 1280,
+  "docH": 5978,
+  "hscroll": false,
+  "mainBtn": {
+   "top": 3621,
+   "bottom": 3679,
+   "h": 58,
+   "w": 486
+  },
+  "gal": {
+   "top": 3027,
+   "bottom": 3742,
+   "h": 715,
+   "w": 594
+  },
+  "name": {
+   "top": 3027,
+   "bottom": 3058,
+   "h": 31,
+   "w": 486
+  },
+  "rate": {
+   "top": 3066,
+   "bottom": 3086,
+   "h": 20,
+   "w": 486
+  },
+  "bundle": {
+   "top": 3235,
+   "bottom": 3506,
+   "h": 271,
+   "w": 486
+  },
+  "sizes": {
+   "top": 3551,
+   "bottom": 3603,
+   "h": 52,
+   "w": 486
+  },
+  "koop": {
+   "top": 2995,
+   "bottom": 4069,
+   "h": 1073,
+   "w": 1280
+  },
+  "topband": null,
+  "credit": null,
+  "hero": {
+   "top": 34,
+   "bottom": 801,
+   "h": 767,
+   "w": 1280
+  },
+  "mainBtnBottomInViewport": 3679,
+  "btnBg": "rgb(10, 10, 10)",
+  "stkBg": "rgb(255, 255, 255)",
+  "font": "Poppins, system-ui, -apple-sys",
+  "fontsOk": true
+ },
+ "b-390": {
+  "vh": 844,
+  "vw": 390,
+  "docH": 3483,
+  "hscroll": false,
+  "mainBtn": {
+   "top": 838,
+   "bottom": 890,
+   "h": 52,
+   "w": 350
+  },
+  "gal": {
+   "top": 90,
+   "bottom": 390,
+   "h": 300,
+   "w": 390
+  },
+  "name": {
+   "top": 398,
+   "bottom": 418,
+   "h": 21,
+   "w": 350
+  },
+  "rate": {
+   "top": 421,
+   "bottom": 459,
+   "h": 38,
+   "w": 350
+  },
+  "bundle": {
+   "top": 542,
+   "bottom": 751,
+   "h": 209,
+   "w": 350
+  },
+  "sizes": {
+   "top": 784,
+   "bottom": 828,
+   "h": 44,
+   "w": 350
+  },
+  "koop": {
+   "top": 90,
+   "bottom": 1242,
+   "h": 1152,
+   "w": 390
+  },
+  "topband": null,
+  "credit": null,
+  "hero": null,
+  "mainBtnBottomInViewport": 890,
+  "btnBg": "rgb(10, 10, 10)",
+  "stkBg": "rgb(255, 255, 255)",
+  "font": "Poppins, system-ui, -apple-sys",
+  "fontsOk": true
+ },
+ "b-1280": {
+  "vh": 800,
+  "vw": 1280,
+  "docH": 3806,
+  "hscroll": false,
+  "mainBtn": {
+   "top": 727,
+   "bottom": 785,
+   "h": 58,
+   "w": 486
+  },
+  "gal": {
+   "top": 134,
+   "bottom": 848,
+   "h": 715,
+   "w": 594
+  },
+  "name": {
+   "top": 134,
+   "bottom": 164,
+   "h": 31,
+   "w": 486
+  },
+  "rate": {
+   "top": 172,
+   "bottom": 192,
+   "h": 20,
+   "w": 486
+  },
+  "bundle": {
+   "top": 341,
+   "bottom": 612,
+   "h": 271,
+   "w": 486
+  },
+  "sizes": {
+   "top": 657,
+   "bottom": 709,
+   "h": 52,
+   "w": 486
+  },
+  "koop": {
+   "top": 102,
+   "bottom": 1175,
+   "h": 1073,
+   "w": 1280
+  },
+  "topband": null,
+  "credit": null,
+  "hero": null,
+  "mainBtnBottomInViewport": 785,
+  "btnBg": "rgb(10, 10, 10)",
+  "stkBg": "rgb(255, 255, 255)",
+  "font": "Poppins, system-ui, -apple-sys",
+  "fontsOk": true
+ },
+ "c-390": {
+  "vh": 844,
+  "vw": 390,
+  "docH": 3477,
+  "hscroll": false,
+  "mainBtn": {
+   "top": 832,
+   "bottom": 884,
+   "h": 52,
+   "w": 350
+  },
+  "gal": {
+   "top": 184,
+   "bottom": 384,
+   "h": 200,
+   "w": 390
+  },
+  "name": {
+   "top": 392,
+   "bottom": 412,
+   "h": 21,
+   "w": 350
+  },
+  "rate": {
+   "top": 415,
+   "bottom": 453,
+   "h": 38,
+   "w": 350
+  },
+  "bundle": {
+   "top": 536,
+   "bottom": 745,
+   "h": 209,
+   "w": 350
+  },
+  "sizes": {
+   "top": 778,
+   "bottom": 822,
+   "h": 44,
+   "w": 350
+  },
+  "koop": {
+   "top": 184,
+   "bottom": 1236,
+   "h": 1052,
+   "w": 390
+  },
+  "topband": {
+   "top": 34,
+   "bottom": 162,
+   "h": 128,
+   "w": 390
+  },
+  "credit": {
+   "top": 162,
+   "bottom": 184,
+   "h": 22,
+   "w": 390
+  },
+  "hero": null,
+  "mainBtnBottomInViewport": 884,
+  "btnBg": "rgb(10, 10, 10)",
+  "stkBg": "rgb(255, 255, 255)",
+  "font": "Poppins, system-ui, -apple-sys",
+  "fontsOk": true
+ },
+ "c-1280": {
+  "vh": 800,
+  "vw": 1280,
+  "docH": 3950,
+  "hscroll": false,
+  "mainBtn": {
+   "top": 871,
+   "bottom": 929,
+   "h": 58,
+   "w": 486
+  },
+  "gal": {
+   "top": 278,
+   "bottom": 992,
+   "h": 715,
+   "w": 594
+  },
+  "name": {
+   "top": 278,
+   "bottom": 308,
+   "h": 31,
+   "w": 486
+  },
+  "rate": {
+   "top": 316,
+   "bottom": 336,
+   "h": 20,
+   "w": 486
+  },
+  "bundle": {
+   "top": 485,
+   "bottom": 756,
+   "h": 271,
+   "w": 486
+  },
+  "sizes": {
+   "top": 801,
+   "bottom": 853,
+   "h": 52,
+   "w": 486
+  },
+  "koop": {
+   "top": 246,
+   "bottom": 1319,
+   "h": 1073,
+   "w": 1280
+  },
+  "topband": {
+   "top": 34,
+   "bottom": 224,
+   "h": 190,
+   "w": 1280
+  },
+  "credit": {
+   "top": 224,
+   "bottom": 246,
+   "h": 22,
+   "w": 1200
+  },
+  "hero": null,
+  "mainBtnBottomInViewport": 929,
+  "btnBg": "rgb(10, 10, 10)",
+  "stkBg": "rgb(255, 255, 255)",
+  "font": "Poppins, system-ui, -apple-sys",
+  "fontsOk": true
+ }
+}

@@ -58,28 +58,17 @@ window.HI_RESEARCH = {
    "afgevinkt": false,
    "beheer": null,
    "besluit": true,
-   "body_md": "**Waarom:** Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -6, PGSZ202 -23, PGSZ203 -30, PGSW201 -8, PGSW202 -15, PGSW203 -24 (cijfers 23 nov, ongewijzigd t.o.v. 16 nov). `totalInventory` toont per product 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.\n**Waar:** Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit; Product-schema (`availability`)\n**Wat:** Team HÏ Grip bevestigt de echte voorraadstatus (backorder toestaan, bijbestellen, of verkoop pauzeren) en past de voorraad en/of het schema daarop aan. Claude wijzigt geen voorraad of instellingen.\n**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])",
-   "controle": {
-    "bewijs": "mensenwerk: alleen Lars kan dit besluiten, niet automatisch waar te nemen",
-    "controle": "besluit van Lars nodig over voorraadstatus",
-    "gecontroleerd": "2026-11-24",
-    "methode": "geen",
-    "uitkomst": "handmatig"
-   },
-   "id": "backlog#cff701df",
-   "kop": "Besluit: negatieve voorraad op alle zes 2.0-varianten ondanks InStock-schema (nieuw 16 nov 2026, bevestigd 23 nov 2026)",
+   "body_md": "**Waarom:** Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -7, PGSZ202 -28, PGSZ203 -37, PGSW201 -10, PGSW202 -20, PGSW203 -36 (cijfers 30 nov; op 23 nov nog -6/-23/-30/-8/-15/-24 — het tekort loopt op, niet af, passend bij de Black Friday-piek in sessies/orders deze week). Ook de twee \"Gratis actiepaar\"-producten (verdubbel-app) op de 2.0-varianten staan licht negatief (-1 tot -4). `totalInventory` toont per hoofdproduct nog 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.\n**Waar:** Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit (+ de twee gratis-actiepaar-producten); Product-schema (`availability`)\n**Wat:** Team HÏ Grip bevestigt de echte voorraadstatus (backorder toestaan, bijbestellen, of verkoop pauzeren) en past de voorraad en/of het schema daarop aan. Claude wijzigt geen voorraad of instellingen.\n**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verder verslechterd 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]",
+   "controle": null,
+   "id": "backlog#dbdea34f",
+   "kop": "Besluit: negatieve voorraad op alle zes 2.0-varianten ondanks InStock-schema (nieuw 16 nov 2026, bevestigd 23 + 30 nov 2026)",
    "prioriteit": "P1",
    "prioriteit_effectief": "P1",
-   "uitvoerbaar": {
-    "beoordeeld": "2026-11-24",
-    "claude": "nee",
-    "wat_claude_doet": "niets",
-    "wat_jij_doet": "beslissen over de voorraadstatus (backorder toestaan, bijbestellen of verkoop pauzeren) en voorraad/schema aanpassen in Shopify"
-   },
+   "uitvoerbaar": null,
    "velden": {
-    "Gevonden op": "16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])",
-    "Waar": "Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit; Product-schema (`availability`)",
-    "Waarom": "Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -6, PGSZ202 -23, PGSZ203 -30, PGSW201 -8, PGSW202 -15, PGSW203 -24 (cijfers 23 nov, ongewijzigd t.o.v. 16 nov). `totalInventory` toont per product 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.",
+    "Gevonden op": "16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verder verslechterd 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]",
+    "Waar": "Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit (+ de twee gratis-actiepaar-producten); Product-schema (`availability`)",
+    "Waarom": "Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -7, PGSZ202 -28, PGSZ203 -37, PGSW201 -10, PGSW202 -20, PGSW203 -36 (cijfers 30 nov; op 23 nov nog -6/-23/-30/-8/-15/-24 — het tekort loopt op, niet af, passend bij de Black Friday-piek in sessies/orders deze week). Ook de twee \"Gratis actiepaar\"-producten (verdubbel-app) op de 2.0-varianten staan licht negatief (-1 tot -4). `totalInventory` toont per hoofdproduct nog 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.",
     "Wat": "Team HÏ Grip bevestigt de echte voorraadstatus (backorder toestaan, bijbestellen, of verkoop pauzeren) en past de voorraad en/of het schema daarop aan. Claude wijzigt geen voorraad of instellingen."
    }
   },
@@ -87,29 +76,18 @@ window.HI_RESEARCH = {
    "afgevinkt": false,
    "beheer": null,
    "besluit": false,
-   "body_md": "**Waarom:** De collectiebeschrijving van 222 woorden (RUN 2, 28 sep, bevestigd live 19 okt) staat niet meer op `/collections/gripsokken`, en de pagina linkt niet meer intern naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina — vermoedelijk nam de volledige thema-wissel van begin november dit contentblok niet over. SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind. De huidige SEO-titel is bovendien 61 tekens (1 te lang). Dit viel samen met het verdwijnen van de positieverbetering die RUN 2 liet zien (12,1 → 7,6 in Search Console).\n**Waar:** `/collections/gripsokken` — Shopify admin\n**Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept: als los contentblok of als `descriptionHtml` teruggezet, afhankelijk van hoe het huidige thema collectiebeschrijvingen rendert — een mens kiest en plakt.\n**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])",
-   "controle": {
-    "bewijs": "descriptionHtml van /collections/gripsokken bevat tekst (padel/voetbal/tennis/rugby genoemd) maar nog geen <a>-link naar de sportpaginas; seo.title is nog 61 tekens (1 te lang) - ongewijzigd",
-    "controle": "Zijn de collectiebeschrijving en interne links terug op /collections/gripsokken, en is de SEO-titel ingekort?",
-    "gecontroleerd": "2026-11-30",
-    "methode": "shopify",
-    "uitkomst": "open"
-   },
-   "id": "backlog#5d65bfbd",
-   "kop": "[conversietest] Collectiebeschrijving en interne links op /collections/gripsokken verdwenen (nieuw 16 nov 2026, bevestigd 23 nov 2026)",
+   "body_md": "**Waarom:** De collectiebeschrijving staat op 30 nov wél weer op `/collections/gripsokken` (circa 190 woorden, bevestigd via `descriptionHtml` én op de live pagina) — dat corrigeert de eerdere melding dat ze \"verdwenen\" was. Het is echter niet de aangeleverde versie: de tekst mist nog steeds elke interne link naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina, en bevat het verouderde \"3000+ sporters\" terwijl de bevestigde waarde sinds 11 okt 3500+ is (de homepage gebruikt zelf al correct 3500+). SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind; de titel is nog steeds 61 tekens (1 te lang).\n**Waar:** `/collections/gripsokken` — Shopify admin, `descriptionHtml` + SEO-titel\n**Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links en 3500+) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept blijft open: een mens kiest en plakt de definitieve tekst in `descriptionHtml`.\n**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verduidelijkt 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]",
+   "controle": null,
+   "id": "backlog#c49417a5",
+   "kop": "[conversietest] Collectiebeschrijving op /collections/gripsokken: oude versie live, geen interne links, verouderde \"3000+ sporters\" (nieuw 16 nov 2026, bijgewerkt 30 nov 2026)",
    "prioriteit": "P1",
    "prioriteit_effectief": "P1",
-   "uitvoerbaar": {
-    "beoordeeld": "2026-11-24",
-    "claude": "ja",
-    "wat_claude_doet": "de klaarstaande conceptbeschrijving (161 woorden) en titel (57 tekens) uit het Shopify-logboek seo-routine-logboek §9.2 controleren en klaarzetten",
-    "wat_jij_doet": "het concept controleren en plakken als collectiebeschrijving op /collections/gripsokken in Shopify admin"
-   },
+   "uitvoerbaar": null,
    "velden": {
-    "Gevonden op": "16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])",
-    "Waar": "`/collections/gripsokken` — Shopify admin",
-    "Waarom": "De collectiebeschrijving van 222 woorden (RUN 2, 28 sep, bevestigd live 19 okt) staat niet meer op `/collections/gripsokken`, en de pagina linkt niet meer intern naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina — vermoedelijk nam de volledige thema-wissel van begin november dit contentblok niet over. SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind. De huidige SEO-titel is bovendien 61 tekens (1 te lang). Dit viel samen met het verdwijnen van de positieverbetering die RUN 2 liet zien (12,1 → 7,6 in Search Console).",
-    "Wat": "Een kant-en-klare conceptbeschrijving (161 woorden, met interne links) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept: als los contentblok of als `descriptionHtml` teruggezet, afhankelijk van hoe het huidige thema collectiebeschrijvingen rendert — een mens kiest en plakt."
+    "Gevonden op": "16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verduidelijkt 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]",
+    "Waar": "`/collections/gripsokken` — Shopify admin, `descriptionHtml` + SEO-titel",
+    "Waarom": "De collectiebeschrijving staat op 30 nov wél weer op `/collections/gripsokken` (circa 190 woorden, bevestigd via `descriptionHtml` én op de live pagina) — dat corrigeert de eerdere melding dat ze \"verdwenen\" was. Het is echter niet de aangeleverde versie: de tekst mist nog steeds elke interne link naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina, en bevat het verouderde \"3000+ sporters\" terwijl de bevestigde waarde sinds 11 okt 3500+ is (de homepage gebruikt zelf al correct 3500+). SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind; de titel is nog steeds 61 tekens (1 te lang).",
+    "Wat": "Een kant-en-klare conceptbeschrijving (161 woorden, met interne links en 3500+) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept blijft open: een mens kiest en plakt de definitieve tekst in `descriptionHtml`."
    }
   },
   {
@@ -221,7 +199,7 @@ window.HI_RESEARCH = {
    "afgevinkt": false,
    "beheer": null,
    "besluit": false,
-   "body_md": "**Waarom:** Grens is 12; het gaat om echte product-/sfeerfoto's (o.a. `hp-sh-sok-10`, `hp-sh-sok-20-zwart`, `IMG_0269`, `IMG_0231`, `IMG_0252`, `IMG_0258`, elk 2×), waarschijnlijk door een dubbele `<img>/<source>`-render — niet om decoratieve iconen.\n**Waar:** Homepage, de 6 betrokken afbeeldingen\n**Wat:** Beschrijvende alt-tekst toevoegen (bv. \"HÏ Grip gripsokken 2.0 zwart in actie\").\n**Gevonden op:** 9 november 2026 (regressiecheck)",
+   "body_md": "**Waarom:** Grens is 12; het gaat om echte product-/sfeerfoto's (o.a. `hp-sh-sok-10`, `hp-sh-sok-20-zwart`, `IMG_0269`, `IMG_0231`, `IMG_0252`, `IMG_0258`, elk 2×), waarschijnlijk door een dubbele `<img>/<source>`-render — niet om decoratieve iconen.\n**Waar:** Homepage, de 6 betrokken afbeeldingen\n**Wat:** Beschrijvende alt-tekst toevoegen (bv. \"HÏ Grip gripsokken 2.0 zwart in actie\").\n**Update 30 nov 2026 (regressiecheck):** telling nu 12× `alt=\"\"` op de homepage — weer binnen de grens. Niet zelf afgevinkt (dat doet de actiecontrole); mogelijk door de Black Friday-campagnewisseling verdwenen in plaats van bewust opgelost.\n**Gevonden op:** 9 november 2026 (regressiecheck)",
    "controle": {
     "bewijs": "https://www.higrip.nl/ heeft 85 alt-attributen, 12 leeg - ongewijzigd",
     "controle": "Aantal lege alt-attributen op de homepage",
@@ -302,6 +280,24 @@ window.HI_RESEARCH = {
     "Waar": "Shopify admin → productbeschrijving van Performance Gripsokken (1.0), Performance Gripsokken 2.0 Zwart en 2.0 Wit",
     "Waarom": "Geen van de drie productbeschrijvingen noemt alle kernsporten. De 1.0-beschrijving noemt \"padel, voetbal, hockey, fitness en meer\" (tennis en rugby ontbreken uit de opsomming); de 2.0-beschrijving (zwart én wit) noemt alleen \"tennis, basketbal, fitness en pilates\" — padel (de grootste beachhead) en rugby (sinds deze week een eigen sportpagina) ontbreken volledig. Daarnaast staat er, al sinds de nulmeting van 23 sep gesignaleerd maar nooit als apart punt vastgelegd, nog steeds een `<code>`-tag in de 2.0-beschrijving rond \"Voetbalsokken met grip, ook perfect voor tennis, basketbal, fitness en pilates\" — dat tag rendert doorgaans in een monospace-fallbackfont, in strijd met de harde merkregel \"alleen Poppins\" (CLAUDE.md §4).",
     "Wat": "1.0: \"Geschikt voor padel, voetbal, hockey, fitness en meer\" → \"Geschikt voor padel, voetbal, tennis, rugby, hockey, fitness en meer\". 2.0 (zwart én wit): `<code>`-tag verwijderen en de zin aanvullen tot \"Gripsok met grip, ook perfect voor padel, tennis, rugby, basketbal, fitness en pilates\". Volledige voor/na-HTML in het Shopify-logboek `seo-routine-logboek`, RUN 5."
+   }
+  },
+  {
+   "afgevinkt": false,
+   "beheer": null,
+   "besluit": false,
+   "body_md": "**Waarom:** Via de Shopify Admin API (`media.alt`) heeft het 1.0-product één lege alt-tekst en vier afbeeldingen met exact dezelfde tekst \"HÏ Grip Gripsokken HÏ Grip\" (geen beschrijving van de foto, herhaling van de merknaam). Dat steekt schril af tegen de 2.0-varianten (zwart en wit), die wél unieke, beschrijvende alt-teksten per foto hebben (bijv. \"Sporter draagt zwarte HÏ Grip gripsokken tijdens het voetballen\") — vermoedelijk is de alt-tekstverbetering uit RUN 2 (28 sep) destijds alleen op de 2.0-producten toegepast, niet op het 1.0-product.\n**Waar:** Shopify admin → media van het product Performance Gripsokken (1.0, handle `performance-gripsokken`)\n**Wat:** Per foto een unieke, beschrijvende alt-tekst schrijven (bv. \"HÏ Grip Performance Gripsokken, vooraanzicht\", \"Sporter draagt HÏ Grip gripsokken tijdens het padellen\"), naar het voorbeeld van de 2.0-producten; de lege alt-tekst invullen.\n**Gevonden op:** 30 november 2026 (SEO- en conversietest, auditblok B)",
+   "controle": null,
+   "id": "backlog#442c0a41",
+   "kop": "[conversietest] Productafbeeldingen Performance Gripsokken (1.0): 1 lege alt-tekst + 4× dezelfde keyword-stuffing-alt (nieuw 30 nov 2026)",
+   "prioriteit": "P2",
+   "prioriteit_effectief": "P2",
+   "uitvoerbaar": null,
+   "velden": {
+    "Gevonden op": "30 november 2026 (SEO- en conversietest, auditblok B)",
+    "Waar": "Shopify admin → media van het product Performance Gripsokken (1.0, handle `performance-gripsokken`)",
+    "Waarom": "Via de Shopify Admin API (`media.alt`) heeft het 1.0-product één lege alt-tekst en vier afbeeldingen met exact dezelfde tekst \"HÏ Grip Gripsokken HÏ Grip\" (geen beschrijving van de foto, herhaling van de merknaam). Dat steekt schril af tegen de 2.0-varianten (zwart en wit), die wél unieke, beschrijvende alt-teksten per foto hebben (bijv. \"Sporter draagt zwarte HÏ Grip gripsokken tijdens het voetballen\") — vermoedelijk is de alt-tekstverbetering uit RUN 2 (28 sep) destijds alleen op de 2.0-producten toegepast, niet op het 1.0-product.",
+    "Wat": "Per foto een unieke, beschrijvende alt-tekst schrijven (bv. \"HÏ Grip Performance Gripsokken, vooraanzicht\", \"Sporter draagt HÏ Grip gripsokken tijdens het padellen\"), naar het voorbeeld van de 2.0-producten; de lege alt-tekst invullen."
    }
   },
   {
@@ -1102,9 +1098,9 @@ window.HI_RESEARCH = {
   "telling": {
    "dubbel": 22,
    "gedaan": 32,
-   "handmatig": 289,
-   "ongecontroleerd": 8,
-   "open": 65
+   "handmatig": 288,
+   "ongecontroleerd": 14,
+   "open": 64
   },
   "vandaag_gedaan": [],
   "volgende_run": "dagelijks 05:00"
@@ -2246,7 +2242,7 @@ window.HI_RESEARCH = {
    "toegepast": 0
   }
  },
- "gebouwd": "2026-11-30T05:04:05+00:00",
+ "gebouwd": "2026-11-30T05:13:55+00:00",
  "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 33 notities\n- B2B-en-leveranciers: 2 notities\n- Growth-radar: 17 notities\n- Onderzoek: 8 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 1 notities\n- Routines: 16 notities\n- SEO: 14 notities\n- Social-en-video: 1 notities\n- Website-CRO: 5 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 4 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
   {
@@ -2350,6 +2346,124 @@ window.HI_RESEARCH = {
    "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-30-weekoverzicht.md",
    "vervangt": [],
    "wat_niet_lukte": ""
+  },
+  {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-11-30-seo-conversietest-run-10#67dbe6c1",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Besluit: negatieve 2.0-voorraad is verder opgelopen tijdens de Black Friday-piek (zie backlog) — bevestig echte voorraadstatus",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-11-30-seo-conversietest-run-10#93560d39",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "[conversietest] Collectiebeschrijving `/collections/gripsokken`: aangeleverde 161-woorden-versie (met links + 3500+) plakken (zie backlog)",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-11-30-seo-conversietest-run-10#86171b72",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "[conversietest] Alt-teksten 1.0-product herschrijven, net als de 2.0-varianten (zie backlog)",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# SEO- en conversietest — RUN 10 (30 november 2026)\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nShopify Analytics breekt het patroon van vier omzetloze weken op zes: deze week 957 sessies (vorige 7 dagen 369, +159%), 17 orders en €456,42 omzet (vorige week 1 order/€22,95). De piek wordt duidelijk gedreven door betaalde social (Black Friday-campagne + rugby/voetbal-productcampagnes, landend vooral op `/products/performance-gripsokken-2-0-zwart` en de homepage), niet door organisch zoekverkeer — Search Console was deze week niet beschikbaar om dat te bevestigen. Auditblok B (producten en collecties, roulatie) leverde twee concrete bevindingen op: de collectiebeschrijving van `/collections/gripsokken` is terug, maar het is de oude versie zonder interne links en met het vervallen \"3000+ sporters\" (bevestigde waarde: 3500+); en het 1.0-product heeft nog steeds thin/herhaalde alt-teksten tegenover de rijke alt-teksten van de 2.0-varianten. De negatieve voorraad op alle zes 2.0-varianten (bekend sinds 16 nov) is verder opgelopen, wat extra risicovol is tijdens een omzetpiek.\n\n## Kerncijfers\n- **€456,42** · Omzet laatste 7 dagen (vorige 7 dagen €22,95, +1.790%)\n- **17** · Orders laatste 7 dagen (vorige 7 dagen 1)\n- **957** · Sessies laatste 7 dagen (vorige 7 dagen 369, +159%)\n\n## Acties\n- [ ] P1 · Besluit: negatieve 2.0-voorraad is verder opgelopen tijdens de Black Friday-piek (zie backlog) — bevestig echte voorraadstatus\n- [ ] P2 · [conversietest] Collectiebeschrijving `/collections/gripsokken`: aangeleverde 161-woorden-versie (met links + 3500+) plakken (zie backlog)\n- [ ] P2 · [conversietest] Alt-teksten 1.0-product herschrijven, net als de 2.0-varianten (zie backlog)\n\n## Bevindingen\n\n### 1. Meten: sterk herstel, gedreven door betaalde campagnes\nShopify Analytics (7 vs 7 dagen): sessies 957 (+159%), conversieratio 1,57% (vorige 0,27%), add-to-cart 47 (vorige 11), bereikte checkout 29 (vorige 4), omzet €456,42 (vorige €22,95), 17 orders (vorige 1), gemiddelde orderwaarde €25,67. Sessies per kanaal: social 511 (0% conversie in dit model — vermoedelijk attributievertraging/last-click op direct), direct 378 (1,32%), search 43 (4,65% — hoogste conversie, kleinste volume). Top-landingspagina's: `/products/performance-gripsokken-2-0-zwart` (324), `/` (303), `/products/performance-gripsokken-2-0-wit` (152). UTM-campagnes bevestigen de bron: \"Black Friday campagne\" (fb, 82), \"HG_NL_Rugby_Voetbal_Product_2026-11-20\" (fb+ig, 140), een sok-vergelijkingsadvertentie (fb+ig, 85). Dit is dus een betaalde-social-piek, geen SEO-effect — niet toeschrijven aan een van de lopende SEO-testplannen. Opvallend, niet verder onderzocht: 32 sessies landden op `/password` (buiten scope van deze routine).\n\n### 2. Audit auditblok B (producten en collecties), diep\n- **Collectiebeschrijving `/collections/gripsokken`:** staat weer op de pagina (bevestigd via `descriptionHtml` én de live HTML, circa 190 woorden) — dat corrigeert de eerdere melding (16/23 nov) dat ze \"verdwenen\" was. Het is echter de oude tekst (vergelijkbaar met RUN 2, 28 sep): geen interne links naar de sportpagina's of de vergelijkingspagina, en het verouderde \"3000+ sporters\" terwijl de homepage zelf al correct 3500+ toont. SEO-titel blijft 61 tekens (1 te lang). Backlogpunt bijgewerkt, zie backlog.\n- **Voorraad 2.0-varianten:** via de Shopify Admin API alle zes varianten negatief (PGSZ201 -7, PGSZ202 -28, PGSZ203 -37, PGSW201 -10, PGSW202 -20, PGSW203 -36) — verder opgelopen t.o.v. 23 nov (-6/-23/-30/-8/-15/-24), wat te verwachten is gezien de omzetpiek deze week. Ook de twee \"Gratis actiepaar\"-producten (verdubbel-app) op de 2.0-kleuren staan licht negatief. Product-schema toont nog steeds `InStock`. Backlogpunt (Besluit) bijgewerkt.\n- **Producttype en structuurdata:** alle drie hoofdproducten hebben `productType: \"Gripsokken\"` (niet \"Sportsokken\", zoals RUN 5's concept voorstelde — dat concept lijkt niet volledig doorgevoerd, verder niet onderzocht), en gestructureerde metafields (`google_product_category`, kleur, doelgroep, activiteit, materiaal) voor Google Shopping/AI-agents. Geen `tags` op de hoofdproducten.\n- **Alt-teksten:** de 2.0-producten (zwart/wit) hebben unieke, beschrijvende alt-teksten per foto (bv. \"Sporter draagt zwarte HÏ Grip gripsokken tijdens het voetballen\") — dit is duidelijk de RUN 2-verbetering. Het 1.0-product heeft dat niet: 1 lege alt-tekst en 4 identieke alt-teksten (\"HÏ Grip Gripsokken HÏ Grip\"), geen van alle beschrijvend. Nieuw backlogpunt, zie backlog.\n- Geen nieuwe bevindingen op SEO-titel/meta description van de productpagina's zelf (al schoon, zie module A).\n\n### 3. Evalueren (bestaande testplannen)\n- **Waardebalk (hi-pack-value-bar):** blijft \"te vroeg\" — staat sinds 23 nov herbouwd in het actuele unpublished thema 204029296967, nog niet gepubliceerd door de eigenaar. Geen wijziging deze run.\n- **RUN 2 (SEO-titels/meta/alt-teksten/collectiebeschrijving, live sinds 11 okt):** het evaluatievenster (4-8 weken) is nu 7 weken oud, maar Search Console is deze week niet beschikbaar (zie Wat niet lukte) — label blijft **te weinig data** in plaats van een definitief \"werkt\"/\"werkt niet\". Op de pagina zelf is intussen wel duidelijk dat de collectiebeschrijving en alt-teksten deels teruggevallen zijn op oudere versies (zie boven), wat een schone CTR-evaluatie toch zou vertroebelen.\n- **RUN 5 (productType/GTIN 2.0-varianten):** blijft \"live, te vroeg\"; `productType` staat overigens nog op de oude waarde \"Gripsokken\" (zie boven).\n- **RUN 8/9 (collectiebeschrijving/links):** zie bevinding 2 hierboven — geen \"werkt\"/\"werkt niet\" van toepassing, de content staat simpelweg nog niet in de aangeleverde vorm live.\n\n### Volgende auditblok\nRotatie B → C → D → B: deze run was blok B; volgende run blok C (content en AI-zichtbaarheid).\n\n## Wat niet lukte\n- Search Console-hergebruik (doorwerking van eerder aangepaste pagina's) kon niet: `google_data.py` blijft volledig geblokkeerd door de Bash-privacyplugin (zie de regressiecheck van deze week). Geen alternatieve bron voor GSC-cijfers beschikbaar in deze sessie.\n- GA4-funnel: zelfde blokkade; alleen Shopify Analytics gebruikt voor de meting.\n- `theme_bash` niet gebruikt deze run (geen themawijziging nodig); geen poging gedaan om de Waardebalk te publiceren (dat besluit ligt bij Team HÏ Grip).\n\n## Bronnen\n- Shopify Analytics (ShopifyQL, `run-analytics-query`), 30 nov 2026\n- Shopify Admin GraphQL (producten, varianten, metafields, media), 30 nov 2026\n- `02_Dashboard/_geheugen/seo.md`\n- `02_Dashboard/_backlog/ACTIEBACKLOG.md`\n\n## Aantekeningen",
+   "bron": "routine",
+   "bronbestand": "",
+   "bronbestand_url": null,
+   "categorie": "CRO",
+   "datum": "2026-11-30",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-11-23-seo-conversietest-run-9",
+    "2026-11-30-regressiecheck"
+   ],
+   "id": "2026-11-30-seo-conversietest-run-10",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "Omzet laatste 7 dagen (vorige 7 dagen €22,95, +1.790%)",
+     "verschil": "",
+     "waarde": "€456,42"
+    },
+    {
+     "label": "Orders laatste 7 dagen (vorige 7 dagen 1)",
+     "verschil": "",
+     "waarde": "17"
+    },
+    {
+     "label": "Sessies laatste 7 dagen (vorige 7 dagen 369, +159%)",
+     "verschil": "",
+     "waarde": "957"
+    }
+   ],
+   "kerntitel": "Omzet herstelt sterk (Black Friday); collectiebeschrijving en 2.0-voorraad blijven kapot",
+   "prioriteit": "P1",
+   "routine": "seo-conversietest",
+   "samenvatting": "Shopify Analytics bevestigt een forse omzetpiek (€456,42, 17 orders, was €22,95/1 order) door een actieve Black Friday-/productcampagne — niet door SEO. Auditblok B (producten en collecties) bevestigt dat de collectiebeschrijving terug is maar nog de oude, linkloze versie met verouderde '3000+ sporters' toont, en dat de negatieve 2.0-voorraad verder is opgelopen.",
+   "status": "nieuw",
+   "titel": "SEO- en conversietest — RUN 10 (30 november 2026)",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-30-seo-conversietest-run-10.md",
+   "vervangt": [],
+   "wat_niet_lukte": "- Search Console-hergebruik (doorwerking van eerder aangepaste pagina's) kon niet: `google_data.py` blijft volledig geblokkeerd door de Bash-privacyplugin (zie de regressiecheck van deze week). Geen alternatieve bron voor GSC-cijfers beschikbaar in deze sessie.\n- GA4-funnel: zelfde blokkade; alleen Shopify Analytics gebruikt voor de meting.\n- `theme_bash` niet gebruikt deze run (geen themawijzigi…"
+  },
+  {
+   "acties": [],
+   "body_md": "# SEO-regressiecheck — 30 november 2026\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nGeen afwijkingen deze week. Alle 16 verplichte URL's geven HTTP 200 binnen 1,5s, hebben precies één title en één H1, een correcte canonical en hreflang (en/nl/x-default), en geen `aggregateRating`. De homepage telt nu 12× `alt=\"\"` (grens 12, was 13 vorige week) — terug binnen de limiet, niet zelf afgevinkt. Alle overige bekende afwijkingen (gripsokken-2-0/-2-1, teamorder, het 404-blogartikel, blogs/intern, collections/all, terugbetalingsbeleid, de oude verzend/retour-policies, de u-vorm op verzendbeleid/retourbeleid, higripsportswear.com, schema-push) staan ongewijzigd open.\n\n## Kerncijfers\n- **16 / 16** · Verplichte URL's met HTTP 200, alle onder 1,5s\n- **0** · Pagina's met `aggregateRating` (moet 0 blijven)\n- **12** · `alt=\"\"` op de homepage (grens 12, vorige week 13)\n\n## Bevindingen\n\n### Geen afwijkingen deze week\n\n### Bekend, ongewijzigd open\n- `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1`: nog steeds geen meta description, geen robots-meta. Staat open in de backlog.\n- `/pages/teamorder`: nog steeds geen meta description. Staat open in de backlog.\n- `/blogs/trends/de-twee-grootste-problemen-...`: nog steeds directe 404 zonder redirect; `/blogs/trends` zelf nog steeds leeg (\"Nog geen artikelen. Kom snel terug.\"). Nieuwste artikel blijft `/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen` (lastmod 5 nov, ongewijzigd). Staat open in de backlog.\n- `/blogs/intern`: nog steeds publiek, nog steeds geen `robots`-meta. Staat open in de backlog.\n- `/collections/all`: nog steeds geen meta description. Staat open in de backlog.\n- `/pages/terugbetalingsbeleid`: meta description nog steeds leeg. Staat open in de backlog.\n- `/pages/early-access` en `/pages/early-access-bedankt`: nog steeds geen meta description. Staat open in de backlog.\n- `/pages/verzendbeleid` en `/pages/retourbeleid`: meta descriptions blijven in de u-vorm (\"uw verzending/retour\"). Al bekend tone-of-voice-punt (19 okt), geen nieuw punt.\n- `/policies/shipping-policy` (\"vóór 16:00\") en `/policies/refund-policy` (14 dagen + 25%): nog steeds achter op de bevestigde waarde. Staat open in de backlog.\n- `higripsportswear.com` als hreflang-doel voor 11 EU-landen: ongewijzigd, wacht nog op het Besluit van Lars uit de vorige run.\n- Schema-push (FAQPage op producten ontbreekt, WebSite/ItemList-gaten): ongewijzigd, staat open in de backlog.\n- Collectiepagina `/collections/gripsokken` bevat weer een collectiebeschrijving (was eerder gemeld als verdwenen), maar zonder interne links en met het verouderde \"3000+ sporters\" — bijgewerkt in het bestaande `[conversietest]`-backlogpunt, zie module C.\n\n### Verbeterd (niet door Claude afgevinkt)\nHomepage: 12× `alt=\"\"` (was 13 vorige week, grens 12). Mogelijk door de wissel van Black Friday-campagnebeelden in plaats van een bewuste fix — actiecontrole bevestigt.\n\n### Ongewijzigd (schoon)\n15 van de 16 verplichte URL's hebben geen afwijking op title/meta/H1/canonical/hreflang/schema-basis (Organization + WebSite overal, BreadcrumbList buiten de homepage, ItemList op collectie en sportpagina's, Product/ProductGroup/Offer op productpagina's, FAQPage op homepage/en/sportpagina's). De FAQPage-op-producten-gap is een bekend, al open punt.\n\n### Trend\nGA4 niet beschikbaar deze week (zie Wat niet lukte). Shopify-sessie- en omzettrend staan in module C: duidelijke omzetpiek (€456,42, 17 orders, was €22,95/1 order) door een actieve Black Friday-/productcampagne, niet door SEO.\n\n## Wat niet lukte\n- **`python 02_Dashboard/_tools/google_data.py`** (alle subcommands) blijft volledig geblokkeerd door de Bash-privacyplugin (`cc-plugin-privacy`, service-account-e-mailadres in de scriptbron) — derde week op rij. Geen GA4-sessietrend in deze check; module B (Search Console) kan deze week niet draaien.\n- PageSpeed Insights (publieke API zonder sleutel): HTTP 429 (quotum), net als voorgaande weken.\n- `shopify theme check`: niet geprobeerd, geen lokale thema-map beschikbaar in deze cloudomgeving.\n\n## Bronnen\n- https://www.higrip.nl/sitemap.xml en sub-sitemaps (30 nov 2026)\n- `00_Brand_Core/Feiten & Actuele Staat.md`\n- `02_Dashboard/_geheugen/seo.md`\n- `02_Dashboard/_backlog/ACTIEBACKLOG.md`\n\n## Aantekeningen",
+   "bron": "routine",
+   "bronbestand": "",
+   "bronbestand_url": null,
+   "categorie": "Techniek",
+   "datum": "2026-11-30",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-11-23-regressiecheck",
+    "2026-11-30-seo-conversietest-run-10"
+   ],
+   "id": "2026-11-30-regressiecheck",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "Verplichte URL's met HTTP 200, alle onder 1,5s",
+     "verschil": "",
+     "waarde": "16 / 16"
+    },
+    {
+     "label": "Pagina's met `aggregateRating` (moet 0 blijven)",
+     "verschil": "",
+     "waarde": "0"
+    },
+    {
+     "label": "`alt=\"\"` op de homepage (grens 12, vorige week 13)",
+     "verschil": "",
+     "waarde": "12"
+    }
+   ],
+   "kerntitel": "Geen nieuwe afwijkingen; homepage weer binnen de alt-tekstgrens",
+   "prioriteit": "P3",
+   "routine": "seo-regressiecheck",
+   "samenvatting": "Geen afwijkingen deze week: alle 16 verplichte URL's zijn schoon op title/meta/H1/canonical/hreflang/schema en geen aggregateRating. Alle eerder bekende afwijkingen staan ongewijzigd open, behalve de homepage die weer binnen de limiet van 12 lege alt-teksten valt (was 13).",
+   "status": "nieuw",
+   "titel": "SEO-regressiecheck — 30 november 2026",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-30-regressiecheck.md",
+   "vervangt": [],
+   "wat_niet_lukte": "- **`python 02_Dashboard/_tools/google_data.py`** (alle subcommands) blijft volledig geblokkeerd door de Bash-privacyplugin (`cc-plugin-privacy`, service-account-e-mailadres in de scriptbron) — derde week op rij. Geen GA4-sessietrend in deze check; module B (Search Console) kan deze week niet draaien.\n- PageSpeed Insights (publieke API zonder sleutel): HTTP 429 (quotum), net als voorgaande weken.…"
   },
   {
    "acties": [],
@@ -14362,19 +14476,19 @@ window.HI_RESEARCH = {
  ],
  "stats": {
   "open_per_prioriteit": {
-   "P1": 150,
-   "P2": 178,
+   "P1": 151,
+   "P2": 181,
    "P3": 40
   },
   "per_categorie": {
    "B2B": 1,
-   "CRO": 15,
+   "CRO": 16,
    "Compliance": 1,
    "Merk": 1,
    "Product": 1,
    "SEO": 17,
    "Social": 41,
-   "Techniek": 16
+   "Techniek": 17
   },
   "per_week": [
    {
@@ -14433,12 +14547,12 @@ window.HI_RESEARCH = {
     "week": "2026-W48"
    },
    {
-    "aantal": 2,
+    "aantal": 4,
     "start": "2026-11-30",
     "week": "2026-W49"
    }
   ],
-  "totaal_notities": 93
+  "totaal_notities": 95
  },
  "vault_branch": "HÏ-Grip-Vault-obsidian"
 };

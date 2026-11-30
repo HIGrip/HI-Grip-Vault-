@@ -5,7 +5,7 @@
 **Dit is het enige bestand dat je dagelijks hoeft te openen.**
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
-Laatst bijgewerkt: 30 november 2026 (denzel-week)
+Laatst bijgewerkt: 30 november 2026 (seo)
 Open: 39 · Afgerond: 20
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
@@ -34,17 +34,17 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Let op:** Zodra die beslissing valt, CAPI vanaf dag 1 inrichten — niet pas toevoegen als de eerste campagnes al lopen.
 **Inspanning:** half dagdeel (pixel + CAPI), zodra het ads-platform gekozen is
 
-### [ ] Besluit: negatieve voorraad op alle zes 2.0-varianten ondanks InStock-schema (nieuw 16 nov 2026, bevestigd 23 nov 2026)
-**Waarom:** Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -6, PGSZ202 -23, PGSZ203 -30, PGSW201 -8, PGSW202 -15, PGSW203 -24 (cijfers 23 nov, ongewijzigd t.o.v. 16 nov). `totalInventory` toont per product 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.
-**Waar:** Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit; Product-schema (`availability`)
+### [ ] Besluit: negatieve voorraad op alle zes 2.0-varianten ondanks InStock-schema (nieuw 16 nov 2026, bevestigd 23 + 30 nov 2026)
+**Waarom:** Alle zes 2.0-varianten (zwart en wit, alle drie maten) tonen al minstens sinds 16 november een negatieve voorraad in de Shopify Admin API: PGSZ201 -7, PGSZ202 -28, PGSZ203 -37, PGSW201 -10, PGSW202 -20, PGSW203 -36 (cijfers 30 nov; op 23 nov nog -6/-23/-30/-8/-15/-24 — het tekort loopt op, niet af, passend bij de Black Friday-piek in sessies/orders deze week). Ook de twee "Gratis actiepaar"-producten (verdubbel-app) op de 2.0-varianten staan licht negatief (-1 tot -4). `totalInventory` toont per hoofdproduct nog 0. Tegelijk meldt het Product-schema op de productpagina's nog steeds `InStock` (al los bekend sinds 2 nov) — dat risico op een Google Shopping/Merchant Center-afkeuring (markup zegt op voorraad, werkelijkheid is uitverkocht/backorder) wordt met deze cijfers groter, niet kleiner.
+**Waar:** Shopify admin → voorraadbeheer Performance Gripsokken 2.0 Zwart/Wit (+ de twee gratis-actiepaar-producten); Product-schema (`availability`)
 **Wat:** Team HÏ Grip bevestigt de echte voorraadstatus (backorder toestaan, bijbestellen, of verkoop pauzeren) en past de voorraad en/of het schema daarop aan. Claude wijzigt geen voorraad of instellingen.
-**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])
+**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verder verslechterd 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]
 
-### [ ] [conversietest] Collectiebeschrijving en interne links op /collections/gripsokken verdwenen (nieuw 16 nov 2026, bevestigd 23 nov 2026)
-**Waarom:** De collectiebeschrijving van 222 woorden (RUN 2, 28 sep, bevestigd live 19 okt) staat niet meer op `/collections/gripsokken`, en de pagina linkt niet meer intern naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina — vermoedelijk nam de volledige thema-wissel van begin november dit contentblok niet over. SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind. De huidige SEO-titel is bovendien 61 tekens (1 te lang). Dit viel samen met het verdwijnen van de positieverbetering die RUN 2 liet zien (12,1 → 7,6 in Search Console).
-**Waar:** `/collections/gripsokken` — Shopify admin
-**Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept: als los contentblok of als `descriptionHtml` teruggezet, afhankelijk van hoe het huidige thema collectiebeschrijvingen rendert — een mens kiest en plakt.
-**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd ongewijzigd 23 november 2026 (RUN 9, zie [[2026-11-23-seo-conversietest-run-9]])
+### [ ] [conversietest] Collectiebeschrijving op /collections/gripsokken: oude versie live, geen interne links, verouderde "3000+ sporters" (nieuw 16 nov 2026, bijgewerkt 30 nov 2026)
+**Waarom:** De collectiebeschrijving staat op 30 nov wél weer op `/collections/gripsokken` (circa 190 woorden, bevestigd via `descriptionHtml` én op de live pagina) — dat corrigeert de eerdere melding dat ze "verdwenen" was. Het is echter niet de aangeleverde versie: de tekst mist nog steeds elke interne link naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina, en bevat het verouderde "3000+ sporters" terwijl de bevestigde waarde sinds 11 okt 3500+ is (de homepage gebruikt zelf al correct 3500+). SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind; de titel is nog steeds 61 tekens (1 te lang).
+**Waar:** `/collections/gripsokken` — Shopify admin, `descriptionHtml` + SEO-titel
+**Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links en 3500+) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept blijft open: een mens kiest en plakt de definitieve tekst in `descriptionHtml`.
+**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verduidelijkt 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]
 
 ### [ ] Besluit: B2B-outreach weer aanzetten (stil sinds 30 sep 2026) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie — kritiek verlies)
 **Waarom:** Dit is sinds de koersbepaling van 11 oktober 2026 herhaaldelijk het belangrijkste openstaande besluit genoemd (o.a. geheugenregel 12-10: "B2B-koersbepaling van 11-10 (83% van de omzet uit B2B, outreach stil sinds 30-09) staat nog open bij Lars — belangrijkste besluit van de maand"). De dragende notitie `2026-10-11-omzetgroei-koersbepaling` (8 open acties) is op 29 november 2026 door de bewaartermijn-opruiming verwijderd zónder migratie naar deze backlog — ondanks dat de Denzel-weekoverzicht-routine van 23 november ten onrechte meldde dat dit al als los backlogpunt stond. Van de 8 oorspronkelijke acties zijn er via het weekoverzicht van 23-11 nog 5 bekend (zie hieronder); 3 andere zijn niet meer te achterhalen.
@@ -79,6 +79,7 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waarom:** Grens is 12; het gaat om echte product-/sfeerfoto's (o.a. `hp-sh-sok-10`, `hp-sh-sok-20-zwart`, `IMG_0269`, `IMG_0231`, `IMG_0252`, `IMG_0258`, elk 2×), waarschijnlijk door een dubbele `<img>/<source>`-render — niet om decoratieve iconen.
 **Waar:** Homepage, de 6 betrokken afbeeldingen
 **Wat:** Beschrijvende alt-tekst toevoegen (bv. "HÏ Grip gripsokken 2.0 zwart in actie").
+**Update 30 nov 2026 (regressiecheck):** telling nu 12× `alt=""` op de homepage — weer binnen de grens. Niet zelf afgevinkt (dat doet de actiecontrole); mogelijk door de Black Friday-campagnewisseling verdwenen in plaats van bewust opgelost.
 **Gevonden op:** 9 november 2026 (regressiecheck)
 
 ### [ ] [merchant] Merchant Center koppelen aan de servicesleutel (nieuw 2 nov 2026)
@@ -92,6 +93,12 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waar:** Shopify admin → productbeschrijving van Performance Gripsokken (1.0), Performance Gripsokken 2.0 Zwart en 2.0 Wit
 **Wat:** 1.0: "Geschikt voor padel, voetbal, hockey, fitness en meer" → "Geschikt voor padel, voetbal, tennis, rugby, hockey, fitness en meer". 2.0 (zwart én wit): `<code>`-tag verwijderen en de zin aanvullen tot "Gripsok met grip, ook perfect voor padel, tennis, rugby, basketbal, fitness en pilates". Volledige voor/na-HTML in het Shopify-logboek `seo-routine-logboek`, RUN 5.
 **Gevonden op:** 19 oktober 2026 (SEO- en conversietest, auditblok B)
+
+### [ ] [conversietest] Productafbeeldingen Performance Gripsokken (1.0): 1 lege alt-tekst + 4× dezelfde keyword-stuffing-alt (nieuw 30 nov 2026)
+**Waarom:** Via de Shopify Admin API (`media.alt`) heeft het 1.0-product één lege alt-tekst en vier afbeeldingen met exact dezelfde tekst "HÏ Grip Gripsokken HÏ Grip" (geen beschrijving van de foto, herhaling van de merknaam). Dat steekt schril af tegen de 2.0-varianten (zwart en wit), die wél unieke, beschrijvende alt-teksten per foto hebben (bijv. "Sporter draagt zwarte HÏ Grip gripsokken tijdens het voetballen") — vermoedelijk is de alt-tekstverbetering uit RUN 2 (28 sep) destijds alleen op de 2.0-producten toegepast, niet op het 1.0-product.
+**Waar:** Shopify admin → media van het product Performance Gripsokken (1.0, handle `performance-gripsokken`)
+**Wat:** Per foto een unieke, beschrijvende alt-tekst schrijven (bv. "HÏ Grip Performance Gripsokken, vooraanzicht", "Sporter draagt HÏ Grip gripsokken tijdens het padellen"), naar het voorbeeld van de 2.0-producten; de lege alt-tekst invullen.
+**Gevonden op:** 30 november 2026 (SEO- en conversietest, auditblok B)
 
 ### [ ] Besluit: iDEAL als betaalmethode op de productpagina (nieuw 9 nov 2026)
 **Waarom:** SEO- en conversietest (auditblok D, conversie): de betaalicoon-rij op de productpagina toont Amex, Apple Pay, Google Pay, Klarna, Maestro, PayPal en Visa — geen iDEAL, geen Wero. Voor een Nederlandse webshop is iDEAL normaal de meest gebruikte betaalmethode; het ontbreken van het icoon (of van de methode zelf) is een gemiste vertrouwenscue op het conversiemoment.

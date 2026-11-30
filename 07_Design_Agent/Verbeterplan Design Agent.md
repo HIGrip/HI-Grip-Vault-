@@ -46,7 +46,7 @@ bijgewerkt: 2026-11-30
 
 ### Vaste eisen en skills (Lars, 30-11-2026)
 - **Atleet of sok altijd centraal** en **altijd origineel, kunst die de scroll stopt**: vastgelegd in [[Design DNA]].
-- Skills die al geïnstalleerd zijn en nu verplicht in [[Creatieve loop]] stap 3 staan: `design-taste-frontend`, `high-end-visual-design`, `gpt-taste`, `stitch-design-taste`, `higgsfield-product-photoshoot`.
+- Skills die verplicht in [[Creatieve loop]] stap 3 staan: `design-taste-frontend`, `high-end-visual-design`, `gpt-taste`, `stitch-design-taste`. Sinds 30-11-2026 ook echt geïnstalleerd in het Hermes-profiel `design` (daarvoor alleen in Claude Code). `higgsfield-product-photoshoot` is uit de loop gehaald (besluit Lars 30-11-2026: API en credits).
 - **Impeccable** (pbakaus/impeccable, 119k sterren, Apache 2.0) geïnstalleerd 30-11-2026 op akkoord Lars; code gelezen: browserscripts praten alleen met localhost, de engine wordt van GitHub-releases gehaald en tegen een sha256-lijst gecontroleerd. Gebruik: `/impeccable critique` en `bolder` als smaaktoets en om saai werk gedurfder te maken. Overige gevonden anti-slop-skills (1 tot 5 sterren) bewust niet geïnstalleerd.
 
 ## Succes meten

@@ -104,9 +104,9 @@ def reviews():
 def features():
     items = [
         ('d-wit-grip.jpg', 'Gripzones onder de witte HÏ Grip-sok', 'Siliconen gripzones', 'Op de drukpunten van je voet. Je voet blijft staan in je schoen.'),
-        ('d-wit-rib.jpg', 'Geribde schacht van de witte HÏ Grip-sok', 'Compressie 15–20 mmHg', 'Ondersteunt de doorbloeding tijdens inspanning.'),
-        ('d-wit-mesh.jpg', 'Ademend mesh-vlak op de wreef van de witte sok', 'Coolmax 30%', 'Voert vocht direct af van de huid.'),
-        ('d-wit-hiel.jpg', 'Hiel en voet van de witte sok, naadloos gebreid', 'Naadloos', 'Rondom gebreid zonder stiksels.'),
+        ('d-wit-rib.jpg', 'Geribde schacht van de witte HÏ Grip-sok', 'Compressie 15–20 mmHg', 'Steviger om je kuit.'),
+        ('d-wit-mesh.jpg', 'Ademend mesh-vlak op de wreef van de witte sok', 'Coolmax 30%', 'Voert vocht af van je huid.'),
+        ('d-wit-hiel.jpg', 'Gedempte voet en hiel van de witte sok', 'Naadloos en gedempt', 'Geen naden die schuren, extra laag onder je hiel.'),
     ]
     f = ''.join(f'<figure><img src="assets/{i}" alt="{a}" loading="lazy" width="600" height="600"><b>{t}</b><span>{s}</span></figure>' for i, a, t, s in items)
     return f'''<section class="sec" aria-label="Wat je krijgt"><div class="wrap"><h2 class="hl h2 sec__h">Wat je krijgt</h2><div class="ft">{f}</div></div></section>'''
@@ -124,7 +124,7 @@ def science():
 
 def compare():
     rows = ''.join(f'<tr><td>{r}</td><td class="hi y">{CHECK}</td><td class="n">{CROSS}</td></tr>' for r in
-                   ['Siliconen gripzones', 'Compressie 15–20 mmHg', 'Coolmax 30%', 'Naadloos'])
+                   ['Siliconen gripzones', 'Compressie 15–20 mmHg', 'Coolmax 30%'])
     return f'''<section class="sec" aria-label="Vergelijking"><div class="wrap"><h2 class="hl h2 sec__h">HÏ Grip 2.0<em>of een gewone sok</em></h2><table class="vs"><thead><tr><th></th><th class="hi">HÏ Grip 2.0</th><th>Gewone sok</th></tr></thead><tbody>{rows}</tbody></table></div></section>'''
 
 

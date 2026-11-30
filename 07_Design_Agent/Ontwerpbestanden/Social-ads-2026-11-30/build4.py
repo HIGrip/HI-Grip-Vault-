@@ -14,38 +14,32 @@ body{width:%dpx;height:%dpx;overflow:hidden;background:#0A0A0A;position:relative
 .cta:after{content:"";display:inline-block;width:10px;height:10px;border-right:3px solid #0A0A0A;border-top:3px solid #0A0A0A;transform:rotate(45deg);margin-left:12px;margin-bottom:2px}
 </style></head><body>%s</body></html>'''
 P={}
-P['01_tennis_beweegt_4x5']=(1080,1350,"""
-<img class="abs" src="src/r1.jpg" style="inset:0">
-<div class="abs" style="inset:0;background:radial-gradient(ellipse at 40% 80%,transparent 40%,rgba(0,0,0,.55))"></div>
-<div class="abs big" style="left:40px;top:170px;font-size:150px;text-shadow:0 6px 30px rgba(0,0,0,.45)">ALLES<br>BEWEEGT.</div>
-<div class="abs big" style="left:40px;top:480px;font-size:150px;text-shadow:0 6px 30px rgba(0,0,0,.45)">JE VOET<br><span style="color:#FF6A00">NIET.</span></div>
-<div class="abs mic" style="left:44px;bottom:60px;color:#ccc">TENNIS · PERFORMANCE GRIP SOCKS 2.0</div>
+P['01_voetbal_beweegt_4x5']=(1080,1350,"""
+<img class="abs" src="src/s1.jpg" style="inset:0">
+<div class="abs" style="inset:0;background:linear-gradient(transparent 55%,rgba(10,10,10,.85))"></div>
+<div class="abs big" style="left:40px;bottom:225px;font-size:110px">ALLES BEWEEGT.</div>
+<div class="abs big" style="left:40px;bottom:115px;font-size:110px">JE VOET <span class="v">NIET.</span></div>
+<div class="abs mic" style="left:44px;bottom:60px;color:#bbb">VOETBAL · PERFORMANCE GRIP SOCKS 2.0</div>
 <img class="logo" src="src/wordmark-wit.png" style="left:44px;top:50px">""")
-P['02_gadoor_voetbal_4x5']=(1080,1350,"""
-<img class="abs" src="src/r2.jpg" style="inset:0">
-<div class="abs" style="left:-200px;right:-200px;bottom:40px;height:640px;perspective:600px">
- <div class="big" style="transform:rotateX(62deg);transform-origin:bottom;text-align:center;font-size:200px;line-height:.9;color:#fff;opacity:.92;mix-blend-mode:screen">GA DOOR<br>WAAR ANDEREN<br><span style="color:#CCFF00">STOPPEN.</span></div></div>
-<div class="abs mic" style="right:44px;top:60px;color:#ddd">VOETBAL · WIT 2.0</div>
+P['02_rugby_gadoor_4x5']=(1080,1350,"""
+<img class="abs" src="src/s2.jpg" style="inset:0">
+<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(10,10,10,.75),transparent 60%)"></div>
+<div class="abs big" style="left:40px;bottom:330px;font-size:190px">GA<br>DOOR</div>
+<div class="abs big" style="left:44px;bottom:130px;font-size:72px">WAAR ANDEREN<br>STOPPEN<span style="color:#E10600">.</span></div>
+<div class="abs mic" style="left:44px;bottom:70px;color:#ccc">RUGBY · RC EEMLAND</div>
 <img class="logo" src="src/wordmark-wit.png" style="left:44px;top:50px">""")
-P['03_hud_voetbal_4x5']=(1080,1350,"""
-<img class="abs" src="src/q3.jpg" style="left:0;top:0">
+P['03_hud_rugby_4x5']=(1080,1350,"""
+<img class="abs" src="src/s3.jpg" style="left:0;top:0">
 <div class="abs" style="left:0;top:0;width:1080px;height:900px;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:54px 54px"></div>
-<div class="abs" style="left:235px;top:470px;width:140px;height:210px;border:3px solid #CCFF00"></div>
-<div class="abs mic v" style="left:235px;top:432px;font-size:17px">[ STANDBEEN ] GRIP</div>
-<div class="abs" style="left:375px;top:600px;width:230px;height:2px;background:#CCFF00"></div>
-<div class="abs mic" style="left:615px;top:585px;font-size:17px">μ 0,60 → 1,17</div>
+<div class="abs" style="left:440px;top:290px;width:300px;height:420px;border:3px solid #CCFF00"></div>
+<div class="abs mic v" style="left:440px;top:722px;font-size:17px">[ AFZET ] GRIP</div>
+<div class="abs" style="left:740px;top:500px;width:120px;height:2px;background:#CCFF00"></div>
+<div class="abs mic" style="left:870px;top:485px;font-size:17px">μ 0,60 → 1,17</div>
 <div class="abs big" style="left:40px;top:830px;font-size:210px">+95%</div>
 <div class="abs big" style="left:44px;top:1010px;font-size:74px">MEER GRIP.</div>
 <div class="abs" style="left:44px;top:1110px;width:760px;font-size:17px;line-height:1.45;color:#909194">Wetenschappelijk aangetoond: gripsokken verhogen de statische wrijvingscoëfficiënt van 0,60 naar 1,17 — 95% meer grip (Apps et al. 2022)</div>
 <div class="cta" style="right:44px;bottom:50px">SHOP NU</div>
 <img class="logo" src="src/wordmark-wit.png" style="left:44px;bottom:60px">""")
-P['04_rugby_eemland_9x16']=(1080,1920,"""
-<img class="abs" src="src/r4.jpg" style="left:0;top:520px">
-<div class="abs" style="left:0;top:520px;width:1080px;height:1080px;background:linear-gradient(#0A0A0A,transparent 18%,transparent 78%,#0A0A0A)"></div>
-<div class="abs big" style="left:40px;top:250px;font-size:230px">GA DOOR</div>
-<div class="abs big" style="left:40px;top:1470px;font-size:104px">WAAR ANDEREN<br>STOPPEN<span style="color:#E10600">.</span></div>
-<div class="abs mic" style="left:44px;top:1720px;color:#bbb">RUGBY · RC EEMLAND · WIT 2.0</div>
-<img class="logo" src="src/wordmark-wit.png" style="left:44px;top:150px;width:170px">""")
 P['05_x2_ad_4x5']=(1080,1350,"""
 <img class="abs" src="src/q5.jpg" style="left:0;top:0">
 <div class="abs" style="left:0;top:760px;width:1080px;height:320px;background:linear-gradient(transparent,#0A0A0A)"></div>

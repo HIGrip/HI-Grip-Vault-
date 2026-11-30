@@ -1,20 +1,20 @@
-/* HÏ Grip ad-landingspagina A/B-test v4: gedrag (preview). Gesimuleerde winkelmand, geen Shopify. */
+/* HÏ Grip ad-landingspagina A/B-test v5: gedrag (preview). Gesimuleerde winkelmand, geen Shopify. */
 (function(){
 'use strict';
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var eur=function(n){return '€'+n.toFixed(2).replace('.',',')};
 /* prijzen en voordeel: 00_Brand_Core/Feiten & Actuele Staat.md (packs 2.0, gratis verzending vanaf €35, €4,50 verzending) */
-var P={1:{l:'1-pack',pairs:1,price:17.95},3:{l:'3-pack',pairs:3,price:44.95,was:53.85,save:'€9,- korting'},5:{l:'5-pack',pairs:5,price:69.95,was:89.75,save:'€20,- korting'}};
+var P={1:{l:'1 paar',pairs:1,price:17.95},3:{l:'3-pack',pairs:3,price:44.95,was:53.85,save:'€9,- korting'},5:{l:'5-pack',pairs:5,price:69.95,was:89.75,save:'€20,- korting'}};
 var FREE=35,SHIP=4.5;
 
 /* galerij: per variant een eigen volgorde, alleen dit verschilt tussen A, B en C.
-   [bestand, alt, natuurlijke breedte, cover?, credit?]. pack/back/det bestaan per kleur. */
+   [bestand, alt, natuurlijke breedte, cover?, credit?, object-position?]. pack/back/det bestaan per kleur. */
 var V=document.body.dataset.v||'b';
 var IM={
- team:['oranje-team.webp','Rugbyspelers van Oranje in oranje shirts op het veld',1600,1,'Teamfoto: Rugby-Shots'],
- trap:['v-trap.webp','Voetballer in witte HÏ Grip-sokken raakt de bal op kunstgras',1000,1],
- zool:['vb-zool-bal.webp','Voetballer laat de gripzones onder zijn witte sok zien, voet op de bal',1000,1],
- trapz:['g-trap-zwart.webp','Zwarte HÏ Grip-sokken in voetbalschoenen tijdens een trap',900,1],
+ team:['oranje-team.webp','Rugbyspelers van Oranje in oranje shirts op het veld',1600,1,'Teamfoto: Rugby-Shots','45% 30%'],
+ trap:['v-trap.webp','Voetballer in witte HÏ Grip-sokken raakt de bal op kunstgras',1000,1,'','45% 40%'],
+ zool:['vb-zool-bal.webp','Voetballer laat de gripzones onder zijn witte sok zien, voet op de bal',1000,1,'','50% 55%'],
+ trapz:['g-trap-zwart.webp','Zwarte HÏ Grip-sokken in voetbalschoenen tijdens een trap',900,1,'','50% 50%'],
  packwit:['pack3-wit.webp','3-pack witte Performance Gripsokken 2.0',900],
  backwit:['p-wit-achter.webp','Witte HÏ Grip-sok met gripzones onder de voet',1000],
  detwit:['d-wit-grip.webp','Detail van het grippatroon onder de witte sok',815],
@@ -23,28 +23,29 @@ var IM={
  detzwart:['d-zwart-grip.webp','Detail van het grippatroon onder de zwarte sok',815]
 };
 var ORD={
- a:{wit:['team','pack','trap','back','det','zool'],zwart:['team','pack','trapz','back','det']},
- b:{wit:['pack','trap','back','det','zool'],zwart:['pack','trapz','back','det']},
+ a:{wit:['trap','pack','back','det','zool'],zwart:['trapz','pack','back','det']},
+ b:{wit:['back','pack','trap','det','zool'],zwart:['back','pack','trapz','det']},
  c:{wit:['pack','team','back','trap','det','zool'],zwart:['pack','team','back','trapz','det']}
 };
 function gl(color){return ORD[V][color].map(function(k){return IM[k]||IM[k+color]})}
 
 var S={pack:3,color:'wit',size:'',cart:[]};
 var CN={wit:'Wit',zwart:'Zwart'};
-var open=null,lastFocus=null;
+var open=null,lastFocus=null,opener=null;
 
 /* ---------- galerij ---------- */
 var track=$('#galT'),dots=$('#galD'),thumbs=$('#galTh');
 function buildGal(){
   var L=gl(S.color);
-  track.innerHTML=L.map(function(g,i){return '<figure class="gal__s'+(g[3]?' cover':'')+'"><img src="assets/'+g[0]+'" alt="'+g[1]+'" decoding="async" '+(i===0?'fetchpriority="high"':'loading="lazy"')+' width="1000" height="800" style="--nw:'+g[2]+'">'+(g[4]?'<figcaption>'+g[4]+'</figcaption>':'')+'</figure>'}).join('');
+  track.innerHTML=L.map(function(g,i){return '<figure class="gal__s'+(g[3]?' cover':'')+'"><img src="assets/'+g[0]+'" alt="'+g[1]+'" decoding="async" '+(i===0?'fetchpriority="high"':'loading="lazy"')+' width="1000" height="800" style="--nw:'+g[2]+(g[5]?';object-position:'+g[5]:'')+'">'+'</figure>'}).join('');
   dots.innerHTML=L.map(function(g,i){return '<i'+(i===0?' class="on"':'')+'></i>'}).join('');
   thumbs.innerHTML=L.map(function(g,i){return '<button type="button" data-i="'+i+'" aria-label="Foto '+(i+1)+'"'+(i===0?' class="on"':'')+'><img src="assets/'+g[0]+'" alt="" loading="lazy" width="120" height="120"></button>'}).join('');
-  track.scrollLeft=0;
+  track.scrollLeft=0;galCredit();
 }
+function galCredit(){var L=gl(S.color),g=L[Math.max(0,Math.min(L.length-1,galIdx()))],c=$('#galC');if(c)c.textContent=g&&g[4]?g[4]:''}
 function slideW(){var s=track.querySelector('.gal__s');if(!s)return 1;var gap=parseFloat(getComputedStyle(track).columnGap)||0;return s.offsetWidth+gap}
 function galIdx(){return Math.round(track.scrollLeft/slideW())}
-track.addEventListener('scroll',function(){var i=galIdx();$$('i',dots).forEach(function(d,j){d.classList.toggle('on',i===j)});$$('button',thumbs).forEach(function(d,j){d.classList.toggle('on',i===j)})},{passive:true});
+track.addEventListener('scroll',function(){var i=galIdx();galCredit();$$('i',dots).forEach(function(d,j){d.classList.toggle('on',i===j)});$$('button',thumbs).forEach(function(d,j){d.classList.toggle('on',i===j)})},{passive:true});
 thumbs.addEventListener('click',function(e){var b=e.target.closest('button');if(b)track.scrollTo({left:b.dataset.i*slideW(),behavior:'smooth'})});
 
 /* ---------- koopblok ---------- */
@@ -78,17 +79,17 @@ function add(btn){
   $$('[data-cta]').forEach(function(b){b.classList.add('ok');b.dataset.t=b.innerHTML;b.innerHTML='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Toegevoegd'});
   setTimeout(function(){$$('[data-cta]').forEach(function(b){b.classList.remove('ok');if(b.dataset.t)b.innerHTML=b.dataset.t});openDrawer()},520);
 }
-$$('[data-cta]').forEach(function(b){b.addEventListener('click',function(e){if(b.type==='submit')return;e.preventDefault();add(b)})});
+$$('[data-cta]').forEach(function(b){b.addEventListener('click',function(e){opener=b;if(b.type==='submit')return;e.preventDefault();add(b)})});
 
 /* ---------- lades ---------- */
 var ov=$('#ov'),sheet=$('#sheet'),drw=$('#drw');
-function show(el){lastFocus=document.activeElement;open=el;ov.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.classList.add('lock');var f=el.querySelector('button');if(f)setTimeout(function(){f.focus({preventScroll:true})},60);updSticky()}
-function hide(){if(!open)return;open.classList.remove('on');open.setAttribute('aria-hidden','true');ov.classList.remove('on');document.body.classList.remove('lock');open=null;if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true});updSticky()}
+function show(el){lastFocus=opener||document.activeElement;open=el;ov.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.classList.add('lock');var f=el.querySelector('button');if(f)setTimeout(function(){f.focus({preventScroll:true})},60);updSticky()}
+function hide(){if(!open)return;open.classList.remove('on');open.setAttribute('aria-hidden','true');ov.classList.remove('on');document.body.classList.remove('lock');open=null;updSticky();if(lastFocus&&lastFocus.focus){var t=lastFocus;lastFocus=null;opener=null;setTimeout(function(){t.focus({preventScroll:true})},0)}}
 function openSheet(){show(sheet)}
 function openDrawer(){if(open)hide();show(drw)}
 ov.addEventListener('click',hide);
 $$('[data-close]').forEach(function(b){b.addEventListener('click',hide)});
-$$('[data-open-cart]').forEach(function(b){b.addEventListener('click',openDrawer)});
+$$('[data-open-cart]').forEach(function(b){b.addEventListener('click',function(){opener=b;openDrawer()})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
 $('#sheetS').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
@@ -121,27 +122,34 @@ $('#drwB').addEventListener('click',function(e){
   renderCart();
 });
 
-/* ---------- vaste knop (zelfde regels als v3) ----------
-   - nooit zichtbaar zolang enig deel van #koop in beeld is (IntersectionObserver plus rect-check)
-   - nooit zichtbaar zolang de hoofdknop in beeld is
-   - pas zichtbaar nadat de hoofdknop boven uit beeld is gescrold; verdwijnt direct (geen slide-out) */
-var stk=$('#stk'),pend=false,koopEl=$('#koop'),koopIO=false;
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){koopIO=es[es.length-1].isIntersecting;updSticky()},{threshold:0}).observe(koopEl)}
+/* ---------- vaste knop (v5) ----------
+   Regel: op elk scrollpunt is de hoofdknop (minstens 60% in beeld) of de vaste knop zichtbaar.
+   De vaste knop verschijnt alleen als de hoofdknop niet in beeld is EN #koop volledig boven de vaste balk ligt
+   (koop.bottom <= viewport - hoogte balk), dus hij overlapt #koop nooit. Verdwijnt direct (geen slide-out). */
+var stk=$('#stk'),pend=false,koopEl=$('#koop');
+function btnVisible(){var h=window.innerHeight,r=$('#mainBtn').getBoundingClientRect();var vis=Math.min(r.bottom,h)-Math.max(r.top,0);return vis>=r.height*0.6}
 function stickyShould(){
   if(open)return false;
-  var h=window.innerHeight,k=koopEl.getBoundingClientRect();
-  if(koopIO||(k.bottom>0&&k.top<h))return false;
-  var mains=$$('[data-main]');
-  for(var i=0;i<mains.length;i++){var r=mains[i].getBoundingClientRect();if(r.bottom>0&&r.top<h)return false}
-  return $('#mainBtn').getBoundingClientRect().bottom<=0;
+  if(btnVisible())return false;
+  var h=window.innerHeight,k=koopEl.getBoundingClientRect(),sh=stk.offsetHeight||72;
+  return k.bottom<=h-sh;
 }
 function updSticky(){pend=false;var on=stickyShould();stk.classList.toggle('on',on);stk.setAttribute('aria-hidden',on?'false':'true');$('button',stk).tabIndex=on?0:-1}
 function qUpd(){if(!pend){pend=true;requestAnimationFrame(updSticky)}}
 window.addEventListener('scroll',qUpd,{passive:true});window.addEventListener('resize',qUpd);
 /* de sterrenregel opent de reviews-uitklapper */
 $$('a[href="#reviews"]').forEach(function(a){a.addEventListener('click',function(e){var d=$('#reviews');if(d){e.preventDefault();d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})}})});
-/* levertijd bij de knop (zoals v1.8): vandaag besteld gaat uiterlijk de eerstvolgende werkdag de deur uit (vr: maandag, za: dinsdag, zo: dinsdag). Feiten: binnen 1 werkdag verzonden */
-(function(){var dn=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'],d=new Date(),wd=d.getDay(),add=wd===5?3:wd===6?3:wd===0?2:1,n=new Date(d);n.setDate(d.getDate()+add);
-  var s=$('#shipLine');if(s)s.innerHTML='Bestel je nu, dan gaat je pakket <b>uiterlijk '+dn[n.getDay()]+'</b> de deur uit en heb je ze snel in huis'})();
+/* levertijd bij de knop: Feiten zegt "binnen 1 werkdag verzonden". Eerstvolgende werkdag na vandaag, met overslaan van weekend en NL-feestdagen. */
+function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return new Date(y,mo-1,da)}
+function addD(d,n){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);return x}
+function key(d){return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+function holidays(y){var e=easter(y),k=new Date(y,3,27);if(k.getDay()===0)k=new Date(y,3,26);
+  return [new Date(y,0,1),addD(e,1),k,addD(e,39),addD(e,50),new Date(y,11,25),new Date(y,11,26)].map(key)}
+function isWork(d){var w=d.getDay();return w!==0&&w!==6&&holidays(d.getFullYear()).indexOf(key(d))<0}
+function shipDay(now){var d=addD(now,1);while(!isWork(d))d=addD(d,1);return d}
+function shipText(now){var dn=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'],s=shipDay(now),t=addD(now,1);
+  return 'Vandaag besteld, '+(key(s)===key(t)?'morgen':dn[s.getDay()])+' verzonden.'}
+window.__shipText=shipText;
+(function(){var s=$('#shipLine');if(s)s.textContent=shipText(new Date())})();
 buildGal();sync();renderCart();updSticky();
 })();

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bouwt de 3 A/B-previews v4 in compacte productpagina-volgorde (galerij, naam, koopblok, uitklappers,
+"""Bouwt de 3 A/B-previews v5 in compacte productpagina-volgorde (galerij, naam, koopblok, uitklappers,
 uitleg-beeld, gedragen door sporters, vertrouwensstrook, service). Lokaal, niets in Shopify.
 Test-as, alleen dit verschilt:
   A: galerij begint met sfeerbeeld (Oranje-team), merkzin als subtitel, sporters direct onder het koopblok + 2 regels merkverhaal
@@ -10,7 +10,7 @@ Draai: python build.py (in deze map)."""
 import hashlib, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-V = '4'
+V = '5'
 
 # Trustpilot: EEN variabele. Feiten r.103: 4,6 (21 reviews op 5-11). Live toonde 30-11: 4,5 · 14 = open besluit Lars.
 TP_SCORE = 4.6
@@ -96,14 +96,15 @@ SUBS = {
     'c': 'Gripsokken voor voetbal, rugby en padel. Gedragen door spelers van Oranje.',
 }
 RATE = f'<a href="#reviews" class="rate">{STARS}<span><b>{TP_TXT}</b> · {TP_COUNT} reviews op Trustpilot</span></a>'
+QUOTE = '<p class="rq"><q>De sokken zitten echt super lekker!</q> <span>Lydia, Trustpilot</span></p>'
 
 
 def buy_block(v):
     return f'''<section class="buy" id="koop" aria-label="Product en koopblok">
 <div class="buy__g">
-<div class="gal"><div class="gal__t" id="galT" tabindex="0" aria-label="Productfoto's en sfeerbeelden"></div><div class="gal__d" id="galD" aria-hidden="true"></div><div class="gal__th" id="galTh"></div></div>
+<div class="gal"><div class="gal__t" id="galT" tabindex="0" aria-label="Productfoto's en sfeerbeelden"></div><div class="gal__d" id="galD" aria-hidden="true"></div><p class="gal__c" id="galC"></p><div class="gal__th" id="galTh"></div></div>
 <div class="panel">
-<div class="ph"><h1 class="name">Performance Gripsokken 2.0</h1><p class="sub" data-sub>{SUBS[v]}</p>{RATE}<p class="desc">{DESC}</p></div>
+<div class="ph"><h1 class="name">Performance Gripsokken 2.0</h1><p class="sub" data-sub>{SUBS[v]}</p>{RATE}{QUOTE}<p class="desc">{DESC}</p></div>
 {form_html()}
 </div>
 </div>
@@ -155,7 +156,7 @@ def science():
 
 # Atleten uit v1.8 (goedgekeurd). Alleen "Oranje", geen teamnaam (Feiten r.105).
 TILES = [
-    ('oranje-team-a.webp', 'Rugbyspelers van Oranje in oranje shirts op het veld', 'Oranje', 'Teamfoto: Rugby-Shots', 800, 1000),
+    ('oranje-team-a.webp', 'Rugbyspelers van Oranje in oranje shirts op het veld', 'Oranje', '', 800, 1000),
     ('atleet-1.webp', 'Portret van rugbyspeler Vikas Meijer in een oranje shirt', 'Vikas Meijer', 'Flyhalf · Oranje', 560, 700),
     ('atleet-2.webp', 'Portret van rugbyspeler Mike Hansen in een oranje shirt', 'Mike Hansen', 'Voorwaarts · Oranje', 480, 600),
     ('sp-voetbal2.webp', 'Voetballer in een explosieve beweging op het veld', 'Voetbal', '', 900, 1125),
@@ -166,8 +167,8 @@ TILES = [
 
 def sporters(story=False):
     t = ''.join(f'<figure class="as__t"><img src="assets/{i}" alt="{a}" loading="lazy" decoding="async" width="{w}" height="{h}"><figcaption><b>{n}</b>{f"<span>{c}</span>" if c else ""}</figcaption></figure>' for i, a, n, c, w, h in TILES)
-    s = '<p class="story">Drie founders die naast hun studie een sportmerk bouwen. Sportswear mag nooit een obstakel zijn.</p>' if story else ''
-    return f'<section class="sec sand" aria-label="Gedragen door sporters"><div class="wrap"><h2 class="hl h2 sec__h">Gedragen door sporters</h2><div class="as__r">{t}</div><p class="vo__n" style="font-size:12px;color:var(--soft);margin-top:10px">Onze sporters krijgen producten van HÏ Grip.</p>{s}</div></section>'
+    s = '<p class="story">Drie oprichters die naast hun studie een sportmerk bouwen. Sportswear mag nooit een obstakel zijn.</p>' if story else ''
+    return f'<section class="sec sand" aria-label="Gedragen door sporters"><div class="wrap"><h2 class="hl h2 sec__h">Gedragen door sporters</h2><div class="as__r">{t}</div><p class="vo__n" style="font-size:12px;color:var(--soft);margin-top:10px">Teamfoto Oranje: Rugby-Shots. Onze sporters krijgen producten van HÏ Grip.</p>{s}</div></section>'
 
 
 def trust():
@@ -181,10 +182,10 @@ def trust():
 
 
 def footer_and_ui(label):
-    pay = ''.join(f'<img src="assets/pay/{f}.svg" alt="{a}" width="38" height="24" loading="lazy">' for f, a in [('klarna', 'Klarna'), ('paypal', 'PayPal'), ('apple_pay', 'Apple Pay'), ('google_pay', 'Google Pay'), ('visa', 'Visa'), ('master', 'Mastercard')])
+    pay = ''.join(f'<img src="assets/pay/{f}.svg" alt="{a}" width="38" height="24" loading="lazy">' for f, a in [('klarna', 'Klarna'), ('paypal', 'PayPal'), ('apple_pay', 'Apple Pay'), ('google_pay', 'Google Pay'), ('bancontact', 'Bancontact'), ('visa', 'Visa'), ('master', 'Mastercard'), ('maestro', 'Maestro')])
     return f'''<footer class="ft2"><div class="wrap"><img src="assets/logo-wit.png" alt="HÏ Grip" width="84" height="21"><span>Verzendbeleid</span><span>Retourbeleid</span><span>Contact</span><span>© HÏ Grip · preview {label} v{V}</span></div></footer>
 
-<div class="stk" id="stk" aria-hidden="true"><div class="stk__i"><div class="stk__t"><b data-sum-t>3-pack · €44,95</b><span data-sum-s>Gratis verzonden · 30 dagen retour</span></div><button class="btn btn--lt" type="button" data-cta>In winkelmand</button></div></div>
+<div class="stk" id="stk" aria-hidden="true"><div class="stk__i"><div class="stk__t"><b data-sum-t>3-pack · €44,95</b><span data-sum-s>Gratis verzonden</span></div><button class="btn btn--lt" type="button" data-cta>In winkelmand</button></div></div>
 
 <div class="ov" id="ov"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Kies je maat" aria-hidden="true"><button class="x" type="button" data-close aria-label="Sluiten">{X}</button><h2>Kies je maat</h2><p>Past hij niet? Je hebt 30 dagen om te retourneren.</p><div class="sheet__s" id="sheetS"><button type="button" data-s="35–38">35–38</button><button type="button" data-s="39–42">39–42</button><button type="button" data-s="43–47">43–47</button></div></div>
@@ -192,7 +193,7 @@ def footer_and_ui(label):
 <aside class="drw" id="drw" role="dialog" aria-modal="true" aria-label="Winkelmand" aria-hidden="true">
 <div class="drw__h"><h2>Winkelmand <span id="drwN"></span></h2><button class="x" type="button" data-close aria-label="Winkelmand sluiten">{X}</button></div>
 <div class="drw__b" id="drwB"></div>
-<div class="drw__f" id="drwF" hidden><div class="tot"><div><span>Subtotaal</span><span id="tSub"></span></div><div><span>Verzending</span><span id="tShip"></span></div><div class="g"><span>Totaal</span><span id="tTot"></span></div></div><button class="btn" type="button" id="checkout">Afrekenen</button><div class="pay">{pay}</div><small>30 dagen retour · binnen 1 werkdag verzonden. Preview: afrekenen is niet actief.</small></div>
+<div class="drw__f" id="drwF" hidden><div class="tot"><div><span>Subtotaal</span><span id="tSub"></span></div><div><span>Verzending</span><span id="tShip"></span></div><div class="g"><span>Totaal</span><span id="tTot"></span></div></div><button class="btn" type="button" id="checkout">Afrekenen</button><div class="pay">{pay}</div><small>Binnen 1 werkdag verzonden · 30 dagen retour. Preview: afrekenen is niet actief.</small></div>
 </aside>
 <script src="lp.js" defer></script>
 </body>
@@ -201,8 +202,8 @@ def footer_and_ui(label):
 
 
 PRE = {
-    'a': '<link rel="preload" as="image" href="assets/oranje-team.webp" fetchpriority="high">\n',
-    'b': '<link rel="preload" as="image" href="assets/pack3-wit.webp" fetchpriority="high">\n',
+    'a': '<link rel="preload" as="image" href="assets/v-trap.webp" fetchpriority="high">\n',
+    'b': '<link rel="preload" as="image" href="assets/p-wit-achter.webp" fetchpriority="high">\n',
     'c': '<link rel="preload" as="image" href="assets/pack3-wit.webp" fetchpriority="high">\n',
 }
 
@@ -222,7 +223,7 @@ def page(v):
         body = buy_block(v) + accordion(False) + tail
         title = 'HÏ Grip Performance Gripsokken 2.0 | Gedragen door spelers van Oranje'
         label = 'C hybride'
-    return head(title, PRE[v], v) + BAR + HEADER + body + footer_and_ui(label)
+    return head(title, PRE[v], v) + HEADER + body + footer_and_ui(label)
 
 
 def main():

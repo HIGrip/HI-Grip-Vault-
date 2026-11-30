@@ -84,11 +84,11 @@ NODIG:
 · props en sokken
 · sound (mag voor bedrijfsaccount)
 
-CALLSHEET:
-1. HOOK 0-2 s: beeld + tekst in beeld (max 4 woorden)
-2. SHOT …: …
-3. SHOT …: …
-4. AFSLUITER: slogan of logo
+Callsheet
+00:00 - 00:02 = hook: wat er gebeurt, tekst in beeld (max 4 woorden), en welk shot (close shot, van achter, establishing shot, heel dichtbij)
+00:03 - 00:04 = volgende shot: actie, emotie en camerahoek
+… (blokjes van 1 tot 3 seconden, tot het einde)
+00:xx - 00:xx = zwart scherm en tekst of logo
 Lengte: binnen het maximum van het type · Opname: ± 30-60 min · Format: 9:16, reel of story
 ```
 

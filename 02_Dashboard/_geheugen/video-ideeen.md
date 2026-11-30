@@ -28,6 +28,8 @@
 
 - 2026-11-30 | LinkedIn-posts gaan niet over de HÏ Grip Athletes. Houd LinkedIn bij zakelijke announcements en updates (teamorders, HÏ Grip Zakelijk, status, partners). | Tigo wees ONZE ATHLETES IN DE INTERLANDPERIODE af
 
+- 2026-11-30 | Callsheet altijd in tijdcodes, per blokje van 1 tot 3 seconden: `00:01 - 00:03 = wat er gebeurt, emotie en shot` (close shot, shot vanaf achter, establishing shot, heel dichtbij). Laatste regel: zwart scherm met tekst. Geen genummerde SHOT-lijst meer. | Tigo gaf het format van zijn kerstvideo als voorbeeld
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).
@@ -135,3 +137,4 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-11-30 | linkedin | kernsporten | WAT HET ONDERZOEK ECHT ZEGT OVER GRIPSOKKEN | LINKEDIN | 20 JAN | open | op verzoek van Tigo, eerlijke uitleg van de bronnen (Apps 2022, IJKHE 2023, Friedl 2023 gemengd) (Buffer-ID 6b0dd598fc9392da099439a6)
 2026-11-30 | linkedin | algemeen | DRIE FOUNDERS, DRIE ROLLEN: WIE ZIT ER ACHTER HÏ GRIP? | LINKEDIN | 10 FEB | open | op verzoek van Tigo, teamintro met rollen uit het feitenbestand (Buffer-ID 6b0dd59980af68f52006b161)
 2026-11-30 | linkedin | algemeen | WORD VERKOOPPUNT VAN HÏ GRIP | LINKEDIN | 17 FEB | open | op verzoek van Tigo, retail-oproep via HÏ Grip Zakelijk (Buffer-ID 6b0dd5996084c88a872f2b1b)
+2026-11-30 | trend | algemeen | SPORTRECLAME IN MIJN SLAAPKAMER, €0 BUDGET | REEL | 6 JAN | open | opnieuw gemaakt met callsheet in tijdcodes op verzoek van Tigo; vorige versie (6b0dd11b66af86222e3aca0c) mag weg (Buffer-ID 6b0dd5d06084c88a872f2fd4)

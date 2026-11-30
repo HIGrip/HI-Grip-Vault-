@@ -18,9 +18,11 @@ var open=null,lastFocus=null;
 var track=$('#galT'),dots=$('#galD'),thumbs=$('#galTh');
 function buildGal(){
   var L=G[S.color];
-  track.innerHTML=L.map(function(g,i){return '<div class="gal__s'+(g[2]?' cover':'')+'"><img src="assets/'+g[0]+'" alt="'+g[1]+'" decoding="async" '+(i===0?'fetchpriority="high"':'')+'></div>'}).join('');
+  /* eerste foto krijgt prioriteit alleen als het koopblok bovenaan staat (B, C); op A is de hero het eerste beeld. Foto 2+ altijd lazy */
+  var lead=!document.querySelector('.hero');
+  track.innerHTML=L.map(function(g,i){return '<div class="gal__s'+(g[2]?' cover':'')+'"><img src="assets/'+g[0]+'" alt="'+g[1]+'" decoding="async" '+(i===0&&lead?'fetchpriority="high"':'loading="lazy"')+' width="1000" height="800"></div>'}).join('');
   dots.innerHTML=L.map(function(g,i){return '<i'+(i===0?' class="on"':'')+'></i>'}).join('');
-  thumbs.innerHTML=L.map(function(g,i){return '<button type="button" data-i="'+i+'" aria-label="Foto '+(i+1)+'"'+(i===0?' class="on"':'')+'><img src="assets/'+g[0]+'" alt=""></button>'}).join('');
+  thumbs.innerHTML=L.map(function(g,i){return '<button type="button" data-i="'+i+'" aria-label="Foto '+(i+1)+'"'+(i===0?' class="on"':'')+'><img src="assets/'+g[0]+'" alt="" loading="lazy" width="120" height="120"></button>'}).join('');
   track.scrollLeft=0;
 }
 function galIdx(){var w=track.clientWidth||1;return Math.round(track.scrollLeft/w)}
@@ -104,12 +106,27 @@ $('#drwB').addEventListener('click',function(e){
   renderCart();
 });
 
-/* ---------- vaste knop: zichtbaar zodra de grote knop uit beeld is ---------- */
-var stk=$('#stk'),vis={};
-function updSticky(){var any=Object.keys(vis).some(function(k){return vis[k]});stk.classList.toggle('on',!any&&!open);stk.setAttribute('aria-hidden',(any||!!open)?'true':'false');$('button',stk).tabIndex=(any||open)?-1:0}
-if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(en){vis[en.target.id]=en.isIntersecting&&en.intersectionRatio>=.6});updSticky()},{threshold:[0,.6,1]});
-  $$('[data-main]').forEach(function(b){io.observe(b)});
+/* ---------- vaste knop ----------
+   Regels (QA ronde 1):
+   - nooit zichtbaar zolang een echte koopknop (hoofdknop of afsluiterknop) in beeld is
+   - mobiel: nooit over het 3-pack of de badge "Meest gekozen" heen (de balk verdwijnt zodra dat kaartje de onderste balkhoogte raakt)
+   - desktop (>=960 px): alleen als het koopblok helemaal uit beeld is
+   - A (koopmoment staat laag): de balk staat vanaf het eerste scherm, buiten het koopblok */
+var stk=$('#stk'),pend=false;
+function stickyShould(){
+  if(open)return false;
+  var h=window.innerHeight,bh=stk.offsetHeight||72,mains=$$('[data-main]');
+  for(var i=0;i<mains.length;i++){var r=mains[i].getBoundingClientRect();if(r.bottom>0&&r.top<h)return false}
+  if(window.innerWidth>=960){var k=$('#koop').getBoundingClientRect();return k.bottom<=0||k.top>=h}
+  var card=$('#p3'),c=card&&card.parentNode.getBoundingClientRect();
+  if(c&&c.bottom>h-bh-8&&c.top-12<h)return false;  /* badge steekt 9 px boven de kaart uit */
+  return true;
 }
+function updSticky(){pend=false;var on=stickyShould();stk.classList.toggle('on',on);stk.setAttribute('aria-hidden',on?'false':'true');$('button',stk).tabIndex=on?0:-1}
+function qUpd(){if(!pend){pend=true;requestAnimationFrame(updSticky)}}
+window.addEventListener('scroll',qUpd,{passive:true});window.addEventListener('resize',qUpd);
+/* levertijd bij de knop (zoals v1.8): vandaag besteld gaat uiterlijk de eerstvolgende werkdag de deur uit (vr: maandag, za: dinsdag, zo: dinsdag). Feiten: binnen 1 werkdag verzonden */
+(function(){var dn=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'],d=new Date(),wd=d.getDay(),add=wd===5?3:wd===6?3:wd===0?2:1,n=new Date(d);n.setDate(d.getDate()+add);
+  var s=$('#shipLine');if(s)s.innerHTML='Bestel je nu, dan gaat je pakket <b>uiterlijk '+dn[n.getDay()]+'</b> de deur uit'})();
 buildGal();sync();renderCart();updSticky();
 })();

@@ -19,7 +19,7 @@ deadline: ""
 > Map: [[Waar staat wat]]
 
 ## In het kort
-Aanleiding: Lars vond het eerste carrouselplan (vraag op kaart 1, antwoord op kaart 4, zie [[Slideshow-ad-rugby-plan-2026-11-30]]) niet goed en vroeg naar slideshows die wél werkten. De carrousels met gepubliceerde resultaten (vooral TikTok- en Pinterest-casestudies) zijn **productcarrousels**: elke kaart toont één product, kleur of keuze in hetzelfde sjabloon, met prijs en een eigen link. Verhaalcarrousels (probleem, oplossing, bewijs) staan alleen in blogs als advies, zonder gemeten resultaat. Twee casestudies laten zien dat een carrousel **naast** een video in dezelfde campagne beter werkt dan elk apart. Meta-specifiek bewijs is dun en grotendeels van leveranciers.
+Aanleiding: Lars vond het eerste carrouselplan (vraag op kaart 1, antwoord op kaart 4, zie [[Carrousel-ad-per-sport-plan-2026-11-30]]) niet goed en vroeg naar slideshows die wél werkten. De carrousels met gepubliceerde resultaten (vooral TikTok- en Pinterest-casestudies) zijn **productcarrousels**: elke kaart toont één product, kleur of keuze in hetzelfde sjabloon, met prijs en een eigen link. Verhaalcarrousels (probleem, oplossing, bewijs) staan alleen in blogs als advies, zonder gemeten resultaat. Twee casestudies laten zien dat een carrousel **naast** een video in dezelfde campagne beter werkt dan elk apart. Meta-specifiek bewijs is dun en grotendeels van leveranciers.
 
 ## Acties
 - [ ] P2 · Besluit: HÏ Grip-carrousel als productcarrousel (één kaart per sport of per pack, prijs op elke kaart) in plaats van het raadselconcept

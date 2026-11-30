@@ -48,6 +48,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Ontwerptechnieken]]
 
 ### Ontwerpbestanden
+- [[Carrousel-ad-per-sport-plan-2026-11-30]]
 - [[Early-access-E5-dubbel-OVERDRACHT-Claude]]
 - [[Early-access-E5-dubbel-VOORSTEL]]
 - [[Herontwerp met Ontwerptechnieken 2026-11-30]]

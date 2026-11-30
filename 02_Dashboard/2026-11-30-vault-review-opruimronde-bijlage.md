@@ -18,7 +18,7 @@ deadline: ""
 > Map: [[Waar staat wat]]
 
 ## In het kort
-Tabel bij de hoofdnotitie `2026-11-30-vault-review-opruimronde`. Soort: 1 dubbel, 2 tegenspraak, 3 verouderd, 4 onnodig, 5 structuur, 6 gebroken. Een rij kan meer soorten hebben. Telling per soort (rijen): Dubbel 26, Tegenspraak 27, Verouderd 44, Onnodig 20, Structuur 31, Gebroken 20. Geen persoonsgegevens: waar contactgegevens van derden staan, staat alleen dat ze er staan.
+Tabel bij de hoofdnotitie `2026-11-30-vault-review-opruimronde`. Soort: 1 dubbel, 2 tegenspraak, 3 verouderd, 4 onnodig, 5 structuur, 6 gebroken. Een rij kan meer soorten hebben. Telling per soort (rijen): Dubbel 26, Tegenspraak 26, Verouderd 44, Onnodig 20, Structuur 31, Gebroken 20. Geen persoonsgegevens: waar contactgegevens van derden staan, staat alleen dat ze er staan.
 
 ## Bevindingen
 ### Alle bevindingen

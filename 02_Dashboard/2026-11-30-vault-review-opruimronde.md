@@ -19,7 +19,7 @@ deadline: ""
 > Map: [[Waar staat wat]]
 
 ## In het kort
-Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en de root. 119 bevindingen (tabel in `2026-11-30-vault-review-opruimronde-bijlage`). Per soort (een bevinding kan meer soorten hebben): 1 dubbel 26 · 2 tegenspraak 27 · 3 verouderd 44 · 4 onnodig 20 · 5 structuur 31 · 6 gebroken 20. Automatische scan daarnaast: 55 wezen volgens `vault_nav.py`, 38 notities met computerpaden, 85 notities boven 15 KB, 117 .md zonder frontmatter. Niets verwijderd, verplaatst of samengevoegd; Brand Core en het feitenbestand niet aangeraakt. Wel gewijzigd: `vault_nav.py` zette 2 automatische indexregels bij (Waar staat wat, Design-index) en de kerntitel van `2026-11-30-ad-landingspaginas-ab-test` is ingekort omdat die de build brak.
+Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en de root. 119 bevindingen (tabel in `2026-11-30-vault-review-opruimronde-bijlage`). Per soort (een bevinding kan meer soorten hebben): 1 dubbel 26 · 2 tegenspraak 26 · 3 verouderd 44 · 4 onnodig 20 · 5 structuur 31 · 6 gebroken 20. Automatische scan daarnaast: 55 wezen volgens `vault_nav.py`, 38 notities met computerpaden, 85 notities boven 15 KB, 117 .md zonder frontmatter. Niets verwijderd, verplaatst of samengevoegd; Brand Core en het feitenbestand niet aangeraakt. Wel gewijzigd: `vault_nav.py` zette 2 automatische indexregels bij (Waar staat wat, Design-index) en de kerntitel van `2026-11-30-ad-landingspaginas-ab-test` is ingekort omdat die de build brak.
 
 ## Kerncijfers
 - **464** · Notities volgens vault_nav.py
@@ -37,7 +37,7 @@ Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en
 - [ ] P2 · .gitignore: regel 05_Research/_data/agenda.json omzetten naar 02_Dashboard/_data/agenda.json voordat de agenda gekoppeld wordt (AVG)
 - [ ] P2 · Besluit: Partnership-verwijzingen bijwerken (CLAUDE.md alleen met akkoord van Lars) in CLAUDE.md, SCHEMA.md, Home.md, Agents Operations Agent, Agents Social Agent, Agents en het dashboard, Toetsregels, Claude Code installeren-prompt en .claude/skills/denzel
 - [ ] P2 · Ads-status gelijktrekken in user.md, Agent Hiërarchie, Routeringsgids en 09-index; Agents Ads Agent is leidend
-- [ ] P2 · Grote logs splitsen in actueel plus _archief: Agent Werk & Kwaliteit Overzicht (130 KB), _geheugen/actiecontrole (117 KB), Feedback & Iteratie Log (57 KB), Leerregels per Agent (41 KB), _geheugen/seo en growth-radar
+- [ ] P2 · Besluit: grote logs splitsen in actueel plus _archief met behoud van alle rijen (harde grens: nooit een rij uit het kwaliteitslog wissen): Agent Werk & Kwaliteit Overzicht (130 KB), _geheugen/actiecontrole (117 KB), Feedback & Iteratie Log (57 KB), Leerregels per Agent (41 KB), _geheugen/seo en growth-radar
 - [ ] P2 · PROCEDURE.md, Waar staat wat, Routines/README, _geheugen/README, Actiecontrole.md en Routine-basisregels gelijktrekken (routinepad, bewaartermijn met vasthouden open P1/P2, backlog 67 KB, Video-ideeën)
 - [ ] P2 · Besluit: mag de Stafchef in het dashboard afvinken (Routines/README) of alleen de actiecontrole en een mens (PROCEDURE, CLAUDE.md)
 - [ ] P2 · Technische Procedures: tabel gelijk aan de laatste theme list, historie naar _archief; oude thema-ID's elders vervangen door een verwijzing, ook in skill shopify-seo
@@ -71,7 +71,7 @@ Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en
 ### Open vragen voor Lars
 1. Map 05_Partnership_Agent: kennismap zonder agent, submap onder Denzel, of archief? Stopt het weekoverzicht met de zoekacties voor Lijn A, Lijn B en influencers?
 2. Mogen `output/`, `graphify-out/` en `.playwright-mcp/` uit git, en de oude versies en renders naar Drive? Welke Drive-map?
-3. Brand Core: mag `Performance Grip Socks 2.0` naar 3500+ en verzending/retour als verwijzing? Mogen de dode paden en de verlopen actie uit het feitenbestand?
+3. Brand Core: mag `Performance Grip Socks 2.0` naar 3500+ en verzending/retour als verwijzing? Mogen de dode paden en de verlopen actie uit het feitenbestand? Let op: het Canva-merkdocument noemt nog 3000+ (Feiten r.150); jouw besluit van 11-10 (3500+) geldt nu, maar Canva hoort dan ook bijgewerkt te worden.
 4. Mag de Stafchef in het dashboard afvinken, of alleen de actiecontrole en een mens?
 5. Mag '30 dagen retour' in ads zolang `/policies/refund-policy` nog 14 dagen zegt?
 6. Rugby rood accent ja of nee; licht sjabloon royal of sportaccent?
@@ -80,6 +80,8 @@ Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en
 
 ### Werkwijze
 `vault_nav.py` gedraaid (464 notities, 55 wezen; de run zette 2 automatische indexregels bij, in `Waar staat wat` en de Design-index). Daarna een eigen alleen-lezen scan (links, Map-regel, frontmatter, grootte, computerpaden, feitpatronen) en zeven alleen-lezen subagents per mapgroep. Steekproeven door Denzel zelf: klantenaantal in Brand Core, thema-ID's in Technische Procedures, grootte van de logs, kleuren in Logo & Kleurenpalet, inboxnotities en `.gitignore`. Correctie op een subagent: de accentkleuren blauw en rood bestaan wel, in `07_Design_Agent/.../Logo & Kleurenpalet`; de skill wijst alleen naar een verkeerd pad. Onderzoeksnotities in 02_Dashboard zijn als historie behandeld en niet als dubbel gemeld.
+
+Onafhankelijke QA door Operations (kanbankaart t_6ebbe5c4, alleen lezen): CORRIGEER, klein. Steekproef 15 bevindingen over alle mappen: 13 OK, 2 gedeeltelijk; rangorde, actieformaat en AVG in orde. Verwerkt: samenvatting noemt nu wat wel gewijzigd is, de Partnership-actie en het splitsen van logs zijn besluiten geworden (logrijen nooit wissen), de Hiërarchie-bevinding is bijgesteld en de Canva-kanttekening bij 3500+ staat bij de open vragen. Niet verwerkt: het opnieuw toetsen van leerregels ouder dan 90 dagen en de kanban-naleving vallen onder de Verbeterlus van Operations, niet onder deze ronde.
 
 ## Wat niet lukte
 Stap A1 (dashboard naar de vault) en A5 (dashboard publiceren) gebruiken claude.ai-Artifact-tools die alleen in Claude Code bestaan; vanuit Hermes niet gedaan. Niet gecontroleerd: inhoud van binaire bestanden en prototypes, live site en Shopify-thema's, Canva-merkdocument, volledige tekst van alle generieke skills en van de grote logs (gericht gelezen). Twee subagents gebruikten een alleen-lezen terminal- of Python-commando voor bestandsgroottes; er is niets gewijzigd.

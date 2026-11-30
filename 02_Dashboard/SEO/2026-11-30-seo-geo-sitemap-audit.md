@@ -31,7 +31,7 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 
 ## Acties
 
-- [ ] P1 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de 14 gewijzigde bestanden live overnemen; het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
+- [ ] P1 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de gewijzigde bestanden live overnemen (let op: `templates/index.json` niet kopiëren maar de alt-tekst van de teamorder-foto in de editor van live zetten, anders gaan live aanpassingen aan de homepage verloren); het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
 - [ ] P1 · Na het einde van Black Friday de homepage-H1 terugzetten naar een zoekwoordkop ("Performance gripsokken voor voetbal, tennis, padel en rugby"); actiekoppen voortaan als H2
 - [ ] P2 · Productfoto's van de 2.0-productpagina uit de thema-assets naar Shopify Bestanden zetten en laden met image_url en srcset (PageSpeed: 429 KB besparing, LCP 6,4 s)
 - [ ] P2 · Actie-hero's een vaste minimale hoogte geven zodat de homepage niet verspringt (CLS 0,449 door `.pdh__copy`)
@@ -39,7 +39,6 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 - [ ] P2 · Besluit: welke talen krijgt higripsportswear.com vóór de overstap (voorstel: Engels compleet, dan Duits en Frans); nu staat hreflang `nl-DE`, `nl-FR` enz. op Nederlandse tekst
 - [ ] P2 · Polen en Roemenië gelijktrekken: wel in de .com-markt, niet in de verzendlanden van 6 november
 - [ ] P2 · Voorstel voor opname in vergelijkingslijsten "beste gripsokken" (debeterewereld.nl e.d.) laten schrijven door de Partnership Agent; versturen doet een mens
-- [ ] P3 · `alternateName` ("HI Grip", "HiGrip") toevoegen aan het Organization-schema, omdat HÏ Grip op "hi grip" gemiddeld op plek 4 staat
 - [ ] P3 · Korte feitelijke merkpagina maken die AI-assistenten kunnen citeren (wie, product, maten, prijzen, bron 95% meer grip); `/llms.txt` is nu alleen Shopify's winkelagent-tekst
 
 ## Kansen
@@ -70,6 +69,8 @@ Op "beste gripsokken voetbal kopen Nederland" noemt het AI-antwoord Prostec, Fit
 Draait als tweede Markets-domein voor AT, BE, CH, DE, FR, GB, IT, LU, PL, PT, RO met alleen `en` en `nl`. Bezoekers uit Nederland krijgen een 302 naar higrip.nl (geo-omleiding van Markets, normaal). De sitemap van .com bevat dezelfde 82 pagina's. Voor de overstap ontbreken talen; stappenplan staat in het rapport.
 
 ### Wat in het testthema is aangepast
+Ronde 3 (30-11, na overleg met Timo): `alternateName` ["HI Grip", "HiGrip", "HÏ Grip Sportswear", "HÏ Grip Gripsokken"] in beide Organization-schema's; noindex op `/pages/gripsokken-2-0` en `-2-1` (geen ads op die kopieën volgens Timo); alt-tekst voor de hoofdfoto van de teamorder-sectie op de homepage (de drie blokfoto's zijn achtergrond achter tekst en blijven terecht decoratief). Niet gedaan: renderblokkering, want `hp-home.css` wordt al verkleind uitgeleverd (37 KB gzip); winst vraagt het splitsen van de CSS per sectie. Foto's naar Bestanden doet Timo zelf.
+
 `snippets/meta-tags.liquid` (titel zonder enters, fallback-beschrijving, noindex op blog intern en de bedankpagina), `snippets/hi-product-schema.liquid` (verzending per land, retourlanden, spaties), 10 schema-snippets (`shop.url` → `request.origin`), `sections/featured-product*.liquid` en `sections/hg-ab-product.liquid` (productschema alleen nog op productpagina's met eigen template). Gecontroleerd in de preview: titels, beschrijvingen, robots-meta en geldige JSON-LD.
 
 ## Wat niet lukte

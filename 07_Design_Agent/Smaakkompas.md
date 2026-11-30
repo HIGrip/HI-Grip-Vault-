@@ -12,7 +12,7 @@ bron: mail E5 dubbel (22-11-2026), 20 rondes feedback van Lars teruggebracht tot
 
 ## De 10 vragen (stel ze bij elk beeld, elke sectie, vóór oplevering)
 
-1. **Hoe goed is de bron, echt?** Bekijk de bronfoto op 100% vóór je erop ontwerpt. Is hij klein, wazig of donker, zeg dat meteen en bouw eromheen (verscherp waar het kan, kies een andere foto, vraag een betere). Kwaliteit achteraf pushen kan niet verder dan de bron. Past de foto niet bij kop of tekstruimte: terug naar [[Fotokeuze]].
+1. **Hoe goed is de bron, echt?** Bekijk de bronfoto op 100% vóór je erop ontwerpt. Is hij klein, wazig of donker, zeg dat meteen en bouw eromheen (verscherp waar het kan, kies een andere foto, vraag een betere). Kwaliteit achteraf pushen kan niet verder dan de bron. Past de foto van Lars niet bij kop of tekstruimte: meld het en stel een andere uitsnede voor ([[Fotokeuze]]).
 2. **Is alles erop?** Tel wat het onderwerp nodig heeft: hele sporter, beide benen, de bal, beide sokken, het logo. Eén ontbrekend lichaamsdeel of afgesneden voorwerp is een afkeuring, hoe mooi de rest ook is.
 3. **Zoom in op randen en details.** Bekijk elke uitsnede op 100% en op de moeilijke plekken: voeten, sokboord, vingers, haar, donker op donker (zwarte sok op zwart vlak). Rafels, halo's, zwevende vlekken of "schilderachtige" korrel zijn fouten. Gladde, scherpe rand; geen outline of gloed tenzij gevraagd.
 4. **Is het effect gedoseerd?** Eén accent op één plek. Motion blur in natuurlijke kleur met Volt alleen als accent, niet vol Volt. Niet gloed op gloed. Als twee effecten strijden om aandacht, haal er één weg.

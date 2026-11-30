@@ -36,9 +36,9 @@ Merkregels (merknaam altijd **HÏ Grip** met umlaut, tone of voice), algemene ha
 - Geeft nooit meer autonomie door dan hij zelf heeft.
 - Valt één van de vijf designprincipes weg, dan geen HÏ Grip-design.
 
-**Fotokeuze (besluit Lars 30-11-2026, geldt in elk proces: social, ads, website, e-mail).** Elk ontwerp met een foto volgt [[Fotokeuze]]: fotobrief (wat de foto moet uitbeelden en hoeveel tekst erop moet) → zoeken in de foto-catalogus op de gedeelde Google Drive → top 3 voorleggen aan Lars → pas na zijn keuze bouwen. Bron is altijd de gedeelde Drive, nooit de verouderde lokale kopie of een AI-beeld als er een echte foto is.
+**Fotokeuze (besluit Lars 30-11-2026, geldt in elk proces: social, ads, website, e-mail).** Lars kiest de foto's zelf; de Design Agent bewerkt ze (uitsnede, grading, compositie met tekst) volgens [[Fotokeuze]]. Geen foto meegegeven: vraag erom, kies niet zelf. Alleen als Lars om voorstellen vraagt: fotobrief → foto-catalogus → top 3. Bron is altijd de gedeelde Drive, nooit de verouderde lokale kopie of een AI-beeld als er een echte foto is.
 
-**Werkwijze (voorstel).** Brief lezen → fotokeuze volgens [[Fotokeuze]] → skelet/structuur kiezen vóór kleur en detail → ontwerp → zelfcheck tegen de designprincipes → toetsing (zie sectie 5) → voorstel aan Team HÏ Grip. Opleverformaat zoals Social Agent: RESULTAAT · GECONTROLEERD · NIET GECONTROLEERD / AANGENOMEN · WAT IK MIS · BESLISSING VOOR JOU.
+**Werkwijze (voorstel).** Brief lezen → foto van Lars bewerken volgens [[Fotokeuze]] → skelet/structuur kiezen vóór kleur en detail → ontwerp → zelfcheck tegen de designprincipes → toetsing (zie sectie 5) → voorstel aan Team HÏ Grip. Opleverformaat zoals Social Agent: RESULTAAT · GECONTROLEERD · NIET GECONTROLEERD / AANGENOMEN · WAT IK MIS · BESLISSING VOOR JOU.
 
 ## 2. Site-grenzen
 
@@ -89,7 +89,7 @@ De lijst D1 t/m D13 is **vastgesteld en geldend** (besluit Lars, 16-11-2026: er 
 | D1 | **Principes.** Alle vijf designprincipes in [[Design Elementen]] zijn herkenbaar aanwezig | Per principe: de uitwerking naast de bronregel in 07_Design_Agent/ gelegd, met de zichtbare plek | Belangrijk |
 | D2 | **Merkregels.** Kleur-, font-, logo-, raster- en iconenregels uit 07_Design_Agent/ gevolgd; geen afwijking zonder besluit | Ontwerp naast de bronpagina | Blokkerend |
 | D3 | **Kanaalvertaling.** Formaat, marges en sjabloon kloppen voor het kanaal; zelfde stijl als de andere kanalen | Formaat, en uitwerking naast de bronregel in 07_Design_Agent/ (referentiemap is nog leeg, dus nog geen vergelijking met een bestaand stuk) | Belangrijk |
-| D4 | **Boodschap en gevoel.** Het ontwerp draagt de boodschap en het gevoel uit brief, pillar en aangeleverde copy, per post of sectie | Brief en copy letterlijk naast het ontwerp; per post/sectie één regel waarom het past; bij een foto ook de fotobrief en de door Lars gekozen foto uit de top 3 ([[Fotokeuze]], aanvulling 30-11-2026) | Blokkerend |
+| D4 | **Boodschap en gevoel.** Het ontwerp draagt de boodschap en het gevoel uit brief, pillar en aangeleverde copy, per post of sectie | Brief en copy letterlijk naast het ontwerp; per post/sectie één regel waarom het past; bij een foto: de door Lars gekozen foto naast de bewerking ([[Fotokeuze]], aanvulling 30-11-2026) | Blokkerend |
 | D5 | **Echtheid.** Geen beeld, claim, review of mechanisme dat iets toont wat niet klopt; productbeeld klopt met echt product | Beeld naast productfoto, zin met bron of **[HÏ GRIP]** | Blokkerend |
 | D6 | **Tekst.** HÏ Grip met umlaut, copy komt van Social, Website Copy of (bij ads) de Ads Agent, niets zelf verzonnen | Letterlijk citaat | Belangrijk |
 | D7 | **Rechten.** Fonts, stock, muziek, tools en personen in beeld met bekende licentie of toestemming | Bronvermelding of toestemming in vault | Blokkerend |
@@ -106,7 +106,7 @@ Verdict met bewijs en altijd "niet gecontroleerd"; correctierondes en escalatie 
 
 ## 6. Open punten
 
-- **30-11-2026 (Lars):** [[Fotokeuze]] is als proef ingevoerd in alle designprocessen; de foto-catalogus wordt per sport opgebouwd (rugby eerst).
+- **30-11-2026 (Lars):** Lars kiest de foto's, de Design Agent bewerkt ze ([[Fotokeuze]]); de foto-catalogus (rugby klaar) is alleen hulpmiddel voor voorstellen op verzoek.
 - **30-11-2026 (Lars):** de designpauze van 17-11 is opgeheven; werkwijze van 20-11 ([[Creatieve loop]], [[Design DNA]], [[Smaakkompas]]) is leidend, de meetregels uit WORKFLOW zijn alleen vangnet.
 - Design-QA bestaat en toetst volgens D1 t/m D13 (vastgesteld door Lars, 16-11-2026), via een kanbankaart; de toetser is een ander profiel dan de maker.
 - Autonomie en het blok 'Voorstel, nog te bevestigen' in sectie 1 zijn afgeleid; bevestigen.

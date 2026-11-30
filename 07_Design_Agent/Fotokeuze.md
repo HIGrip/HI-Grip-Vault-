@@ -1,11 +1,13 @@
 ---
 type: werkwijze
 gebied: design-agent
-status: proef (besluit Lars 30-11-2026: stappenplan uitproberen)
+status: geldend (besluit Lars 30-11-2026: Lars kiest de foto's, de Design Agent bewerkt)
 bijgewerkt: 2026-11-30
 ---
 
 # Fotokeuze
+
+> **Besluit Lars 30-11-2026: Lars kiest de foto's zelf; de Design Agent bewerkt ze** (uitsnede, grading, compositie met tekst). De agent kiest dus niet zelf een foto. Geeft Lars geen foto mee, vraag erom. De catalogus en de stappen hieronder zijn alleen een hulpmiddel als Lars vraagt om voorstellen (bijv. "geef me opties").
 
 Geldt voor **elk ontwerp met een foto**: social, ads, website en e-mail. Hoort bij [[Creatieve loop]] stap 2. Doel: per design de foto kiezen die doet wat de kop zegt én ruimte laat voor de tekst die erop moet. Een foto is niet goed of slecht; hij past wel of niet bij deze opdracht.
 
@@ -15,6 +17,16 @@ Geldt voor **elk ontwerp met een foto**: social, ads, website en e-mail. Hoort b
 - Alleen kernsporten als held: voetbal, rugby, tennis, padel, futsal, basketbal. Geen hardlopen als held.
 - Liever geen herkenbaar gezicht en geen bal of logo van een ander merk in beeld. Geen harde regel (besluit Lars 30-11-2026): bij gelijke foto's wint de foto zonder; kies je er toch een, meld het bij de top 3.
 - Een bewegingskop ("Ga door", "Alles beweegt") vraagt echte actie in de foto; geen stilstaand beeld, geen nagemaakte blur.
+
+## Bewerken van de gekozen foto
+- Bekijk de foto eerst op 100% (vraag 1 van het [[Smaakkompas]]); meld meteen als hij te klein, onscherp of donker is voor het formaat.
+- Uitsnede per formaat (4:5, 9:16, 1:1) met de held op de juiste plek en ruimte voor de tekst; geen nagemaakte blur, geen AI-uitbreiding van de foto zonder akkoord.
+- Grading volgens [[Design DNA]] en [[Fotografie & Art-Direction]]; het product (sok, logo, grip) blijft echt en klopt.
+- Origineel op de Drive blijft onaangeroerd; bewerkt werk lokaal in `_Output` (zie [[Mediabibliotheek HiGripMedia]]).
+- Lever de bewerking op naast het origineel, met wat je hebt gedaan.
+- Gebruikte foto: `gebruikt_in` in de catalogus aanvullen (als hij erin staat).
+
+## Alleen op verzoek: voorstellen doen
 
 ## Stap 1: fotobrief (vóór je zoekt)
 Schrijf per design in een paar regels op wat de foto moet kunnen:

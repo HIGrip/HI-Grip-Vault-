@@ -24,6 +24,8 @@
 
 - 2026-11-30 | Campagnes (teammeeting): december = december sale 2+1 gratis, Tigo plant december zelf vol, dus geen ideeën voor december meer. Januari = teamorders bij de kernsporten; begin februari (eerste thuisinterland 6 feb, nog bevestigen) tot begin maart = rugby HÏ Grip Athletes rond de interlands, voor ouders en kinderen. Naar voren gehaald door Tigo op 30-11. Kies in die periodes waar het kan een invalshoek die bij de lopende campagne past, en herhaal de campagneconcepten niet. Plan: `04_Social_Agent/Strategie & Planning/2026-11-30 Campagneplan december tot maart.md`. | Tigo, 30-11-2026
 
+- 2026-11-30 | Zet soms ook een LinkedIn-idee in Buffer (`TITEL | LINKEDIN | DATUM`). Daar is de lange caption het belangrijkst; beeld mag een foto zijn. Smaak: announcements en updates (teamorder-announcement, statusupdate van de afgelopen periode, jaarafsluiting, video met een partner zoals de brandvideo met Confinz). Werkwijze: sectie LinkedIn in het promptbestand. | Tigo, 30-11-2026
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).
@@ -120,3 +122,7 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-11-30 | feedback | algemeen | 0 NAAR 100 PUSH-UPS: DAG 1 | REEL | 4 JAN | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0c3d8c95a904b42263254b)
 2026-11-30 | feedback | voetbal | WAAROM DRAGEN PROFS HUN SCHOENEN TE KLEIN? | REEL | 12 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0d252e9de6499d38914e6d)
 2026-11-30 | feedback | padel, tennis, voetbal | STORK TEST: WIE STAAT HET LANGST MET OGEN DICHT? | REEL | 18 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0d252e620ec5ec0a0750dc)
+2026-11-30 | linkedin | algemeen | BRANDVIDEO MET CONFINZ | LINKEDIN | 3 DEC | open | op verzoek van Tigo, voorbeeld van de LinkedIn-smaak (Buffer-ID 6b0dbc7299b03345df79c9e4)
+2026-11-30 | linkedin | algemeen | JAARAFSLUITING 2026 | LINKEDIN | 30 DEC | open | op verzoek van Tigo (Buffer-ID 6b0dbc72bde18dada2f5d334)
+2026-11-30 | linkedin | kernsporten | TEAMORDERS VOOR CLUBS | LINKEDIN | 7 JAN | open | op verzoek van Tigo, hoort bij de teamorder-campagne (Buffer-ID 6b0dbc73a7f4f73410f96456)
+2026-11-30 | linkedin | algemeen | STATUSUPDATE: WAAR STAAT HÏ GRIP NU? | LINKEDIN | 4 MRT | open | op verzoek van Tigo, vaste vorm ongeveer elk kwartaal (Buffer-ID 6b0dbc73bde18dada2f5d342)

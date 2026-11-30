@@ -20,6 +20,7 @@ bijgewerkt: 2026-11-30
 
 | Datum | Titel | Type | Buffer-ID |
 |---|---|---|---|
+| 7 jan | TEAMORDERS VOOR CLUBS (LinkedIn, caption voor clubs en teammanagers) | announcement | `6b0dbc73a7f4f73410f96456` |
 | 14 jan | TEAMORDER: DE AANVOERDER EN DE GROEPSAPP | sketch, herkenning bij de koper | `6b0d535dbdd9468b6a8ab8da` |
 | 21 jan | TEAMORDER: WIE TRAINT ER NOG BIJ 2 GRADEN? | founders bezorgen een teamorder bij een avondtraining | `6b0d535dc6b4f38a90f5740a` |
 | 28 jan | TEAMORDER: TEAM VAN DE WEEK | wekelijkse serie met clips van teams die bestelden | `6b0d535d72c541c42c4e703b` |

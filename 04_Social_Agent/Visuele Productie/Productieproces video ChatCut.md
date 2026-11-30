@@ -16,7 +16,7 @@ bijgewerkt: 2026-11-30
 | **0. Brief** | Content Strategie & Video Agent | Idee uit Buffer, pilaar, hook, shotlist, lengte, muzieksfeer | Geen montage | **Check 1 · Brief:** klopt het idee, de hook en de boodschap? (2 min) |
 | **1. Ruwe montage** (rough cut) | Video Agent in ChatCut | Volgorde van de shots, hook, timing, lengte, tijdelijke muziek | Geen kleurcorrectie, effecten, definitieve ondertitels of endcard | **Check 2 · Verhaal (de belangrijkste):** pakt de hook? klopt de volgorde? te lang? de goede beelden? |
 | **2. Fijne montage** (fine cut) | Video Agent + Design + Caption & Copy | Ondertitels in de preset, tekst in beeld, definitieve muziek op de beat, effecten (zooms, speed ramps, geluidseffecten), endcard | Geen kleurcorrectie, geen eindmix | **Check 3 · Stijl en tekst:** ondertitels foutloos? effecten passend? voelt het als HÏ Grip? |
-| **3. Afwerking** (finishing) | Video Agent + Design | Kleurcorrectie (LUT per pilaar), audiomix (muziek onder spraak, geen pieken), export in 9:16 | Er verandert niets meer aan de inhoud | Eerst **Content-QA** (merkregels, claims), dan **Check 4 · Eindcontrole** door een mens. Daarna gaat de video naar Buffer en publiceert een mens hem |
+| **3. Afwerking** (finishing) | Video Agent + Design | Kleurcorrectie (LUT per pilaar), audiomix (muziek onder spraak, geen pieken), export in 9:16 | Er verandert niets meer aan de inhoud | Eerst **Content-QA** (merkregels, claims), dan **Check 4 · Eindcontrole** door een mens. Daarna plaatst een mens de video zelf, rechtstreeks in Instagram, TikTok enzovoort. **Niet via Buffer**, want dat kost te veel kwaliteit |
 
 ## Spelregels
 
@@ -43,6 +43,30 @@ bijgewerkt: 2026-11-30
 | **Kleurreferentie**: 2 of 3 stills met de gewenste look | Een LUT per pilaar maken | `Referenties/Kleur/` |
 | **Onze eigen beste en slechtste video's**, met waarom | Leren wat bij HÏ Grip werkt | Links met één zin uitleg |
 | **Geluid**: tracks of trending sounds die passen, en wat niet past | Muzieksfeer per pilaar | Vragenlijst, deel B |
+
+## Waar de voorbeelden staan en hoeveel
+
+Alle voorbeelden komen in de gedeelde Drive-map **Inspiratie - HÏ Grip > Video's** (lokaal `HiGripMedia/Inspiratie - HÏ Grip/Video's/`). Eén submap per soort:
+
+| Submap | Aantal | Stand 30-11-2026 |
+|---|---|---|
+| `Performance content/` | 5 tot 8 | 9 aanwezig, is al geanalyseerd in [[Inspiratie Video-stijlanalyse]] |
+| `Persoonlijke content/` (Story / Series) | 5 tot 8 | 1 aanwezig |
+| `Humor - Viral/` | 5 tot 8 | nog aanmaken |
+| `Guerilla/` | 3 tot 5 | nog aanmaken |
+| `Influencer/` | 3 tot 5 | nog aanmaken |
+| `Announcement/` | 3 tot 5 | nog aanmaken |
+| `Effecten/` | 1 korte clip per effect (wel én niet), ± 6 tot 10 | nog aanmaken |
+| `Ondertitels/` | 2 tot 3 | nog aanmaken |
+| `Eigen video's/` | 3 beste + 2 slechtste | nog aanmaken |
+
+Kleur hoeft niet apart: die is al bevestigd (donker, hoog contrast, warm alleen als licht of accent). Zet bij elke video een korte reden in de bestandsnaam, bijvoorbeeld `hook-snelle-zoom.mp4` of `NIET-te-veel-glitch.mp4`. Totaal: zo'n 40 tot 55 voorbeelden. Meer dan 8 per pilaar voegt weinig toe. Het gaat om duidelijke, consistente voorbeelden.
+
+## Export en plaatsen
+
+- Buffer is alleen de bron voor het idee. De afgewerkte video gaat **niet** terug naar Buffer, omdat die de kwaliteit te veel verlaagt.
+- De agent exporteert uit ChatCut in de hoogste kwaliteit: 9:16, 1080×1920 (of 4K als het bronmateriaal dat is), H.264 met een hoge bitrate, 30 fps. Het bestand komt in een vaste exportmap.
+- Een mens plaatst de video zelf rechtstreeks in de app van Instagram, TikTok enzovoort. Zet in Instagram "Uploaden in hoogste kwaliteit" aan.
 
 ## Leren van feedback
 

@@ -133,7 +133,7 @@ datum:
 **C3. Hoeveel varianten per idee?**
 - [ ] 1 [ ] 2 (bijv. andere hook) [ ] 3
 
-**C4. Wie keurt de video goed voordat hij in Buffer gaat?**
+**C4. Wie keurt de video goed voordat we hem zelf op Instagram, TikTok enzovoort plaatsen?**
 →
 
 **C5. Nog iets dat de agent moet weten?**

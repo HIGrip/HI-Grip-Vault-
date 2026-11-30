@@ -1,0 +1,12 @@
+exec(open('prep.py',encoding='utf-8').read().split('# 1 GRIP')[0])
+H=R+'HARDLOPEN/Zwart 2.0/'
+im=Image.open(H+'IMG_3967.JPG').convert('RGB').crop((2800,0,6000,4000)).resize((1080,1350),Image.LANCZOS)
+im=bw(im,1.5); bl=zoomblur(im,0.82,0.45,n=18,s=0.14)
+im=Image.composite(im,bl,sharp_mask(im.size,(620,-100,1200,1250),90)); im.save(O+'q1.jpg',quality=92)
+im=Image.open(H+'IMG_3968.JPG').convert('RGB').crop((2400,0,5600,4000)).resize((1080,1350),Image.LANCZOS)
+bw(im,1.4).save(O+'q2.jpg',quality=92)
+im=Image.open(R+'VOETBAL/IMG_1990.JPG').convert('RGB').crop((0,0,4800,4000)).resize((1080,900),Image.LANCZOS)
+bw(im,1.7).save(O+'q3.jpg',quality=92)
+Image.open(R+'RUGBY/HG2_I01_rugby_duel_gezicht_rimlight.png').convert('RGB').save(O+'q4.jpg',quality=92)
+im=Image.open(R+'VOETBAL/IMG_1498.JPG').convert('RGB').crop((1300,0,5300,4000)).resize((1080,1080),Image.LANCZOS)
+bw(im,1.4).save(O+'q5.jpg',quality=92)

@@ -52,4 +52,6 @@ Live zetten, de testverdeling en het budget in Meta (Ads Agent/Lars), nieuwe AI-
 De echte conversie. Die blijkt pas na livegang uit Meta en GA4, met genoeg bezoekers per variant.
 
 ## Voortgang
-- 30-11: opzet geschreven, kaarten aangemaakt.
+- 30-11: opzet geschreven, kaarten aangemaakt (bouw t_14e339bc, QA t_ed0184e1).
+- 30-11 13:57, wijziging Lars: "maak het als preview, nog niet in Shopify". Het wordt dus een lokale HTML-preview in `06_Website_Agent/Landingspaginas-ab-test/`, zonder push naar welk thema dan ook. Lees "werkthema" en "noindex" hierboven als "preview". Omzetten naar Shopify is een latere, aparte opdracht na akkoord van Lars.
+- 30-11, Lars: "output moet top zijn, doe zo veel QA-rondes als nodig". De lat is top: elk ⚠️ telt als CORRIGEER. De standaardgrens van max 2 correctierondes geldt voor deze opdracht niet. Na elke ronde toetst Denzel zelf en bij een patroon meldt hij dat aan Lars.

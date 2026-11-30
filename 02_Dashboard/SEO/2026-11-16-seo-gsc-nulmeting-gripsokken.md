@@ -9,7 +9,7 @@ categorie: SEO
 status: nieuw
 prioriteit: P1
 samenvatting: "Geverifieerde Search Console-meting (land NL) voor gripsokken: gemiddelde positie 5,7 op 1.237 vertoningen en 12 klikken, vrijwel allemaal via de oude productpagina hi-grip-gripsokken-1. De collectie /collections/gripsokken en de sportpagina's krijgen bijna geen vertoningen."
-gerelateerd: [2026-11-16-seo-plan-nummer-1-gripsokken]
+gerelateerd: [2026-11-16-seo-plan-nummer-1-gripsokken, 2026-11-30-seo-url-wissel-1-0-naar-2-0]
 vervangt: []
 bronbestand: ""
 deadline: ""

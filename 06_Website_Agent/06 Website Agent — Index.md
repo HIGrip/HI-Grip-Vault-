@@ -77,6 +77,12 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### E-mail Marketing/Technisch
 - [[E-mail Verzending & Techniek]]
 
+### E-mail Marketing/orderbevestiging
+- [[06_Website_Agent/E-mail Marketing/orderbevestiging/README|orderbevestiging/README]]
+
+### Landingspaginas-ads/shopify
+- [[06_Website_Agent/Landingspaginas-ads/shopify/README|shopify/README]]
+
 ### SEO
 - [[2026-09-15-seo-audit]]
 - [[2026-09-16-seo-onderzoek-cloud-routine-website]]

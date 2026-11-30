@@ -44,6 +44,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Inspiratie Beeld-stijlanalyse]]
 - [[Inspiratie Video-stijlanalyse]]
 - [[Ontwerp-analyse]]
+- [[Ontwerptechnieken]]
 
 ### Ontwerpbestanden
 - [[Early-access-E5-dubbel-OVERDRACHT-Claude]]

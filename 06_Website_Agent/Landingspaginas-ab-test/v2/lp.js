@@ -7,8 +7,8 @@ var eur=function(n){return '€'+n.toFixed(2).replace('.',',')};
 var P={1:{l:'1-pack',pairs:1,price:17.95},3:{l:'3-pack',pairs:3,price:44.95,was:53.85,save:'€9,- korting'},5:{l:'5-pack',pairs:5,price:69.95,was:89.75,save:'€20,- korting'}};
 var FREE=35,SHIP=4.5;
 var G={
- wit:[['pack3-wit.webp','3-pack witte Performance Gripsokken 2.0'],['p-wit-achter.webp','Witte HÏ Grip-sok met gripzones onder de voet'],['d-wit-grip.jpg','Detail van het grippatroon onder de witte sok'],['v-trap.jpg','Voetballer in witte HÏ Grip-sokken raakt de bal op kunstgras',1],['vb-zool-bal.jpg','Voetballer laat de gripzones onder zijn witte sok zien, voet op de bal',1]],
- zwart:[['pack3-zwart.webp','3-pack zwarte Performance Gripsokken 2.0'],['p-zwart-achter.webp','Zwarte HÏ Grip-sok met gripzones onder de voet'],['d-zwart-grip.jpg','Detail van het grippatroon onder de zwarte sok'],['g-trap-zwart.jpg','Zwarte HÏ Grip-sokken in voetbalschoenen tijdens een trap',1]]
+ wit:[['pack3-wit.webp','3-pack witte Performance Gripsokken 2.0'],['p-wit-achter.webp','Witte HÏ Grip-sok met gripzones onder de voet'],['d-wit-grip.webp','Detail van het grippatroon onder de witte sok'],['v-trap.webp','Voetballer in witte HÏ Grip-sokken raakt de bal op kunstgras',1],['vb-zool-bal.webp','Voetballer laat de gripzones onder zijn witte sok zien, voet op de bal',1]],
+ zwart:[['pack3-zwart.webp','3-pack zwarte Performance Gripsokken 2.0'],['p-zwart-achter.webp','Zwarte HÏ Grip-sok met gripzones onder de voet'],['d-zwart-grip.webp','Detail van het grippatroon onder de zwarte sok'],['g-trap-zwart.webp','Zwarte HÏ Grip-sokken in voetbalschoenen tijdens een trap',1]]
 };
 var S={pack:3,color:'wit',size:'',cart:[]};
 var CN={wit:'Wit',zwart:'Zwart'};

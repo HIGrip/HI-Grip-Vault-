@@ -10,6 +10,17 @@ bron: Pinterest HÏ GRIP, tab Bewaard (30-11-2026); uitgewerkt in het doc "Analy
 
 > Aanvulling op [[Ontwerp-analyse]] en de vrije laag van [[Design DNA]]. Bron zijn bewaarde designs van derden (o.a. Nike RUN CLUB, Chiefs, Strava): alleen het mechanisme is les, nooit kleur, font of branding van dat merk. Wat al in Ontwerp-analyse staat (één accent, schaalcontrast, callouts, één afwijking, laaghoek) staat hier niet nog een keer.
 
+## Geldt voor alle designs
+
+Ads, social posts en carrousels, thumbnails, e-mails (hero en secties), website-secties en banners. Overal waar de Design Agent een beeld maakt, kiest hij een techniek uit deze lijst.
+
+| Kanaal | Hoe toepassen |
+|---|---|
+| Ads en social | Eén techniek draagt het hele stuk. |
+| Carrousel | Per slide mag een andere techniek, binnen één idee. |
+| E-mail | Eén techniek in de hero; secties mogen een tweede techniek dragen, maar de mail blijft één geheel ([[Design DNA]], E-mail). Microtekst blijft leesbaar op 390 px. |
+| Website | Per sectie één techniek; let op thema-grenzen en toegankelijkheid. |
+
 ## Kern
 
 Het **systeem** blijft gelijk (zwart/wit, één accent, één groot woord, kleine microtekst); de **techniek** wisselt per stuk. Daardoor herkenbaar en toch elke keer nieuw.

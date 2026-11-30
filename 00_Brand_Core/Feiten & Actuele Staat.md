@@ -60,6 +60,25 @@ Ad-landingspagina's (verborgen, noindex, live sinds 26-11-2026; links per ad in 
 
 Na 30-11 deze sectie leegmaken of naar de volgende actie omzetten.
 
+### Volgende actie: december sale (besluit, nog niet live)
+
+| Feit | Waarde | Geverifieerd |
+|---|---|---|
+| Aanbod | **2+1 gratis**, in heel december. Kleiner dan de Performance Days; draait om de feestdagen. | Besluit Team HÏ Grip, doorgegeven door Tigo op 2026-11-30. Nog niet live gecontroleerd. |
+| Start en eind | [CHECK] nog niet vastgelegd | — |
+| Hoe het werkt | [CHECK] app, label en winkelwagen nog niet bekend | — |
+
+## Teamorder
+
+| Feit | Waarde | Geverifieerd |
+|---|---|---|
+| Pagina | `/pages/teamorder`, bestellen direct in de webshop | 2026-11-30 (live site) |
+| Minimum | Vanaf **5 paar**; alle paren in de order tellen samen voor de staffelprijs; elke 5 paar extra goedkoper, tot 50 paar | 2026-11-30 (live site) |
+| Combineren | 2.0 zwart, 2.0 wit en 1.0 wit in elke maat in één bestelling | 2026-11-30 (live site) |
+| Verzending | Teamorder altijd gratis verzonden, binnen 1 werkdag; 30 dagen retour | 2026-11-30 (live site) |
+| Meer dan 50 paar of eigen logo | Via HÏ Grip Zakelijk. Eigen logo vanaf 150 stuks, €8,70 tot €6,30 per stuk | 2026-11-30 (live site) |
+| Campagne | Teamorders zijn het thema van social van januari tot begin februari 2027. Planning: [[2026-11-30 Campagneplan december tot maart]] | 2026-11-30 |
+
 ## Verzending en retour — vastgesteld door Lars op 25 sep 2026
 
 | Feit | Vastgestelde waarde | Live staat (laatst gezien 19 okt, regressiecheck) |
@@ -121,6 +140,7 @@ Bron: besluit van Lars van 25 sep 2026, vastgelegd in [[Performance Grip Socks 2
 
 ## Wijzigingslog
 
+- 2026-11-30 — December sale (2+1 gratis, besluit, nog niet live) en sectie Teamorder (live gecontroleerd op /pages/teamorder) toegevoegd.
 - 2026-11-30 — Testorders #1062, #1063, #1068-#1071 vastgelegd (bevestigd door Lars); routines laten ze weg uit omzetcijfers.
 - 2026-11-27 — Claim "Gedragen door spelers van Oranje" toegevoegd (bevestigd door Team HÏ Grip). Materiaal 2.0 volgens de live productpagina: 30% Coolmax · 28% katoen · 25% polyester · 14% nylon · 3% spandex (nog niet tegen het label gecontroleerd).
 - 2026-11-26 — Sectie "Lopende actie" toegevoegd: HÏ Performance Days, "Verdubbel je order" (x2), tot 30-11-2026 23:59, plus de ad-landingspagina's.

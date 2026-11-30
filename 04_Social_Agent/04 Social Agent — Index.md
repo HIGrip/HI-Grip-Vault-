@@ -26,6 +26,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### Strategie & Planning
 - [[2026-11-05 Performance Days socialadvies]]
 - [[2026-11-05 Performance Days videoplanning en reposts]]
+- [[2026-11-30 Campagneplan december tot maart]]
 - [[Content Kalender Template]]
 - [[Content Pillars]]
 - [[Content Strategie]]

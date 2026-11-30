@@ -22,6 +22,8 @@
 - 2026-11-30 | De winnende greenscreen gaat over iets wat **iedereen ziet en kent, maar bijna niemand snapt**: zichtbaar bij elke wedstrijd van een grote sport (voetbal) en makkelijk op te nemen. Iets wat je niet ziet (te kleine schoenen) of wat alleen kenners zien (tape bij rugby) haalt het niet. "Op zich leuk" is niet genoeg: lever liever één idee dat echt goed is dan twee middelmatige. | Tigo zette alleen WAAROM DRAGEN SPORTERS EEN SPORT-BH? door; vijf andere ideeën waren op zich leuk maar niet goed genoeg
 - 2026-11-30 | Kantoorchallenges zijn nu vijf keer afgewezen (streep, wall sit, burpees, stork test, ook de push-up-serie). Stel er alleen nog een voor als hij duidelijk sterker is dan de vorige; anders liever geen challenge die dag. | patroon uit de log, niet letterlijk door Tigo gezegd
 
+- 2026-11-30 | Campagnes (teammeeting): december = december sale 2+1 gratis, Tigo plant december zelf vol, dus geen ideeën voor december meer. Januari tot begin februari = teamorders bij de kernsporten; half februari tot begin maart = rugby HÏ Grip Athletes rond de interlands, voor ouders en kinderen. Kies in die periodes waar het kan een invalshoek die bij de lopende campagne past, en herhaal de campagneconcepten niet. Plan: `04_Social_Agent/Strategie & Planning/2026-11-30 Campagneplan december tot maart.md`. | Tigo, 30-11-2026
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).

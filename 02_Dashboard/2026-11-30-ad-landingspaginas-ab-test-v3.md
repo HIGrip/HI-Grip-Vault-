@@ -10,6 +10,9 @@ status: nieuw
 prioriteit: P1
 samenvatting: "v3 herstelronde 2 na QA. Vaste balk nooit meer over het koopblok (sweep: 0 overlappingen op 6 metingen). Hoofdknop in B en C op 390x844 volledig in het eerste scherm. C heeft een smalle merkband boven het koopblok. A heeft sporter in beeld, teamfoto en 2 portretten + 3 quotes. Alleen lokale HTML, niets in Shopify. Onafhankelijke QA nog niet gedaan."
 gerelateerd: [2026-11-30-ad-landingspaginas-ab-test, 2026-11-30-opzet-ad-landingspaginas-ab-test]
+vervangt: []
+bronbestand: ""
+deadline: ""
 ---
 # Ad-landingspagina's A/B-test v3
 

@@ -1,7 +1,7 @@
 ---
 id: 2026-11-30-ad-landingspaginas-ab-test
 titel: "Ad-landingspagina's A/B-test v1: drie HTML-previews + rationale"
-kerntitel: "Drie HTML-previews (A merkgevoel, B puur product, C hybride) met werkende winkelmand-simulatie"
+kerntitel: "Drie HTML-previews (A merkgevoel, B puur product, C hybride) met winkelmand-simulatie"
 datum: 2026-11-30
 bron: los
 routine: ""

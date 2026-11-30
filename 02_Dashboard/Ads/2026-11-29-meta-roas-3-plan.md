@@ -306,7 +306,8 @@ Een uit/aan-test op dit volume is niet zinvol (te weinig orders voor een uitspra
 
 **Schaaldrempels (fase 2 en 3):** budget +20% per 3 tot 4 dagen, nooit meer dan +30%, alleen als de 7-daagse geverifieerde ROAS boven het fase-doel blijft (fase 2: koud ≥ 1,5; fase 3: blended ≥ 2,5 op weg naar 3) en de CPA niet meer dan 30% stijgt; schaal pas als minstens 3 concepten boven break-even blijven (herhaalbaar, geen toevalsconcept). Reserveer 20 tot 30% van het budget voor nieuwe concepten. Kill: CPA > 1,3 × doel-CPA gedurende 5 dagen met ≥ 5 orders.
 
-### 8. Fasering en budget (voorstel; Lars beslist)
+### 8. Fasering en budget
+
 | Fase | Periode | Wat | Budget | Poort naar de volgende fase |
 |---|---|---|---|---|
 | 0 Meetfundament en content | 30-11 t/m 06-12 | Besluiten, G1 tot G8, batch 1 en 2 briefs, Timo's kostprijs, UGC-toestemming | €0 media (productiekosten Design/Social onbekend) | Alle poorten G1 tot G8 afgevinkt; batch 1 klaar 04-12 |

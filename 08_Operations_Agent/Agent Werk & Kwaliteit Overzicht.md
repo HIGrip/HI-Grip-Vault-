@@ -140,6 +140,12 @@ bijgewerkt: 2026-11-30
 | Partnership: B2B 3 nieuwe kandidaten (2 outreach-klaar), Events 0 nieuwe kandidaten | 2026-11-30 | gedaan | Via de sub-agents B2B Klanten Agent en Partnerships & Events Agent, los gedraaid. Zie de rijen onder Partnership Agent hierboven. |
 | Content-voorstel week 30-11 (5 ideeën) | 2026-11-30 | gedaan | Via Content Strategie & Planning Agent. Zie de rij onder Content Agent hierboven en [[2026-11-30-weekoverzicht]]. |
 
+### Registratie 30-11-2026 — vault-opruimronde, QA CORRIGEER
+
+| Actie | Datum | Status | Toelichting |
+|---|---|---|---|
+| Vault-opruimronde 30-11 (maker Denzel + 7 read-only subagents); QA Operations t_6ebbe5c4 | 2026-11-30 | ✅ verwerkt | Verdict **CORRIGEER** (15 steekproeven, 13 OK; klein, geen escalatie). 1 correctieronde, verwerkt in commit 8b50911b. Drie leerregels vastgelegd in [[Leerregels per Agent]] (sectie Denzel): geen 'niets gewijzigd' bij script-/buildwijzigingen; CLAUDE.md/Brand Core/feitenbestand/kwaliteitslog-splitsing altijd als 'Besluit:'; tegenspraak pas melden na eigen lezing. Bron: Operations-QA t_6ebbe5c4 op 02_Dashboard/2026-11-30-vault-review-opruimronde.md. Geen sterren gegeven. |
+
 ### Registratie 09-11-2026 — ads-keten voetbal en rugby (8 statics, live deze week)
 
 | Actie | Datum | Status | Toelichting |

@@ -19,7 +19,7 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0A0A0A;position:rela
 .blk{filter:brightness(0)}
 .mic{position:absolute;font-size:16px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;line-height:1.5}
 .ph{position:absolute;left:0;top:0;width:1080px;height:1350px}
-.grain{position:absolute;inset:0;background:url(grain.png);mix-blend-mode:overlay;opacity:.34}
+.grain{position:absolute;inset:0;background:url(grain.png);mix-blend-mode:overlay;opacity:.12}
 </style></head><body>%s<div class="grain"></div></body></html>'''
 CHK='<svg width="34" height="34" viewBox="0 0 34 34"><rect x="2" y="2" width="30" height="30" rx="6" fill="none" stroke="#fff" stroke-width="3"/><path d="M9 17l6 6 11-12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 BOX='<svg width="34" height="34" viewBox="0 0 34 34"><rect x="2" y="2" width="30" height="30" rx="6" fill="#fff" stroke="#fff" stroke-width="3"/></svg>'

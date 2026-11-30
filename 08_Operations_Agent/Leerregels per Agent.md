@@ -137,6 +137,14 @@ beheer: Stafchef (03_Denzel)
 
 - **Teken logo's en iconen van andere merken (TikTok, Instagram, Facebook enz.) nooit zelf na met code.** Gebruik de officiële vorm (brand resources of Simple Icons) in de stijl die Lars aanwijst; voor de mailfooter is dat `06_Website_Agent/E-mail Marketing/emails/_referentie/footer-lars-2026-11-25.png`. Exporteer op minimaal 4x de weergavemaat. Reden: Lars vond het nagetekende TikTok-icoon "zo verkeerd". (2026-11-25, Lars)
 
+**Voorstel-leerregels uit de herontwerp-reeks met [[Ontwerptechnieken]] (30-11-2026; status: voorstel/leerregel, Ontwerptechnieken.md blijft concept en is niet gewijzigd, Lars beslist). Bron voor alle zes: herontwerp-reeks t_4dfa28d7 / t_a5affe62 / t_2bf5a528, QA via Denzel; bewijs: [[Herontwerp met Ontwerptechnieken 2026-11-30]].**
+- **Meld een correctiepunt pas als 'opgelost' met een bewijs-crop op ware grootte per punt.** Reden: in ronde 1 werden splinter, horizon, verloopstrook en perspectief als opgelost gemeld terwijl ze er nog stonden; met verplichte crops in ronde 2 klopte de zelfrapportage wel. (2026-11-30)
+- **Start een correctieronde vanaf de best beoordeelde versie, niet automatisch vanaf de laatste.** Reden: de product-ad zakte in ronde 1 van 8 naar 6. (2026-11-30)
+- **Techniek 1 (diepte door lagen) vraagt een echte alfa-uitsnede; fotocrops met achtergrond volstaan niet. Controleer de rand op 400%.** Reden: splinters bij de sokneus. (2026-11-30)
+- **Techniek 3 (typografie als omgeving) vraagt een echte perspectieftransformatie én leesbaarheid: tekst mag niet half-doorzichtig over het onderwerp (schoen) liggen.** (2026-11-30)
+- **Microtekst/callouts minimaal ~14 px bij 390 px breed (~39 px op 1080); rasterlijnen nooit door tekst.** (2026-11-30)
+- **Neem claims uit oude stukken niet over zonder check tegen [[Feiten & Actuele Staat]].** Reden: 'compressie 15–20 mmHg' en 'voert vocht af' stonden in een oude ad maar niet in Feiten & Actuele Staat. (2026-11-30)
+
 ### Website Copy Agent
 - **Nooit zelf een cijfer kiezen.** Klantenaantal en ratings moeten overal identiek zijn; twijfel = **[HÏ GRIP]**. (2026-09-17)
 

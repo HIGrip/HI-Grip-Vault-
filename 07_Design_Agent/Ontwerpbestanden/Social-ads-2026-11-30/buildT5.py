@@ -17,8 +17,8 @@ P={}
 P['T5_tennis_gadoor_4x5']=(1080,1350,"""
 <img class="abs" src="src/t5_bg.jpg" style="inset:0">
 <div class="abs" style="inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1.2px,transparent 1.6px);background-size:14px 14px;-webkit-mask-image:linear-gradient(transparent 55%,#000 85%)"></div>
-<div class="abs big" style="right:44px;top:110px;text-align:right;font-size:170px;line-height:.82;letter-spacing:-.03em">GA<br>DOOR</div>
-<div class="abs big" style="right:46px;top:410px;text-align:right;font-size:42px;line-height:.95">WAAR ANDEREN<br>STOPPEN<span style="color:#FF6A00">.</span></div>
+<div class="abs big" style="right:44px;top:110px;text-align:right;font-size:170px;line-height:.82;letter-spacing:-.03em;color:#FF6A00">GA<br>DOOR</div>
+<div class="abs big" style="right:46px;top:410px;text-align:right;font-size:42px;line-height:.95;color:#FF6A00">WAAR ANDEREN<br>STOPPEN.</div>
 <div class="abs" style="left:345px;top:925px;width:175px;height:180px;border:2px solid #FF6A00"></div>
 <div class="abs mic" style="left:532px;top:930px;font-size:14px;color:#FF6A00">GRIP SOCKS 2.0</div>
 <div class="abs mic" style="left:44px;bottom:70px;font-size:15px;color:#909194">TENNIS · PERFORMANCE GRIP SOCKS 2.0</div>

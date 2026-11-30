@@ -5,7 +5,7 @@ bijgewerkt: 2026-11-16
 
 # Ads-Workflow (Design Agent)
 
-Alles wat de Design Agent leert en bouwt voor ads staat hier, zodat elke laptop, collega of agent verder kan. Niets hiervan hoeft op de computer van Lars te staan. Foto's en video's staan op de gedeelde Drive (HiGripMedia) en zijn hier alleen verwezen, niet gekopieerd.
+Alles wat de Design Agent leert en bouwt voor ads staat hier, zodat elke laptop, collega of agent verder kan. Niets hiervan hoeft op de computer van Lars te staan. Foto's en video's staan op de gedeelde Google Drive (`G:/Gedeelde drives/HÏ GRIP WORKSPACE/`, map `Content - HÏ Grip`) en zijn hier alleen verwezen, niet gekopieerd.
 
 ## Lees in deze volgorde
 1. [[Leerregels-Ads-Design]]: wat Lars heeft gecorrigeerd en waarom (14 regels).
@@ -16,7 +16,7 @@ Alles wat de Design Agent leert en bouwt voor ads staat hier, zodat elke laptop,
 6. `Tools/` (code) en `Fonts/` (Poppins, OFL).
 
 ## Een ad maken (kort)
-1. Eenmalig: Python 3.10+ met `pip install pillow numpy`, en Chrome of Edge. Zet `HIGRIP_MEDIA_ROOT` op de map met de lokale Drive-kopie (standaard `<thuismap>/HiGripMedia`). Optioneel `ADS_WORK` (werkmap buiten de vault; standaard `<MEDIA_ROOT>/_Output/design/ads-work`) en `CHROME_PATH`. Uitleg staat bovenin `Tools/config.py`.
+1. Eenmalig: Python 3.10+ met `pip install pillow numpy`, en Chrome of Edge. Google Drive voor desktop met de gedeelde drive `HÏ GRIP WORKSPACE`; `HIGRIP_MEDIA_ROOT` staat standaard op `G:/Gedeelde drives/HÏ GRIP WORKSPACE` (alleen zetten als jouw Drive-letter anders is). Optioneel `ADS_WORK` (werkmap buiten de vault; standaard `<thuismap>/HiGripMedia/_Output/design/ads-work`) en `CHROME_PATH`. Uitleg staat bovenin `Tools/config.py`.
 2. Brief en copy lezen; claims uit `00_Brand_Core/Feiten & Actuele Staat.md`.
 3. Foto kiezen ([[Foto-index]]), held-bbox bepalen: `python Tools/gridsheet.py <foto> <uit.jpg>`; foto, bbox en copy in `Tools/ads.json`; klasse in `LAYOUT` in `Tools/build.py` (P, K, S of F).
 4. Bouwen en meten: `python Tools/build.py <id> [--fmt 4x5|9x16] [-v]` (grade, HTML, render met Chrome, check.py met 13 regels). Uitvoer in de werkmap `out/`.

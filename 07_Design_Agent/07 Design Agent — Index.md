@@ -49,6 +49,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### Ontwerpbestanden
 - [[Early-access-E5-dubbel-OVERDRACHT-Claude]]
 - [[Early-access-E5-dubbel-VOORSTEL]]
+- [[Herontwerp met Ontwerptechnieken 2026-11-30]]
 
 ### Ontwerpbestanden/Early-access-2026-11-17
 - [[assets-manifest]]

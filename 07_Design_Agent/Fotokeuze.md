@@ -1,0 +1,60 @@
+---
+type: werkwijze
+gebied: design-agent
+status: geldend (besluit Lars 30-11-2026)
+bijgewerkt: 2026-11-30
+---
+
+# Fotokeuze
+
+Hoort bij [[Creatieve loop]] stap 2. Doel: per design de foto kiezen die doet wat de kop zegt én ruimte laat voor de tekst die erop moet. Een foto is niet goed of slecht; hij past wel of niet bij deze opdracht.
+
+## Harde regels
+- Alleen echte foto's van de gedeelde Drive: `G:/Gedeelde drives/HÏ GRIP WORKSPACE/Content - HÏ Grip/Sporten/`. De lokale kopie `HiGripMedia` is verouderd (de rugbymap RC EEMLAND ontbreekt daar).
+- Geen AI-beelden als er een echte foto is (ook niet de `HG2_*`-rugbybestanden).
+- Alleen kernsporten als held: voetbal, rugby, tennis, padel, futsal, basketbal. Geen hardlopen als held.
+- Geen herkenbaar gezicht als held, geen bal of logo van een ander merk in beeld (anders vlaggen).
+- Een bewegingskop ("Ga door", "Alles beweegt") vraagt echte actie in de foto; geen stilstaand beeld, geen nagemaakte blur.
+
+## Stap 1: fotobrief (vóór je zoekt)
+Schrijf per design in een paar regels op wat de foto moet kunnen:
+1. **Onderwerp-eis**, afgeleid van de kop. Welk moment beeldt de kop uit? Bijvoorbeeld "Je draait. Je voet niet." = draai met zichtbaar standbeen en sok; "3.500+ sporters" = groep of team; "Ga door" = sprint of doorzetten.
+2. **Tekst-eis**, afgeleid van hoeveel tekst erop moet en de indeling:
+   - Hoeveel tekst (alleen kop, kop + blok, kop + blok + bewijsregel).
+   - Waar de tekst komt (boven, onder, links, strip) en dus waar de foto een rustig vlak nodig heeft.
+   - Formaat (4:5, 9:16, 1:1) en dus hoeveel bijsnijruimte nodig is.
+   - Veel tekst (bijv. met de 95%-bewijsregel) = grote rustige zone nodig, zodat er nog genoeg foto zichtbaar blijft.
+
+## Stap 2: zoeken in de catalogus
+De catalogus legt per foto feiten vast, geen oordeel. Filter eerst op de harde regels en de onderwerp-eis, daarna op de tekst-eis.
+
+| Veld | Voorbeeld |
+|---|---|
+| bestand + map | `RUGBY/RC EEMLAND/IMG_0412.JPG` |
+| sport | rugby |
+| moment | sprint, draai, tackle, trap, groep, close-up sok, stilstand |
+| actie | ja / nee |
+| sok zichtbaar | ja / deels / nee |
+| gezicht herkenbaar | ja / nee |
+| ander merk in beeld | ja / nee |
+| scherpte | scherp / licht onscherp / onbruikbaar |
+| held-positie | bbox in fracties (x0,y0,x1,y1) |
+| rustige vlakken | waar en hoe groot (bijv. boven 35%, links 25%) |
+| licht/donker achter tekst | per rustig vlak |
+| oriëntatie + bijsnijruimte | staand/liggend; haalbaar in 4:5 en 9:16 |
+| status Lars | ✅ goedgekeurd / ❌ + reden / nog niet beoordeeld |
+| gebruikt in | lijst van designs (tegen herhaling) |
+
+Catalogus: `Ads-Workflow/Foto-catalogus.csv` (nog te bouwen: per sportmap een contactvel maken, elke foto labelen, daarna één keer laten keuren door Lars). Zolang een sport nog niet in de catalogus staat: maak eerst een contactvel van de hele Drive-map en kies niet op bestandsnaam.
+
+## Stap 3: top 3 voor Lars
+- Kies de 3 best passende foto's die aan de fotobrief voldoen. Voorkeur voor ✅-foto's en foto's die nog niet (vaak) gebruikt zijn.
+- Lever ze op één contactvel, met per foto één zin waarom hij past (onderwerp én tekstruimte) en wat het risico is.
+- Lars kiest. Pas daarna bouwen (stap 3 van de [[Creatieve loop]]).
+
+## Stap 4: terugschrijven
+- Gekozen foto: `gebruikt in` aanvullen.
+- Afgewezen foto: reden in `status Lars` zetten (bijv. "te statisch", "sok niet zichtbaar"), zodat de volgende keuze beter wordt.
+- Een nieuwe algemene les gaat naar [[Leerregels-Ads-Design]].
+
+> Map: [[07 Design Agent — Index]]

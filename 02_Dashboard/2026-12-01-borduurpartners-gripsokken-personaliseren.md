@@ -90,27 +90,18 @@ Gevolg: een pilatesstudio kan bij KORRHAUS 40 gepersonaliseerde paren halen voor
 
 Aangepast 1-12: er ligt een concrete klantaanvraag voor 40 paar, gepersonaliseerd op de 1.0 (wit, maten 34-39 en 40-46). Kan HÏ Grip een prijs geven, dan is de order zo goed als binnen.
 
-Onderwerp: Snelle offerte: logo borduren op 40 paar gripsokken
+Onderwerp: Offerteaanvraag logo borduren op 40 paar sokken
 
 > Hoi,
 >
-> Wij zijn HÏ Grip, een Nederlands merk in performance gripsokken. We hebben een concrete aanvraag liggen voor 40 paar gepersonaliseerde gripsokken, vooral voor pilates. Kunnen we een prijs geven, dan is de order zo goed als rond. Daarom zoeken we op korte termijn een borduurpartner. De sokken leveren we zelf aan.
+> Wij zijn HÏ Grip en willen graag een offerte voor het borduren van een logo op 40 paar gripsokken. De sokken leveren wij zelf aan (wit, sportsok met siliconen grip onder de zool). Het logo is ongeveer 3 tot 5 cm, maximaal 3 kleuren, op de buitenkant van de schacht.
 >
-> **De opdracht**
-> - 40 paar HÏ Grip Performance Grip Socks (1.0), wit, maten 34-39 en 40-46. Rekbare sportsok met siliconen grip onder de zool.
-> - Logo van de klant, ongeveer 3 tot 5 cm, maximaal 3 kleuren. Het vectorbestand leveren wij aan.
-> - Positie: buitenkant van de schacht of op de wreef, nooit op de zool. Bij pilates train je zonder schoen, dus het logo is goed zichtbaar en de binnenkant raakt direct de huid. We horen graag wat jij het mooist vindt.
+> Kun je ons laten weten:
+> 1. Wat het kost, voor één sok per paar en voor beide sokken.
+> 2. Wat de eenmalige kosten voor het logo zijn.
+> 3. Wat de levertijd is.
 >
-> **Graag van je**
-> 1. Prijs voor 40 paar: borduren op één sok per paar en op beide sokken.
-> 2. Eenmalige kosten voor het digitaliseren van het logo.
-> 3. Levertijd vanaf het moment dat de sokken bij je binnen zijn.
-> 4. Hoe je de binnenkant afwerkt, zodat het niet schuurt.
-> 5. Of je eerst één proefpaar kunt borduren.
->
-> Gaat dit goed, dan volgen er vaker kleine series van 20 tot 100 paar.
->
-> Kun je binnen een paar werkdagen reageren? Dan kunnen wij de klant snel een prijs geven. Proefsokken sturen we direct op of brengen we langs.
+> Alvast bedankt.
 >
 > Met sportieve groet,
 > [naam]

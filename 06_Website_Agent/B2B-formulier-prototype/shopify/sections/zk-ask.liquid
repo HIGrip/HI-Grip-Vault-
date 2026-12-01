@@ -56,7 +56,8 @@
             data-no-times="{{ s.no_times | escape }}"
             data-pick-day="{{ s.pick_day | escape }}"
             data-submit-mail="{{ s.submit_mail | escape }}"
-            data-submit-call="{{ s.submit_call | escape }}">
+            data-submit-call="{{ s.submit_call | escape }}"
+            data-submit-video="{{ s.submit_video | escape }}">
             <input type="hidden" name="contact[Onderwerp]" value="{{ s.subject_value | escape }}">
 
             <fieldset class="zka-q">
@@ -111,6 +112,7 @@
               <div class="zka-ways">
                 <label class="zka-way"><input type="radio" name="contact[Contact]" value="{{ s.mail_title | escape }}" data-zka-way="mail" checked><span class="zka-dot" aria-hidden="true"></span><strong>{{ s.mail_title }}</strong><span class="zka-way__t">{{ s.mail_text }}</span></label>
                 <label class="zka-way"><input type="radio" name="contact[Contact]" value="{{ s.call_title | escape }}" data-zka-way="call"><span class="zka-dot" aria-hidden="true"></span><strong>{{ s.call_title }}</strong><span class="zka-way__t">{{ s.call_text }}</span></label>
+                <label class="zka-way"><input type="radio" name="contact[Contact]" value="{{ s.video_title | escape }}" data-zka-way="video"><span class="zka-dot" aria-hidden="true"></span><strong>{{ s.video_title }}</strong><span class="zka-way__t">{{ s.video_text }}</span></label>
               </div>
             </fieldset>
 
@@ -162,7 +164,7 @@
     { "type": "header", "content": "Zijkolom" },
     { "type": "text", "id": "heading", "label": "Kop", "default": "Vraag een sample aan" },
     { "type": "select", "id": "heading_tag", "label": "Kopniveau (SEO)", "options": [ { "value": "h2", "label": "H2" }, { "value": "h3", "label": "H3" }, { "value": "p", "label": "Gewone tekst (p)" } ], "default": "h2" },
-    { "type": "textarea", "id": "lead", "label": "Introtekst", "default": "Vertel wie je bent en kies hoe we contact opnemen: per mail of met een belmoment dat jou uitkomt." },
+    { "type": "textarea", "id": "lead", "label": "Introtekst", "default": "Vertel wie je bent en kies hoe we contact opnemen: per mail, telefonisch of met een videocall op een moment dat jou uitkomt." },
     { "type": "textarea", "id": "promises", "label": "Beloftes (één per regel)", "default": "Vrijblijvend\nReactie op dezelfde werkdag\nGratis sample nadat we je aanvraag hebben bekeken" },
     { "type": "text", "id": "email_label", "label": "Label e-mail", "default": "E-mail" },
     { "type": "text", "id": "email", "label": "E-mailadres", "default": "info@higrip.nl" },
@@ -220,6 +222,8 @@
     { "type": "text", "id": "mail_text", "label": "Keuze mail: tekst", "default": "Je krijgt op dezelfde werkdag een reactie met prijzen en een voorstel." },
     { "type": "text", "id": "call_title", "label": "Keuze bellen: titel", "default": "Plan een belmoment" },
     { "type": "text", "id": "call_text", "label": "Keuze bellen: tekst", "default": "Kies een dag en tijd die jou uitkomt. Wij bellen jou." },
+    { "type": "text", "id": "video_title", "label": "Keuze videocall: titel", "default": "Plan een videocall" },
+    { "type": "text", "id": "video_text", "label": "Keuze videocall: tekst", "default": "Kies een dag en tijd. Je krijgt een Google Meet-uitnodiging." },
     { "type": "text", "id": "day_label", "label": "Label dag", "default": "Dag" },
     { "type": "range", "id": "days_ahead", "label": "Aantal werkdagen om uit te kiezen", "min": 3, "max": 10, "step": 1, "default": 5 },
     { "type": "text", "id": "time_label", "label": "Label tijd", "default": "Tijd" },
@@ -234,6 +238,7 @@
     { "type": "text", "id": "note_label", "label": "Label opmerking", "default": "Opmerking (optioneel)" },
     { "type": "text", "id": "submit_mail", "label": "Knop bij mail", "default": "Verstuur aanvraag" },
     { "type": "text", "id": "submit_call", "label": "Knop bij belmoment", "default": "Plan belmoment" },
+    { "type": "text", "id": "submit_video", "label": "Knop bij videocall", "default": "Plan videocall" },
     { "type": "text", "id": "fine_print", "label": "Kleine tekst", "default": "Velden met * zijn verplicht. Alleen voor zakelijke aanvragen. We gebruiken je gegevens om te reageren op je aanvraag." },
 
     { "type": "header", "content": "Meldingen" },
@@ -242,7 +247,7 @@
     { "type": "text", "id": "err_phone", "label": "Ongeldig telefoonnummer", "default": "Vul je telefoonnummer in, dan kunnen we je bellen." },
     { "type": "text", "id": "err_when", "label": "Geen dag of tijd", "default": "Kies een dag en een tijd." },
     { "type": "text", "id": "success_title", "label": "Bevestiging: kop", "default": "Aanvraag ontvangen" },
-    { "type": "textarea", "id": "success_text", "label": "Bevestiging: tekst", "default": "Bedankt. We reageren op dezelfde werkdag. Koos je een belmoment, dan staat het in onze agenda en bellen we je op dat tijdstip." },
+    { "type": "textarea", "id": "success_text", "label": "Bevestiging: tekst", "default": "Bedankt. We reageren op dezelfde werkdag. Koos je een belmoment, dan bellen we je op dat tijdstip. Koos je een videocall, dan krijg je een uitnodiging met de Google Meet-link in je mail." },
     { "type": "text", "id": "error_title", "label": "Foutmelding: kop", "default": "Er ging iets mis" },
 
     { "type": "header", "content": "Knop" },

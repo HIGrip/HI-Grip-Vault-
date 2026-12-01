@@ -2,8 +2,8 @@
  * HÏ Belmomenten voor info@higrip.nl.
  * 1. Web-app (doGet): geeft de vrije halve uren in de agenda van info@ aan het B2B-formulier (sectie zk-ask).
  *    Interne meetings (Monday meeting, B2B meeting en alles wat wekelijks herhaalt) blokkeren niet.
- * 2. Elke 5 minuten (belmomentenInplannen): zet elk ingestuurd belmoment uit de Shopify-formuliermail
- *    als afspraak van 30 minuten in de agenda van info@, met alle gegevens uit de mail.
+ * 2. Elke 5 minuten (belmomentenInplannen): zet elk ingestuurd belmoment of elke videocall uit de Shopify-formuliermail
+ *    als afspraak van 30 minuten in de agenda van info@. Een videocall krijgt een Meet-link en een uitnodiging aan de aanvrager.
  * Bron: vault 06_Website_Agent/B2B-formulier-prototype/apps-script/. Vereist de geavanceerde service Calendar API.
  */
 
@@ -140,29 +140,56 @@ function inplannen_(m, thread) {
   if (alIngepland_(m.getId())) return;
 
   const [, y, mo, d, h, mi, rest] = match;
-  const start = new Date(+y, +mo - 1, +d, +h, +mi);
-  const eind = new Date(start.getTime() + INSTELLINGEN.blok * 60000);
-  const botsing = bezet_(start, eind).filter(b => b.start < eind.getTime() && b.eind > start.getTime());
-  const wie = (rest || '').split('·').map(s => s.trim()).filter(Boolean).join(' · ') || velden['Name'] || 'onbekend';
-  const tel = velden['Telefoon'] || '';
+  const delen = (rest || '').split('·').map(s => s.trim()).filter(Boolean);
+  const video = delen[0] === 'Google Meet';
+  if (video) delen.shift();
+  afspraak_({
+    start: new Date(+y, +mo - 1, +d, +h, +mi),
+    video,
+    wie: delen.join(' · ') || velden['Name'] || 'onbekend',
+    velden,
+    bron: m.getId(),
+    gmail: 'https://mail.google.com/mail/?authuser=info@higrip.nl#all/' + thread.getId(),
+  });
+}
 
-  const regels = Object.keys(velden)
-    .filter(k => velden[k] && !['Belmoment', 'Landcode'].includes(k))
-    .map(k => k + ': ' + velden[k]);
-  if (botsing.length) regels.unshift('LET OP: dit tijdstip botst met ' + botsing.map(b => b.titel || 'een afspraak').join(', ') + '. Bel op een ander moment of mail de klant.', '');
-  regels.push('', 'Aanvraag in Gmail: https://mail.google.com/mail/?authuser=info@higrip.nl#all/' + thread.getId());
+// Belmoment: alleen in de agenda van info@. Videocall: met Google Meet-link en een uitnodiging aan de aanvrager.
+function afspraak_(a) {
+  const eind = new Date(a.start.getTime() + INSTELLINGEN.blok * 60000);
+  const botsing = bezet_(a.start, eind).filter(b => b.start < eind.getTime() && b.eind > a.start.getTime());
+  const mail = (a.velden['E-mail'] || '').trim();
+  const uitnodigen = a.video && !botsing.length && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail);
 
-  Calendar.Events.insert({
-    summary: (botsing.length ? 'DUBBEL · ' : '') + 'Belmoment · ' + wie,
-    location: tel ? 'Bel ' + tel : '',
+  // Bij een videocall ziet de aanvrager de beschrijving: alleen eigen gegevens, geen interne links
+  const verborgen = ['Belmoment', 'Landcode', 'Onderwerp', 'Contact', 'Dag', 'Tijd', 'Bericht'];
+  const regels = Object.keys(a.velden)
+    .filter(k => a.velden[k] && !verborgen.includes(k))
+    .map(k => k + ': ' + a.velden[k]);
+  if (a.video) regels.unshift('Videocall met HÏ Grip over je zakelijke aanvraag. Deelnemen kan via de Google Meet-link in deze uitnodiging.', '', 'Jouw aanvraag:');
+  if (botsing.length) regels.unshift('LET OP: dit tijdstip botst met ' + botsing.map(b => b.titel || 'een afspraak').join(', ') + '. Er is geen uitnodiging verstuurd. Plan een ander moment en mail de klant.', '');
+  if (!uitnodigen) regels.push('', 'Aanvraag in Gmail: ' + a.gmail);
+
+  const tel = a.velden['Telefoon'] || '';
+  const event = {
+    summary: (botsing.length ? 'DUBBEL · ' : '') + (a.video ? 'Videocall HÏ Grip · ' : 'Belmoment · ') + a.wie,
+    location: a.video ? '' : (tel ? 'Bel ' + tel : ''),
     description: regels.join('\n'),
-    start: { dateTime: start.toISOString(), timeZone: TZ },
+    start: { dateTime: a.start.toISOString(), timeZone: TZ },
     end: { dateTime: eind.toISOString(), timeZone: TZ },
     reminders: { useDefault: false, overrides: [{ method: 'popup', minutes: 10 }] },
-    extendedProperties: { private: { hgBron: m.getId() } },
-  }, INSTELLINGEN.agenda);
+    extendedProperties: { private: { hgBron: a.bron } },
+  };
+  if (a.video) {
+    event.conferenceData = { createRequest: { requestId: 'hg-' + a.bron, conferenceSolutionKey: { type: 'hangoutsMeet' } } };
+    event.guestsCanInviteOthers = false;
+    event.guestsCanModify = false;
+  }
+  if (uitnodigen) event.attendees = [{ email: mail, displayName: a.velden['Name'] || undefined }];
+
+  const gemaakt = Calendar.Events.insert(event, INSTELLINGEN.agenda, { conferenceDataVersion: 1, sendUpdates: uitnodigen ? 'all' : 'none' });
   CacheService.getScriptCache().removeAll(Array.from({ length: INSTELLINGEN.maxDagen }, (_, i) => 'vrij-' + (i + 1)));
-  console.log('Ingepland: ' + wie + ' op ' + waarde.split('·')[0].trim() + (botsing.length ? ' (DUBBEL)' : ''));
+  console.log('Ingepland: ' + event.summary + ' op ' + Utilities.formatDate(a.start, TZ, 'yyyy-MM-dd HH:mm') + (uitnodigen ? ', uitnodiging verstuurd' : '') + (gemaakt.hangoutLink ? ' · ' + gemaakt.hangoutLink : ''));
+  return gemaakt;
 }
 
 // Shopify zet elk veld als "Label:" met de waarde op de regels eronder
@@ -190,6 +217,19 @@ function installeren() {
     .forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('belmomentenInplannen').timeBased().everyMinutes(5).create();
   console.log('Trigger staat: belmomentenInplannen elke 5 minuten.');
+}
+
+// Maakt morgen 08:00 een test-videocall met info@ zelf als gast (geen mail), toont de Meet-link en verwijdert hem weer
+function testVideocall() {
+  const morgen = werkdagen_(1)[0];
+  const ik = Calendar.Calendars.get(INSTELLINGEN.agenda).id;
+  const ev = afspraak_({
+    start: blokTijd_(morgen, '08:00'), video: true, wie: 'TEST · niet bellen',
+    velden: { 'Name': 'Test', 'E-mail': ik, 'Doelgroep': 'Club' }, bron: 'test-' + Date.now(), gmail: '-',
+  });
+  console.log('Meet-link: ' + (ev.hangoutLink || 'GEEN'));
+  Calendar.Events.remove(INSTELLINGEN.agenda, ev.id, { sendUpdates: 'none' });
+  console.log('Testafspraak weer verwijderd.');
 }
 
 // Droog: toont de vrije tijden en wat er blokkeert, verandert niets

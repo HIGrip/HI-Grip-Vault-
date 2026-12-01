@@ -10,6 +10,7 @@ Koppelt het belmoment in het B2B-formulier (`../shopify/`, sectie zk-ask) aan de
 
 - **Vrije tijden:** de web-app (`doGet`) geeft per werkdag vanaf morgen de vrije halve uren tussen 09:00 en 17:00. Blokkeren: alle afspraken in de agenda van info@, behalve Monday meeting, B2B meeting, alles wat wekelijks herhaalt, afspraken op "vrij" en afspraken die info@ afwees. Uitzonderingen en werktijden staan bovenin `Belmomenten.gs` (`INSTELLINGEN`).
 - **Inplannen:** `belmomentenInplannen` draait elke 5 minuten, zoekt Shopify-formuliermails met het veld `Belmoment` en zet per mail één afspraak van 30 minuten in de agenda: titel `Belmoment · naam · organisatie`, telefoonnummer als locatie, alle formuliervelden en de Gmail-link in de beschrijving, melding 10 minuten vooraf. Verwijder je de afspraak, dan komt hij niet terug.
+- **Videocall (Google Meet):** kiest de aanvrager "Plan een videocall", dan krijgt de afspraak een Meet-link en stuurt Google Agenda de aanvrager een uitnodiging op het opgegeven e-mailadres. De beschrijving is dan zichtbaar voor de aanvrager en bevat alleen diens eigen gegevens, geen interne links. Botst het tijdstip, dan gaat er geen uitnodiging uit en begint de titel met `DUBBEL ·`. Testen zonder mail: functie `testVideocall` (maakt en verwijdert een afspraak met info@ als enige gast).
 - Alleen de vrije tijden zijn openbaar (zonder titels). Inplannen gebeurt alleen vanuit een echte, door Shopify's botcheck gekomen formuliermail.
 
 ## Waar het staat

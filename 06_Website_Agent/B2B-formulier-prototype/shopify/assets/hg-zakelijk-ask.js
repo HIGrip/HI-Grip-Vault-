@@ -170,10 +170,10 @@
     var when = box.querySelector('[data-zka-when]'), note = box.querySelector('[data-zka-note]');
     var submit = box.querySelector('[data-zka-submit]'), errWhen = box.querySelector('[data-zka-err-when]');
     function way() {
-      var call = !!box.querySelector('[data-zka-way="call"]:checked');
+      var on = box.querySelector('[data-zka-way]:checked'), kind = on ? on.dataset.zkaWay : 'mail', call = kind !== 'mail';
       toggle(when, call);
       if (note) note.hidden = call;
-      submit.textContent = call ? box.dataset.submitCall : box.dataset.submitMail;
+      submit.textContent = kind === 'video' ? box.dataset.submitVideo : call ? box.dataset.submitCall : box.dataset.submitMail;
       if (call) loadAgenda();
       return call;
     }
@@ -208,7 +208,8 @@
         errWhen.textContent = box.dataset.errWhen;
         if (!first) first = when.querySelector('input:not(:disabled)');
       }
-      if (slot) slot.value = day && time ? [day.dataset.iso + ' ' + time.value, fieldValue('[autocomplete="name"]'), fieldValue('[autocomplete="organization"]')].join(' · ') : '';
+      var video = !!box.querySelector('[data-zka-way="video"]:checked');
+      if (slot) slot.value = day && time ? [day.dataset.iso + ' ' + time.value].concat(video ? ['Google Meet'] : [], fieldValue('[autocomplete="name"]'), fieldValue('[autocomplete="organization"]')).join(' · ') : '';
       if (note && note.hidden) note.querySelector('textarea').value = '';
       if (first) { e.preventDefault(); e.stopImmediatePropagation(); first.focus(); }
     }, true);

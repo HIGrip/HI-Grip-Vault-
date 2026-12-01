@@ -10,7 +10,7 @@
     {"naam": "Qeld", "van": ["qeld.nl"], "label": "06 Financiën/Bank & lening", "inbox": "Blijft", "notitie": "VISA-kaart, facturen en declaraties"},
 
     {"naam": "Nieuwe webshopbestelling", "van": ["store@t.shopifyemail.com", "info@higrip.nl"], "onderwerp": ["geplaatst"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Blijft", "notitie": "Shopify stuurt sinds eind november vanaf info@"},
-    {"naam": "Shopify-bestelmeldingen", "van": ["store@t.shopifyemail.com"], "niet": ["geplaatst"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg", "notitie": "Verzonden, geannuleerd en dergelijke"},
+    {"naam": "Shopify-bestelmeldingen", "van": ["store@t.shopifyemail.com"], "niet": ["geplaatst", "is je code"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg", "notitie": "Kopie van de klantmail: bevestigd, onderweg, geannuleerd"},
     {"naam": "Shopify-weekoverzicht", "van": ["mailer@shopify.com"], "onderwerp": ["bestellingen deze week"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
     {"naam": "Bevestigingen Team HÏ Grip", "onderwerp": ["is bevestigd bij Team HÏ Grip"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
     {"naam": "Shopify-klantbericht", "van": ["mailer@shopify.com"], "onderwerp": ["klantbericht"], "label": "02 B2C/Klantenservice & retouren", "inbox": "Blijft"},
@@ -20,8 +20,8 @@
 
     {"naam": "Track-en-trace MyParcel", "van": ["no-reply@myparcel.nl", "info@myparcel.nl"], "label": "04 Logistiek/Verzendingen uit", "inbox": "Direct weg"},
     {"naam": "Track-en-trace PostNL", "van": ["edm.postnl.nl"], "label": "04 Logistiek/Verzendingen uit", "inbox": "Direct weg"},
-    {"naam": "DHL eCommerce", "van": ["noreply@dhlecommerce.nl"], "label": "04 Logistiek/Leveringen in", "inbox": "Direct weg"},
-    {"naam": "DHL zeevracht", "van": ["@dhl.com"], "label": "04 Logistiek/Leveringen in", "inbox": "Blijft", "notitie": "Actie nodig bij aankomst"},
+    {"naam": "DHL eCommerce", "van": ["noreply@dhlecommerce.nl"], "label": "04 Logistiek/Leveringen in", "inbox": "Na lezen weg", "notitie": "Bezorgmeldingen met tijdvak, zodat iemand thuis is"},
+    {"naam": "DHL contact", "van": ["@dhl.com"], "label": "04 Logistiek/Leveringen in", "inbox": "Blijft", "notitie": "Alle mensen bij DHL: zeevracht, importdesk, offertes, ook hun antwoorden"},
     {"naam": "MyParcel-mededelingen", "van": ["noreply@myparcel.email"], "label": "04 Logistiek", "inbox": "Blijft"},
 
     {"naam": "Meta-advertentiemeldingen", "van": ["noreply@business-updates.facebook.com", "advertise-noreply@support.facebook.com"], "niet": ["ontvangstbewijs"], "label": "05 Marketing", "inbox": "Direct weg"},
@@ -33,6 +33,7 @@
     {"naam": "Shopify-systeemmeldingen", "van": ["mailer@shopify.com"], "niet": ["klantbericht", "bestellingen deze week", "inlogsessie"], "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
     {"naam": "Inlogcodes en beveiliging", "van": ["noreply@tm.openai.com", "noreply@github.com", "noreply@notify.cloudflare.com", "noreply@account.tiktok.com", "no-reply@shop.tiktok.com", "notifications@vercel.com", "security@facebookmail.com"], "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg", "notitie": "Blijft staan tot je hem geopend hebt"},
     {"naam": "Shopify-inlogsessie", "van": ["mailer@shopify.com"], "onderwerp": ["inlogsessie"], "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg"},
+    {"naam": "Shopify-inlogcode", "van": ["store@t.shopifyemail.com"], "onderwerp": ["is je code"], "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg", "notitie": "Code voor het klantaccount op higrip.nl"},
     {"naam": "OpenAI-promo", "van": ["noreply@email.openai.com"], "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
     {"naam": "Strato domein en hosting", "van": ["strato.com", "strato.nl", "strato.de"], "niet": ["factuur"], "label": "07 Organisatie/Tools & accounts", "inbox": "Blijft"},
     {"naam": "Search Console: mijlpalen", "van": ["sc-noreply@google.com"], "onderwerp": ["Goed bezig", "zoekprestaties"], "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},

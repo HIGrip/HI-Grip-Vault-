@@ -7,7 +7,7 @@
  */
 
 // <regels> Gegenereerd door bouw.py uit regels.json. Niet met de hand bewerken.
-const VERSIE = '32 regels · b6e5aa3';
+const VERSIE = '33 regels · 6f4ac23';
 const REGELS = [
   {"naam": "Bonnetjes", "q": "from:(facturen@myparcel.nl OR billing@shopify.com OR invoice@stripe.com OR no-reply@coolblue.nl)", "label": "06 Financiën/Facturen in", "inbox": "Direct weg"},
   {"naam": "Meta-ontvangstbewijs", "q": "from:noreply@business-updates.facebook.com subject:ontvangstbewijs", "label": "06 Financiën/Facturen in", "inbox": "Direct weg"},
@@ -15,7 +15,7 @@ const REGELS = [
   {"naam": "Strato-facturen", "q": "from:(strato.com OR strato.nl OR strato.de) subject:factuur", "label": "06 Financiën/Facturen in", "inbox": "Blijft"},
   {"naam": "Qeld", "q": "from:qeld.nl", "label": "06 Financiën/Bank & lening", "inbox": "Blijft"},
   {"naam": "Nieuwe webshopbestelling", "q": "from:(store@t.shopifyemail.com OR info@higrip.nl) subject:geplaatst", "label": "02 B2C/Webshop-bestellingen", "inbox": "Blijft"},
-  {"naam": "Shopify-bestelmeldingen", "q": "from:store@t.shopifyemail.com -subject:geplaatst", "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
+  {"naam": "Shopify-bestelmeldingen", "q": "from:store@t.shopifyemail.com -subject:geplaatst -subject:\"is je code\"", "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
   {"naam": "Shopify-weekoverzicht", "q": "from:mailer@shopify.com subject:\"bestellingen deze week\"", "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
   {"naam": "Bevestigingen Team HÏ Grip", "q": "subject:\"is bevestigd bij Team HÏ Grip\"", "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
   {"naam": "Shopify-klantbericht", "q": "from:mailer@shopify.com subject:klantbericht", "label": "02 B2C/Klantenservice & retouren", "inbox": "Blijft"},
@@ -24,8 +24,8 @@ const REGELS = [
   {"naam": "bol: zakelijk", "q": "from:verkoper.bol.com", "label": "02 B2C/Marketplace-bestellingen", "inbox": "Blijft"},
   {"naam": "Track-en-trace MyParcel", "q": "from:(no-reply@myparcel.nl OR info@myparcel.nl)", "label": "04 Logistiek/Verzendingen uit", "inbox": "Direct weg"},
   {"naam": "Track-en-trace PostNL", "q": "from:edm.postnl.nl", "label": "04 Logistiek/Verzendingen uit", "inbox": "Direct weg"},
-  {"naam": "DHL eCommerce", "q": "from:noreply@dhlecommerce.nl", "label": "04 Logistiek/Leveringen in", "inbox": "Direct weg"},
-  {"naam": "DHL zeevracht", "q": "from:@dhl.com", "label": "04 Logistiek/Leveringen in", "inbox": "Blijft"},
+  {"naam": "DHL eCommerce", "q": "from:noreply@dhlecommerce.nl", "label": "04 Logistiek/Leveringen in", "inbox": "Na lezen weg"},
+  {"naam": "DHL contact", "q": "from:@dhl.com", "label": "04 Logistiek/Leveringen in", "inbox": "Blijft"},
   {"naam": "MyParcel-mededelingen", "q": "from:noreply@myparcel.email", "label": "04 Logistiek", "inbox": "Blijft"},
   {"naam": "Meta-advertentiemeldingen", "q": "from:(noreply@business-updates.facebook.com OR advertise-noreply@support.facebook.com) -subject:ontvangstbewijs", "label": "05 Marketing", "inbox": "Direct weg"},
   {"naam": "TikTok post-meldingen", "q": "from:notification@service.tiktok.com", "label": "05 Marketing/Content & social", "inbox": "Direct weg"},
@@ -35,6 +35,7 @@ const REGELS = [
   {"naam": "Shopify-systeemmeldingen", "q": "from:mailer@shopify.com -subject:klantbericht -subject:\"bestellingen deze week\" -subject:inlogsessie", "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
   {"naam": "Inlogcodes en beveiliging", "q": "from:(noreply@tm.openai.com OR noreply@github.com OR noreply@notify.cloudflare.com OR noreply@account.tiktok.com OR no-reply@shop.tiktok.com OR notifications@vercel.com OR security@facebookmail.com)", "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg"},
   {"naam": "Shopify-inlogsessie", "q": "from:mailer@shopify.com subject:inlogsessie", "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg"},
+  {"naam": "Shopify-inlogcode", "q": "from:store@t.shopifyemail.com subject:\"is je code\"", "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg"},
   {"naam": "OpenAI-promo", "q": "from:noreply@email.openai.com", "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
   {"naam": "Strato domein en hosting", "q": "from:(strato.com OR strato.nl OR strato.de) -subject:factuur", "label": "07 Organisatie/Tools & accounts", "inbox": "Blijft"},
   {"naam": "Search Console: mijlpalen", "q": "from:sc-noreply@google.com subject:(\"Goed bezig\" OR zoekprestaties)", "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},

@@ -10,7 +10,7 @@ Gmail-filters labelen nieuwe mail meteen en halen mail met **Direct weg** meteen
 
 Iets aanpassen: vraag het Claude, of draai `/mailcheck` voor verbetervoorstellen. Bron: `regels.json` in deze map. Dit overzicht maakt `bouw.py`; niet met de hand bewerken.
 
-Versie 32 regels · b6e5aa3. Live te zien in de Google Sheet *HÏ Mailregels* (info@): tab Filters, en op Overzicht moet Versie regels hetzelfde zijn.
+Versie 33 regels · 6f4ac23. Live te zien in de Google Sheet *HÏ Mailregels* (info@): tab Filters, en op Overzicht moet Versie regels hetzelfde zijn.
 
 | Inbox | Betekenis |
 |---|---|
@@ -40,7 +40,7 @@ Versie 32 regels · b6e5aa3. Live te zien in de Google Sheet *HÏ Mailregels* (i
 |---|---|---|---|---|
 | Bevestigingen Team HÏ Grip |  | is bevestigd bij Team HÏ Grip | Direct weg |  |
 | Nieuwe webshopbestelling | store@t.shopifyemail.com, info@higrip.nl | geplaatst | Blijft | Shopify stuurt sinds eind november vanaf info@ |
-| Shopify-bestelmeldingen | store@t.shopifyemail.com | niet: geplaatst | Direct weg | Verzonden, geannuleerd en dergelijke |
+| Shopify-bestelmeldingen | store@t.shopifyemail.com | niet: geplaatst, is je code | Direct weg | Kopie van de klantmail: bevestigd, onderweg, geannuleerd |
 | Shopify-weekoverzicht | mailer@shopify.com | bestellingen deze week | Direct weg |  |
 
 ## 04 Logistiek
@@ -53,8 +53,8 @@ Versie 32 regels · b6e5aa3. Live te zien in de Google Sheet *HÏ Mailregels* (i
 
 | Regel | Van | Onderwerp | Inbox | Notitie |
 |---|---|---|---|---|
-| DHL eCommerce | noreply@dhlecommerce.nl |  | Direct weg |  |
-| DHL zeevracht | @dhl.com |  | Blijft | Actie nodig bij aankomst |
+| DHL contact | @dhl.com |  | Blijft | Alle mensen bij DHL: zeevracht, importdesk, offertes, ook hun antwoorden |
+| DHL eCommerce | noreply@dhlecommerce.nl |  | Na lezen weg | Bezorgmeldingen met tijdvak, zodat iemand thuis is |
 
 ## 04 Logistiek/Verzendingen uit
 
@@ -110,6 +110,7 @@ Versie 32 regels · b6e5aa3. Live te zien in de Google Sheet *HÏ Mailregels* (i
 | OpenAI-promo | noreply@email.openai.com |  | Direct weg |  |
 | Search Console: mijlpalen | sc-noreply@google.com | Goed bezig, zoekprestaties | Direct weg |  |
 | Search Console: problemen | sc-noreply@google.com | niet: Goed bezig, zoekprestaties | Blijft | Indexering en gestructureerde gegevens |
+| Shopify-inlogcode | store@t.shopifyemail.com | is je code | Na lezen weg | Code voor het klantaccount op higrip.nl |
 | Shopify-inlogsessie | mailer@shopify.com | inlogsessie | Na lezen weg |  |
 | Shopify-systeemmeldingen | mailer@shopify.com | niet: klantbericht, bestellingen deze week, inlogsessie | Direct weg |  |
 | Strato domein en hosting | strato.com, strato.nl, strato.de | niet: factuur | Blijft |  |

@@ -180,6 +180,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-09-16-seo-onderzoek-cloud-routine-website]]
 - [[2026-09-23-seo-conversietest-run-1]]
 - [[GEO Plan (2026-09-21)]]
+- [[SEO-blauwdruk productpagina's 1.0 en 2.0 (01-12-2026)]]
 - [[Sportpagina Meta's (21-9-2026)]]
 - [[Stappenplan URL-wissel 2.0 (30-11-2026)]]
 

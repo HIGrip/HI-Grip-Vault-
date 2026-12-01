@@ -73,6 +73,13 @@ Na sparren legt Lars de eisen vast: maximaal € 10 tot € 15 per team, een gro
 
 **Instapinvestering:** 100 bidons ± € 315; 50 dekens ± € 898; 100 dekens ± € 1.595.
 
+**Prijscheck bij andere leveranciers (1 december 2026):**
+- Merchlab / Merchandisefabriek, coral fleece 120 x 150 cm, full colour all-over, lokaal bedrukt in Nederland: 25 st € 25,47 · 50 st € 20,72 · 100 st € 16,35 · 250 st € 15,66 (btw niet vermeld). Duurder dan Hidalgo.
+- Handdoekhuis, fleeceplaid 250 g met opdruk: 50 st € 7,79 · 100 st € 7,31 excl. btw, maar alleen een logo of borduring van ongeveer 10 x 5 cm.
+- Helloprint verkoopt geen fleecedeken meer; Loopper weigerde de verbinding; PrintSimple gaf geen prijs zonder offerteflow.
+- Hidalgo verkoopt Toppoint-artikelen (codes LT90101, LT98795). Andere Toppoint-wederverkopers kunnen hetzelfde product leveren, dus een offerte bij twee of drie van hen kan nog wat schelen.
+- Directe import uit China is niet onderzocht (geen prijs gevonden zonder offerte, lange levertijd).
+
 **Afweging:** de deken past bij de start van de teamordercampagne in januari (wintermaanden, op de bank langs de lijn) en heeft het grootste logovlak. Na maart is hij minder bruikbaar. Bidons worden het hele jaar gebruikt en het rondom-logo komt elke training en wedstrijd langs. Beide passen bij 20 paar of meer ruim binnen 10% van de omzet.
 
 ### Goedkope variant (toegevoegd 1 december 2026, na feedback Lars: krat van Hidalgo te duur)

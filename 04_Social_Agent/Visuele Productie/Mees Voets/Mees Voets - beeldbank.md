@@ -291,3 +291,5 @@ https://youtu.be/KQDGSHNjRyo
 https://youtu.be/9Qk5JbDOP10
 
 - [00:08:00](https://youtu.be/9Qk5JbDOP10?t=475) · "maarten van ons op nummer tien nummer 12 hebben we geen jammerde bogart nummer 13 mees voets het nummer 14 sionie op de "
+
+> Map: [[04 Social Agent — Index]]

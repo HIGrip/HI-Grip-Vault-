@@ -9,12 +9,14 @@ categorie: Social
 status: nieuw
 prioriteit: P2
 samenvatting: "Er zijn twee hard bevestigde try-beelden van Mees Voets (Duitsland-Nederland 2026 en Dukes-Haarlem 2025) en 133 momenten in 29 Dukes-streams waarin commentaar hem bij naam noemt. Daarmee is genoeg echt beeldmateriaal voor rugby-content met Mees, mits elk fragment vóór gebruik op rugnummer wordt gecontroleerd en de rechten bij Rugby Europe, Ziggo Sport of The Dukes worden gevraagd."
-gerelateerd: []
+gerelateerd: [2026-11-27-meta-campagne-diagnose-rugby-voetbal-product]
 vervangt: []
 bronbestand: "04_Social_Agent\\Visuele Productie\\Mees Voets\\Mees Voets - beeldbank.md"
 deadline: ""
 ---
 # Mees Voets: carrière en actiebeelden op YouTube
+
+> Map: [[Waar staat wat]]
 
 ## In het kort
 Mees Voets (Oss, 10-10-2003, centre) speelt bij The Dukes in Den Bosch, is sinds 1 maart 2026 aanvoerder van Oranje en speelde eerder in jeugd-Oranje. Op YouTube staan veel beelden van hem. Hard bevestigd (rugnummer en gezicht gecontroleerd) zijn zijn try tegen Duitsland (REC 2026) en zijn try tegen Haarlem (Dukes, 6-9-2025). In de livestreams van The Dukes noemt het commentaar hem 133 keer met tijdcode, verdeeld over 29 wedstrijden. Alle tijdcodes staan in de beeldbank: [[Mees Voets - beeldbank]].

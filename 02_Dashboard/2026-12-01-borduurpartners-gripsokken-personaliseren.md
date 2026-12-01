@@ -97,9 +97,8 @@ Onderwerp: Offerteaanvraag logo borduren op 40 paar sokken
 > Wij zijn HÏ Grip en willen graag een offerte voor het borduren van een logo op 40 paar gripsokken. De sokken leveren wij zelf aan (wit, sportsok met siliconen grip onder de zool). Het logo is ongeveer 3 tot 5 cm, maximaal 3 kleuren, op de buitenkant van de schacht.
 >
 > Kun je ons laten weten:
-> 1. Wat het kost, voor één sok per paar en voor beide sokken.
-> 2. Wat de eenmalige kosten voor het logo zijn.
-> 3. Wat de levertijd is.
+> 1. Wat het kost per paar.
+> 2. Wat de levertijd is.
 >
 > Alvast bedankt.
 >

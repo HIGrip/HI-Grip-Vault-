@@ -1,0 +1,43 @@
+{
+  "mailbox": "info@higrip.nl",
+  "uitleg": "Bron van de Gmail-filters van info@. Na een wijziging: python bouw.py, dan HI-Mailregels.gs uploaden en in de sheet HÏ Mail > Filters bijwerken. inbox: Blijft | Direct weg | Na lezen weg | Na 1 dag weg | Na 7 dagen weg.",
+  "genegeerd": [],
+  "regels": [
+    {"naam": "Bonnetjes", "van": ["facturen@myparcel.nl", "billing@shopify.com", "invoice@stripe.com", "no-reply@coolblue.nl"], "label": "06 Financiën/Facturen in", "inbox": "Direct weg"},
+    {"naam": "Meta-ontvangstbewijs", "van": ["noreply@business-updates.facebook.com"], "onderwerp": ["ontvangstbewijs"], "label": "06 Financiën/Facturen in", "inbox": "Direct weg"},
+    {"naam": "Facturen leveranciers", "van": ["deliver.moneybird.com", "administratie@skillsource.nl"], "label": "06 Financiën/Facturen in", "inbox": "Blijft"},
+    {"naam": "Strato-facturen", "van": ["strato.com", "strato.nl", "strato.de"], "onderwerp": ["factuur"], "label": "06 Financiën/Facturen in", "inbox": "Blijft"},
+    {"naam": "Qeld", "van": ["qeld.nl"], "label": "06 Financiën/Bank & lening", "inbox": "Blijft", "notitie": "VISA-kaart, facturen en declaraties"},
+
+    {"naam": "Nieuwe webshopbestelling", "van": ["store@t.shopifyemail.com", "info@higrip.nl"], "onderwerp": ["geplaatst"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Blijft", "notitie": "Shopify stuurt sinds eind november vanaf info@"},
+    {"naam": "Shopify-bestelmeldingen", "van": ["store@t.shopifyemail.com"], "niet": ["geplaatst"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg", "notitie": "Verzonden, geannuleerd en dergelijke"},
+    {"naam": "Shopify-weekoverzicht", "van": ["mailer@shopify.com"], "onderwerp": ["bestellingen deze week"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
+    {"naam": "Bevestigingen Team HÏ Grip", "onderwerp": ["is bevestigd bij Team HÏ Grip"], "label": "02 B2C/Webshop-bestellingen", "inbox": "Direct weg"},
+    {"naam": "Shopify-klantbericht", "van": ["mailer@shopify.com"], "onderwerp": ["klantbericht"], "label": "02 B2C/Klantenservice & retouren", "inbox": "Blijft"},
+    {"naam": "bol: nieuwe bestelling", "van": ["automail@bol.com"], "label": "02 B2C/Marketplace-bestellingen", "inbox": "Blijft"},
+    {"naam": "bol: partnermeldingen", "van": ["noreplypartner@bol.com"], "label": "02 B2C/Marketplace-bestellingen", "inbox": "Direct weg"},
+    {"naam": "bol: zakelijk", "van": ["verkoper.bol.com"], "label": "02 B2C/Marketplace-bestellingen", "inbox": "Blijft", "notitie": "Tarieven en voorwaarden"},
+
+    {"naam": "Track-en-trace MyParcel", "van": ["no-reply@myparcel.nl", "info@myparcel.nl"], "label": "04 Logistiek/Verzendingen uit", "inbox": "Direct weg"},
+    {"naam": "Track-en-trace PostNL", "van": ["edm.postnl.nl"], "label": "04 Logistiek/Verzendingen uit", "inbox": "Direct weg"},
+    {"naam": "DHL eCommerce", "van": ["noreply@dhlecommerce.nl"], "label": "04 Logistiek/Leveringen in", "inbox": "Direct weg"},
+    {"naam": "DHL zeevracht", "van": ["@dhl.com"], "label": "04 Logistiek/Leveringen in", "inbox": "Blijft", "notitie": "Actie nodig bij aankomst"},
+    {"naam": "MyParcel-mededelingen", "van": ["noreply@myparcel.email"], "label": "04 Logistiek", "inbox": "Blijft"},
+
+    {"naam": "Meta-advertentiemeldingen", "van": ["noreply@business-updates.facebook.com", "advertise-noreply@support.facebook.com"], "niet": ["ontvangstbewijs"], "label": "05 Marketing", "inbox": "Direct weg"},
+    {"naam": "TikTok post-meldingen", "van": ["notification@service.tiktok.com"], "label": "05 Marketing/Content & social", "inbox": "Direct weg"},
+    {"naam": "Eigen nieuwsbrief", "van": ["info@mail.higrip.nl"], "label": "05 Marketing/Nieuwsbrief", "inbox": "Direct weg"},
+
+    {"naam": "Hogeschool Rotterdam", "van": ["@hr.nl"], "label": "07 Organisatie/HBO", "inbox": "Blijft"},
+    {"naam": "Systeemmeldingen", "van": ["workspace-noreply@google.com", "google-workspace-alerts-noreply@google.com", "register@account.tiktok.com", "team@chatcut.io"], "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
+    {"naam": "Shopify-systeemmeldingen", "van": ["mailer@shopify.com"], "niet": ["klantbericht", "bestellingen deze week", "inlogsessie"], "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
+    {"naam": "Inlogcodes en beveiliging", "van": ["noreply@tm.openai.com", "noreply@github.com", "noreply@notify.cloudflare.com", "noreply@account.tiktok.com", "no-reply@shop.tiktok.com", "notifications@vercel.com", "security@facebookmail.com"], "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg", "notitie": "Blijft staan tot je hem geopend hebt"},
+    {"naam": "Shopify-inlogsessie", "van": ["mailer@shopify.com"], "onderwerp": ["inlogsessie"], "label": "07 Organisatie/Tools & accounts", "inbox": "Na lezen weg"},
+    {"naam": "OpenAI-promo", "van": ["noreply@email.openai.com"], "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
+    {"naam": "Strato domein en hosting", "van": ["strato.com", "strato.nl", "strato.de"], "niet": ["factuur"], "label": "07 Organisatie/Tools & accounts", "inbox": "Blijft"},
+    {"naam": "Search Console: mijlpalen", "van": ["sc-noreply@google.com"], "onderwerp": ["Goed bezig", "zoekprestaties"], "label": "07 Organisatie/Tools & accounts", "inbox": "Direct weg"},
+    {"naam": "Search Console: problemen", "van": ["sc-noreply@google.com"], "niet": ["Goed bezig", "zoekprestaties"], "label": "07 Organisatie/Tools & accounts", "inbox": "Blijft", "notitie": "Indexering en gestructureerde gegevens"},
+    {"naam": "TikTok Shop sellersupport", "van": ["sellersupport@shop.tiktok.com"], "label": "07 Organisatie/Tools & accounts", "inbox": "Blijft", "notitie": "EPR en overtredingen"},
+    {"naam": "Supabase", "van": ["supabase.com"], "label": "07 Organisatie/Tools & accounts", "inbox": "Blijft"}
+  ]
+}

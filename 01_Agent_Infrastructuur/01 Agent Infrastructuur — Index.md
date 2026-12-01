@@ -29,6 +29,9 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Toetsregels]]
 - [[user]]
 
+### Beheer/mailregels
+- [[Mailregels]]
+
 ### Design Agent
 - [[Agents Design Agent]]
 

@@ -9,7 +9,7 @@ categorie: Product
 status: nieuw
 prioriteit: P1
 samenvatting: "De eindlijst telt 10 leveranciers per regio met Google Maps-reviews en vermeldingen: Goren Socks en Gelal Çorap leiden in Turkije, Gilmatex in Italië en Logosocke in de rest van Europa. Een eerdere top 10 (na een reviewcheck) werd aangevoerd door Goren Socks, Gelal Çorap en Sokko Textile; acht staan in Turkije, één in Italië (Gilmatex) en één in Portugal (Barcelcom), en Intersocks (Slovenië) sluit de lijst af. Openbare reviews zijn er bijna niet, dus betrouwbaarheid is beoordeeld op aantoonbare fabriek, staat van dienst en certificaten. In een tweede ronde zijn er per regio tien leveranciers gezocht (Italië, Turkije, rest van Europa); Turkije blijft het sterkst, want Italië levert alleen ongevalideerde leads en in de rest van Europa heeft alleen een onbekende Bulgaarse maker aantoonbaar siliconen-grip. Er zijn tien leveranciers in Europa en Turkije die de standaard offerteaanvraag van testkaart 3 kunnen krijgen, maar geen enkele bewijst online siliconen-grip op een clubsok met een MOQ van 200 paar of minder; dat moet de offerteaanvraag dus hard uitvragen. Goren Socks en Sokko Textile (Istanbul) passen op papier het best (MOQ 200 en 50, levering 4 tot 6 weken), Gelal en Alpin hebben het sterkste kwaliteitsbewijs maar vermoedelijk een te hoge MOQ."
-gerelateerd: []
+gerelateerd: [2026-12-01-borduurpartners-gripsokken-personaliseren]
 vervangt: []
 bronbestand: "C:\\Users\\Test\\Werk\\HI-Grip-Vault-\\02_Dashboard\\2026-11-01-leveranciers-per-regio.xlsx"
 deadline: ""

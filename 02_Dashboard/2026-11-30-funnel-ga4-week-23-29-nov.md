@@ -9,7 +9,7 @@ categorie: CRO
 status: nieuw
 prioriteit: P1
 samenvatting: "In de Performance Days-week verdubbelde het verkeer naar 617 sessies, vooral door Paid Social (377), maar dat kanaal leverde weer 0 aankopen op. De aankopen kwamen uit e-mail, zoeken en direct. De grootste lek blijft productpagina naar winkelwagen: 329 mensen zien een product, 26 leggen iets in de wagen."
-gerelateerd: [2026-11-23-funnel-ga4-verkeersbronnen, 2026-11-30-weekoverzicht]
+gerelateerd: [2026-11-23-funnel-ga4-verkeersbronnen, 2026-11-30-weekoverzicht, 2026-12-01-meta-rugby-voetbal-na-performance-days]
 vervangt: []
 bronbestand: ""
 deadline: ""

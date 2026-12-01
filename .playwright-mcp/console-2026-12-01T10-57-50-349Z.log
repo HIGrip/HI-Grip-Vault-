@@ -12,3 +12,8 @@
 [  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/product-form.js?v=182322005050512164671796028671
 [  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/variant-picker.js?v=129568775235719593381796028671
 [  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/product-inventory.js?v=7173209571153411411796028671
+[25884807ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.higrip.nl/api/collect:1
+[25885956ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.higrip.nl/api/collect:1
+[25891552ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.higrip.nl/api/collect:1
+[25898009ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.higrip.nl/api/collect:1
+[25898009ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.higrip.nl/api/collect:1

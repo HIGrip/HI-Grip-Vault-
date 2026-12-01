@@ -1,0 +1,699 @@
+- generic [ref=f1e2]:
+  - navigation "Hoofdmenu" [ref=f1e3]:
+    - link "HÏ Grip Research" [ref=f1e4] [cursor=pointer]:
+      - /url: "#vandaag"
+      - generic [ref=f1e5]: HÏ Grip
+      - generic [ref=f1e6]: Research
+    - generic [ref=f1e7]:
+      - link "Vandaag" [ref=f1e8] [cursor=pointer]:
+        - /url: "#vandaag"
+      - link "Acties 173" [ref=f1e10] [cursor=pointer]:
+        - /url: "#acties"
+        - generic [ref=f1e11]: Acties
+        - generic [ref=f1e12]: "173"
+      - link "Kansen 2" [ref=f1e13] [cursor=pointer]:
+        - /url: "#kansen"
+        - generic [ref=f1e14]: Kansen
+        - generic [ref=f1e15]: "2"
+      - link "Claude kan doen 166" [ref=f1e16] [cursor=pointer]:
+        - /url: "#claude"
+        - generic [ref=f1e17]: Claude kan doen
+        - generic [ref=f1e18]: "166"
+      - link "Onderzoeken 106 nieuw" [ref=f1e19] [cursor=pointer]:
+        - /url: "#onderzoeken"
+        - generic [ref=f1e20]: Onderzoeken
+        - generic [ref=f1e21]: 106 nieuw
+      - link "Cijfers" [ref=f1e22] [cursor=pointer]:
+        - /url: "#cijfers"
+      - link "Overzicht" [ref=f1e24] [cursor=pointer]:
+        - /url: "#overzicht"
+      - link "Koppelingen" [ref=f1e26] [cursor=pointer]:
+        - /url: "#koppelingen"
+      - link "Waar staat wat" [ref=f1e28] [cursor=pointer]:
+        - /url: "#kaart"
+    - generic [ref=f1e30]:
+      - generic [ref=f1e31]: Hoofdnamen
+      - generic [ref=f1e32]:
+        - link "Growth Radar 19" [ref=f1e33] [cursor=pointer]:
+          - /url: "#reeks-growth-radar"
+          - generic [ref=f1e34]: Growth Radar
+          - generic [ref=f1e35]: "19"
+        - link "Denzel-week 4" [ref=f1e36] [cursor=pointer]:
+          - /url: "#reeks-denzel-week"
+          - generic [ref=f1e37]: Denzel-week
+          - generic [ref=f1e38]: "4"
+        - link "Regressiecheck 5" [ref=f1e39] [cursor=pointer]:
+          - /url: "#reeks-seo-regressiecheck"
+          - generic [ref=f1e40]: Regressiecheck
+          - generic [ref=f1e41]: "5"
+        - link "SEO-conversietest 4" [ref=f1e42] [cursor=pointer]:
+          - /url: "#reeks-seo-conversietest"
+          - generic [ref=f1e43]: SEO-conversietest
+          - generic [ref=f1e44]: "4"
+        - link "Search Console 3" [ref=f1e45] [cursor=pointer]:
+          - /url: "#reeks-search-console"
+          - generic [ref=f1e46]: Search Console
+          - generic [ref=f1e47]: "3"
+        - link "Backlinks & Merchant Center 1" [ref=f1e48] [cursor=pointer]:
+          - /url: "#reeks-backlinks-merchant"
+          - generic [ref=f1e49]: Backlinks & Merchant Center
+          - generic [ref=f1e50]: "1"
+        - link "Los onderzoek 80" [ref=f1e51] [cursor=pointer]:
+          - /url: "#reeks-los"
+          - generic [ref=f1e52]: Los onderzoek
+          - generic [ref=f1e53]: "80"
+        - group [ref=f1e54]:
+          - generic "Binnenkort 7" [ref=f1e55] [cursor=pointer]:
+            - generic [ref=f1e56]: Binnenkort
+            - generic [ref=f1e57]: "7"
+    - generic [ref=f1e58]:
+      - generic [ref=f1e59]: "Alleen lezen: lokale weergave zonder gedeelde opslag."
+      - generic [ref=f1e60]: Register bijgewerkt 1 dec, 10:15
+      - generic [ref=f1e61]: Laatste sync naar vault 30 nov, 15:35
+  - main [ref=f1e63]:
+    - generic [ref=f1e64]:
+      - generic [ref=f1e65]:
+        - generic [ref=f1e66]:
+          - generic [ref=f1e67]: Laatst gecontroleerd 30 nov, 04:03 · volgende controle dagelijks 05:00
+          - generic [ref=f1e70]: Register bijgewerkt 1 dec, 10:15
+        - generic [ref=f1e71]:
+          - generic [ref=f1e72]:
+            - generic [ref=f1e73]: Week 49 · dinsdag 1 december
+            - heading "Wat vraagt nu jouw aandacht" [level=1] [ref=f1e74]: Wat vraagt nujouw aandacht
+          - generic [ref=f1e75]:
+            - link "173 P1 open" [ref=f1e76] [cursor=pointer]:
+              - /url: "#acties"
+              - generic [ref=f1e77]: "173"
+              - generic [ref=f1e78]: P1 open
+            - link "221 P2 open" [ref=f1e79] [cursor=pointer]:
+              - /url: "#acties"
+              - generic [ref=f1e80]: "221"
+              - generic [ref=f1e81]: P2 open
+            - link "106 Nieuw" [ref=f1e82] [cursor=pointer]:
+              - /url: "#onderzoeken"
+              - generic [ref=f1e83]: "106"
+              - generic [ref=f1e84]: Nieuw
+      - region "Cijfers van deze week" [ref=f1e86]:
+        - generic [ref=f1e87]:
+          - generic [ref=f1e88]: Omzet
+          - generic [ref=f1e89]: € 0
+          - generic [ref=f1e90]: 100% deze week t/m ma vs vorige week
+          - generic [ref=f1e91]: Shopify, bijgewerkt gisteren 04:14
+        - generic [ref=f1e92]:
+          - generic [ref=f1e93]: Orders
+          - generic [ref=f1e94]: "0"
+          - generic [ref=f1e95]: 100% deze week t/m ma
+          - generic [ref=f1e96]: Shopify, bijgewerkt gisteren 04:14
+        - generic [ref=f1e97]:
+          - generic [ref=f1e98]: Sessies NL
+          - generic [ref=f1e99]: "63"
+          - generic [ref=f1e100]: 31% week 46 vs week ervoor
+          - generic [ref=f1e101]: GA4, bijgewerkt 13 nov 04:15
+        - generic [ref=f1e102]:
+          - generic [ref=f1e103]: Conversie
+          - generic [ref=f1e104]: 2,02%
+          - generic [ref=f1e105]: 2,02 pp week 46 vs week ervoor
+          - generic [ref=f1e106]: GA4, bijgewerkt 13 nov 04:15
+        - generic [ref=f1e107]:
+          - generic [ref=f1e108]: Klikken uit Google
+          - generic [ref=f1e109]: "28"
+          - generic [ref=f1e110]: 40% week 46 vs week ervoor
+          - generic [ref=f1e111]: Search Console, bijgewerkt 13 nov 04:15
+        - generic [ref=f1e113]:
+          - generic [ref=f1e114]: Jaardoel 2026
+          - generic [ref=f1e115]: Nog geen omzetdoel voor 2026. Zet het bij doelen in 02_Dashboard/_data/instellingen.json.
+      - generic [ref=f1e116]:
+        - generic [ref=f1e117]:
+          - generic [ref=f1e118]:
+            - heading "Eerst doen" [level=2] [ref=f1e119]
+            - link "Alle 448 open" [ref=f1e121] [cursor=pointer]:
+              - /url: "#acties"
+          - list [ref=f1e122]:
+            - listitem [ref=f1e123]:
+              - img "Open" [ref=f1e124]
+              - generic [ref=f1e125]:
+                - 'generic "Voorraad 2.0 vandaag fysiek tellen: Shopify volgt de voorraad niet en stopt de verkoop dus niet bij nul" [ref=f1e126]'
+                - generic [ref=f1e127]:
+                  - link "Los onderzoek 12" [ref=f1e128] [cursor=pointer]:
+                    - /url: "#n-2026-11-05-meta-opbouw-getoetst-start-6-november"
+                  - generic [ref=f1e129]: 5 nov
+                  - generic [ref=f1e130]: deadline 6 nov
+              - generic [ref=f1e131]: P1
+            - listitem [ref=f1e133]:
+              - img "Open" [ref=f1e134]
+              - generic [ref=f1e135]:
+                - generic "Vóór livegang in Events Manager testen of bekijken, winkelwagen en aankoop binnenkomen zonder dubbeltelling, ook via de Conversions API" [ref=f1e136]
+                - generic [ref=f1e137]:
+                  - link "Los onderzoek 12" [ref=f1e138] [cursor=pointer]:
+                    - /url: "#n-2026-11-05-meta-opbouw-getoetst-start-6-november"
+                  - generic [ref=f1e139]: 5 nov
+                  - generic [ref=f1e140]: deadline 6 nov
+              - generic [ref=f1e141]: P1
+            - listitem [ref=f1e143]:
+              - img "Open" [ref=f1e144]
+              - generic [ref=f1e145]:
+                - generic "Campagne door een mens opzetten op €20 per dag met start 7 november 00:01, ads op 6 november insturen omdat de controle door Meta tijd kost" [ref=f1e146]
+                - generic [ref=f1e147]:
+                  - link "Los onderzoek 12" [ref=f1e148] [cursor=pointer]:
+                    - /url: "#n-2026-11-05-meta-opbouw-getoetst-start-6-november"
+                  - generic [ref=f1e149]: 5 nov
+                  - generic [ref=f1e150]: deadline 6 nov
+              - generic [ref=f1e151]: P1
+            - listitem [ref=f1e153]:
+              - img "Open" [ref=f1e154]
+              - generic [ref=f1e155]:
+                - 'generic "3 concepten per sport klaarzetten in 4:5 en 9:16: situatie, klantwoord, aanbod" [ref=f1e156]'
+                - generic [ref=f1e157]:
+                  - button "Claude kan een deel" [ref=f1e158] [cursor=pointer]
+                  - link "Los onderzoek 12" [ref=f1e159] [cursor=pointer]:
+                    - /url: "#n-2026-11-05-meta-opbouw-getoetst-start-6-november"
+                  - generic [ref=f1e160]: 5 nov
+                  - generic [ref=f1e161]: deadline 6 nov
+              - generic [ref=f1e162]: P1
+            - listitem [ref=f1e164]:
+              - img "Open" [ref=f1e165]
+              - generic [ref=f1e166]:
+                - generic "Toestemming regelen voor de klantquote in de ad, of een andere echte review kiezen" [ref=f1e167]
+                - generic [ref=f1e168]:
+                  - link "Los onderzoek 12" [ref=f1e169] [cursor=pointer]:
+                    - /url: "#n-2026-11-05-meta-opbouw-getoetst-start-6-november"
+                  - generic [ref=f1e170]: 5 nov
+                  - generic [ref=f1e171]: deadline 6 nov
+              - generic [ref=f1e172]: P1
+          - paragraph [ref=f1e174]:
+            - link "Nog 76 P1-acties" [ref=f1e175] [cursor=pointer]:
+              - /url: "#acties"
+            - text: · eerst deadlines, dan wat Claude kan voorbereiden
+        - generic [ref=f1e176]:
+          - generic [ref=f1e177]:
+            - heading "Wacht op jouw besluit" [level=2] [ref=f1e178]
+            - generic [ref=f1e179]: 158 besluiten
+          - list [ref=f1e180]:
+            - listitem [ref=f1e181]:
+              - img "Open" [ref=f1e182]
+              - generic [ref=f1e183]:
+                - 'generic "Besluit: negatieve voorraad op alle zes 2.0-varianten ondanks InStock-schema (nieuw 16 nov 2026, bevestigd 23 + 30 nov 2026)" [ref=f1e184]'
+                - link "Backlog" [ref=f1e186] [cursor=pointer]:
+                  - /url: "#b-dbdea34f"
+              - generic [ref=f1e187]: P1
+            - listitem [ref=f1e189]:
+              - img "Open" [ref=f1e190]
+              - generic [ref=f1e191]:
+                - 'generic "Besluit: B2B-outreach weer aanzetten (stil sinds 30 sep 2026) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie — kritiek verlies)" [ref=f1e192]'
+                - link "Backlog" [ref=f1e194] [cursor=pointer]:
+                  - /url: "#b-78ef046e"
+              - generic [ref=f1e195]: P1
+            - listitem [ref=f1e197]:
+              - img "Open" [ref=f1e198]
+              - generic [ref=f1e199]:
+                - 'generic "Besluit: Lars levert actiebeeld vanaf de taille zonder gezicht (rugby tackle, voetbal draai) of bevestigt rechten voor betaald gebruik van bestaande foto''s in HiGripMedia\\Content - HÏ Grip\\Sporten\\RUGBY en VOETBAL; in de vault staat geen rechtenbevestiging, dus ik gebruikte ze niet. Met beeld wordt situatie sterker (principe Performance: beweging zichtbaar)" [ref=f1e200]':
+                  - text: "Besluit: Lars levert actiebeeld vanaf de taille zonder gezicht (rugby tackle, voetbal draai) of bevestigt rechten voor betaald gebruik van bestaande foto's in"
+                  - code [ref=f1e201]: HiGripMedia\Content - HÏ Grip\Sporten\RUGBY
+                  - text: en
+                  - code [ref=f1e202]: VOETBAL
+                  - text: "; in de vault staat geen rechtenbevestiging, dus ik gebruikte ze niet. Met beeld wordt situatie sterker (principe Performance: beweging zichtbaar)"
+                - generic [ref=f1e203]:
+                  - link "Los onderzoek 30" [ref=f1e204] [cursor=pointer]:
+                    - /url: "#n-2026-11-09-ads-visuals-voetbal-rugby"
+                  - generic [ref=f1e205]: 9 nov
+                  - generic [ref=f1e206]: deadline 12 nov
+              - generic [ref=f1e207]: P1
+            - listitem [ref=f1e209]:
+              - img "Open" [ref=f1e210]
+              - generic [ref=f1e211]:
+                - 'generic "Besluit: Canva-links. Uploaden naar Canva is volgens de mediabibliotheek-regel (\"niets uploaden of delen\") aan Lars; zeg of ik de PNG''s als afbeelding in Canva mag zetten, of dat Lars ze zelf importeert. Platte PNG is niet bewerkbaar in Canva" [ref=f1e212]'
+                - generic [ref=f1e213]:
+                  - link "Los onderzoek 30" [ref=f1e214] [cursor=pointer]:
+                    - /url: "#n-2026-11-09-ads-visuals-voetbal-rugby"
+                  - generic [ref=f1e215]: 9 nov
+                  - generic [ref=f1e216]: deadline 12 nov
+              - generic [ref=f1e217]: P1
+            - listitem [ref=f1e219]:
+              - img "Open" [ref=f1e220]
+              - generic [ref=f1e221]:
+                - 'generic "Besluit: aanbod toont \"3-PACK €44,95 · GRATIS VERZENDING\" en geen was-prijs (€53,85 is een som, geen eerdere prijs; open besluit uit tekstnotitie). €44,95 en €14,98 staan niet in Feiten [CHECK]; Lars'' Canva-ad leek in de thumbnail €53,95 te tonen: controleer dat het €53,85 moet zijn" [ref=f1e222]'
+                - generic [ref=f1e223]:
+                  - link "Los onderzoek 30" [ref=f1e224] [cursor=pointer]:
+                    - /url: "#n-2026-11-09-ads-visuals-voetbal-rugby"
+                  - generic [ref=f1e225]: 9 nov
+                  - generic [ref=f1e226]: deadline 12 nov
+              - generic [ref=f1e227]: P1
+          - paragraph [ref=f1e229]:
+            - link "Nog 153 besluiten" [ref=f1e230] [cursor=pointer]:
+              - /url: "#acties"
+      - generic [ref=f1e231]:
+        - generic [ref=f1e232]:
+          - generic [ref=f1e233]:
+            - heading "Nieuw binnen" [level=2] [ref=f1e234]
+            - link "Alle 106 nieuw" [ref=f1e235] [cursor=pointer]:
+              - /url: "#onderzoeken"
+          - list [ref=f1e236]:
+            - listitem [ref=f1e237]:
+              - link "Los onderzoek 80 Twee bevestigde tries van Mees op video, plus 133 Dukes-momenten met tijdcode Er zijn twee hard bevestigde try-beelden van Mees Voets (Duitsland-Nederland 2026 en Dukes-Haarlem 2025) en 133 momenten in 29 Dukes-streams waarin commentaar hem bij naam noemt. Daarmee is genoeg echt beeldmateriaal voor rugby-content met Mees, mits elk fragment vóór gebruik op rugnummer wordt gecontroleerd en de rechten bij Rugby Europe, Ziggo Sport of The Dukes worden gevraagd. Nieuw · vandaag P2" [ref=f1e238] [cursor=pointer]:
+                - /url: "#n-2026-12-01-mees-voets-carriere-en-beeldbank"
+                - generic [ref=f1e239]:
+                  - text: Los onderzoek
+                  - generic [ref=f1e240]: "80"
+                - heading "Twee bevestigde tries van Mees op video, plus 133 Dukes-momenten met tijdcode" [level=3] [ref=f1e241]
+                - paragraph [ref=f1e242]: Er zijn twee hard bevestigde try-beelden van Mees Voets (Duitsland-Nederland 2026 en Dukes-Haarlem 2025) en 133 momenten in 29 Dukes-streams waarin commentaar hem bij naam noemt. Daarmee is genoeg echt beeldmateriaal voor rugby-content met Mees, mits elk fragment vóór gebruik op rugnummer wordt gecontroleerd en de rechten bij Rugby Europe, Ziggo Sport of The Dukes worden gevraagd.
+                - generic [ref=f1e243]:
+                  - generic [ref=f1e245]: Nieuw · vandaag
+                  - generic [ref=f1e246]: P2
+            - listitem [ref=f1e247]:
+              - 'link "Growth Radar 19 Geen kwalificerende vondst voor SERP-features, long-tail en sport-landingspagina''s Geen relevante ontwikkelingen vandaag: SERP-features/Google-nieuws, Google Search Central over long-tail content, Ahrefs long-tail-onderzoek, categorie- vs. productpagina-keywordintentie, sport-landingspagina-cases en Marketingfacts/Emerce/Twinkle leverden niets op dat de harde filter doorstond. De nieuwste *-concurrentie.md ([[2026-10-11-concurrentie-seo-per-merk]]) is gelezen en niet herhaald. Nieuw · vandaag P3" [ref=f1e248] [cursor=pointer]':
+                - /url: "#n-2026-12-01-growth-radar-seo-content"
+                - generic [ref=f1e249]:
+                  - text: Growth Radar
+                  - generic [ref=f1e250]: "19"
+                - heading "Geen kwalificerende vondst voor SERP-features, long-tail en sport-landingspagina's" [level=3] [ref=f1e251]
+                - paragraph [ref=f1e252]: "Geen relevante ontwikkelingen vandaag: SERP-features/Google-nieuws, Google Search Central over long-tail content, Ahrefs long-tail-onderzoek, categorie- vs. productpagina-keywordintentie, sport-landingspagina-cases en Marketingfacts/Emerce/Twinkle leverden niets op dat de harde filter doorstond. De nieuwste *-concurrentie.md ([[2026-10-11-concurrentie-seo-per-merk]]) is gelezen en niet herhaald."
+                - generic [ref=f1e253]:
+                  - generic [ref=f1e255]: Nieuw · vandaag
+                  - generic [ref=f1e256]: P3
+            - listitem [ref=f1e257]:
+              - 'link "Denzel-week 04 Notitie-opruiming verwijderde 4 besluiten (incl. B2B-outreach); omzet herstelt naar €349 Shopify meldt voor 23-29 november 11 echte bestellingen en €348,72 omzet (zonder 6 testorders) — de beste week sinds eind oktober (vorige pieken: €195,80 in 26 okt-1 nov, €91,16 in 9-15 nov), maar dezelfde run bracht ook aan het licht dat de zondag-opruiming van 29 november minstens vier nog onbeoordeelde besluiten (waaronder het B2B-outreach-besluit, al 50 dagen open) definitief heeft verwijderd zonder dat de migratie-regel van 16 november is toegepast. Voor higrip.nl betekent dit dat de omzetdaling van de afgelopen weken vermoedelijk tijdelijk was, maar dat het vangnet voor openstaande besluiten in de vault aantoonbaar niet werkt en op korte termijn een structurele oplossing nodig heeft, los van deze routine. Nieuw · gisteren P1" [ref=f1e258] [cursor=pointer]':
+                - /url: "#n-2026-11-30-weekoverzicht"
+                - generic [ref=f1e259]:
+                  - text: Denzel-week
+                  - generic [ref=f1e260]: "04"
+                - heading "Notitie-opruiming verwijderde 4 besluiten (incl. B2B-outreach); omzet herstelt naar €349" [level=3] [ref=f1e261]
+                - paragraph [ref=f1e262]: "Shopify meldt voor 23-29 november 11 echte bestellingen en €348,72 omzet (zonder 6 testorders) — de beste week sinds eind oktober (vorige pieken: €195,80 in 26 okt-1 nov, €91,16 in 9-15 nov), maar dezelfde run bracht ook aan het licht dat de zondag-opruiming van 29 november minstens vier nog onbeoordeelde besluiten (waaronder het B2B-outreach-besluit, al 50 dagen open) definitief heeft verwijderd zonder dat de migratie-regel van 16 november is toegepast. Voor higrip.nl betekent dit dat de omzetdaling van de afgelopen weken vermoedelijk tijdelijk was, maar dat het vangnet voor openstaande besluiten in de vault aantoonbaar niet werkt en op korte termijn een structurele oplossing nodig heeft, los van deze routine."
+                - generic [ref=f1e263]:
+                  - generic [ref=f1e265]: Nieuw · gisteren
+                  - generic [ref=f1e266]: P1
+            - listitem [ref=f1e267]:
+              - 'link "Los onderzoek 79 Bijlage vault-opruimronde 30-11: alle bevindingen per map Volledige bevindingentabel bij 2026-11-30-vault-review-opruimronde: 119 rijen, per map, met soort, voorstel en zekerheid. Niets is nog gewijzigd; uitvoering pas na akkoord van Lars. Nieuw · gisteren P3" [ref=f1e268] [cursor=pointer]':
+                - /url: "#n-2026-11-30-vault-review-opruimronde-bijlage"
+                - generic [ref=f1e269]:
+                  - text: Los onderzoek
+                  - generic [ref=f1e270]: "79"
+                - 'heading "Bijlage vault-opruimronde 30-11: alle bevindingen per map" [level=3] [ref=f1e271]'
+                - paragraph [ref=f1e272]: "Volledige bevindingentabel bij 2026-11-30-vault-review-opruimronde: 119 rijen, per map, met soort, voorstel en zekerheid. Niets is nog gewijzigd; uitvoering pas na akkoord van Lars."
+                - generic [ref=f1e273]:
+                  - generic [ref=f1e275]: Nieuw · gisteren
+                  - generic [ref=f1e276]: P3
+            - listitem [ref=f1e277]:
+              - 'link "Los onderzoek 78 Partnership-resten, 68 MB tool-output en tegenstrijdige feiten maken de vault zwaar De vault telt 464 notities (561 .md inclusief .claude) en 7.837 bestanden (685 MB); de grootste winst zit in tool-output uit git halen, de vervallen Partnership Agent overal opruimen, contactgegevens van derden verwijderen en vijf te grote logs splitsen. Er is niets opgeruimd: opruimen gebeurt pas na akkoord van Lars, in kleine commits per soort. Nieuw · gisteren P1" [ref=f1e278] [cursor=pointer]':
+                - /url: "#n-2026-11-30-vault-review-opruimronde"
+                - generic [ref=f1e279]:
+                  - text: Los onderzoek
+                  - generic [ref=f1e280]: "78"
+                - heading "Partnership-resten, 68 MB tool-output en tegenstrijdige feiten maken de vault zwaar" [level=3] [ref=f1e281]
+                - paragraph [ref=f1e282]: "De vault telt 464 notities (561 .md inclusief .claude) en 7.837 bestanden (685 MB); de grootste winst zit in tool-output uit git halen, de vervallen Partnership Agent overal opruimen, contactgegevens van derden verwijderen en vijf te grote logs splitsen. Er is niets opgeruimd: opruimen gebeurt pas na akkoord van Lars, in kleine commits per soort."
+                - generic [ref=f1e283]:
+                  - generic [ref=f1e285]: Nieuw · gisteren
+                  - generic [ref=f1e286]: P1
+            - listitem [ref=f1e287]:
+              - link "Los onderzoek 77 De 1.0-kracht zit nog op hi-grip-gripsokken-1; 2.0 kan die erven via een URL-wissel De zoekkracht van 1.0 (positie 6,4 op gripsokken) zit nog op de oude URL hi-grip-gripsokken-1; Google heeft /products/performance-gripsokken zelf nog niet geïndexeerd. Door 2.0 als één product met kleurvarianten die URL te geven en 1.0 tot de voorraad op is naar performance-gripsokken-1-0 te verhuizen, erft 2.0 die kracht met één verhuizing. Concept, niets live. Nieuw · gisteren P1" [ref=f1e288] [cursor=pointer]:
+                - /url: "#n-2026-11-30-seo-url-wissel-1-0-naar-2-0"
+                - generic [ref=f1e289]:
+                  - text: Los onderzoek
+                  - generic [ref=f1e290]: "77"
+                - heading "De 1.0-kracht zit nog op hi-grip-gripsokken-1; 2.0 kan die erven via een URL-wissel" [level=3] [ref=f1e291]
+                - paragraph [ref=f1e292]: De zoekkracht van 1.0 (positie 6,4 op gripsokken) zit nog op de oude URL hi-grip-gripsokken-1; Google heeft /products/performance-gripsokken zelf nog niet geïndexeerd. Door 2.0 als één product met kleurvarianten die URL te geven en 1.0 tot de voorraad op is naar performance-gripsokken-1-0 te verhuizen, erft 2.0 die kracht met één verhuizing. Concept, niets live.
+                - generic [ref=f1e293]:
+                  - generic [ref=f1e295]: Nieuw · gisteren
+                  - generic [ref=f1e296]: P1
+        - generic [ref=f1e297]:
+          - generic [ref=f1e298]:
+            - heading "Kansen van deze week" [level=2] [ref=f1e299]
+            - link "Alle kansen" [ref=f1e300] [cursor=pointer]:
+              - /url: "#kansen"
+          - paragraph [ref=f1e301]:
+            - text: Nog geen kansen. Elke zaterdag om 06:30 legt de routine Verbanden & kansen verbanden tussen alle onderzoeken van die week.
+            - link "Wat de routine doet" [ref=f1e302] [cursor=pointer]:
+              - /url: "#kansen"
+      - generic [ref=f1e303]:
+        - generic [ref=f1e304]:
+          - heading "Agenda" [level=2] [ref=f1e306]
+          - paragraph [ref=f1e307]:
+            - text: "Google Calendar API staat uit in Google Cloud-project higrip-analytics. Koppelen: 1) 'Google Calendar API' aanzetten in project higrip-analytics. 2) Google Agenda van info@higrip.nl → Instellingen en delen → Delen met specifieke personen → ga4-mcp@higrip-analytics.iam.gserviceaccount.com toevoegen met 'Alle afspraakdetails bekijken'. Andere agenda: agenda.calendar_id in 02_Dashboard/_data/instellingen.json."
+            - link "Zo koppel je hem" [ref=f1e308] [cursor=pointer]:
+              - /url: "#koppelingen"
+        - generic [ref=f1e309]:
+          - generic [ref=f1e310]:
+            - heading "Deadlines" [level=2] [ref=f1e311]
+            - generic [ref=f1e312]: komende 30 dagen
+          - list [ref=f1e313]:
+            - listitem [ref=f1e314]:
+              - generic [ref=f1e315]:
+                - generic [ref=f1e316]: do
+                - generic [ref=f1e317]: "19"
+                - generic [ref=f1e318]: nov
+              - generic [ref=f1e320]:
+                - 'link "Los onderzoek 15: Performance Days oranje: scope beslist, verificatie, verzendregel…" [ref=f1e321] [cursor=pointer]':
+                  - /url: "#n-2026-11-05-performance-days-marketingplan"
+                - generic [ref=f1e322]: 12 dagen verlopen, 9 acties open
+            - listitem [ref=f1e323]:
+              - generic [ref=f1e324]:
+                - generic [ref=f1e325]: za
+                - generic [ref=f1e326]: "21"
+                - generic [ref=f1e327]: nov
+              - generic [ref=f1e329]:
+                - 'link "Los onderzoek 37: Proef lag stil door accountlimiet: eerst meting en Audience Network…" [ref=f1e330] [cursor=pointer]':
+                  - /url: "#n-2026-11-10-ads-plan-bereik-conversie-sales"
+                - generic [ref=f1e331]: 10 dagen verlopen, 18 acties open
+            - listitem [ref=f1e332]:
+              - generic [ref=f1e333]:
+                - generic [ref=f1e334]: do
+                - generic [ref=f1e335]: "26"
+                - generic [ref=f1e336]: nov
+              - generic [ref=f1e338]:
+                - 'link "Los onderzoek 58: Meta meldt 5 aankopen, GA4 0 via advertenties; plafond binnen ±3…" [ref=f1e339] [cursor=pointer]':
+                  - /url: "#n-2026-11-25-meta-ads-analyse"
+                - generic [ref=f1e340]: 5 dagen verlopen, 5 acties open
+            - listitem [ref=f1e341]:
+              - generic [ref=f1e342]:
+                - generic [ref=f1e343]: ma
+                - generic [ref=f1e344]: "30"
+                - generic [ref=f1e345]: nov
+              - generic [ref=f1e347]:
+                - 'link "Los onderzoek 64: De ads trekken genoeg klikken; signaal, doelgroep en de pagina na de…" [ref=f1e348] [cursor=pointer]':
+                  - /url: "#n-2026-11-27-meta-campagne-diagnose-rugby-voetbal-product"
+                - generic [ref=f1e349]: 1 dag verlopen, 14 acties open
+            - listitem [ref=f1e350]:
+              - generic [ref=f1e351]:
+                - generic [ref=f1e352]: do
+                - generic [ref=f1e353]: "3"
+                - generic [ref=f1e354]: dec
+              - generic [ref=f1e356]:
+                - 'link "Los onderzoek 61: Nog geen effect meetbaar: 6 echte bezoeken op de nieuwe pagina''s…" [ref=f1e357] [cursor=pointer]':
+                  - /url: "#n-2026-11-27-landingspaginas-ads-effectmeting-dag-1"
+                - generic [ref=f1e358]: over 2 dagen, 2 acties open
+            - listitem [ref=f1e359]:
+              - generic [ref=f1e360]:
+                - generic [ref=f1e361]: vr
+                - generic [ref=f1e362]: "4"
+                - generic [ref=f1e363]: dec
+              - generic [ref=f1e364]:
+                - generic [ref=f1e365]:
+                  - 'link "Los onderzoek 75: Rugbyreel 4 dec uitgewerkt: ongeveer 1 op 1.000 hier, 1 op 40 in…" [ref=f1e366] [cursor=pointer]':
+                    - /url: "#n-2026-11-30-reel-rugby-feiten-en-script"
+                  - generic [ref=f1e367]: over 3 dagen, 3 acties open
+                - generic [ref=f1e368]:
+                  - 'link "Los onderzoek 65: ROAS 3 is op koud verkeer onrealistisch; haalbaar als blended doel…" [ref=f1e369] [cursor=pointer]':
+                    - /url: "#n-2026-11-29-meta-roas-3-plan"
+                  - generic [ref=f1e370]: over 3 dagen, 12 acties open
+            - listitem [ref=f1e371]:
+              - generic [ref=f1e372]:
+                - generic [ref=f1e373]: di
+                - generic [ref=f1e374]: "15"
+                - generic [ref=f1e375]: dec
+              - generic [ref=f1e377]:
+                - 'link "Los onderzoek 74: Vier korte featurereels voor de 2.0, met de herkomst per feature" [ref=f1e378] [cursor=pointer]':
+                  - /url: "#n-2026-11-30-reel-productfeatures-geschiedenis"
+                - generic [ref=f1e379]: over 14 dagen, 3 acties open
+      - group [ref=f1e380]:
+        - generic "Actiecontrole · 30 nov, 04:03 0 vandaag afgevinkt 32 bevestigd 64 nog niet gedaan 288 zelf afvinken" [ref=f1e381] [cursor=pointer]:
+          - heading "Actiecontrole · 30 nov, 04:03" [level=2] [ref=f1e382]
+          - generic [ref=f1e383]:
+            - generic [ref=f1e384]: "0"
+            - text: vandaag afgevinkt
+          - generic [ref=f1e385]:
+            - generic [ref=f1e386]: "32"
+            - text: bevestigd
+          - generic [ref=f1e387]:
+            - generic [ref=f1e388]: "64"
+            - text: nog niet gedaan
+          - generic [ref=f1e389]:
+            - generic [ref=f1e390]: "288"
+            - text: zelf afvinken
+      - region "Afgerond deze week · week 49" [ref=f1e392]:
+        - heading "Afgerond deze week · week 49" [level=2] [ref=f1e394]
+        - generic [ref=f1e395]:
+          - generic [ref=f1e396]: "0"
+          - generic [ref=f1e397]: 0 acties bevestigd door de actiecontrole, 0 opdrachten uitgevoerd door Claude
+        - paragraph [ref=f1e398]: Nog niets afgerond deze week. Wat de actiecontrole als gedaan ziet en wat Claude na jouw goedkeuring uitvoert, komt hier.
+      - generic [ref=f1e399]:
+        - generic [ref=f1e400]:
+          - heading "Routines deze week · week 49" [level=2] [ref=f1e401]
+          - generic [ref=f1e402]:
+            - generic [ref=f1e403]: Gedraaid
+            - generic [ref=f1e405]: Gepland
+            - generic [ref=f1e407]: Gemist
+        - table "Routines per dag, week 49" [ref=f1e410]:
+          - rowgroup [ref=f1e411]:
+            - row [ref=f1e412]:
+              - columnheader "Routine" [ref=f1e413]
+              - columnheader "ma 30" [ref=f1e414]
+              - columnheader "di 1" [ref=f1e415]
+              - columnheader "wo 2" [ref=f1e416]
+              - columnheader "do 3" [ref=f1e417]
+              - columnheader "vr 4" [ref=f1e418]
+              - columnheader "za 5" [ref=f1e419]
+              - columnheader "zo 6" [ref=f1e420]
+          - rowgroup [ref=f1e421]:
+            - row [ref=f1e422]:
+              - cell "Actiecontrole dagelijks 05:00" [ref=f1e423]:
+                - text: Actiecontrole
+                - generic [ref=f1e424]: dagelijks 05:00
+              - cell [ref=f1e425]:
+                - 'img "Actiecontrole, maandag 30 nov: gedraaid" [ref=f1e426]'
+              - cell [ref=f1e427]:
+                - 'img "Actiecontrole, dinsdag 1 dec: gepland" [ref=f1e428]'
+              - cell [ref=f1e429]:
+                - 'img "Actiecontrole, woensdag 2 dec: gepland" [ref=f1e430]'
+              - cell [ref=f1e431]:
+                - 'img "Actiecontrole, donderdag 3 dec: gepland" [ref=f1e432]'
+              - cell [ref=f1e433]:
+                - 'img "Actiecontrole, vrijdag 4 dec: gepland" [ref=f1e434]'
+              - cell [ref=f1e435]:
+                - 'img "Actiecontrole, zaterdag 5 dec: gepland" [ref=f1e436]'
+              - cell [ref=f1e437]:
+                - 'img "Actiecontrole, zondag 6 dec: gepland" [ref=f1e438]'
+            - row [ref=f1e439]:
+              - cell "Growth Radar dagelijks 05:30 Laatste run deels gelukt" [ref=f1e440]:
+                - text: Growth Radar
+                - generic [ref=f1e441]: dagelijks 05:30
+                - generic [ref=f1e442]: Laatste run deels gelukt
+              - cell [ref=f1e443]:
+                - 'link "Growth Radar, maandag 30 nov: gedraaid" [ref=f1e444] [cursor=pointer]':
+                  - /url: "#n-2026-11-30-growth-radar-seo-technisch"
+              - cell [ref=f1e445]:
+                - 'link "Growth Radar, dinsdag 1 dec: gedraaid" [ref=f1e446] [cursor=pointer]':
+                  - /url: "#n-2026-12-01-growth-radar-seo-content"
+              - cell [ref=f1e447]:
+                - 'img "Growth Radar, woensdag 2 dec: gepland" [ref=f1e448]'
+              - cell [ref=f1e449]:
+                - 'img "Growth Radar, donderdag 3 dec: gepland" [ref=f1e450]'
+              - cell [ref=f1e451]:
+                - 'img "Growth Radar, vrijdag 4 dec: gepland" [ref=f1e452]'
+              - cell [ref=f1e453]:
+                - 'img "Growth Radar, zaterdag 5 dec: gepland" [ref=f1e454]'
+              - cell [ref=f1e455]:
+                - 'img "Growth Radar, zondag 6 dec: gepland" [ref=f1e456]'
+            - row [ref=f1e457]:
+              - cell "Regressiecheck ma 06:00 Laatste run deels gelukt" [ref=f1e458]:
+                - text: Regressiecheck
+                - generic [ref=f1e459]: ma 06:00
+                - generic [ref=f1e460]: Laatste run deels gelukt
+              - cell [ref=f1e461]:
+                - 'link "Regressiecheck, maandag 30 nov: gedraaid" [ref=f1e462] [cursor=pointer]':
+                  - /url: "#n-2026-11-30-regressiecheck"
+              - cell [ref=f1e463]:
+                - 'img "Regressiecheck, dinsdag 1 dec: niet gepland" [ref=f1e464]'
+              - cell [ref=f1e465]:
+                - 'img "Regressiecheck, woensdag 2 dec: niet gepland" [ref=f1e466]'
+              - cell [ref=f1e467]:
+                - 'img "Regressiecheck, donderdag 3 dec: niet gepland" [ref=f1e468]'
+              - cell [ref=f1e469]:
+                - 'img "Regressiecheck, vrijdag 4 dec: niet gepland" [ref=f1e470]'
+              - cell [ref=f1e471]:
+                - 'img "Regressiecheck, zaterdag 5 dec: niet gepland" [ref=f1e472]'
+              - cell [ref=f1e473]:
+                - 'img "Regressiecheck, zondag 6 dec: niet gepland" [ref=f1e474]'
+            - row [ref=f1e475]:
+              - cell "SEO-conversietest ma 06:00 Laatste run deels gelukt" [ref=f1e476]:
+                - text: SEO-conversietest
+                - generic [ref=f1e477]: ma 06:00
+                - generic [ref=f1e478]: Laatste run deels gelukt
+              - cell [ref=f1e479]:
+                - 'link "SEO-conversietest, maandag 30 nov: gedraaid" [ref=f1e480] [cursor=pointer]':
+                  - /url: "#n-2026-11-30-seo-conversietest-run-10"
+              - cell [ref=f1e481]:
+                - 'img "SEO-conversietest, dinsdag 1 dec: niet gepland" [ref=f1e482]'
+              - cell [ref=f1e483]:
+                - 'img "SEO-conversietest, woensdag 2 dec: niet gepland" [ref=f1e484]'
+              - cell [ref=f1e485]:
+                - 'img "SEO-conversietest, donderdag 3 dec: niet gepland" [ref=f1e486]'
+              - cell [ref=f1e487]:
+                - 'img "SEO-conversietest, vrijdag 4 dec: niet gepland" [ref=f1e488]'
+              - cell [ref=f1e489]:
+                - 'img "SEO-conversietest, zaterdag 5 dec: niet gepland" [ref=f1e490]'
+              - cell [ref=f1e491]:
+                - 'img "SEO-conversietest, zondag 6 dec: niet gepland" [ref=f1e492]'
+            - row [ref=f1e493]:
+              - cell "Search Console ma 06:00 Laatste run deels gelukt" [ref=f1e494]:
+                - text: Search Console
+                - generic [ref=f1e495]: ma 06:00
+                - generic [ref=f1e496]: Laatste run deels gelukt
+              - cell [ref=f1e497]:
+                - 'img "Search Console, maandag 30 nov: gemist" [ref=f1e498]'
+              - cell [ref=f1e499]:
+                - 'img "Search Console, dinsdag 1 dec: niet gepland" [ref=f1e500]'
+              - cell [ref=f1e501]:
+                - 'img "Search Console, woensdag 2 dec: niet gepland" [ref=f1e502]'
+              - cell [ref=f1e503]:
+                - 'img "Search Console, donderdag 3 dec: niet gepland" [ref=f1e504]'
+              - cell [ref=f1e505]:
+                - 'img "Search Console, vrijdag 4 dec: niet gepland" [ref=f1e506]'
+              - cell [ref=f1e507]:
+                - 'img "Search Console, zaterdag 5 dec: niet gepland" [ref=f1e508]'
+              - cell [ref=f1e509]:
+                - 'img "Search Console, zondag 6 dec: niet gepland" [ref=f1e510]'
+            - row [ref=f1e511]:
+              - cell "Uitvoerder dagelijks 06:15" [ref=f1e512]:
+                - text: Uitvoerder
+                - generic [ref=f1e513]: dagelijks 06:15
+              - cell [ref=f1e514]:
+                - 'img "Uitvoerder, maandag 30 nov: geen opdrachten uitgevoerd" [ref=f1e515]'
+              - cell [ref=f1e516]:
+                - 'img "Uitvoerder, dinsdag 1 dec: gepland" [ref=f1e517]'
+              - cell [ref=f1e518]:
+                - 'img "Uitvoerder, woensdag 2 dec: gepland" [ref=f1e519]'
+              - cell [ref=f1e520]:
+                - 'img "Uitvoerder, donderdag 3 dec: gepland" [ref=f1e521]'
+              - cell [ref=f1e522]:
+                - 'img "Uitvoerder, vrijdag 4 dec: gepland" [ref=f1e523]'
+              - cell [ref=f1e524]:
+                - 'img "Uitvoerder, zaterdag 5 dec: gepland" [ref=f1e525]'
+              - cell [ref=f1e526]:
+                - 'img "Uitvoerder, zondag 6 dec: gepland" [ref=f1e527]'
+            - row [ref=f1e528]:
+              - cell "Verbanden & kansen za 06:30, 1e za = maandeditie" [ref=f1e529]:
+                - text: Verbanden & kansen
+                - generic [ref=f1e530]: za 06:30, 1e za = maandeditie
+              - cell [ref=f1e531]:
+                - 'img "Verbanden & kansen, maandag 30 nov: niet gepland" [ref=f1e532]'
+              - cell [ref=f1e533]:
+                - 'img "Verbanden & kansen, dinsdag 1 dec: niet gepland" [ref=f1e534]'
+              - cell [ref=f1e535]:
+                - 'img "Verbanden & kansen, woensdag 2 dec: niet gepland" [ref=f1e536]'
+              - cell [ref=f1e537]:
+                - 'img "Verbanden & kansen, donderdag 3 dec: niet gepland" [ref=f1e538]'
+              - cell [ref=f1e539]:
+                - 'img "Verbanden & kansen, vrijdag 4 dec: niet gepland" [ref=f1e540]'
+              - cell [ref=f1e541]:
+                - 'img "Verbanden & kansen, zaterdag 5 dec: gepland" [ref=f1e542]'
+              - cell [ref=f1e543]:
+                - 'img "Verbanden & kansen, zondag 6 dec: niet gepland" [ref=f1e544]'
+            - row [ref=f1e545]:
+              - cell "Denzel-week ma 06:45" [ref=f1e546]:
+                - text: Denzel-week
+                - generic [ref=f1e547]: ma 06:45
+              - cell [ref=f1e548]:
+                - 'link "Denzel-week, maandag 30 nov: gedraaid" [ref=f1e549] [cursor=pointer]':
+                  - /url: "#n-2026-11-30-weekoverzicht"
+              - cell [ref=f1e550]:
+                - 'img "Denzel-week, dinsdag 1 dec: niet gepland" [ref=f1e551]'
+              - cell [ref=f1e552]:
+                - 'img "Denzel-week, woensdag 2 dec: niet gepland" [ref=f1e553]'
+              - cell [ref=f1e554]:
+                - 'img "Denzel-week, donderdag 3 dec: niet gepland" [ref=f1e555]'
+              - cell [ref=f1e556]:
+                - 'img "Denzel-week, vrijdag 4 dec: niet gepland" [ref=f1e557]'
+              - cell [ref=f1e558]:
+                - 'img "Denzel-week, zaterdag 5 dec: niet gepland" [ref=f1e559]'
+              - cell [ref=f1e560]:
+                - 'img "Denzel-week, zondag 6 dec: niet gepland" [ref=f1e561]'
+        - note [ref=f1e562]:
+          - generic [ref=f1e563]: Wat bij de laatste run niet lukte
+          - generic [ref=f1e564]:
+            - link "Growth Radar 19" [ref=f1e565] [cursor=pointer]:
+              - /url: "#n-2026-12-01-growth-radar-seo-content"
+            - text: ": Geen toegangsproblemen. De volgende sporen zijn gecontroleerd en vielen af op de harde filter: - **SERP-features / Google-nieuws:** geen Search Engine Land- of Search Engine Roundtable-publicatie met een decemberdatum…"
+          - generic [ref=f1e566]:
+            - link "Regressiecheck 05" [ref=f1e567] [cursor=pointer]:
+              - /url: "#n-2026-11-30-regressiecheck"
+            - text: ": - **`python 02_Dashboard/_tools/google_data.py`** (alle subcommands) blijft volledig geblokkeerd door de Bash-privacyplugin (`cc-plugin-privacy`, service-account-e-mailadres in de scriptbron) — derde week op rij. Geen…"
+          - generic [ref=f1e568]:
+            - link "SEO-conversietest 04" [ref=f1e569] [cursor=pointer]:
+              - /url: "#n-2026-11-30-seo-conversietest-run-10"
+            - text: ": - Search Console-hergebruik (doorwerking van eerder aangepaste pagina's) kon niet: `google_data.py` blijft volledig geblokkeerd door de Bash-privacyplugin (zie de regressiecheck van deze week). Geen alternatieve bron…"
+          - generic [ref=f1e570]:
+            - link "Search Console 03" [ref=f1e571] [cursor=pointer]:
+              - /url: "#n-2026-11-09-search-console-handmatig"
+            - text: ": - Geen indexeringsrapport en geen generatieve-AI-impressierapport in de koppeling (zelfde beperking als eerdere metingen). - Alleen het 7-dagenvenster met top 50 en een 28-dagenvenster met top 10 zijn opgehaald; de…"
+        - generic [ref=f1e572]:
+          - heading "Deze maand · december" [level=3] [ref=f1e573]
+          - list [ref=f1e574]:
+            - listitem [ref=f1e575]:
+              - link "Klantstem 1e en 15e van de maand 06:45" [ref=f1e576] [cursor=pointer]:
+                - /url: "#reeks-klantstem"
+                - text: Klantstem
+                - generic [ref=f1e577]: 1e en 15e van de maand 06:45
+              - generic [ref=f1e578]:
+                - generic [ref=f1e579]: Laatst
+                - text: nog niet gedraaid
+              - generic [ref=f1e580]:
+                - generic [ref=f1e581]: Volgende
+                - text: vandaag 06:45
+            - listitem [ref=f1e582]:
+              - link "Website-UX 4e en 18e van de maand 06:45" [ref=f1e583] [cursor=pointer]:
+                - /url: "#reeks-website-ux"
+                - text: Website-UX
+                - generic [ref=f1e584]: 4e en 18e van de maand 06:45
+              - generic [ref=f1e585]:
+                - generic [ref=f1e586]: Laatst
+                - text: nog niet gedraaid
+              - generic [ref=f1e587]:
+                - generic [ref=f1e588]: Volgende
+                - text: 4 dec
+            - listitem [ref=f1e589]:
+              - link "Productradar 8e van de maand 07:15" [ref=f1e590] [cursor=pointer]:
+                - /url: "#reeks-productradar"
+                - text: Productradar
+                - generic [ref=f1e591]: 8e van de maand 07:15
+              - generic [ref=f1e592]:
+                - generic [ref=f1e593]: Laatst
+                - text: nog niet gedraaid
+              - generic [ref=f1e594]:
+                - generic [ref=f1e595]: Volgende
+                - text: 8 dec
+            - listitem [ref=f1e596]:
+              - link "Materialen & productie 22e van de maand 07:15" [ref=f1e597] [cursor=pointer]:
+                - /url: "#reeks-materialen"
+                - text: Materialen & productie
+                - generic [ref=f1e598]: 22e van de maand 07:15
+              - generic [ref=f1e599]:
+                - generic [ref=f1e600]: Laatst
+                - text: nog niet gedraaid
+              - generic [ref=f1e601]:
+                - generic [ref=f1e602]: Volgende
+                - text: 22 dec
+            - listitem [ref=f1e603]:
+              - link "Backlinks & Merchant Center 1e van de maand 06:00" [ref=f1e604] [cursor=pointer]:
+                - /url: "#reeks-backlinks-merchant"
+                - text: Backlinks & Merchant Center
+                - generic [ref=f1e605]: 1e van de maand 06:00
+              - generic [ref=f1e606]:
+                - generic [ref=f1e607]: Laatst
+                - link "2 nov" [ref=f1e608] [cursor=pointer]:
+                  - /url: "#n-2026-11-02-backlinks-merchant"
+              - generic [ref=f1e609]:
+                - generic [ref=f1e610]: Volgende
+                - text: vandaag 06:00
+              - generic [ref=f1e611]: "Lukte niet: - **Merchant Center-meting**: niet gekoppeld (zie boven). - **Backlinkprofiel van de eigen site en concurrenten**: geen Ahrefs/Similarweb/Semrush-tool…"
+            - listitem [ref=f1e612]:
+              - link "Concurrentie 8e en 22e van de maand 06:30" [ref=f1e613] [cursor=pointer]:
+                - /url: "#reeks-concurrentie"
+                - text: Concurrentie
+                - generic [ref=f1e614]: 8e en 22e van de maand 06:30
+              - generic [ref=f1e615]:
+                - generic [ref=f1e616]: Laatst
+                - text: nog niet gedraaid
+              - generic [ref=f1e617]:
+                - generic [ref=f1e618]: Volgende
+                - text: 8 dec
+      - generic "Kleurbetekenis" [ref=f1e619]:
+        - generic [ref=f1e620]:
+          - generic [ref=f1e621]: P1
+          - text: nu doen
+        - generic [ref=f1e622]:
+          - generic [ref=f1e623]: P2
+          - text: deze maand
+        - generic [ref=f1e624]: nieuw, nog niet gelezen
+        - generic [ref=f1e626]:
+          - generic [ref=f1e627]: Bevestigd
+          - text: door de actiecontrole afgevinkt
+        - generic [ref=f1e628]: Verder alleen zwart, wit en grijs

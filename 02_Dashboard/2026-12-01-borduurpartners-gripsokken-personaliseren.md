@@ -86,31 +86,31 @@ Sublimatie valt af: dat werkt alleen op witte polyester.
 
 Gevolg: een pilatesstudio kan bij KORRHAUS 40 gepersonaliseerde paren halen voor € 8,45. Een HÏ Grip-sok plus borduring moet daar in de verkoopprijs omheen zitten om mee te kunnen.
 
-### Offerteaanvraag 40 paar (concept, nog niet verstuurd)
+### Offerteaanvraag 40 paar 1.0 (concept, nog niet verstuurd)
 
-Onderwerp: Offerteaanvraag logo borduren op 40 paar gripsokken (pilates)
+Aangepast 1-12: er ligt een concrete klantaanvraag voor 40 paar, gepersonaliseerd op de 1.0 (wit, maten 34-39 en 40-46). Kan HÏ Grip een prijs geven, dan is de order zo goed als binnen.
+
+Onderwerp: Snelle offerte: logo borduren op 40 paar gripsokken
 
 > Hoi,
 >
-> Wij zijn HÏ Grip, een Nederlands merk in performance gripsokken. We willen onze sokken personaliseren voor pilatesstudio's en sportclubs en zoeken daarvoor een vaste borduurpartner. De sokken leveren we zelf aan.
+> Wij zijn HÏ Grip, een Nederlands merk in performance gripsokken. We hebben een concrete aanvraag liggen voor 40 paar gepersonaliseerde gripsokken, vooral voor pilates. Kunnen we een prijs geven, dan is de order zo goed als rond. Daarom zoeken we op korte termijn een borduurpartner. De sokken leveren we zelf aan.
 >
-> **Wat we zoeken**
-> - Eerste order: 40 paar. Daarna vaker kleine series van 20 tot 100 paar.
-> - De sok: HÏ Grip Performance Grip Socks 2.0, zwart en wit, maten 35-38, 39-42 en 43-47. Rekbare katoenmix met elastaan, siliconen grip onder de zool.
-> - Gebruik: vooral pilates. Daar train je zonder schoen. Het borduurwerk is dus goed zichtbaar en de binnenkant raakt direct de huid.
-> - Positie: buitenkant van de schacht of op de wreef, nooit op de zool. We horen graag wat jij het mooist vindt.
-> - Ontwerp: logo van de studio of club, ongeveer 3 tot 5 cm, maximaal 3 kleuren. Soms een naam per sok. Het vectorbestand leveren wij aan.
+> **De opdracht**
+> - 40 paar HÏ Grip Performance Grip Socks (1.0), wit, maten 34-39 en 40-46. Rekbare sportsok met siliconen grip onder de zool.
+> - Logo van de klant, ongeveer 3 tot 5 cm, maximaal 3 kleuren. Het vectorbestand leveren wij aan.
+> - Positie: buitenkant van de schacht of op de wreef, nooit op de zool. Bij pilates train je zonder schoen, dus het logo is goed zichtbaar en de binnenkant raakt direct de huid. We horen graag wat jij het mooist vindt.
 >
 > **Graag van je**
-> 1. Prijs per sok bij 20, 40 en 100 paar, voor borduren op één sok per paar en op beide sokken.
-> 2. Eenmalige kosten voor het digitaliseren van een logo, en of die vervallen bij een nabestelling.
-> 3. Meerprijs voor een andere naam per sok.
-> 4. Levertijd vanaf het moment dat de sokken bij je binnen zijn.
-> 5. Hoe je de binnenkant afwerkt, zodat het niet schuurt.
-> 6. Of je een proef kunt borduren op 2 paar die wij opsturen, en wat dat kost.
-> 7. Of je naast borduren ook een transfer kunt aanbrengen (DTF of siliconen).
+> 1. Prijs voor 40 paar: borduren op één sok per paar en op beide sokken.
+> 2. Eenmalige kosten voor het digitaliseren van het logo.
+> 3. Levertijd vanaf het moment dat de sokken bij je binnen zijn.
+> 4. Hoe je de binnenkant afwerkt, zodat het niet schuurt.
+> 5. Of je eerst één proefpaar kunt borduren.
 >
-> We kunnen deze week proefsokken opsturen of langsbrengen.
+> Gaat dit goed, dan volgen er vaker kleine series van 20 tot 100 paar.
+>
+> Kun je binnen een paar werkdagen reageren? Dan kunnen wij de klant snel een prijs geven. Proefsokken sturen we direct op of brengen we langs.
 >
 > Met sportieve groet,
 > [naam]

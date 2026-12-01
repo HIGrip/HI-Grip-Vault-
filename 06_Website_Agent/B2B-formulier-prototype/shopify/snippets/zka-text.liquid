@@ -1,0 +1,19 @@
+{%- comment -%} Verplicht tekstveld voor zk-ask. field: name, email of phone; anders wordt name de veldnaam in de mail {%- endcomment -%}
+{%- liquid
+  assign t = type | default: 'text'
+  case field
+    when 'name'
+      assign n = 'contact[name]'
+    when 'email'
+      assign n = 'contact[email]'
+    when 'phone'
+      assign n = 'contact[Telefoon]'
+    else
+      assign n = 'contact[' | append: name | append: ']'
+  endcase
+-%}
+<div class="zk-field">
+  <label for="{{ sid }}-{{ key }}">{{ label }} <span class="zka-req" aria-hidden="true">*</span></label>
+  <input id="{{ sid }}-{{ key }}" name="{{ n | escape }}" type="{{ t }}"{% if auto != blank %} autocomplete="{{ auto }}"{% endif %}{% if t == 'tel' %} inputmode="tel"{% elsif t == 'email' %} inputmode="email" autocapitalize="off" spellcheck="false"{% endif %} required data-zka-req>
+  <p class="zk-field__err" role="alert"></p>
+</div>

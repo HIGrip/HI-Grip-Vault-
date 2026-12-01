@@ -1,0 +1,363 @@
+<title>HÏ Grip B2B-formulier 1.1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<style>
+/* Layout: de aanvraagsectie zoals op higrip.nl/zakelijk; links kop + beloftes + contact, rechts het formulier: doelgroep, eigen vragen, dan kiezen tussen mail en belmoment. Bewust één lichte look, net als de site. */
+:root {
+  --ink: #0A0A0A;
+  --paper: #FFFFFF;
+  --muted: #5C5D5F;
+  --line: #D9D9D9;
+  --danger: #B00020;
+  --font: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 15px; line-height: 1.6; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 56px 80px; }
+.ask { display: grid; gap: 48px; }
+
+.h { font-weight: 900; text-transform: uppercase; letter-spacing: -0.035em; line-height: .98; font-size: clamp(36px, 8vw, 56px); margin: 0 0 16px; text-wrap: balance; }
+.lead { color: var(--muted); font-size: 16px; margin: 0 0 28px; max-width: 40ch; }
+.promise { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 10px; font-weight: 600; }
+.promise li { display: flex; gap: 12px; align-items: flex-start; }
+.promise svg { width: 18px; height: 18px; flex: none; margin-top: 3px; }
+.contact > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 12px; border-top: 1px solid var(--line); padding-block: 12px; }
+.contact > div:last-child { border-bottom: 1px solid var(--line); }
+.contact .k { font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+.contact .v { font-weight: 700; font-size: 16px; }
+.copy { grid-column: 2; grid-row: 1 / span 2; border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 14px; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+
+form { display: grid; gap: 28px; min-width: 0; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; display: grid; gap: 24px; }
+.row { display: grid; gap: 24px; }
+.f { display: grid; gap: 8px; min-width: 0; }
+.lbl { font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin: 0; }
+.opt { letter-spacing: 1px; text-transform: none; font-weight: 500; }
+.f input, .f textarea { width: 100%; border: 0; border-bottom: 1px solid var(--line); background: transparent; padding: 6px 0 10px; font-size: 16px; border-radius: 0; }
+.f textarea { resize: vertical; min-height: 72px; }
+.f input:focus, .f textarea:focus { outline: none; border-bottom-color: var(--ink); }
+.f.bad input { border-bottom-color: var(--danger); }
+.err { color: var(--danger); font-size: 12px; margin: 0; }
+.err:empty { display: none; }
+
+.seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--ink); border-radius: 999px; overflow: hidden; }
+.seg button { border: 0; background: var(--paper); padding: 13px 6px; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+.seg button + button { border-left: 1px solid var(--ink); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 9px 16px; font-size: 14px; font-weight: 500; line-height: 1.3; min-height: 40px; transition: border-color .15s; }
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.hint { font-size: 13px; margin: 0; color: var(--muted); }
+
+.split { height: 1px; background: var(--line); margin: 4px 0; }
+.ways { display: grid; gap: 10px; }
+.way { text-align: left; border: 1px solid var(--line); background: var(--paper); border-radius: 16px; padding: 16px 18px; display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 4px 14px; align-items: start; transition: border-color .15s; }
+.way:hover { border-color: var(--ink); }
+.way .dot { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--ink); margin-top: 3px; display: grid; place-items: center; }
+.way strong { font-size: 16px; font-weight: 700; line-height: 1.4; }
+.way span.t { grid-column: 2; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.way[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.way[aria-pressed="true"] .dot::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
+
+.days { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.day { border: 1px solid var(--line); background: var(--paper); border-radius: 12px; padding: 10px 2px; display: grid; justify-items: center; line-height: 1.25; transition: border-color .15s; }
+.day:hover { border-color: var(--ink); }
+.day b { font-size: 20px; font-weight: 800; }
+.day span { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+.day[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.day[aria-pressed="true"] span { color: var(--paper); }
+.times { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.times .chip { padding-inline: 4px; text-align: center; font-variant-numeric: tabular-nums; }
+
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+.pill { display: inline-flex; align-items: center; gap: 10px; border: 0; border-radius: 999px; background: var(--ink); color: var(--paper); padding: 14px 26px; font-size: 14px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; min-height: 48px; }
+.pill svg { width: 14px; height: 14px; }
+.ghost { border: 0; background: none; padding: 8px 0; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.fine { font-size: 12px; color: var(--muted); margin: 0; max-width: 52ch; }
+
+.done { display: grid; gap: 16px; align-content: start; }
+.done h3 { font-weight: 800; text-transform: uppercase; font-size: 28px; letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
+.done p { margin: 0; color: var(--muted); max-width: 46ch; }
+.done ul { margin: 0; padding: 0; list-style: none; }
+.done li { display: grid; grid-template-columns: minmax(0, 10em) minmax(0, 1fr); gap: 12px; border-top: 1px solid var(--line); padding-block: 9px; font-size: 14px; }
+.done li:last-child { border-bottom: 1px solid var(--line); }
+.done li span:first-child { color: var(--muted); }
+
+@media (min-width: 769px) {
+  .row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 960px) {
+  .wrap { padding-block: 112px 128px; }
+  .ask { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 96px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></symbol>
+</svg>
+
+<main class="wrap ask">
+  <div>
+    <h2 class="h">Vraag een sample aan</h2>
+    <p class="lead">Vertel wie je bent en kies hoe we contact opnemen: per mail of met een belmoment dat jou uitkomt.</p>
+    <ul class="promise">
+      <li><svg><use href="#check"/></svg>Vrijblijvend</li>
+      <li><svg><use href="#check"/></svg>Reactie op dezelfde werkdag</li>
+      <li><svg><use href="#check"/></svg>Gratis sample nadat we je aanvraag hebben bekeken</li>
+    </ul>
+    <div class="contact">
+      <div><span class="k">E-mail</span><span class="v" id="c-mail">info@higrip.nl</span><button class="copy" type="button" data-copy="info@higrip.nl">Kopieer</button></div>
+      <div><span class="k">Telefoon</span><span class="v" id="c-tel">+31 6 24 56 65 47</span><button class="copy" type="button" data-copy="+31624566547">Kopieer</button></div>
+    </div>
+  </div>
+
+  <div id="slot">
+    <form id="ask" novalidate>
+      <div class="f">
+        <p class="lbl" id="l-aud">Ik ben een</p>
+        <div class="seg" role="group" aria-labelledby="l-aud" data-one data-name="Doelgroep" id="aud">
+          <button type="button" aria-pressed="true" data-a="winkel">Winkel</button>
+          <button type="button" aria-pressed="false" data-a="club">Club</button>
+          <button type="button" aria-pressed="false" data-a="studio">Studio</button>
+        </div>
+      </div>
+
+      <fieldset data-group="winkel">
+        <div class="f"><label class="lbl" for="org-winkel">Naam winkel</label><input id="org-winkel" data-name="Naam winkel" required autocomplete="organization"><p class="err"></p></div>
+        <div class="f"><p class="lbl" id="l-w1">Waar verkoop je?</p>
+          <div class="chips" role="group" aria-labelledby="l-w1" data-one data-name="Verkoop via">
+            <button class="chip" type="button" aria-pressed="false">In de winkel</button>
+            <button class="chip" type="button" aria-pressed="false">Online</button>
+            <button class="chip" type="button" aria-pressed="false">Allebei</button>
+          </div></div>
+        <div class="f"><p class="lbl" id="l-w2">Voor welke sporten? <span class="opt">(meerdere kan)</span></p>
+          <div class="chips" role="group" aria-labelledby="l-w2" data-name="Sporten">
+            <button class="chip" type="button" aria-pressed="false">Voetbal</button>
+            <button class="chip" type="button" aria-pressed="false">Padel</button>
+            <button class="chip" type="button" aria-pressed="false">Tennis</button>
+            <button class="chip" type="button" aria-pressed="false">Rugby</button>
+            <button class="chip" type="button" aria-pressed="false">Pilates</button>
+            <button class="chip" type="button" aria-pressed="false">Andere sport</button>
+          </div></div>
+      </fieldset>
+
+      <fieldset data-group="club" hidden disabled>
+        <div class="f"><label class="lbl" for="org-club">Naam club</label><input id="org-club" data-name="Naam club" required autocomplete="organization"><p class="err"></p></div>
+        <div class="f"><p class="lbl" id="l-c1">Sport</p>
+          <div class="chips" role="group" aria-labelledby="l-c1" data-one data-name="Sport">
+            <button class="chip" type="button" aria-pressed="false">Voetbal</button>
+            <button class="chip" type="button" aria-pressed="false">Rugby</button>
+            <button class="chip" type="button" aria-pressed="false">Padel</button>
+            <button class="chip" type="button" aria-pressed="false">Tennis</button>
+            <button class="chip" type="button" aria-pressed="false">Andere sport</button>
+          </div></div>
+        <div class="f"><p class="lbl" id="l-c2">Voor wie?</p>
+          <div class="chips" role="group" aria-labelledby="l-c2" data-one data-name="Voor wie">
+            <button class="chip" type="button" aria-pressed="false">Eén of meer teams</button>
+            <button class="chip" type="button" aria-pressed="false">Alle leden</button>
+            <button class="chip" type="button" aria-pressed="false">Verkoop in de clubshop</button>
+          </div></div>
+        <div class="f"><p class="lbl" id="l-c3">Met clublogo?</p>
+          <div class="chips" role="group" aria-labelledby="l-c3" data-one data-name="Clublogo" id="logo">
+            <button class="chip" type="button" aria-pressed="false">Ja</button>
+            <button class="chip" type="button" aria-pressed="false">Nee</button>
+            <button class="chip" type="button" aria-pressed="false">Weet ik nog niet</button>
+          </div>
+          <p class="hint" id="logo-hint" hidden>Met eigen logo bestel je minimaal 150 paar per maat en per kleur.</p></div>
+      </fieldset>
+
+      <fieldset data-group="studio" hidden disabled>
+        <div class="f"><label class="lbl" for="org-studio">Naam studio</label><input id="org-studio" data-name="Naam studio" required autocomplete="organization"><p class="err"></p></div>
+        <div class="f"><p class="lbl" id="l-s1">Soort studio</p>
+          <div class="chips" role="group" aria-labelledby="l-s1" data-one data-name="Soort studio">
+            <button class="chip" type="button" aria-pressed="false">Pilates</button>
+            <button class="chip" type="button" aria-pressed="false">Sportschool</button>
+            <button class="chip" type="button" aria-pressed="false">Anders</button>
+          </div></div>
+        <div class="f"><p class="lbl" id="l-s2">Hoe komen ze bij je leden?</p>
+          <div class="chips" role="group" aria-labelledby="l-s2" data-one data-name="Aanbod">
+            <button class="chip" type="button" aria-pressed="false">Verkoop aan de balie</button>
+            <button class="chip" type="button" aria-pressed="false">Verplicht in de les</button>
+          </div></div>
+      </fieldset>
+
+      <div class="f"><p class="lbl" id="l-n">Hoeveel paar per bestelling, ongeveer?</p>
+        <div class="chips" role="group" aria-labelledby="l-n" data-one data-name="Aantal paar">
+          <button class="chip" type="button" aria-pressed="false">Tot 60</button>
+          <button class="chip" type="button" aria-pressed="false">60 tot 240</button>
+          <button class="chip" type="button" aria-pressed="false">240 tot 500</button>
+          <button class="chip" type="button" aria-pressed="false">500 of meer</button>
+          <button class="chip" type="button" aria-pressed="false">Weet ik nog niet</button>
+        </div></div>
+
+      <div class="split" aria-hidden="true"></div>
+
+      <div class="f">
+        <p class="lbl" id="l-way">Hoe nemen we contact op?</p>
+        <div class="ways" role="group" aria-labelledby="l-way" data-one id="ways">
+          <button class="way" type="button" aria-pressed="true" data-w="mail"><span class="dot" aria-hidden="true"></span><strong>Mail mij</strong><span class="t">Je krijgt op dezelfde werkdag een reactie met prijzen en een voorstel.</span></button>
+          <button class="way" type="button" aria-pressed="false" data-w="bel"><span class="dot" aria-hidden="true"></span><strong>Plan een belmoment</strong><span class="t">Kies een dag en tijd. Wij bellen jou.</span></button>
+        </div>
+      </div>
+
+      <fieldset id="when" hidden disabled>
+        <div class="f"><p class="lbl" id="l-day">Dag</p><div class="days" role="group" aria-labelledby="l-day" data-one id="days"></div></div>
+        <div class="f"><p class="lbl" id="l-time">Tijd</p>
+          <div class="times" role="group" aria-labelledby="l-time" data-one id="times">
+            <button class="chip" type="button" aria-pressed="false">09:30</button>
+            <button class="chip" type="button" aria-pressed="false">11:00</button>
+            <button class="chip" type="button" aria-pressed="false">13:30</button>
+            <button class="chip" type="button" aria-pressed="false">15:00</button>
+            <button class="chip" type="button" aria-pressed="false">16:30</button>
+          </div>
+          <p class="err" id="err-when"></p></div>
+      </fieldset>
+
+      <div class="row">
+        <div class="f"><label class="lbl" for="name">Jouw naam</label><input id="name" data-name="Naam" required autocomplete="name"><p class="err"></p></div>
+        <div class="f"><label class="lbl" for="mail">E-mail</label><input id="mail" data-name="E-mail" type="email" required autocomplete="email" inputmode="email"><p class="err"></p></div>
+      </div>
+      <div class="f"><label class="lbl" for="tel">Telefoon <span class="opt" id="tel-opt">(optioneel)</span></label><input id="tel" data-name="Telefoon" type="tel" autocomplete="tel" inputmode="tel"><p class="err"></p></div>
+      <div class="f" id="note-f"><label class="lbl" for="note">Opmerking <span class="opt">(optioneel)</span></label><textarea id="note" data-name="Opmerking" rows="3"></textarea></div>
+
+      <div class="cta"><button class="pill" type="submit" id="go"><span id="go-t">Verstuur aanvraag</span> <svg aria-hidden="true"><use href="#chev"/></svg></button></div>
+      <p class="fine">Alleen voor zakelijke aanvragen. We gebruiken je gegevens om te reageren op je aanvraag.</p>
+    </form>
+  </div>
+</main>
+
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var form = $('#ask');
+
+  // keuzeknoppen: data-one = één keuze, anders meerdere
+  form.addEventListener('click', function (e) {
+    var b = e.target.closest('[role="group"] > button');
+    if (!b || b.closest('fieldset[disabled]')) return;
+    var g = b.parentElement;
+    if (g.hasAttribute('data-one')) {
+      $$(':scope > button', g).forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    } else {
+      b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+    }
+    g.dispatchEvent(new CustomEvent('pick', { detail: b }));
+  });
+
+  // doelgroep wisselt de eigen vragen
+  $('#aud').addEventListener('pick', function (e) {
+    var a = e.detail.dataset.a;
+    $$('[data-group]', form).forEach(function (fs) { var on = fs.dataset.group === a; fs.hidden = !on; fs.disabled = !on; });
+  });
+  $('#logo').addEventListener('pick', function (e) { $('#logo-hint').hidden = e.detail.textContent.trim() !== 'Ja'; });
+
+  // mail of belmoment
+  function way() { return $('#ways [aria-pressed="true"]').dataset.w; }
+  $('#ways').addEventListener('pick', function () {
+    var bel = way() === 'bel';
+    $('#when').hidden = !bel; $('#when').disabled = !bel;
+    $('#tel').required = bel;
+    $('#tel-opt').hidden = bel;
+    $('#note-f').hidden = bel;
+    $('#go-t').textContent = bel ? 'Plan belmoment' : 'Verstuur aanvraag';
+    if (!bel) { $('#err-when').textContent = ''; clearErr($('#tel')); }
+  });
+
+  // de komende vijf werkdagen, vanaf morgen
+  var d = new Date(), n = 0;
+  while (n < 5) {
+    d.setDate(d.getDate() + 1);
+    if (d.getDay() === 0 || d.getDay() === 6) continue;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'day'; b.setAttribute('aria-pressed', 'false');
+    var wd = d.toLocaleDateString('nl-NL', { weekday: 'short' }).replace('.', '');
+    var mo = d.toLocaleDateString('nl-NL', { month: 'short' }).replace('.', '');
+    b.innerHTML = '<span>' + wd + '</span><b>' + d.getDate() + '</b><span>' + mo + '</span>';
+    b.dataset.label = d.toLocaleDateString('nl-NL', { weekday: 'long', day: 'numeric', month: 'long' });
+    b.setAttribute('aria-label', b.dataset.label);
+    $('#days').appendChild(b);
+    n++;
+  }
+  ['#days', '#times'].forEach(function (s) { $(s).addEventListener('pick', function () { $('#err-when').textContent = ''; }); });
+
+  // kopieerknoppen
+  $$('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var orig = b.textContent;
+      var ok = function () { b.textContent = 'Gekopieerd'; setTimeout(function () { b.textContent = orig; }, 1600); };
+      var sel = function () { var r = document.createRange(); r.selectNodeContents(b.previousElementSibling); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+      try { navigator.clipboard.writeText(b.dataset.copy).then(ok, sel); } catch (err) { sel(); }
+    });
+  });
+
+  // validatie
+  var msgs = {
+    text: 'Vul dit veld in.',
+    email: 'Vul een geldig e-mailadres in, bijvoorbeeld naam@bedrijf.nl.',
+    tel: 'Vul je telefoonnummer in, dan kunnen we je bellen.'
+  };
+  function clearErr(i) { i.parentElement.classList.remove('bad'); var e = i.parentElement.querySelector('.err'); if (e) e.textContent = ''; }
+  function check() {
+    var first = null;
+    $$('input[required]', form).forEach(function (i) {
+      if (i.closest('fieldset[disabled]')) return;
+      var v = i.value.trim();
+      var bad = !v || (i.type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v)) || (i.type === 'tel' && v.replace(/\D/g, '').length < 9);
+      i.parentElement.classList.toggle('bad', bad);
+      i.parentElement.querySelector('.err').textContent = bad ? (msgs[i.type] || msgs.text) : '';
+      if (bad && !first) first = i;
+    });
+    if (way() === 'bel' && (!$('#days [aria-pressed="true"]') || !$('#times [aria-pressed="true"]'))) {
+      $('#err-when').textContent = 'Kies een dag en een tijd.';
+      if (!first) first = $('#days button');
+    }
+    if (first) first.focus();
+    return !first;
+  }
+  form.addEventListener('input', function (e) { if (e.target.matches('input')) clearErr(e.target); });
+
+  // bevestiging met wat er binnenkomt
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!check()) return;
+    var rows = [];
+    $$('[data-name]', form).forEach(function (el) {
+      if (el.closest('fieldset[disabled]') || el.closest('[hidden]')) return;
+      var v = el.matches('input, textarea') ? el.value.trim()
+        : $$(':scope > button[aria-pressed="true"]', el).map(function (x) { return x.textContent.trim(); }).join(', ');
+      if (v) rows.push([el.dataset.name, v]);
+    });
+    var bel = way() === 'bel';
+    var when = bel ? $('#days [aria-pressed="true"]').dataset.label + ' om ' + $('#times [aria-pressed="true"]').textContent : '';
+    rows.push(['Contact', bel ? 'Belmoment ' + when : 'Per mail']);
+
+    var box = document.createElement('div');
+    box.className = 'done'; box.setAttribute('role', 'status'); box.tabIndex = -1;
+    var h = document.createElement('h3'); h.textContent = bel ? 'Belmoment gepland' : 'Aanvraag ontvangen';
+    var p = document.createElement('p'); p.textContent = bel ? 'We bellen je op ' + when + '.' : 'We mailen je op dezelfde werkdag.';
+    var ul = document.createElement('ul');
+    rows.forEach(function (r) {
+      var li = document.createElement('li'), a = document.createElement('span'), c = document.createElement('span');
+      a.textContent = r[0]; c.textContent = r[1]; li.appendChild(a); li.appendChild(c); ul.appendChild(li);
+    });
+    var again = document.createElement('button'); again.type = 'button'; again.className = 'ghost'; again.textContent = 'Aanvraag aanpassen';
+    again.addEventListener('click', function () { box.remove(); form.hidden = false; });
+    var cta = document.createElement('div'); cta.className = 'cta'; cta.appendChild(again);
+    [h, p, ul, cta].forEach(function (x) { box.appendChild(x); });
+    form.hidden = true;
+    $('#slot').appendChild(box);
+    box.focus();
+  });
+})();
+</script>

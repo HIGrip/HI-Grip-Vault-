@@ -1,0 +1,32 @@
+{%- comment -%} Keuzechips voor zk-ask. Een keuze die begint met Anders of Andere opent een verplicht typveld {%- endcomment -%}
+{%- liquid
+  assign opts = options | newline_to_br | split: '<br />'
+  assign has_other = false
+  if multi
+    assign kind = 'checkbox'
+  else
+    assign kind = 'radio'
+  endif
+-%}
+<fieldset class="zka-q" data-zka-choice>
+  <legend class="zka-lbl">{{ label }}{% if multi and multi_note != blank %} <span class="zka-opt">{{ multi_note }}</span>{% endif %}</legend>
+  <div class="zka-chips">
+    {%- for o in opts -%}
+      {%- assign ot = o | strip -%}
+      {%- if ot != blank -%}
+        {%- assign head = ot | slice: 0, 6 | downcase -%}
+        {%- assign is_other = false -%}
+        {%- if head == 'anders' or head == 'andere' -%}{%- assign is_other = true -%}{%- assign has_other = true -%}{%- endif -%}
+        <label class="zka-chip"><input type="{{ kind }}"{% unless multi %} name="contact[{{ name | escape }}]"{% endunless %} value="{{ ot | escape }}"{% if is_other %} data-zka-other{% endif %}><span>{{ ot }}</span></label>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  {%- if multi -%}<input type="hidden" name="contact[{{ name | escape }}]" value="" data-zka-multi-val disabled>{%- endif -%}
+  {%- if has_other -%}
+    <div class="zk-field zka-other" data-zka-other-box hidden>
+      <label for="{{ sid }}-{{ key }}-o">{{ other_label }} <span class="zka-req" aria-hidden="true">*</span></label>
+      <input id="{{ sid }}-{{ key }}-o" type="text" name="contact[{{ other_label | escape }}]" required data-zka-req disabled>
+      <p class="zk-field__err" role="alert"></p>
+    </div>
+  {%- endif -%}
+</fieldset>

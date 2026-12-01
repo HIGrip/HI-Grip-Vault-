@@ -144,3 +144,8 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-12-01 | controle | algemeen | STATUSUPDATE: WAAR STAAT HÏ GRIP NU? | LINKEDIN | 4 MRT | inplannen | staat in Ingepland (Buffer-ID 6b0dbc73bde18dada2f5d342)
 2026-12-01 | controle | algemeen | SPORTRECLAME IN MIJN SLAAPKAMER, €0 BUDGET | REEL | 7 JAN | inplannen | nieuwste versie staat in Ingepland, datum verschoven naar 7 JAN; de oude versie is weg (Buffer-ID 6b0dd5d06084c88a872f2fd4)
 2026-12-01 | greenscreen | voetbal | WAAROM SPUGEN VOETBALLERS HUN DRINKEN UIT? | REEL | 13 JAN | open | nieuw, zelfde soort als sokken en sport-bh (zichtbaar bij elke wedstrijd, bijna niemand snapt het); bron Chambers 2009, Carter 2004 en Live Science; bewust één idee, voorraad is op (Buffer-ID 6b0e870e8fffe6ef66bdb405)
+2026-12-01 | feedback | voetbal | WAAROM SPUGEN VOETBALLERS HUN DRINKEN UIT? | REEL | 13 JAN | inplannen | Tigo: pusht dit idee door (Buffer-ID 6b0e870e8fffe6ef66bdb405)
+2026-12-01 | feedback | algemeen | WORD VERKOOPPUNT VAN HÏ GRIP | LINKEDIN | 17 FEB | inplannen | Tigo: twee LinkedIn-posts doorgepusht; staat in Ingepland (Buffer-ID 6b0dd5996084c88a872f2b1b)
+2026-12-01 | feedback | algemeen | WAT HET ONDERZOEK ECHT ZEGT OVER GRIPSOKKEN | LINKEDIN | 20 JAN | inplannen | Tigo: twee LinkedIn-posts doorgepusht; staat in Ingepland (Buffer-ID 6b0dd598fc9392da099439a6)
+2026-12-01 | controle | kernsporten | DE HELE CLUB OP HÏ GRIP, MET EIGEN LOGO | LINKEDIN | 2 FEB | verdwenen | niet meer in de ideeënlijst, geen reden gegeven (Buffer-ID 6b0dd470160e927b475e7426)
+2026-12-01 | controle | algemeen | DRIE FOUNDERS, DRIE ROLLEN: WIE ZIT ER ACHTER HÏ GRIP? | LINKEDIN | 10 FEB | verdwenen | niet meer in de ideeënlijst, geen reden gegeven (Buffer-ID 6b0dd59980af68f52006b161)

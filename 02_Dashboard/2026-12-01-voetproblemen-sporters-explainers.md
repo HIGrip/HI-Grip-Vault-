@@ -16,6 +16,8 @@ deadline: ""
 ---
 # Voetproblemen in de kernsporten en vijf explainers
 
+> Map: [[Waar staat wat]]
+
 ## In het kort
 
 Tigo vroeg om voetproblemen van sporters (blaren, pijnlijke of blauwe tenen, wrijving, te brede schoenen, smalle voeten), aangevuld met andere problemen in tennis en padel, voetbal en rugby. Ze zijn vertaald naar explainers in [[Explainers voetproblemen sporters]]. De ochtendroutine pakt ze daar op. Er is vandaag geen explainer in Buffer gezet.
@@ -82,5 +84,3 @@ Alleen als zoeksamenvatting:
 - https://www.dokter.nl/forum/handen-voeten/367322-bloedblaar-voetbal/
 
 ## Aantekeningen
-
-> Map: [[Waar staat wat]]

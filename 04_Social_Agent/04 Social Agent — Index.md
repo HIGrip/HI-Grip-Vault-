@@ -41,6 +41,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Creatieve brief — Grip-demo rugby (2026-11)]]
 - [[Edit-presets video (ChatCut)]]
 - [[Editing Stijl Gids Video]]
+- [[Explainers voetproblemen sporters]]
 - [[Geluidseffecten Bibliotheek]]
 - [[Muziek & Licenties]]
 - [[Productieproces video ChatCut]]

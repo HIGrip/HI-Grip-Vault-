@@ -1,0 +1,151 @@
+---
+type: productie
+gebied: social-agent
+datum: 2026-12-01
+status: voorraad voor de ochtendroutine
+---
+
+# Explainers: voetproblemen van de HÏ Grip sporter
+
+> Voorraad voor de routine [[Video-ideeën]]. Op verzoek van Tigo (1-12-2026). Onderbouwing en bronnen: [[2026-12-01-voetproblemen-sporters-explainers]]. Lees per run alleen de explainer die je gebruikt, plus de vaste regels.
+
+## Vaste regels (gelden voor elke explainer)
+
+1. **Geen blarenclaim.** Zeg of suggereer nooit dat een gripsok (van ons of in het algemeen) blaren, blauwe tenen, schimmel of pijn voorkomt of verhelpt. Dat bewijs hebben we niet en het staat niet in [[Feiten & Actuele Staat]].
+2. **Geen sok lost een verkeerde schoen op.** Zeg dat gerust hardop: eerlijkheid maakt ons geloofwaardig.
+3. **Geen medisch advies.** Geen prikken of gaatjes maken in beeld, geen smeersels of medicijnen noemen. Bij twijfel: huisarts, fysio of podotherapeut.
+4. Gripsokken zijn gewoon aan of in de hand. Afsluiten met herkenning of een vraag, niet met een verkooppraatje.
+5. Grip-cijfers alleen met de formuleringsregel en bronregel. In deze explainers zijn ze niet nodig.
+6. Eén probleem per video, max 40 seconden, 9:16. Gebracht door een founder.
+7. Vorm: eerst iets wat de sporter herkent, dan wat er echt gebeurt, dan wat je vandaag kunt controleren.
+8. Geen close-ups van echte wonden of nagels van anderen. Teken met stift of gebruik een nagetekende afbeelding.
+
+## Overzicht
+
+| Nr | Probleem | Haak | Sport | Status |
+|---|---|---|---|---|
+| E1 | Blaren | Je blaar komt niet door wat jij denkt | voetbal, rugby, tennis, padel | open |
+| E2 | Blauwe teennagel | Blauwe teen? Kijk naar de neus van je schoen | tennis, padel, voetbal | open |
+| E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | open |
+| E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | open |
+| E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | open |
+| E6 | Hielpijn bij jeugdspelers | Je kind heeft hielpijn na rugby | rugby, voetbal (ouders) | wacht op bronnen |
+| E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
+
+Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: GRIP (zie [[2026-12-15 Productexplainer 2.0 vier reels]]).
+
+## E1 · Blaren
+
+**Titel:** `WAAROM KRIJG JIJ ECHT BLAREN? | REEL | <datum>`
+**Kern:** volgens recent onderzoek is een wrijvingsblaar vooral schuifspanning: je bot beweegt, je huid blijft op zijn plek plakken en de laag ertussen rekt, keer op keer.
+**Psychologie:** nieuwsgierigheidskloof; iedereen denkt "schuren".
+**Nodig:** Tigo, twee stukken stof of een spons als model, voetbalschoen of padelschoen.
+
+```
+00:00 - 00:02 = hook: schoen uit, vertrokken gezicht, hand naar de hiel. Tekst: "Weer een blaar?" Close shot.
+00:03 - 00:05 = recht in de camera: "Je denkt: dat komt door schuren." Close shot.
+00:06 - 00:08 = vinger wrijft over de hand, hoofd schudt: "Onderzoekers zeggen dat het anders zit." Heel dichtbij.
+00:09 - 00:11 = duim stevig op de onderarm, huid blijft plakken: "Je huid blijft op zijn plek." Heel dichtbij.
+00:12 - 00:15 = duim beweegt onder de huid heen en weer: "Maar het bot eronder beweegt door. De laag ertussen rekt." Heel dichtbij.
+00:16 - 00:18 = snelle beelden van stoppen en wenden: "Bij elke stop. Honderden keren." Establishing shot op het veld of de baan.
+00:19 - 00:22 = veters strikken: "Check dus eerst: past je schoen en zit je voet vast?" Close shot.
+00:23 - 00:27 = nieuwe schoen in de hand: "En draag nieuwe schoenen in tijdens een training, niet op wedstrijddag." Medium shot.
+00:28 - 00:31 = eerlijk: "Een sok alleen lost dit niet op. Kijk naar alles in je schoen." Close shot.
+00:32 - 00:34 = zwart scherm en tekst: "Waar krijg jij ze altijd?" Logo.
+```
+**Bronregel in beeld:** Rushton en Richie, Journal of Athletic Training 2024
+**[CHECK]** Open het artikel vóór de opname: de routine kon de tekst niet zelf lezen (alleen zoeksamenvatting).
+
+## E2 · Blauwe teennagel
+
+**Titel:** `BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | <datum>`
+**Kern:** een blauwe nagel is bloed onder de nagel, door een klap of door herhaalde druk, bijvoorbeeld van de schoen. Ook bekend als tennisteen. Het gaat vanzelf weg, maar bij een grote teen kan dat ongeveer een jaar duren.
+**Nodig:** Tigo, sportschoen, stift om op een sok een blauwe nagel te tekenen.
+
+```
+00:00 - 00:02 = hook: sok met getekende blauwe nagel in beeld. Tekst: "Herken je dit?" Heel dichtbij.
+00:03 - 00:05 = "Dat is bloed onder je nagel. Sporters noemen het ook wel een tennisteen." Close shot.
+00:06 - 00:09 = voet stopt hard, slowmo: "Elke keer dat je afremt, kan je teen tegen de neus van je schoen tikken." Laag standpunt, van opzij.
+00:10 - 00:13 = herhaling drie keer snel achter elkaar: "Eén keer merk je niks. Honderd keer wel." Heel dichtbij.
+00:14 - 00:18 = duim voor de langste teen in de schoen: "Check dit: heb je genoeg ruimte voor je langste teen?" Close shot.
+00:19 - 00:22 = veters aantrekken bij de wreef: "Zit je schoen los, dan kan je voet naar voren schieten." Heel dichtbij.
+00:23 - 00:26 = nagelknipper in de hand: "Nagels kort en recht, niet te kort." Close shot.
+00:27 - 00:31 = "Weg gaat hij vanzelf, maar bij je grote teen kan dat een jaar duren." Close shot.
+00:32 - 00:36 = ernstig: "Veel pijn, of donker zonder dat je weet waarom? Naar de huisarts." Medium shot.
+00:37 - 00:39 = zwart scherm en tekst: "Check je schoen." Logo.
+```
+**Bronregel in beeld:** Thuisarts.nl (NHG) en AMSSM
+**[CHECK]** De ruimte voor de langste teen en de tip over veters komen uit algemene sportmedische adviezen (zoeksamenvatting), niet uit onderzoek.
+
+## E3 · Smalle voeten, losse hiel
+
+**Titel:** `SMALLE VOETEN? GEBRUIK DAT LAATSTE VETERGAATJE | REEL | <datum>`
+**Kern:** schiet je hiel omhoog, dan kun je met een hielslot (runner's loop) in het bovenste gaatje de hiel strakker zetten. Het helpt alleen als de schoen verder goed past.
+**Nodig:** Timo of Tigo, sportschoen met een extra gaatje bovenaan. **Dit werkt niet op elke schoen:** voetbalschoenen hebben dat gaatje vaak niet, neem een hardloop-, tennis- of padelschoen.
+
+```
+00:00 - 00:02 = hook: hiel schiet uit de schoen. Tekst: "Losse hiel?" Heel dichtbij, van achter.
+00:03 - 00:05 = vinger wijst naar het lege gaatje: "Waarvoor denk je dat dit gaatje is?" Heel dichtbij.
+00:06 - 00:09 = veter aan dezelfde kant door het bovenste gaatje, lusje: "Maak aan beide kanten een lusje." Van bovenaf.
+00:10 - 00:13 = veters kruisen door de lusjes: "Kruis je veters door het lusje aan de andere kant." Van bovenaf.
+00:14 - 00:17 = aantrekken, naar beneden: "Trek aan en strik." Heel dichtbij.
+00:18 - 00:21 = hiel blijft zitten bij een stop: "Voel je het verschil bij het afremmen?" Laag standpunt.
+00:22 - 00:26 = "Blijft je hiel schuiven? Dan past de schoen waarschijnlijk niet. Kijk naar een smaller model of een andere maat." Close shot.
+00:27 - 00:29 = zwart scherm en tekst: "Sla op voor de training." Logo.
+```
+**Bronregel:** geen. Presenteer het als vetertechniek, niet als bewezen blessurepreventie.
+**[CHECK]** Doe de strik eerst zelf na en test hem. Stevig onderzoek is er niet.
+
+## E4 · Te brede of te smalle schoen: de inlegzooltest
+
+**Titel:** `PAST JE SCHOEN ECHT? DOE DE INLEGZOOLTEST | REEL | <datum>`
+**Kern:** haal de inlegzool eruit en ga erop staan. Steken je tenen of de zijkant van je voet eroverheen, dan is de schoen waarschijnlijk te klein of te smal. Hou je rondom veel rand over, dan is hij waarschijnlijk te groot of te breed.
+**Psychologie:** direct zelf doen; mensen willen hun eigen uitslag weten en delen.
+**Nodig:** twee founders met verschillende voeten, twee schoenen met uitneembare zool.
+
+```
+00:00 - 00:02 = hook: inlegzool wordt uit de schoen getrokken. Tekst: "Doe dit nu" Heel dichtbij.
+00:03 - 00:05 = zool op de vloer, voet in gripsok erop: "Ga op je inlegzool staan. Hiel helemaal achterin." Van bovenaf.
+00:06 - 00:09 = tenen over de rand: "Steken je tenen eroverheen? Waarschijnlijk te klein." Heel dichtbij.
+00:10 - 00:13 = zijkant van de voet puilt uit: "Puilt de zijkant eruit? Waarschijnlijk te smal." Heel dichtbij.
+00:14 - 00:17 = veel lege rand: "Veel ruimte rondom? Dan schuift je voet misschien." Van bovenaf.
+00:18 - 00:22 = tweede founder doet de test, reactie op de uitslag: eerste lacht of schrikt. Medium shot.
+00:23 - 00:27 = "Geen perfecte test, wel een snelle eerste check. En geen sok lost een verkeerde schoen op." Close shot.
+00:28 - 00:30 = zwart scherm en tekst: "Wat is jouw uitslag?" Logo.
+```
+**Bronregel:** geen; het is een vuistregel.
+**[CHECK]** Niet elke inlegzool volgt de binnenmaat van de schoen precies en niet elke voetbalschoen heeft een losse zool. Zeg daarom "waarschijnlijk".
+
+## E5 · Voetschimmel
+
+**Titel:** `DIT VERGEET BIJNA IEDEREEN NA HET DOUCHEN | REEL | <datum>`
+**Kern:** voetschimmel (ook wel zwemmerseczeem) groeit goed in warmte en vocht en kun je oplopen op natte vloeren die je deelt. Slippers aan, goed drogen ook tussen je tenen, elke dag schone sokken, ventilerende schoenen.
+**Nodig:** Lars of Tigo, kleedkamer of badkamer, handdoek, slippers, sporttas. **Niemand anders in beeld, nooit filmen in een bezette kleedkamer.**
+
+```
+00:00 - 00:02 = hook: natte voet gaat zo de sok in. Tekst: "Doe jij dit?" Heel dichtbij.
+00:03 - 00:05 = hand houdt de pols tegen: "Niet doen." Close shot, strak gezicht.
+00:06 - 00:09 = "Schimmels houden van warm en vochtig. Zoals tussen je natte tenen." Close shot.
+00:10 - 00:13 = handdoek tussen de tenen: "Droog dus ook tussen je tenen." Heel dichtbij.
+00:14 - 00:17 = slippers op de natte vloer: "Slippers aan in gedeelde douches." Laag standpunt.
+00:18 - 00:21 = oude sokken uit de sporttas, vies gezicht: "En elke dag schone sokken." Medium shot.
+00:22 - 00:25 = schoenen open te drogen: "Laat je schoenen luchten, niet in een dichte tas." Close shot.
+00:26 - 00:30 = "Jeuk of schilfers tussen je tenen? Kijk op Thuisarts.nl." Close shot.
+00:31 - 00:33 = zwart scherm en tekst: "Stuur naar die teamgenoot" Logo.
+```
+**Bronregel in beeld:** Thuisarts.nl (NHG) en NVDV
+**Extra regel:** noem geen sokmateriaal. Thuisarts en NVDV raden katoenen sokken aan; onze sok is een mix. Maak hier geen productvideo van.
+
+## E6 · Hielpijn bij jeugdspelers (niet gebruiken)
+
+Past bij de ouderfase (februari tot maart, zie [[2026-11-30 Campagneplan december tot maart]]). Wacht tot een betrouwbare bron zelf gelezen is (bijvoorbeeld Thuisarts of een kinderfysiotherapiebron). Gezondheid van kinderen: boodschap alleen "laat ernaar kijken".
+
+## E7 · Hete of brandende voeten op kunstgras (niet gebruiken)
+
+Wel een herkenbare klacht om te toetsen, maar we vonden geen bruikbare bron. Eerst onderzoeken of bij sporters navragen.
+
+## Nieuwe explainers toevoegen
+
+Is de voorraad op, dan mag de routine een nieuw voetprobleem uitwerken (bijvoorbeeld uit klantvragen of reviews, zonder personen). Zelfde regels: eerst een betrouwbare bron zelf openen, anders status "wacht op bronnen".
+
+> Map: [[04 Social Agent — Index]]

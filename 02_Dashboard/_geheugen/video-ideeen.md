@@ -30,6 +30,8 @@
 
 - 2026-11-30 | Callsheet altijd in tijdcodes, per blokje van 1 tot 3 seconden: `00:01 - 00:03 = wat er gebeurt, emotie en shot` (close shot, shot vanaf achter, establishing shot, heel dichtbij). Laatste regel: zwart scherm met tekst. Geen genummerde SHOT-lijst meer. | Tigo gaf het format van zijn kerstvideo als voorbeeld
 
+- 2026-12-01 | **Elke ochtend een explainer over een voetprobleem** (blaren, blauwe teen, smalle voeten, te brede schoenen enzovoort) uit `04_Social_Agent/Visuele Productie/Explainers voetproblemen sporters.md`, volgens de sectie Explainers in het promptbestand. Geldt vanaf de eerstvolgende ochtend. Nooit beloven dat een sok blaren of pijn voorkomt. | Tigo, 1-12-2026
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).

@@ -16,6 +16,8 @@ deadline: ""
 ---
 # Teamorder-extra: bedrukte bidons met krat, leveranciers en kosten
 
+> Map: [[Waar staat wat]]
+
 ## In het kort
 Team HÏ Grip wil de teamdeal van `/pages/teamorder` rond de start van de tweede seizoenshelft (januari 2027) meer promoten met een extraatje dat het merk in beeld brengt en waar een team echt iets aan heeft. Na sparren met Denzel viel de keuze voorlopig op HÏ Grip-bidons met een bidonkrat: die staan elke wedstrijd langs de lijn en worden het veld op gedragen. Dit onderzoek zoekt een leverancier en rekent de kosten door tegen de live teamstaffel.
 

@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P2
 samenvatting: "De zeven features van de 2.0 zijn verdeeld over vier reels van 30 tot 40 seconden. De redenen waarom HÏ Grip voor elke feature koos staan niet in de vault en moet Tigo bevestigen vóór de opname."
-gerelateerd: []
+gerelateerd: [2026-12-01-voetproblemen-sporters-explainers]
 vervangt: []
 bronbestand: "04_Social_Agent/Visuele Productie/2026-12-15 Productexplainer 2.0 vier reels.md"
 deadline: "2026-12-15"

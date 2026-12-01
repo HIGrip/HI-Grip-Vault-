@@ -45,6 +45,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Geluidseffecten Bibliotheek]]
 - [[Muziek & Licenties]]
 - [[Productieproces video ChatCut]]
+- [[Recept atleet-welkomstreel (ChatCut)]]
 - [[Reel & TikTok Format Gids]]
 - [[Stock Bronnen]]
 - [[Tekst-overlay Gids]]

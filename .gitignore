@@ -24,3 +24,6 @@ _prive/
 06_Website_Agent/Homepage-prototype/shopify/test/out/
 06_Website_Agent/Homepage-prototype/shopify/**/__pycache__/
 06_Website_Agent/Homepage-prototype/shopify/test/ov*.json
+
+# Browserlogs van de Playwright-MCP (sessieruis, geen inhoud)
+.playwright-mcp/

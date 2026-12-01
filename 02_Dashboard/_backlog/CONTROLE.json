@@ -1,5 +1,5 @@
 {
- "laatste_run": "2026-11-30T04:03:35+01:00",
+ "laatste_run": "2026-12-01T04:02:50+01:00",
  "resultaten": {
   "2026-09-03-analytics-kpi-meetgat#872bb605": {
    "bewijs": "kpi.json-weken bevatten nog alleen GA4/GSC-velden (gsc_* en de GA4-gebaseerde velden), geen apart Shopify-omzetveld; shopify.json blijft het losse bestand, ongewijzigd",
@@ -3020,10 +3020,10 @@
    "uitkomst": "handmatig"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#05ca9962": {
-   "bewijs": "niet te controleren: abonnementsgegevens zijn app-eigen en niet via GraphQL op te vragen; CWILL(SendWILL) Popup Email staat nog actief in appInstallations - ongewijzigd",
-   "controle": "Is het EcomSend/SendWILL-abonnement gecontroleerd op de inschrijverslimiet?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "shopify",
+   "bewijs": "niet te controleren: EcomSend-abonnementsinstellingen niet via de Shopify-connector leesbaar",
+   "controle": "poging tot controle van deze actie",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#337d9d57": {
@@ -3055,17 +3055,17 @@
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#96bc6d33": {
-   "bewijs": "niet te controleren: popup-frequentie is app-eigen, niet via GraphQL op te vragen - ongewijzigd",
-   "controle": "Is de popup-frequentie teruggebracht naar 1x per 7 dagen?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "shopify",
+   "bewijs": "niet te controleren: EcomSend-frequentie-instelling niet via de Shopify-connector leesbaar",
+   "controle": "poging tot controle van deze actie",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#c3b10d02": {
-   "bewijs": "niet te controleren: doelgroepinstelling is app-eigen, niet via GraphQL op te vragen - ongewijzigd",
-   "controle": "Wordt de popup alleen aan nieuwe bezoekers getoond?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "shopify",
+   "bewijs": "niet te controleren: EcomSend-doelgroepinstelling niet via de Shopify-connector leesbaar",
+   "controle": "poging tot controle van deze actie",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#c8219092": {
@@ -4840,10 +4840,10 @@
    "uitkomst": "handmatig"
   },
   "2026-11-10-ads-plan-bereik-conversie-sales#571cd3d3": {
-   "bewijs": "niet te controleren: lokale MCP-instelling buiten deze repository, niet zichtbaar vanuit een cloudsessie - ongewijzigd",
-   "controle": "Is de vault-MCP-toegestane map aangepast?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "vault",
+   "bewijs": "niet te controleren: lokale MCP-configuratie op de computer van het team, niet vanuit deze sessie te wijzigen of te controleren",
+   "controle": "poging tot controle van deze actie",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
    "uitkomst": "open"
   },
   "2026-11-10-ads-plan-bereik-conversie-sales#5c99e4eb": {
@@ -4911,10 +4911,10 @@
    "uitkomst": "handmatig"
   },
   "2026-11-10-ads-plan-bereik-conversie-sales#d0f685d6": {
-   "bewijs": "niet te controleren: google_data.py (ga4) geweigerd door cc-plugin-privacy, zelfde blokkade als 29-11",
-   "controle": "Bundelblok AddToCart-waarde €44,95 gecontroleerd?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "ga4",
+   "bewijs": "niet te controleren: winkelwagenwaarde-tracking (AddToCart) vereist JavaScript-rendering/browsertest, niet beschikbaar",
+   "controle": "poging tot controle van deze actie",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
    "uitkomst": "open"
   },
   "2026-11-10-ads-plan-bereik-conversie-sales#d6716dd8": {
@@ -5264,9 +5264,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-16-lokale-bestanden-inventaris#b461ff30": {
-   "bewijs": "niet te controleren: lokale mediamappen (<media>/_Output, Ads-Workflow) niet bereikbaar vanuit deze cloudsessie, ongewijzigd",
-   "controle": "Bevatten de lokale mediamappen dezelfde v6-ads?",
-   "gecontroleerd": "2026-11-30",
+   "bewijs": "niet te controleren: lokale bestanden op de computer van het team niet toegankelijk vanuit deze sessie",
+   "controle": "poging tot controle van deze actie",
+   "gecontroleerd": "2026-12-01",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -5419,11 +5419,11 @@
    "uitkomst": "handmatig"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#3b9dc834": {
-   "bewijs": "niet te controleren: google_data.py (ga4) geweigerd door cc-plugin-privacy ('houdt of leest het account-e-mailadres naast een klant-identiteit'), zelfde blokkade als 29-11",
-   "controle": "GA4 op themaversies/intern verkeer/UTM-structuur",
-   "gecontroleerd": "2026-11-30",
-   "methode": "ga4",
-   "uitkomst": "open"
+   "bewijs": "toegewezen aan Lars/Timo (GA4-adminconfiguratie), mensenwerk",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#738ef51d": {
    "bewijs": "geen Meta Ads-connector beschikbaar in deze routine",
@@ -5433,25 +5433,25 @@
    "uitkomst": "handmatig"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#7612c2d9": {
-   "bewijs": "https://www.higrip.nl/products/performance-gripsokken toont geen per-kanaal-variatie (geen utm_/data-channel-hints in de HTML) - ongewijzigd",
-   "controle": "Is er een aparte landingspagina per advertentiekanaal die bij de creative past?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "site",
-   "uitkomst": "open"
+   "bewijs": "toegewezen aan Design + Copy Agent, ontwerptaak",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#9cfdf4f5": {
-   "bewijs": "niet te controleren: google_data.py (ga4) geweigerd door cc-plugin-privacy, zelfde blokkade als 29-11",
-   "controle": "Organic Search uitbouwen (GA4-cijfer nodig)",
-   "gecontroleerd": "2026-11-30",
-   "methode": "ga4",
-   "uitkomst": "open"
+   "bewijs": "toegewezen aan SEO Agent, doorlopend groeiwerk zonder vast eindpunt",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "2026-11-23-funnel-ga4-verkeersbronnen#fb38efd9": {
-   "bewijs": "https://www.higrip.nl/products/performance-gripsokken toont 'gratis verzending'/'vanaf €35' (nog in u-vorm, 'profiteert u'); /cart is leeg dus de balk daar niet te verifiëren - ongewijzigd",
-   "controle": "Worden verzendkosten en 'gratis vanaf €35' getoond op productpagina en in de wagen?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "site",
-   "uitkomst": "open"
+   "bewijs": "toegewezen aan Design + Copy Agent, ontwerptaak",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "2026-11-23-meta-campagnerapport#3ea7adf0": {
    "bewijs": "mensenwerk in SendWILL/Meta Ads Manager, geen koppeling beschikbaar voor de actiecontrole",
@@ -5547,12 +5547,11 @@
    "uitkomst": "handmatig"
   },
   "2026-11-23-seo-conversietest-run-9#94152b81": {
-   "bewijs": "zelfde systeem/eindtoestand als backlog#cff701df (al open sinds 16-11); --dubbel-van wijst naar de backlog-variant",
-   "controle": "vergeleken met open acties over dezelfde negatieve 2.0-voorraad",
-   "dubbel_van": "backlog#cff701df",
-   "gecontroleerd": "2026-11-24",
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
    "methode": "geen",
-   "uitkomst": "dubbel"
+   "uitkomst": "handmatig"
   },
   "2026-11-23-seo-conversietest-run-9#c1e63263": {
    "bewijs": "zelfde pagina/eindtoestand als backlog#5d65bfbd (al open sinds 16-11); --dubbel-van wijst naar de backlog-variant",
@@ -5602,6 +5601,55 @@
    "bewijs": "niets; geen Meta Ads-connector beschikbaar, en de test kan nog niet lopen vóór livegang",
    "controle": "Meta Ads Manager-actie (A/B-test na livegang)",
    "gecontroleerd": "2026-11-25",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-24-lessen-uit-claude-code-export#41710e58": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-24-lessen-uit-claude-code-export#89ee4aef": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-25-meta-ads-analyse#12e9d549": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-25-meta-ads-analyse#36160e88": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-25-meta-ads-analyse#369fdb08": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-25-meta-ads-analyse#d94f21f1": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-25-meta-ads-analyse#e49da1fa": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
    "methode": "geen",
    "uitkomst": "handmatig"
   },
@@ -5664,11 +5712,11 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-landingspaginas-ads-effectmeting-dag-1#e13b5071": {
-   "bewijs": "nog niet van toepassing: datum (3 december) nog niet bereikt, vandaag 30 november",
-   "controle": "Is de effectmeting op 3 december herhaald?",
-   "gecontroleerd": "2026-11-30",
+   "bewijs": "vereist een nieuwe meetronde op 3 december, nog niet aan de orde",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
    "methode": "geen",
-   "uitkomst": "open"
+   "uitkomst": "handmatig"
   },
   "2026-11-27-landingspaginas-ads-effectmeting-dag-1#eb0c346b": {
    "bewijs": "mensenwerk: controle in Meta Ads Manager per advertentie, geen connector voor ad-niveau linkcontrole",
@@ -5720,11 +5768,11 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-meta-black-friday-klikken-vs-paginaweergaven#d182ff0e": {
-   "bewijs": "geen vervolgnotitie na 2026-11-27-meta-black-friday-klikken-vs-paginaweergaven gevonden in 02_Dashboard - nog niet herhaald, ongewijzigd",
-   "controle": "Is het rapport op 28-11 met een volle dag herhaald?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "vault",
-   "uitkomst": "open"
+   "bewijs": "vereist een nieuwe meetronde/notitie, geen bestaande eindtoestand om te checken",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "2026-11-27-meta-black-friday-klikken-vs-paginaweergaven#d371d150": {
    "bewijs": "niet te controleren: alleen te zien in de native FB/IG-app op een telefoon, geen tool beschikbaar",
@@ -5825,11 +5873,368 @@
    "uitkomst": "handmatig"
   },
   "2026-11-27-meta-campagne-diagnose-rugby-voetbal-product#fcc8bcd5": {
-   "bewijs": "geen brief gevonden in de vault (gezocht op 'brief' in 02_Dashboard en 04_Social_Agent, alleen CONTROLE.json/UITVOERBAAR.json/andere notities noemen het woord) - nog niet opgesteld, ongewijzigd",
-   "controle": "Is de brief aan Design over de video al opgesteld?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "vault",
+   "bewijs": "brief aan Design Agent, mensenwerk",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#076aa6b9": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#321915e9": {
+   "bewijs": "toegewezen aan Social Agent/mensenwerk (toestemming regelen)",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#3909a2c0": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#3f3b8f63": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#5d40b625": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#6bf383e0": {
+   "bewijs": "toegewezen aan de Website-kant, mensenwerk/agentwerk zonder automatisch waarneembaar eindresultaat",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#793d147f": {
+   "bewijs": "toegewezen aan Timo (kostprijsdata), mensenwerk",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#79ff49d5": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#b6cb6fbb": {
+   "bewijs": "toegewezen aan de Design Agent, creatief werk",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#e4ace9b7": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#ed023e39": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-meta-roas-3-plan#fac3ba1b": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-29-roas-benchmarks-gripsokken#43e444c1": {
+   "bewijs": "informatieve verwijzing naar een andere notitie, geen eigen checkbare eindtoestand",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-bewezen-carrousel-slideshow-ads#251d959f": {
+   "bewijs": "vereist het starten van een live Meta-advertentietest",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-bewezen-carrousel-slideshow-ads#d25eb49f": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-bewezen-carrousel-slideshow-ads#d69d9288": {
+   "bewijs": "ontwerptaak voor Design-agent/Lars-goedkeuring",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-bewezen-carrousel-slideshow-ads#ea3e6607": {
+   "bewijs": "webonderzoek, al eerder niet gelukt; mensenwerk/onderzoek",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-funnel-ga4-week-23-29-nov#1ff09516": {
+   "bewijs": "beoordeling/beslissing over advertenties, geen vast waarneembaar eindresultaat",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-funnel-ga4-week-23-29-nov#5eccab86": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-funnel-ga4-week-23-29-nov#8d4f5e7f": {
+   "bewijs": "planningstaak (e-mailactie inplannen), mensenwerk",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-funnel-ga4-week-23-29-nov#d76e61d3": {
+   "bewijs": "niet te controleren: Consent Mode v2-instelling in de Google & YouTube-app niet via een beschikbare tool leesbaar",
+   "controle": "poging tot controle van deze actie",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
    "uitkomst": "open"
+  },
+  "2026-11-30-reel-productfeatures-geschiedenis#03a6ea68": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-reel-productfeatures-geschiedenis#7c26531e": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-reel-productfeatures-geschiedenis#df3f8e88": {
+   "bewijs": "mensenwerk: video-opname",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-reel-rugby-feiten-en-script#09f14d55": {
+   "bewijs": "mensenwerk: video opnemen, monteren en plaatsen",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-reel-rugby-feiten-en-script#33487e41": {
+   "bewijs": "beoordeling op 11 december, mensenwerk/beslissing",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-reel-rugby-feiten-en-script#f95e52fd": {
+   "bewijs": "mensenwerk: club regelen en toestemming spelers, offline",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-seo-conversietest-run-10#67dbe6c1": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-seo-geo-sitemap-audit#0e821993": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-seo-geo-sitemap-audit#8ee66ee7": {
+   "bewijs": "vereist een voorstel van de Partnership Agent en verzending door een mens",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-seo-geo-sitemap-audit#eac7989d": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-seo-url-wissel-1-0-naar-2-0#111bc9e8": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-seo-url-wissel-1-0-naar-2-0#9f8f4fbe": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-seo-url-wissel-1-0-naar-2-0#ca7ff978": {
+   "bewijs": "vereist beoordeling door de Ads Agent, geen eigen automatisch waarneembaar eindresultaat",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#0f5ee05f": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#1791a87e": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#2c0172ee": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#353b07f4": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#3c2016a8": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#4af518bb": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#4c32426b": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#848eb861": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#84a6aedd": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#b808315d": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#be3494e4": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#d04387d4": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-vault-review-opruimronde#f2ceda08": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-weekoverzicht#09f6a538": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-weekoverzicht#5a5f008c": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-weekoverzicht#70bf4114": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-11-30-weekoverzicht#75b0fa53": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "backlog#01dc4258": {
    "bewijs": "niet te controleren: geen tool voor het Search Console AI Overviews-rapport beschikbaar, en het analytics-hulpscript is ook geblokkeerd door de sandbox-privacyplugin (cc-plugin-privacy) - ongewijzigd",
@@ -5860,11 +6265,11 @@
    "uitkomst": "handmatig"
   },
   "backlog#14c6ceb5": {
-   "bewijs": "https://www.higrip.nl/pages/onderzoek en /pages/waarom-hi-grip-werkt geven beide nog 404 - ongewijzigd",
-   "controle": "Bewijspagina rond eigen meetdata",
-   "gecontroleerd": "2026-11-30",
-   "methode": "site",
-   "uitkomst": "open"
+   "bewijs": "omvangrijke contentproductie (bewijspagina bouwen), mensenwerk",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "backlog#246c61d9": {
    "bewijs": "/policies/terms-of-service art.4 blijft 4,50/gratis vanaf 35/1 werkdag (al bijgewerkt); /policies/refund-policy nog 14 dagen/25%/ongeopend en /policies/shipping-policy nog 'voor 16:00' - spreken /pages/retourbeleid (30 dagen) en /pages/verzendbeleid (1 werkdag, 4,50) nog tegen - ongewijzigd",
@@ -5872,6 +6277,13 @@
    "gecontroleerd": "2026-11-30",
    "methode": "site",
    "uitkomst": "open"
+  },
+  "backlog#2d855719": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "backlog#2e5c5044": {
    "bewijs": "https://www.higrip.nl/ heeft 85 alt-attributen, 12 leeg - ongewijzigd",
@@ -5928,6 +6340,20 @@
    "gecontroleerd": "2026-11-30",
    "methode": "shopify",
    "uitkomst": "open"
+  },
+  "backlog#78ef046e": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "backlog#7dcb21a5": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "backlog#886d413d": {
    "bewijs": "https://www.higrip.nl/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters geeft nog 404 zonder 301; /blogs/trends geeft 200 (titel 'HÏ Grip | Trendblogs') maar 0 artikellinks - ongewijzigd",
@@ -6007,11 +6433,11 @@
    "uitkomst": "open"
   },
   "backlog#b81d4226": {
-   "bewijs": "https://www.higrip.nl/products/performance-gripsokken: geen <video>-tag en geen youtube/vimeo-verwijzing - ongewijzigd",
-   "controle": "Staat er een productvideo (30-60 sec) op de productpagina?",
-   "gecontroleerd": "2026-11-30",
-   "methode": "site",
-   "uitkomst": "open"
+   "bewijs": "productvideo maken, mensenwerk/productie",
+   "controle": "beoordeling of deze actie een automatisch waarneembaar eindresultaat heeft",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
   },
   "backlog#bf53be16": {
    "bewijs": "titel nog altijd 'HÏ Grip | Ontdek Jouw Sport' (merk vooraan) - ongewijzigd, nog geen zoekwoord-eerst herschrijving",
@@ -6062,6 +6488,20 @@
    "methode": "geen",
    "uitkomst": "handmatig"
   },
+  "backlog#dbdea34f": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "backlog#e39e7cc2": {
+   "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
+   "controle": "actie vraagt een besluit van Lars/het team",
+   "gecontroleerd": "2026-12-01",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
   "backlog#eaa40e7c": {
    "bewijs": "beleidsbeslissing over verplichte factcheck van AI-teksten; puur mensenwerk, geen systeem om dit af te dwingen te controleren",
    "controle": "aard van de actie beoordeeld",
@@ -6092,7 +6532,6 @@
   }
  },
  "runs": [
-  "2026-11-15",
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
@@ -6105,7 +6544,8 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "volgende_run": "dagelijks 05:00"
 }

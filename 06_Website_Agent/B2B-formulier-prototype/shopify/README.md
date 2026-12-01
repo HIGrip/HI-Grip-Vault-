@@ -12,10 +12,12 @@ Shopify-versie van prototype v1.3 (artifact Hj5kHP8N7E7mNbNJcTcoYG). De bestande
 
 | Thema | ID | Status 01-12-2026 |
 |---|---|---|
-| PDP 2.8 test 30-11-2026 | 205814956359 | gepusht en getest (375 + 1440) |
-| Live website 23-11-2026 | 204874187079 | gepusht en getest (375 + 1440) |
+| Live Website 1-12-26 (was PDP 2.8 test) | 205814956359 | **live** sinds 01-12-2026, getest op higrip.nl |
+| Live website 23-11-2026 | 204874187079 | ongepubliceerd, gepusht en getest (375 + 1440) |
 
-Beide thema's zijn ongepubliceerd. Het gepubliceerde thema is niet aangeraakt. Thema-ID's wisselen, dus draai eerst `shopify theme list`.
+Thema-ID's wisselen, dus draai eerst `shopify theme list`.
+
+Op 01-12-2026 is ook `assets/hg-zakelijk.js` in het live thema gerepareerd: de controle van de oude `zk-form` werkt nu ook in de capture-fase. Terugzetten naar de oude sectie brengt het probleem dus niet terug. De versie van vóór die reparatie staat in `backup-2026-12-01/hg-zakelijk.js`.
 
 ## Hoe het in elkaar zit
 

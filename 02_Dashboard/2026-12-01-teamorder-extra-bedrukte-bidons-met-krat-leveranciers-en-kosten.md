@@ -1,14 +1,14 @@
 ---
 id: 2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten
 titel: "Teamorder-extra: bedrukte bidons met krat, leveranciers en kosten"
-kerntitel: "Goedkope teamset (drager + 6 HÏ Grip-bidons) kost ca. €29 per team in plaats van €72"
+kerntitel: "Binnen €15 per team: 4 bedrukte bidons (€12,60) of een full print fleecedeken (€15,95)"
 datum: 2026-12-01
 bron: los
 routine: ""
 categorie: B2B
 status: nieuw
 prioriteit: P1
-samenvatting: "Een goedkope teamset van een Cawila-bidondrager (12 vakken, € 10,77 incl. btw) met een HÏ Grip-sticker en 6 bedrukte bidons kost bij een startvolume ongeveer €29 excl. btw, tegen €72 voor de Hidalgo-krat met 10 bidons. Dat is 17% van de omzet bij 15 paar en 13% bij 20 paar, en de instapinvestering daalt van ± €1.339 naar ± €500; de marge moet nog tegen de interne kostprijs worden gecontroleerd."
+samenvatting: "Lars legt het budget op €10 tot €15 per team en kiest tussen bidon en fleecedeken, met een groot logo. Bij Hidalgo kosten 4 Classic-bidons met 360°-print (23 x 12 cm) €12,60 excl. btw bij 100 stuks; een fleecedeken 120 x 150 cm met full colour print over het hele vlak kost €17,95 bij 50, €15,95 bij 100 en €13,95 bij 250. Goedkopere dekens (€6,77 tot €8,95) krijgen alleen een klein logo van 8 tot 15 cm. Krat en drager vallen af op prijs; de marge moet nog tegen de interne kostprijs worden gecontroleerd."
 gerelateerd: []
 vervangt: []
 bronbestand: ""
@@ -22,9 +22,10 @@ deadline: ""
 Team HÏ Grip wil de teamdeal van `/pages/teamorder` rond de start van de tweede seizoenshelft (januari 2027) meer promoten met een extraatje dat het merk in beeld brengt en waar een team echt iets aan heeft. Na sparren met Denzel viel de keuze voorlopig op HÏ Grip-bidons met een bidonkrat: die staan elke wedstrijd langs de lijn en worden het veld op gedragen. Dit onderzoek zoekt een leverancier en rekent de kosten door tegen de live teamstaffel.
 
 ## Kerncijfers
-- **€28,80** · Goedkope teamset: drager + sticker + 6 bedrukte bidons, excl. btw
-- **€72,45** · Eerste variant: Hidalgo-krat + 10 bedrukte bidons, excl. btw
-- **17%** · Goedkope teamset als deel van de omzet bij 15 paar 2.0
+- **€12,60** · 4 rondom bedrukte HÏ Grip-bidons per team, excl. btw (100 bidons ingekocht)
+- **€15,95** · Fleecedeken met full colour print over het hele vlak, excl. btw (100 stuks ingekocht)
+- **6 tot 7%** · Bidons of deken als deel van de omzet bij 20 paar 2.0
+- **€28,80** · Eerdere goedkope teamset: drager + sticker + 6 bidons (valt af, boven budget)
 
 ## Acties
 - [ ] P1 · Besluit: welk teamorder-extra (krat + 10 bidons, alleen bidons, of goedkopere krat) en vanaf hoeveel paar
@@ -33,8 +34,46 @@ Team HÏ Grip wil de teamdeal van `/pages/teamorder` rond de start van de tweede
 - [ ] P2 · Verzendkosten van een teamorder met krat (39,5 x 19,5 x 26,8 cm, 1,9 kg) navragen bij de vervoerder
 - [ ] P1 · Cawila PROFI-bidondrager (12 vakken, € 10,77 in de aanbieding bij 11teamsports) controleren op een vlak voor de sticker en op voorraad voor 15 tot 25 stuks
 - [ ] P2 · Offerte opvragen bij een Nederlandse stickerdrukker voor 50 tot 100 waterbestendige HÏ Grip-stickers voor op de drager
+- [ ] P1 · Offerte en proefexemplaar opvragen bij Hidalgo voor de full colour fleecedeken 120 x 150 cm (A53-LT90101) bij 50 en 100 stuks, met een zwart HÏ Grip-ontwerp over het hele vlak
+- [ ] P2 · Bij Hidalgo navragen of borduren tot 20 x 10 cm op de Sean- of Margot-deken binnen de staffelprijs van € 12,95 bij 50 stuks valt
 
 ## Bevindingen
+
+### Bidon of fleecedeken binnen € 10 tot € 15 per team (toegevoegd 1 december 2026)
+Na sparren legt Lars de eisen vast: maximaal € 10 tot € 15 per team, een groot logo, het team moet er echt iets aan hebben, en bidon of fleecedeken (voor op de bank in de winter) wordt het meest gewaardeerd. Krat, drager, sokkenzak, materiaaltas, koeltas en waszak vallen af. Alle prijzen: Hidalgo, websitestaffel excl. btw, bedrukking op 1 positie en digitale proef inbegrepen, gelezen op 1 december 2026.
+
+**Fleecedeken**
+
+| Deken | Logo | 50 st | 100 st | 250 st |
+|---|---|---|---|---|
+| Polar fleece OEKO-TEX 120 x 150 cm, wit, sublimatie (A53-LT90101) | Over het hele vlak, 150 x 120 cm | € 17,95 | € 15,95 | € 13,95 |
+| Sublimatie polar 130 x 170 cm (A53-LT90103) | Over het hele vlak | € 25,95 | € 22,95 | € 20,95 |
+| Sherpa 500 g (22051) | Borduring in een hoek | € 18,95 | € 15,95 | € 14,95 |
+| Sean flanel 280 g 120 x 150 cm (A58-965859) | Borduring tot 20 x 10 cm | € 12,95 | € 10,95 | € 9,95 |
+| Margot sherpa 130 x 160 cm (A58-4290) | Borduring tot 20 x 10 cm | € 12,95 | € 10,95 | € 10,45 |
+| Nora polar fleece 170 g (11846) | Transfer 15 x 4 cm of borduring tot 25 x 12 cm | € 8,95 | € 7,49 | € 6,49 |
+| KP424 polar fleece 140 x 170 cm, 6 kleuren | Print tot 8 x 8 cm | € 6,77 | € 6,03 | € 5,50 |
+
+- Alleen de sublimatiedekens geven een echt groot logo. Die zijn wit als basis, maar het ontwerp mag het hele vlak vullen, dus een zwarte deken met groot HÏ Grip-logo is te printen.
+- Of de staffelprijs bij de geborduurde dekens ook voor de grootste borduring geldt, staat er niet bij (zie actie).
+
+**Bidons met groot logo**
+- Classic 500 ml (A53-LT98795) heeft een 360°-print van 23,1 x 11,8 cm rondom: het logo kan over de hele bidon. € 3,15 bij 100, € 2,43 bij 250, € 2,06 bij 500.
+- Goedkoper, maar met kleiner printvlak: HDPE 500 ml € 2,87 bij 100 (print 3 x 8 cm); Tacx Shiva 500 ml € 2,75 bij 200, minimum 100 (€ 4,10 bij 100).
+
+| Bidons per team | 100 ingekocht | 250 ingekocht |
+|---|---|---|
+| 4 | € 12,60 | € 9,72 |
+| 5 | € 15,75 | € 12,15 |
+| 6 | € 18,90 | € 14,58 |
+
+**Ter vergelijking (krat valt af op prijs):** Tacx bidonkrat Starlight voor 8 bidons met 2 full colour stickers van 12,8 x 8 cm kost € 15,95 bij 50 en € 13,95 bij 100, zonder bidons. Met 8 bidons erbij komt het op ± € 41.
+
+**Als deel van de omzet bij 2.0 (excl. btw):** 20 paar (€ 219,83): 4 bidons 5,7% · deken € 15,95 7,3% · deken € 17,95 8,2%. 15 paar (€ 167,36): 4 bidons 7,5% · deken € 15,95 9,5%.
+
+**Instapinvestering:** 100 bidons ± € 315; 50 dekens ± € 898; 100 dekens ± € 1.595.
+
+**Afweging:** de deken past bij de start van de teamordercampagne in januari (wintermaanden, op de bank langs de lijn) en heeft het grootste logovlak. Na maart is hij minder bruikbaar. Bidons worden het hele jaar gebruikt en het rondom-logo komt elke training en wedstrijd langs. Beide passen bij 20 paar of meer ruim binnen 10% van de omzet.
 
 ### Goedkope variant (toegevoegd 1 december 2026, na feedback Lars: krat van Hidalgo te duur)
 - **Bidondrager zonder druk, logo via sticker** (11teamsports, prijzen incl. btw, gratis verzending vanaf € 50):
@@ -121,6 +160,11 @@ De printprijs van de Hidalgo-krat staat niet online en de Nederlandse en Engelse
 - https://www.11teamsports.com/nl-nl/p/cawila-profi-for-12-bottles-bidondrager-zwart
 - https://www.11teamsports.com/nl-nl/p/hummel-bidondrager-zwart-k2001
 - https://www.11teamsports.com/nl-nl/p/cawila-pro-for-10-bottles-bidondrager-zwart
+- https://hidalgo.nl/en/product/147919/polar-fleece-blanket-custom-soft-oeko-tex-120x150-cm/
+- https://hidalgo.nl/en/product/147934/sublimation-coral-fleece-blanket-custom-oeko-tex-130x170-cm/
+- https://hidalgo.nl/en/product/1082102/custom-fleece-blanket-kp424-warm-polyester-one-size/
+- https://hidalgo.nl/en/?p=11846 · https://hidalgo.nl/en/?p=20782 · https://hidalgo.nl/en/?p=13979 · https://hidalgo.nl/en/?p=22051
+- https://hidalgo.nl/product-category/4732-bidons-drinkflessen/4856-bidons-drinkflessen-sport-bidons/ (staffels van alle sportbidons, 1 december 2026)
 - [[2026-11-30 Campagneplan december tot maart]] (teamorders als thema van januari 2027)
 
 ## Aantekeningen

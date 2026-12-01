@@ -15,7 +15,7 @@ Shopify-versie van prototype v1.3 (artifact Hj5kHP8N7E7mNbNJcTcoYG). De bestande
 | Live Website 1-12-26 (was PDP 2.8 test) | 205814956359 | **live** sinds 01-12-2026, getest op higrip.nl |
 | Live website 23-11-2026 | 204874187079 | ongepubliceerd; zelfde versie als live |
 
-Sinds 01-12-2026 (avond) staat in beide thema's de versie met agendakoppeling, Aan clubs en staffel-aantallen. De live versie van daarvoor staat in `backup-2026-12-01-voor-agenda/`.
+Sinds 01-12-2026 (avond) staat in beide thema's de versie met agendakoppeling, Aan clubs, staffel-aantallen en de videocall-keuze (Google Meet). Terugdraaien: `backup-2026-12-01-voor-videocall/` (zonder videocall) of `backup-2026-12-01-voor-agenda/` (zonder agenda).
 
 Thema-ID's wisselen, dus draai eerst `shopify theme list`.
 

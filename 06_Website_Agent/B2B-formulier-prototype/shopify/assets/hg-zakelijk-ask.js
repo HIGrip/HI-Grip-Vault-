@@ -85,20 +85,86 @@
       if (hint) hint.hidden = !on;
     });
 
-    // Belmoment: de komende werkdagen, vanaf morgen
-    var days = box.querySelector('[data-zka-days]');
-    workdays(parseInt(box.dataset.days, 10) || 5).forEach(function (d) {
-      var label = d.toLocaleDateString(loc, { weekday: 'long', day: 'numeric', month: 'long' });
-      var l = document.createElement('label');
-      l.className = 'zka-day';
-      l.innerHTML = '<input type="radio" name="contact[Dag]"><span><small></small><b></b><small></small></span>';
-      var inp = l.querySelector('input'), parts = l.querySelectorAll('small');
-      inp.value = label;
-      inp.setAttribute('aria-label', label);
-      parts[0].textContent = d.toLocaleDateString(loc, { weekday: 'short' }).replace('.', '');
-      parts[1].textContent = d.toLocaleDateString(loc, { month: 'short' }).replace('.', '');
-      l.querySelector('b').textContent = d.getDate();
-      days.appendChild(l);
+    // Belmoment: werkdagen vanaf morgen. Met agendakoppeling alleen de vrije halve uren uit de agenda van info@
+    var days = box.querySelector('[data-zka-days]'), times = box.querySelector('[data-zka-times]');
+    var slot = box.querySelector('[data-zka-slot]'), fixedTimes = times.innerHTML;
+    var nDays = parseInt(box.dataset.days, 10) || 5, url = box.dataset.slotsUrl, agenda = null, asked = false;
+
+    function note_(text) {
+      var p = document.createElement('p');
+      p.className = 'zka-hint zka-times__note';
+      p.textContent = text;
+      return p;
+    }
+
+    function renderDays(list) {
+      days.innerHTML = '';
+      list.forEach(function (day) {
+        var d = new Date(day.datum + 'T12:00:00'), full = !!day.tijden && !day.tijden.length;
+        var label = d.toLocaleDateString(loc, { weekday: 'long', day: 'numeric', month: 'long' });
+        var l = document.createElement('label');
+        l.className = 'zka-day' + (full ? ' is-full' : '');
+        l.innerHTML = '<input type="radio" name="contact[Dag]"><span><small></small><b></b><small></small></span>';
+        var inp = l.querySelector('input'), parts = l.querySelectorAll('small');
+        inp.value = label;
+        inp.dataset.iso = day.datum;
+        inp.disabled = full;
+        inp.setAttribute('aria-label', label);
+        parts[0].textContent = d.toLocaleDateString(loc, { weekday: 'short' }).replace('.', '');
+        parts[1].textContent = d.toLocaleDateString(loc, { month: 'short' }).replace('.', '');
+        l.querySelector('b').textContent = d.getDate();
+        days.appendChild(l);
+      });
+    }
+
+    function renderTimes(list) {
+      times.innerHTML = '';
+      if (!list) { times.appendChild(note_(box.dataset.pickDay)); return; }
+      if (!list.length) { times.appendChild(note_(box.dataset.noTimes)); return; }
+      list.forEach(function (t) {
+        var l = document.createElement('label');
+        l.className = 'zka-chip';
+        l.innerHTML = '<input type="radio" name="contact[Tijd]"><span></span>';
+        l.querySelector('input').value = t;
+        l.querySelector('span').textContent = t;
+        times.appendChild(l);
+      });
+    }
+
+    function fixed() {
+      agenda = null;
+      renderDays(workdays(nDays).map(function (d) {
+        return { datum: d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2), tijden: null };
+      }));
+      times.innerHTML = fixedTimes;
+    }
+
+    // Pas ophalen als iemand voor bellen kiest; lukt het niet, dan de vaste tijden
+    function loadAgenda() {
+      if (asked || !url) return;
+      asked = true;
+      days.innerHTML = '';
+      days.appendChild(note_(box.dataset.loading));
+      times.innerHTML = '';
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 8000);
+      fetch(url + (url.indexOf('?') < 0 ? '?' : '&') + 'dagen=' + nDays, ctrl ? { signal: ctrl.signal } : {})
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (data) {
+          clearTimeout(timer);
+          if (!data || !data.dagen || !data.dagen.length) throw new Error('leeg');
+          agenda = {};
+          data.dagen.forEach(function (d) { agenda[d.datum] = d.tijden || []; });
+          renderDays(data.dagen);
+          renderTimes(null);
+        })
+        .catch(function () { clearTimeout(timer); fixed(); });
+    }
+
+    fixed();
+    if (url) times.innerHTML = '';
+    days.addEventListener('change', function (e) {
+      if (agenda && e.target.dataset.iso) renderTimes(agenda[e.target.dataset.iso]);
     });
 
     var when = box.querySelector('[data-zka-when]'), note = box.querySelector('[data-zka-note]');
@@ -108,10 +174,16 @@
       toggle(when, call);
       if (note) note.hidden = call;
       submit.textContent = call ? box.dataset.submitCall : box.dataset.submitMail;
+      if (call) loadAgenda();
       return call;
     }
     $$('[data-zka-way]', box).forEach(function (r) { r.addEventListener('change', way); });
     when.addEventListener('change', function () { errWhen.textContent = ''; });
+
+    function fieldValue(sel) {
+      var el = $$(sel, box).filter(function (i) { return !i.matches(':disabled'); })[0];
+      return el ? el.value.trim().replace(/\s*·\s*/g, ' ') : '';
+    }
 
     // Foutmelding verdwijnt zodra je typt
     box.addEventListener('input', function (e) { if (e.target.matches('[data-zka-req]')) clearErr(e.target); });
@@ -131,10 +203,12 @@
         if (err) err.textContent = msg;
         if (msg) { el.setAttribute('aria-invalid', 'true'); if (!first) first = el; } else el.removeAttribute('aria-invalid');
       });
-      if (way() && (!when.querySelector('input[name="contact[Dag]"]:checked') || !when.querySelector('input[name="contact[Tijd]"]:checked'))) {
+      var day = when.querySelector('input[name="contact[Dag]"]:checked'), time = when.querySelector('input[name="contact[Tijd]"]:checked');
+      if (way() && (!day || !time)) {
         errWhen.textContent = box.dataset.errWhen;
-        if (!first) first = when.querySelector('input');
+        if (!first) first = when.querySelector('input:not(:disabled)');
       }
+      if (slot) slot.value = day && time ? [day.dataset.iso + ' ' + time.value, fieldValue('[autocomplete="name"]'), fieldValue('[autocomplete="organization"]')].join(' · ') : '';
       if (note && note.hidden) note.querySelector('textarea').value = '';
       if (first) { e.preventDefault(); e.stopImmediatePropagation(); first.focus(); }
     }, true);

@@ -695,6 +695,7 @@
         "email": "info@higrip.nl",
         "phone": "+31 6 24 56 65 47",
         "subject_value": "Zakelijke aanvraag",
+        "slots_url": "https://script.google.com/macros/s/AKfycbw-v29RMyQQ8d0DdUg-v2aIinHIYP-Zd38SiBwG_mzVrgn-hixmM3C5JIQzBLTSPL2U/exec",
         "button_radius": 40,
         "bg_color": "#ffffff",
         "text_color": "#000000",

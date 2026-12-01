@@ -51,6 +51,10 @@
             data-err-phone="{{ s.err_phone | escape }}"
             data-err-when="{{ s.err_when | escape }}"
             data-days="{{ s.days_ahead | default: 5 }}"
+            data-slots-url="{{ s.slots_url | escape }}"
+            data-loading="{{ s.slots_loading | escape }}"
+            data-no-times="{{ s.no_times | escape }}"
+            data-pick-day="{{ s.pick_day | escape }}"
             data-submit-mail="{{ s.submit_mail | escape }}"
             data-submit-call="{{ s.submit_call | escape }}">
             <input type="hidden" name="contact[Onderwerp]" value="{{ s.subject_value | escape }}">
@@ -67,7 +71,7 @@
             {%- comment -%} Vragen per doelgroep; de niet gekozen groepen staan uit en worden niet verstuurd {%- endcomment -%}
             <fieldset class="zka-group" data-zka-group="winkel">
               {% render 'zka-text', sid: sid, key: 'org-w', name: s.shop_name_label, label: s.shop_name_label, auto: 'organization' %}
-              {% render 'zka-choice', sid: sid, key: 'w1', name: s.shop_where_label, label: s.shop_where_label, options: s.shop_where_options %}
+              {% render 'zka-choice', sid: sid, key: 'w1', name: s.shop_where_label, label: s.shop_where_label, options: s.shop_where_options, multi: true, multi_note: s.multi_note %}
               {% render 'zka-choice', sid: sid, key: 'w2', name: s.shop_sports_label, label: s.shop_sports_label, options: s.shop_sports_options, multi: true, multi_note: s.multi_note, other_label: s.shop_other_label %}
             </fieldset>
             <fieldset class="zka-group" data-zka-group="club" hidden disabled>
@@ -117,7 +121,7 @@
               </div>
               <div class="zka-q">
                 <p class="zka-lbl" id="{{ sid }}-l-time">{{ s.time_label }}</p>
-                <div class="zka-chips zka-times" role="radiogroup" aria-labelledby="{{ sid }}-l-time">
+                <div class="zka-chips zka-times" role="radiogroup" aria-labelledby="{{ sid }}-l-time" data-zka-times>
                   {%- assign times = s.times | newline_to_br | split: '<br />' -%}
                   {%- for t in times -%}{%- assign tt = t | strip -%}{%- if tt != blank -%}
                     <label class="zka-chip"><input type="radio" name="contact[Tijd]" value="{{ tt | escape }}"><span>{{ tt }}</span></label>
@@ -125,6 +129,8 @@
                 </div>
                 <p class="zk-field__err" data-zka-err-when role="alert"></p>
               </div>
+              {%- comment -%} Vast formaat voor het agendascript op info@: datum tijd · naam · organisatie {%- endcomment -%}
+              <input type="hidden" name="contact[Belmoment]" value="" data-zka-slot>
             </fieldset>
 
             <div class="zk-form__row">
@@ -176,8 +182,8 @@
 
     { "type": "header", "content": "Vragen voor een winkel" },
     { "type": "text", "id": "shop_name_label", "label": "Naam", "default": "Naam winkel" },
-    { "type": "text", "id": "shop_where_label", "label": "Vraag 1", "default": "Waar verkoop je?" },
-    { "type": "textarea", "id": "shop_where_options", "label": "Keuzes vraag 1 (één per regel)", "default": "In de winkel\nOnline\nAllebei" },
+    { "type": "text", "id": "shop_where_label", "label": "Vraag 1 (meerdere kan)", "default": "Waar verkoop je?" },
+    { "type": "textarea", "id": "shop_where_options", "label": "Keuzes vraag 1 (één per regel)", "default": "In de winkel\nOnline\nAan clubs" },
     { "type": "text", "id": "shop_sports_label", "label": "Vraag 2 (meerdere kan)", "default": "Voor welke sporten?" },
     { "type": "textarea", "id": "shop_sports_options", "label": "Keuzes vraag 2", "default": "Voetbal\nPadel\nTennis\nRugby\nPilates\nAndere sport" },
     { "type": "text", "id": "shop_other_label", "label": "Typveld bij Andere", "default": "Welke andere sport?" },
@@ -203,9 +209,9 @@
     { "type": "text", "id": "perso_title", "label": "Schakelaar: vet deel", "default": "Gepersonaliseerd" },
     { "type": "text", "id": "perso_text", "label": "Schakelaar: rest", "default": "met eigen logo of kleuren" },
     { "type": "text", "id": "amount_name_std", "label": "Naam in de mail (standaard)", "default": "Aantal paar" },
-    { "type": "textarea", "id": "amounts_std", "label": "Aantallen standaard", "default": "Tot 60\n60 tot 240\n240 tot 500\n500 of meer\nWeet ik nog niet" },
+    { "type": "textarea", "id": "amounts_std", "label": "Aantallen standaard", "default": "6 tot 60\n60 tot 120\n120 tot 240\n240 tot 360\n360 tot 500\n500 of meer\nWeet ik nog niet" },
     { "type": "text", "id": "amount_name_perso", "label": "Naam in de mail (gepersonaliseerd)", "default": "Aantal per maat en kleur" },
-    { "type": "textarea", "id": "amounts_perso", "label": "Aantallen gepersonaliseerd", "default": "150 tot 200\n200 tot 300\n300 tot 500\n500 of meer\nWeet ik nog niet" },
+    { "type": "textarea", "id": "amounts_perso", "label": "Aantallen gepersonaliseerd", "default": "150 tot 200\n200 tot 300\n300 tot 400\n400 tot 500\n500 of meer\nWeet ik nog niet" },
     { "type": "text", "id": "perso_hint", "label": "Uitleg bij gepersonaliseerd", "default": "Gepersonaliseerd tel je per maat en per kleur, vanaf 150 paar. De sample is altijd de standaardsok." },
 
     { "type": "header", "content": "Contact" },
@@ -217,7 +223,11 @@
     { "type": "text", "id": "day_label", "label": "Label dag", "default": "Dag" },
     { "type": "range", "id": "days_ahead", "label": "Aantal werkdagen om uit te kiezen", "min": 3, "max": 10, "step": 1, "default": 5 },
     { "type": "text", "id": "time_label", "label": "Label tijd", "default": "Tijd" },
-    { "type": "textarea", "id": "times", "label": "Tijden (één per regel)", "default": "09:30\n11:00\n13:30\n15:00\n16:30" },
+    { "type": "text", "id": "slots_url", "label": "Agendakoppeling (web-app-URL van Apps Script HÏ Belmomenten)", "info": "Toont alleen tijden die in de agenda van info@ vrij zijn, in blokken van een half uur. Leeg = de vaste tijden hieronder." },
+    { "type": "textarea", "id": "times", "label": "Vaste tijden (als de agendakoppeling leeg is of niet reageert)", "default": "09:00\n09:30\n10:00\n10:30\n11:00\n11:30\n12:00\n12:30\n13:00\n13:30\n14:00\n14:30\n15:00\n15:30\n16:00\n16:30" },
+    { "type": "text", "id": "slots_loading", "label": "Tekst tijdens laden van de agenda", "default": "Vrije tijden ophalen..." },
+    { "type": "text", "id": "pick_day", "label": "Tekst voordat een dag gekozen is", "default": "Kies eerst een dag." },
+    { "type": "text", "id": "no_times", "label": "Tekst als een dag vol is", "default": "Op deze dag is geen tijd meer vrij. Kies een andere dag." },
     { "type": "text", "id": "name_label", "label": "Label naam", "default": "Jouw naam" },
     { "type": "text", "id": "email_field_label", "label": "Label e-mail (veld)", "default": "E-mail" },
     { "type": "text", "id": "phone_field_label", "label": "Label telefoon (veld)", "default": "Telefoon" },
@@ -232,7 +242,7 @@
     { "type": "text", "id": "err_phone", "label": "Ongeldig telefoonnummer", "default": "Vul je telefoonnummer in, dan kunnen we je bellen." },
     { "type": "text", "id": "err_when", "label": "Geen dag of tijd", "default": "Kies een dag en een tijd." },
     { "type": "text", "id": "success_title", "label": "Bevestiging: kop", "default": "Aanvraag ontvangen" },
-    { "type": "textarea", "id": "success_text", "label": "Bevestiging: tekst", "default": "Bedankt. We reageren op dezelfde werkdag. Koos je een belmoment, dan bellen we je op dat tijdstip. Lukt dat ons niet, dan mailen we je een ander moment." },
+    { "type": "textarea", "id": "success_text", "label": "Bevestiging: tekst", "default": "Bedankt. We reageren op dezelfde werkdag. Koos je een belmoment, dan staat het in onze agenda en bellen we je op dat tijdstip." },
     { "type": "text", "id": "error_title", "label": "Foutmelding: kop", "default": "Er ging iets mis" },
 
     { "type": "header", "content": "Knop" },

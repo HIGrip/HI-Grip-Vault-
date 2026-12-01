@@ -53,6 +53,11 @@
 .zka-day input:checked + span small { color: inherit; }
 .zka-times { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .zka-times .zka-chip span { justify-content: center; width: 100%; padding-inline: 4px; font-variant-numeric: tabular-nums; }
+.zka-day.is-full { cursor: not-allowed; }
+.zka-day.is-full span { opacity: .35; border-style: dashed; }
+.zka-day.is-full:hover span { border-color: var(--z-line); }
+.zka-times__note { grid-column: 1 / -1; margin: 0; font-size: 14px; color: var(--z-muted); }
+.zka-days > .zka-times__note { grid-column: 1 / -1; }
 
 .zka .zk-field.is-bad input { border-bottom-color: #e10600; }
 .zka .zk-field__err:empty { display: none; }

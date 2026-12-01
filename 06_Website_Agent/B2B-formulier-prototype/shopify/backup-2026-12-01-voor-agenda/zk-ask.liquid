@@ -1,0 +1,255 @@
+{{ 'hg-zakelijk.css' | asset_url | stylesheet_tag }}
+{{ 'hg-zakelijk-more.css' | asset_url | stylesheet_tag }}
+{{ 'hg-zakelijk-v2.css' | asset_url | stylesheet_tag }}
+{{ 'hg-zakelijk-ask.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'hg-zakelijk.js' | asset_url }}" defer></script>
+<script src="{{ 'hg-zakelijk-ask.js' | asset_url }}" defer></script>
+{%- liquid
+  assign s = section.settings
+  assign tag = s.heading_tag | default: 'h2'
+  assign sid = section.id
+  assign promises = s.promises | newline_to_br | split: '<br />'
+-%}
+{% render 'hg-style', s: s, section_id: section.id, cls: 'zk' %}
+<section class="zk zk--light zk-ask-sec zka" id="{{ s.anchor | default: 'aanvragen' }}" style="{% render 'zk-vars', s: s %}" {{ section.shopify_attributes }}>
+  <div class="zk__wrap zk-ask">
+    <div class="zk-ask__side">
+      <div class="zk__head" style="margin-bottom:0">
+        {%- if s.heading != blank -%}<{{ tag }} class="zk__h2">{{ s.heading }}</{{ tag }}>{%- endif -%}
+        {%- if s.lead != blank -%}<p class="zk__lead zk__muted">{{ s.lead }}</p>{%- endif -%}
+      </div>
+      <ul class="zk-promise">
+        {%- for p in promises -%}
+          {%- assign pt = p | strip -%}
+          {%- if pt != blank -%}<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>{{ pt }}</li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+      <div class="zk-contact">
+        {%- if s.email != blank -%}
+          <div><span>{{ s.email_label }}</span><span>{{ s.email }}</span><button class="zk-copy" type="button" data-zk-copy="{{ s.email | escape }}" data-copied="{{ s.copied_label | escape }}">{{ s.copy_label }}</button></div>
+        {%- endif -%}
+        {%- if s.phone != blank -%}
+          <div><span>{{ s.phone_label }}</span><span>{{ s.phone }}</span><button class="zk-copy" type="button" data-zk-copy="{{ s.phone | remove: ' ' | escape }}" data-copied="{{ s.copied_label | escape }}">{{ s.copy_label }}</button></div>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div>
+      {%- form 'contact', id: 'zka_form', class: 'zk-form zka-form' -%}
+        {%- if form.posted_successfully? -%}
+          <div class="zk-done" role="status">
+            <h3 class="zk__h3">{{ s.success_title }}</h3>
+            <p>{{ s.success_text }}</p>
+          </div>
+        {%- else -%}
+          {%- if form.errors -%}
+            <div class="zk-fail" role="alert"><h3 class="zk__h3">{{ s.error_title }}</h3><p>{{ form.errors | default_errors }}</p></div>
+          {%- endif -%}
+          <div class="zka-js" data-zka
+            data-err-required="{{ s.err_required | escape }}"
+            data-err-email="{{ s.err_email | escape }}"
+            data-err-phone="{{ s.err_phone | escape }}"
+            data-err-when="{{ s.err_when | escape }}"
+            data-days="{{ s.days_ahead | default: 5 }}"
+            data-submit-mail="{{ s.submit_mail | escape }}"
+            data-submit-call="{{ s.submit_call | escape }}">
+            <input type="hidden" name="contact[Onderwerp]" value="{{ s.subject_value | escape }}">
+
+            <fieldset class="zka-q">
+              <legend class="zka-lbl">{{ s.aud_label }}</legend>
+              <div class="zk-seg zka-seg">
+                <input type="radio" name="contact[Doelgroep]" id="{{ sid }}-a1" value="{{ s.aud_1 | escape }}" data-zka-aud="winkel" checked><label for="{{ sid }}-a1">{{ s.aud_1 }}</label>
+                <input type="radio" name="contact[Doelgroep]" id="{{ sid }}-a2" value="{{ s.aud_2 | escape }}" data-zka-aud="club"><label for="{{ sid }}-a2">{{ s.aud_2 }}</label>
+                <input type="radio" name="contact[Doelgroep]" id="{{ sid }}-a3" value="{{ s.aud_3 | escape }}" data-zka-aud="studio"><label for="{{ sid }}-a3">{{ s.aud_3 }}</label>
+              </div>
+            </fieldset>
+
+            {%- comment -%} Vragen per doelgroep; de niet gekozen groepen staan uit en worden niet verstuurd {%- endcomment -%}
+            <fieldset class="zka-group" data-zka-group="winkel">
+              {% render 'zka-text', sid: sid, key: 'org-w', name: s.shop_name_label, label: s.shop_name_label, auto: 'organization' %}
+              {% render 'zka-choice', sid: sid, key: 'w1', name: s.shop_where_label, label: s.shop_where_label, options: s.shop_where_options %}
+              {% render 'zka-choice', sid: sid, key: 'w2', name: s.shop_sports_label, label: s.shop_sports_label, options: s.shop_sports_options, multi: true, multi_note: s.multi_note, other_label: s.shop_other_label %}
+            </fieldset>
+            <fieldset class="zka-group" data-zka-group="club" hidden disabled>
+              {% render 'zka-text', sid: sid, key: 'org-c', name: s.club_name_label, label: s.club_name_label, auto: 'organization' %}
+              {% render 'zka-choice', sid: sid, key: 'c1', name: s.club_sport_label, label: s.club_sport_label, options: s.club_sport_options, other_label: s.club_other_label %}
+              {% render 'zka-choice', sid: sid, key: 'c2', name: s.club_for_label, label: s.club_for_label, options: s.club_for_options %}
+            </fieldset>
+            <fieldset class="zka-group" data-zka-group="studio" hidden disabled>
+              {% render 'zka-text', sid: sid, key: 'org-s', name: s.studio_name_label, label: s.studio_name_label, auto: 'organization' %}
+              {% render 'zka-choice', sid: sid, key: 's1', name: s.studio_type_label, label: s.studio_type_label, options: s.studio_type_options, other_label: s.studio_other_label %}
+              {% render 'zka-choice', sid: sid, key: 's2', name: s.studio_offer_label, label: s.studio_offer_label, options: s.studio_offer_options %}
+            </fieldset>
+
+            <fieldset class="zka-q">
+              <legend class="zka-lbl">{{ s.amount_label }}</legend>
+              <label class="zka-switch" for="{{ sid }}-perso"><input type="checkbox" id="{{ sid }}-perso" role="switch" data-zka-perso><span class="zka-track" aria-hidden="true"></span><span><strong>{{ s.perso_title }}</strong> {{ s.perso_text }}</span></label>
+              <input type="hidden" name="contact[{{ s.perso_title | escape }}]" value="Nee" data-zka-perso-val>
+              <div class="zka-chips" data-zka-amount="std">
+                {%- assign opts = s.amounts_std | newline_to_br | split: '<br />' -%}
+                {%- for o in opts -%}{%- assign ot = o | strip -%}{%- if ot != blank -%}
+                  <label class="zka-chip"><input type="radio" name="contact[{{ s.amount_name_std | escape }}]" value="{{ ot | escape }}"><span>{{ ot }}</span></label>
+                {%- endif -%}{%- endfor -%}
+              </div>
+              <div class="zka-chips" data-zka-amount="perso" hidden>
+                {%- assign opts = s.amounts_perso | newline_to_br | split: '<br />' -%}
+                {%- for o in opts -%}{%- assign ot = o | strip -%}{%- if ot != blank -%}
+                  <label class="zka-chip"><input type="radio" name="contact[{{ s.amount_name_perso | escape }}]" value="{{ ot | escape }}" disabled><span>{{ ot }}</span></label>
+                {%- endif -%}{%- endfor -%}
+              </div>
+              {%- if s.perso_hint != blank -%}<p class="zka-hint" data-zka-perso-hint hidden>{{ s.perso_hint }}</p>{%- endif -%}
+            </fieldset>
+
+            <hr class="zka-split">
+
+            <fieldset class="zka-q">
+              <legend class="zka-lbl">{{ s.way_label }}</legend>
+              <div class="zka-ways">
+                <label class="zka-way"><input type="radio" name="contact[Contact]" value="{{ s.mail_title | escape }}" data-zka-way="mail" checked><span class="zka-dot" aria-hidden="true"></span><strong>{{ s.mail_title }}</strong><span class="zka-way__t">{{ s.mail_text }}</span></label>
+                <label class="zka-way"><input type="radio" name="contact[Contact]" value="{{ s.call_title | escape }}" data-zka-way="call"><span class="zka-dot" aria-hidden="true"></span><strong>{{ s.call_title }}</strong><span class="zka-way__t">{{ s.call_text }}</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="zka-group" data-zka-when hidden disabled>
+              <div class="zka-q">
+                <p class="zka-lbl" id="{{ sid }}-l-day">{{ s.day_label }}</p>
+                <div class="zka-days" role="radiogroup" aria-labelledby="{{ sid }}-l-day" data-zka-days></div>
+              </div>
+              <div class="zka-q">
+                <p class="zka-lbl" id="{{ sid }}-l-time">{{ s.time_label }}</p>
+                <div class="zka-chips zka-times" role="radiogroup" aria-labelledby="{{ sid }}-l-time">
+                  {%- assign times = s.times | newline_to_br | split: '<br />' -%}
+                  {%- for t in times -%}{%- assign tt = t | strip -%}{%- if tt != blank -%}
+                    <label class="zka-chip"><input type="radio" name="contact[Tijd]" value="{{ tt | escape }}"><span>{{ tt }}</span></label>
+                  {%- endif -%}{%- endfor -%}
+                </div>
+                <p class="zk-field__err" data-zka-err-when role="alert"></p>
+              </div>
+            </fieldset>
+
+            <div class="zk-form__row">
+              {% render 'zka-text', sid: sid, key: 'name', field: 'name', label: s.name_label, auto: 'name' %}
+              {% render 'zka-text', sid: sid, key: 'mail', field: 'email', label: s.email_field_label, type: 'email', auto: 'email' %}
+            </div>
+            {% render 'zka-text', sid: sid, key: 'tel', field: 'phone', label: s.phone_field_label, type: 'tel', auto: 'tel' %}
+            <div class="zk-field" data-zka-note>
+              <label for="{{ sid }}-note">{{ s.note_label }}</label>
+              <textarea id="{{ sid }}-note" name="contact[body]" rows="3"></textarea>
+            </div>
+
+            <div class="zk-cta">
+              <button class="zk__pill zk__pill--dark" type="submit"><span data-zka-submit>{{ s.submit_mail }}</span> {% render 'zk-chev' %}</button>
+            </div>
+            {%- if s.fine_print != blank -%}<p class="zk-form__fine">{{ s.fine_print }}</p>{%- endif -%}
+          </div>
+        {%- endif -%}
+      {%- endform -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Zakelijk: Aanvraag 2.0",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anker (voor de navigatiebalk)", "default": "aanvragen" },
+    { "type": "header", "content": "Zijkolom" },
+    { "type": "text", "id": "heading", "label": "Kop", "default": "Vraag een sample aan" },
+    { "type": "select", "id": "heading_tag", "label": "Kopniveau (SEO)", "options": [ { "value": "h2", "label": "H2" }, { "value": "h3", "label": "H3" }, { "value": "p", "label": "Gewone tekst (p)" } ], "default": "h2" },
+    { "type": "textarea", "id": "lead", "label": "Introtekst", "default": "Vertel wie je bent en kies hoe we contact opnemen: per mail of met een belmoment dat jou uitkomt." },
+    { "type": "textarea", "id": "promises", "label": "Beloftes (één per regel)", "default": "Vrijblijvend\nReactie op dezelfde werkdag\nGratis sample nadat we je aanvraag hebben bekeken" },
+    { "type": "text", "id": "email_label", "label": "Label e-mail", "default": "E-mail" },
+    { "type": "text", "id": "email", "label": "E-mailadres", "default": "info@higrip.nl" },
+    { "type": "text", "id": "phone_label", "label": "Label telefoon", "default": "Telefoon" },
+    { "type": "text", "id": "phone", "label": "Telefoonnummer", "default": "+31 6 24 56 65 47" },
+    { "type": "text", "id": "copy_label", "label": "Tekst kopieerknop", "default": "Kopieer" },
+    { "type": "text", "id": "copied_label", "label": "Tekst na kopiëren", "default": "Gekopieerd" },
+
+    { "type": "header", "content": "Doelgroep" },
+    { "type": "text", "id": "subject_value", "label": "Onderwerp in de mail", "default": "Zakelijke aanvraag" },
+    { "type": "text", "id": "aud_label", "label": "Vraag", "default": "Ik ben een" },
+    { "type": "text", "id": "aud_1", "label": "Keuze 1 (winkel)", "default": "Winkel" },
+    { "type": "text", "id": "aud_2", "label": "Keuze 2 (club)", "default": "Club" },
+    { "type": "text", "id": "aud_3", "label": "Keuze 3 (studio)", "default": "Studio" },
+    { "type": "text", "id": "multi_note", "label": "Toevoeging bij meerkeuzevragen", "default": "(meerdere kan)" },
+    { "type": "paragraph", "content": "Een keuze die begint met Anders of Andere opent een typveld." },
+
+    { "type": "header", "content": "Vragen voor een winkel" },
+    { "type": "text", "id": "shop_name_label", "label": "Naam", "default": "Naam winkel" },
+    { "type": "text", "id": "shop_where_label", "label": "Vraag 1", "default": "Waar verkoop je?" },
+    { "type": "textarea", "id": "shop_where_options", "label": "Keuzes vraag 1 (één per regel)", "default": "In de winkel\nOnline\nAllebei" },
+    { "type": "text", "id": "shop_sports_label", "label": "Vraag 2 (meerdere kan)", "default": "Voor welke sporten?" },
+    { "type": "textarea", "id": "shop_sports_options", "label": "Keuzes vraag 2", "default": "Voetbal\nPadel\nTennis\nRugby\nPilates\nAndere sport" },
+    { "type": "text", "id": "shop_other_label", "label": "Typveld bij Andere", "default": "Welke andere sport?" },
+
+    { "type": "header", "content": "Vragen voor een club" },
+    { "type": "text", "id": "club_name_label", "label": "Naam", "default": "Naam club" },
+    { "type": "text", "id": "club_sport_label", "label": "Vraag 1", "default": "Sport" },
+    { "type": "textarea", "id": "club_sport_options", "label": "Keuzes vraag 1", "default": "Voetbal\nRugby\nPadel\nTennis\nAndere sport" },
+    { "type": "text", "id": "club_other_label", "label": "Typveld bij Andere", "default": "Welke sport?" },
+    { "type": "text", "id": "club_for_label", "label": "Vraag 2", "default": "Voor wie?" },
+    { "type": "textarea", "id": "club_for_options", "label": "Keuzes vraag 2", "default": "Eén of meer teams\nAlle leden\nVerkoop in de clubshop" },
+
+    { "type": "header", "content": "Vragen voor een studio" },
+    { "type": "text", "id": "studio_name_label", "label": "Naam", "default": "Naam studio" },
+    { "type": "text", "id": "studio_type_label", "label": "Vraag 1", "default": "Soort studio" },
+    { "type": "textarea", "id": "studio_type_options", "label": "Keuzes vraag 1", "default": "Pilates\nSportschool\nAnders" },
+    { "type": "text", "id": "studio_other_label", "label": "Typveld bij Anders", "default": "Wat voor studio?" },
+    { "type": "text", "id": "studio_offer_label", "label": "Vraag 2", "default": "Hoe komen ze bij je leden?" },
+    { "type": "textarea", "id": "studio_offer_options", "label": "Keuzes vraag 2", "default": "Verkoop aan de balie\nVerplicht in de les" },
+
+    { "type": "header", "content": "Aantal en gepersonaliseerd" },
+    { "type": "text", "id": "amount_label", "label": "Vraag", "default": "Hoeveel paar per bestelling, ongeveer?" },
+    { "type": "text", "id": "perso_title", "label": "Schakelaar: vet deel", "default": "Gepersonaliseerd" },
+    { "type": "text", "id": "perso_text", "label": "Schakelaar: rest", "default": "met eigen logo of kleuren" },
+    { "type": "text", "id": "amount_name_std", "label": "Naam in de mail (standaard)", "default": "Aantal paar" },
+    { "type": "textarea", "id": "amounts_std", "label": "Aantallen standaard", "default": "Tot 60\n60 tot 240\n240 tot 500\n500 of meer\nWeet ik nog niet" },
+    { "type": "text", "id": "amount_name_perso", "label": "Naam in de mail (gepersonaliseerd)", "default": "Aantal per maat en kleur" },
+    { "type": "textarea", "id": "amounts_perso", "label": "Aantallen gepersonaliseerd", "default": "150 tot 200\n200 tot 300\n300 tot 500\n500 of meer\nWeet ik nog niet" },
+    { "type": "text", "id": "perso_hint", "label": "Uitleg bij gepersonaliseerd", "default": "Gepersonaliseerd tel je per maat en per kleur, vanaf 150 paar. De sample is altijd de standaardsok." },
+
+    { "type": "header", "content": "Contact" },
+    { "type": "text", "id": "way_label", "label": "Vraag", "default": "Hoe nemen we contact op?" },
+    { "type": "text", "id": "mail_title", "label": "Keuze mail: titel", "default": "Mail mij" },
+    { "type": "text", "id": "mail_text", "label": "Keuze mail: tekst", "default": "Je krijgt op dezelfde werkdag een reactie met prijzen en een voorstel." },
+    { "type": "text", "id": "call_title", "label": "Keuze bellen: titel", "default": "Plan een belmoment" },
+    { "type": "text", "id": "call_text", "label": "Keuze bellen: tekst", "default": "Kies een dag en tijd die jou uitkomt. Wij bellen jou." },
+    { "type": "text", "id": "day_label", "label": "Label dag", "default": "Dag" },
+    { "type": "range", "id": "days_ahead", "label": "Aantal werkdagen om uit te kiezen", "min": 3, "max": 10, "step": 1, "default": 5 },
+    { "type": "text", "id": "time_label", "label": "Label tijd", "default": "Tijd" },
+    { "type": "textarea", "id": "times", "label": "Tijden (één per regel)", "default": "09:30\n11:00\n13:30\n15:00\n16:30" },
+    { "type": "text", "id": "name_label", "label": "Label naam", "default": "Jouw naam" },
+    { "type": "text", "id": "email_field_label", "label": "Label e-mail (veld)", "default": "E-mail" },
+    { "type": "text", "id": "phone_field_label", "label": "Label telefoon (veld)", "default": "Telefoon" },
+    { "type": "text", "id": "note_label", "label": "Label opmerking", "default": "Opmerking (optioneel)" },
+    { "type": "text", "id": "submit_mail", "label": "Knop bij mail", "default": "Verstuur aanvraag" },
+    { "type": "text", "id": "submit_call", "label": "Knop bij belmoment", "default": "Plan belmoment" },
+    { "type": "text", "id": "fine_print", "label": "Kleine tekst", "default": "Velden met * zijn verplicht. Alleen voor zakelijke aanvragen. We gebruiken je gegevens om te reageren op je aanvraag." },
+
+    { "type": "header", "content": "Meldingen" },
+    { "type": "text", "id": "err_required", "label": "Leeg veld", "default": "Vul dit veld in." },
+    { "type": "text", "id": "err_email", "label": "Ongeldig e-mailadres", "default": "Vul een geldig e-mailadres in, bijvoorbeeld naam@bedrijf.nl." },
+    { "type": "text", "id": "err_phone", "label": "Ongeldig telefoonnummer", "default": "Vul je telefoonnummer in, dan kunnen we je bellen." },
+    { "type": "text", "id": "err_when", "label": "Geen dag of tijd", "default": "Kies een dag en een tijd." },
+    { "type": "text", "id": "success_title", "label": "Bevestiging: kop", "default": "Aanvraag ontvangen" },
+    { "type": "textarea", "id": "success_text", "label": "Bevestiging: tekst", "default": "Bedankt. We reageren op dezelfde werkdag. Koos je een belmoment, dan bellen we je op dat tijdstip. Lukt dat ons niet, dan mailen we je een ander moment." },
+    { "type": "text", "id": "error_title", "label": "Foutmelding: kop", "default": "Er ging iets mis" },
+
+    { "type": "header", "content": "Knop" },
+    { "type": "color", "id": "button_bg", "label": "Knop: achtergrondkleur (leeg = standaard)" },
+    { "type": "color", "id": "button_fg", "label": "Knop: tekstkleur" },
+    { "type": "color", "id": "button_border", "label": "Knop: randkleur" },
+    { "type": "range", "id": "button_radius", "label": "Knop: hoekafronding", "min": 0, "max": 40, "step": 2, "unit": "px", "default": 40 },
+    { "type": "header", "content": "Kleuren en ruimte" },
+    { "type": "color", "id": "bg_color", "label": "Achtergrondkleur", "default": "#ffffff" },
+    { "type": "color", "id": "text_color", "label": "Tekstkleur", "default": "#000000" },
+    { "type": "color", "id": "heading_color", "label": "Kleur koppen (leeg = tekstkleur)" },
+    { "type": "color", "id": "accent_color", "label": "Accentkleur", "default": "#000000" },
+    { "type": "range", "id": "padding_top", "label": "Ruimte boven (desktop)", "min": 0, "max": 240, "step": 4, "unit": "px", "default": 128 },
+    { "type": "range", "id": "padding_bottom", "label": "Ruimte onder (desktop)", "min": 0, "max": 240, "step": 4, "unit": "px", "default": 128 },
+    { "type": "range", "id": "padding_top_mobile", "label": "Ruimte boven (mobiel)", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 64 },
+    { "type": "range", "id": "padding_bottom_mobile", "label": "Ruimte onder (mobiel)", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 64 }
+  ],
+  "presets": [ { "name": "Zakelijk: Aanvraag 2.0" } ]
+}
+{% endschema %}

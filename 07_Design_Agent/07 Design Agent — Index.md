@@ -46,6 +46,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Inspiratie Video-stijlanalyse]]
 - [[Ontwerp-analyse]]
 - [[Ontwerptechnieken]]
+- [[Tekst en beeld koppelen]]
 
 ### Ontwerpbestanden
 - [[Carrousel-ad-per-sport-plan-2026-11-30]]

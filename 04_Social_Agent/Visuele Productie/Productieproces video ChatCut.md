@@ -7,7 +7,7 @@ bijgewerkt: 2026-11-30
 # Productieproces video in ChatCut
 
 > Werkwijze zoals bij een videobureau: eerst de opbouw goedkeuren, daarna pas afwerken. Wat al is afgewerkt, gaat niet meer terug naar een eerdere fase. Zo verspillen we geen tijd aan kleur en effecten op een versie die nog verandert.
-> Stijl per pilaar: [[Vragenlijst Edit-presets ChatCut]] (later: Edit-recepten per pilaar).
+> Stijl per pilaar: [[Vragenlijst Edit-presets ChatCut]] (later: Edit-recepten per pilaar). Atleet-aankondiging: [[Recept atleet-welkomstreel (ChatCut)]].
 
 ## De vier fases en de vier controles
 

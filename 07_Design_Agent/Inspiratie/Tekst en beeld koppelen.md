@@ -8,8 +8,6 @@ bron: Inspiratie/Fotos (Bewaard), Ontwerp-analyse, eigen mails en ad in HiGripMe
 
 # Tekst en beeld koppelen: eerst idee, dan foto, dan tekst en plek, dan pas techniek
 
-> Map: [[07 Design Agent — Index]]
-
 **Status: concept.** Aanleiding: Lars 30-11-2026: "je begrijpt de technieken wel, maar je hebt geen smaak welke tekst wanneer waar en welke foto erbij past." De herontwerp-reeks begon bij de techniek. Volgorde nu: **idee → foto → tekst en plek → techniek (alleen als hij past)**. Hieronder mijn lezing (beeldmodel, niet door Lars bevestigd); voorbeelden van derden zijn referentie voor compositie, nooit voor kleur of merk.
 
 | Voorbeeld | Waarom deze tekst bij deze foto | Waarom staat de tekst daar |
@@ -37,3 +35,5 @@ bron: Inspiratie/Fotos (Bewaard), Ontwerp-analyse, eigen mails en ad in HiGripMe
 Zeg de foto in één zin en de tekst in één zin. Vullen ze elkaar aan? Waar is de lege ruimte, en past de tekst erin zonder de sok te raken? Zo niet: andere foto of andere zin.
 
 Toegepast: `HiGripMedia/_Output/design/tekst-beeld-2026-11-30/` (schetsblad en twee eindstukken).
+
+> Map: [[07 Design Agent — Index]]

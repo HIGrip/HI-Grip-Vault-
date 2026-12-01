@@ -1,0 +1,14 @@
+[  591914ms] [ERROR] Failed to load resource: net::ERR_TIMED_OUT @ https://cdn.shopify.com/storefront/standard-events.js:1
+[  592051ms] [ERROR] Failed to load resource: net::ERR_TIMED_OUT @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.nl.esm.js:1
+[  592128ms] Failed to fetch dynamically imported module: https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.nl.esm.js
+[  600204ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cdn.shopify.com/storefront/standard-actions.js:1
+[  638624ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cdn.shopify.com/videos/c/o/v/d2774d181fd441c3b28a5d486760c9eb.mp4:1
+[  641453ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cdn.shopify.com/storefront/standard-events.js:1
+[  641454ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/price-per-item.js?v=10699834226661578971796028671
+[  641455ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/product-card.js?v=80689566448612614681796028671
+[  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/product-price.js?v=179333985604099329921796028671
+[  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/product-sku.js?v=28741104639155857071796028671
+[  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/media-gallery.js?v=154207211298275592001796028671
+[  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/product-form.js?v=182322005050512164671796028671
+[  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/variant-picker.js?v=129568775235719593381796028671
+[  641456ms] Failed to fetch dynamically imported module: https://www.higrip.nl/cdn/shop/t/45/assets/product-inventory.js?v=7173209571153411411796028671

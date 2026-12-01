@@ -3713,6 +3713,12 @@
   "wat_claude_doet": "de 24 losse besluitpunten over het homepage-herontwerp samenvatten tot een overzicht in de vault",
   "wat_jij_doet": "de keuzes daadwerkelijk maken"
  },
+ "2026-11-09-weekoverzicht#50775118": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "EK rugby U18/U20 besluit bevestigen (losgelaten of alsnog iets uitgaat)"
+ },
  "2026-11-09-weekoverzicht#be6f9509": {
   "beoordeeld": "2026-11-10",
   "claude": "nee",
@@ -4343,6 +4349,18 @@
   "wat_claude_doet": "de huidige thema-status opzoeken en rapporteren (welk thema nu MAIN/live is, welke UNPUBLISHED-kopieën er zijn)",
   "wat_jij_doet": "bevestigen welk thema het juiste/actuele werkthema is en het al dan niet live zetten"
  },
+ "2026-11-23-seo-conversietest-run-9#94152b81": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "echte voorraadstatus bevestigen"
+ },
+ "2026-11-23-seo-conversietest-run-9#c1e63263": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "klaarstaande concepttekst + titel uit logboek §9.2 overnemen als vault-concept",
+  "wat_jij_doet": "concept op de live collectiepagina plaatsen"
+ },
  "2026-11-23-seo-conversietest-run-9#fcf47c4c": {
   "beoordeeld": "2026-11-24",
   "claude": "nee",
@@ -4372,6 +4390,54 @@
   "claude": "nee",
   "wat_claude_doet": "niets",
   "wat_jij_doet": "de A/B-test opzetten en uitvoeren in Meta Ads Manager na livegang van de landingspagina's"
+ },
+ "2026-11-24-lessen-uit-claude-code-export#41710e58": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "beslissen of Denzel uitvoerbaar werk zelf mag doen"
+ },
+ "2026-11-24-lessen-uit-claude-code-export#6e7b934b": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "higrip-vault-skill inkorten net als de andere grote bestanden",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-24-lessen-uit-claude-code-export#89ee4aef": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "beslissen over kaartworkers en scripts/browser in unattended modus"
+ },
+ "2026-11-25-meta-ads-analyse#12e9d549": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "NL Rugby/Voetbal/Product-sets samenvoegen beslissen"
+ },
+ "2026-11-25-meta-ads-analyse#36160e88": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "3-pack-actie-sets samenvoegen beslissen"
+ },
+ "2026-11-25-meta-ads-analyse#369fdb08": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "herkomst van de Meta/GA4-aankopen laten vergelijken en de meetverbeteringen beslissen"
+ },
+ "2026-11-25-meta-ads-analyse#d94f21f1": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "België pauzeren beslissen"
+ },
+ "2026-11-25-meta-ads-analyse#e49da1fa": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "uitgavenplafond laten werken als stop of verhogen beslissen"
  },
  "2026-11-26-productpagina-2-0-onderzoek-en-prototype#0f6e052b": {
   "beoordeeld": "2026-11-27",
@@ -4559,6 +4625,468 @@
   "wat_claude_doet": "Brief aan Design Agent opstellen over de video (product/prijs eerder in beeld)",
   "wat_jij_doet": "Brief beoordelen en inplannen bij Design Agent"
  },
+ "2026-11-29-meta-roas-3-plan#076aa6b9": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "optimalisatie-event fase 1 beslissen"
+ },
+ "2026-11-29-meta-roas-3-plan#321915e9": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "toestemming regelen bij de UGC-sporter en eventuele clubs/sporters"
+ },
+ "2026-11-29-meta-roas-3-plan#3909a2c0": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Trustpilot 4,6 in ads gebruiken of niet beslissen"
+ },
+ "2026-11-29-meta-roas-3-plan#3f3b8f63": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "doeldefinitie ROAS 3 vaststellen"
+ },
+ "2026-11-29-meta-roas-3-plan#5d40b625": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "bestaande campagnes laten uitlopen of pauzeren beslissen"
+ },
+ "2026-11-29-meta-roas-3-plan#6bf383e0": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "meetpoorten G1-G6 technisch documenteren/voorbereiden in de vault",
+  "wat_jij_doet": "CAPI/consent/UTM-koppelingen in de live tools afronden en terugmelden"
+ },
+ "2026-11-29-meta-roas-3-plan#793d147f": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "kostprijs-, verzend-, pick- en betaalkosten aanleveren"
+ },
+ "2026-11-29-meta-roas-3-plan#79ff49d5": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "verzenddrempel en upsell beslissen (prijsbeleid van Lars)"
+ },
+ "2026-11-29-meta-roas-3-plan#b6cb6fbb": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "briefs C1-C8/R1-R2 uitwerken via de Design Agent",
+  "wat_jij_doet": "briefs goedkeuren en laten produceren"
+ },
+ "2026-11-29-meta-roas-3-plan#e4ace9b7": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "standaardaanbod en Verdubbel-actie beslissen"
+ },
+ "2026-11-29-meta-roas-3-plan#ed023e39": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "start en budget fase 1 beslissen"
+ },
+ "2026-11-29-meta-roas-3-plan#fac3ba1b": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "padel/tennis vs. voetbal/rugby in fase 2 beslissen"
+ },
+ "2026-11-29-roas-benchmarks-gripsokken#43e444c1": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "geen actie nodig, is al verwerkt als bronvermelding in het ROAS 3-plan"
+ },
+ "2026-11-30-bewezen-carrousel-slideshow-ads#251d959f": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "carrouseltest starten in Meta Ads Manager"
+ },
+ "2026-11-30-bewezen-carrousel-slideshow-ads#d25eb49f": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "carrouselconcept (productcarrousel vs. raadsel) beslissen"
+ },
+ "2026-11-30-bewezen-carrousel-slideshow-ads#d69d9288": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "carrouselplan herschrijven als productcarrousel met fotobrief via de Design Agent",
+  "wat_jij_doet": "fotobrief goedkeuren bij Lars"
+ },
+ "2026-11-30-bewezen-carrousel-slideshow-ads#ea3e6607": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "nieuwe poging tot webonderzoek in de Meta Ad Library naar carrousels &gt;30 dagen",
+  "wat_jij_doet": "resultaat beoordelen"
+ },
+ "2026-11-30-funnel-ga4-week-23-29-nov#1ff09516": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "data-analyse van de twee advertenties voorbereiden als advies",
+  "wat_jij_doet": "besluit nemen over aanpassen of pauzeren"
+ },
+ "2026-11-30-funnel-ga4-week-23-29-nov#54d7182e": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "shopify_draft_order uitsluiten en Shopify-cijfers los van GA4 verwerken in het routinescript",
+  "wat_jij_doet": "controleren en testen"
+ },
+ "2026-11-30-funnel-ga4-week-23-29-nov#5eccab86": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "budgetverschuiving na Performance Days beslissen"
+ },
+ "2026-11-30-funnel-ga4-week-23-29-nov#8d4f5e7f": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "conceptplanning voor de e-mailactie voorbereiden",
+  "wat_jij_doet": "plan goedkeuren en inplannen/versturen"
+ },
+ "2026-11-30-funnel-ga4-week-23-29-nov#b48f9d84": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "productpagina en ad-landingspagina's toetsen op de stap naar de winkelwagen en bevinding vastleggen",
+  "wat_jij_doet": "bevinding beoordelen"
+ },
+ "2026-11-30-funnel-ga4-week-23-29-nov#d76e61d3": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Consent Mode v2 in de Google &amp; YouTube-app zelf controleren"
+ },
+ "2026-11-30-reel-productfeatures-geschiedenis#03a6ea68": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "de vier redenen met label BEVESTIG beoordelen voor de opname"
+ },
+ "2026-11-30-reel-productfeatures-geschiedenis#7c26531e": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "omschrijving special cushioning bevestigen"
+ },
+ "2026-11-30-reel-productfeatures-geschiedenis#df3f8e88": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "vier featurereels opnemen en plaatsen"
+ },
+ "2026-11-30-reel-rugby-feiten-en-script#09f14d55": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "rugbyreel opnemen, monteren en plaatsen"
+ },
+ "2026-11-30-reel-rugby-feiten-en-script#33487e41": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "retentie/shares/reacties bekijken en beslissen over een serie"
+ },
+ "2026-11-30-reel-rugby-feiten-en-script#f95e52fd": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "rugbyclub regelen en toestemming spelers organiseren"
+ },
+ "2026-11-30-seo-conversietest-run-10#67dbe6c1": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "echte voorraadstatus bevestigen"
+ },
+ "2026-11-30-seo-conversietest-run-10#93560d39": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "aangeleverde collectiebeschrijving klaarzetten als concept in de vault",
+  "wat_jij_doet": "concept op de live collectiepagina plakken"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#0d67c6e6": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "minimale hoogte voor actie-hero's toevoegen in het testthema tegen CLS",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#0e821993": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "testthema 205822394695 beoordelen en gewijzigde bestanden live overnemen"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#52c6de73": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "conceptmerkpagina (wie/product/maten/prijzen/claim) voorbereiden in de vault",
+  "wat_jij_doet": "concept beoordelen en als pagina/llms.txt live zetten"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#87e915f6": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "Engelse conceptvertaling voorbereiden voor de 3 genoemde pagina's",
+  "wat_jij_doet": "concept beoordelen en live zetten"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#8ee66ee7": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "voorstel voor vergelijkingslijsten laten opstellen via de Partnership Agent",
+  "wat_jij_doet": "voorstel beoordelen en versturen"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#e0037be5": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "productfoto's in het testthema naar Shopify Bestanden verplaatsen met image_url/srcset",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#e60df34b": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "homepage-H1 in het testthema terugzetten naar de zoekwoordkop, actiekoppen als H2",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#eac7989d": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "talenvolgorde voor higripsportswear.com beslissen"
+ },
+ "2026-11-30-seo-geo-sitemap-audit#fd801c8a": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Polen/Roemenië in de verzendinstellingen van Shopify gelijktrekken"
+ },
+ "2026-11-30-seo-url-wissel-1-0-naar-2-0#111bc9e8": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "URL-structuur 1.0/2.0 beslissen"
+ },
+ "2026-11-30-seo-url-wissel-1-0-naar-2-0#4fdcfe64": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "ongebruikt snippet product-schema.liquid verwijderen in het werkthema",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-11-30-seo-url-wissel-1-0-naar-2-0#9f8f4fbe": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "redirectdoel van de oude URL's beslissen"
+ },
+ "2026-11-30-seo-url-wissel-1-0-naar-2-0#b0e8e57c": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "Search Console Links-export maken voor de 3 URL's",
+  "wat_jij_doet": "export beoordelen"
+ },
+ "2026-11-30-seo-url-wissel-1-0-naar-2-0#b5e6a419": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "onderzoeken en vastleggen of bundel-app/Verdubbel-actie op handle of product-ID werken",
+  "wat_jij_doet": "bevinding beoordelen"
+ },
+ "2026-11-30-seo-url-wissel-1-0-naar-2-0#ca7ff978": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "Ads Agent laten beoordelen of de live ads na de wissel juist landen",
+  "wat_jij_doet": "beoordeling afronden en ads zo nodig aanpassen"
+ },
+ "2026-11-30-seo-url-wissel-1-0-naar-2-0#d82670e0": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "nagaan en vastleggen waar de URL heen stuurt",
+  "wat_jij_doet": "bevinding beoordelen"
+ },
+ "2026-11-30-vault-review-opruimronde#0cfacbe7": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "thematabel bijwerken, oude thema-ID's vervangen door verwijzing, historie naar _archief",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#0f5ee05f": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten hoe de grote logs gesplitst worden"
+ },
+ "2026-11-30-vault-review-opruimronde#1791a87e": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten wie in het dashboard mag afvinken"
+ },
+ "2026-11-30-vault-review-opruimronde#1e125605": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "de 6 genoemde routinedocumenten gelijktrekken",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#2c0172ee": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten over output/, graphify-out/, .playwright-mcp/ en de Drive-map"
+ },
+ "2026-11-30-vault-review-opruimronde#353b07f4": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten waar generieke third-party skills horen"
+ },
+ "2026-11-30-vault-review-opruimronde#3c2016a8": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Partnership-verwijzingen bijwerken beslissen (akkoord Lars nodig)"
+ },
+ "2026-11-30-vault-review-opruimronde#3df3a060": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "onderzoeken waarom de zondag-opruiming de notities niet sorteerde en bevinding vastleggen",
+  "wat_jij_doet": "bevinding beoordelen"
+ },
+ "2026-11-30-vault-review-opruimronde#403b72c3": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "kapotte wikilinks herstellen of naar platte tekst omzetten",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#4af518bb": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "log.md en conceptstatussen beslissen"
+ },
+ "2026-11-30-vault-review-opruimronde#4c32426b": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten wat er gebeurt met 05_Partnership_Agent"
+ },
+ "2026-11-30-vault-review-opruimronde#4ce96e31": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "contactgegevens van derden uit de 3 genoemde bestanden verwijderen, alleen organisatienamen/totalen behouden",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#848eb861": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "30 dagen retour in ads toestaan of niet beslissen"
+ },
+ "2026-11-30-vault-review-opruimronde#84a6aedd": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "feitenbestand bijwerken beslissen"
+ },
+ "2026-11-30-vault-review-opruimronde#a33fdc4a": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "Ads-status gelijktrekken in de 4 genoemde bestanden",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#b019e729": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "klantenaantal in de 7 genoemde bestanden vervangen door verwijzing naar Feiten",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#b0447f8b": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "archiveren zodra het akkoord er is",
+  "wat_jij_doet": "eerst akkoord geven op het opruimvoorstel (Besluit d04387d4)"
+ },
+ "2026-11-30-vault-review-opruimronde#b808315d": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten welke oude versies naar Drive gaan en naar welke map"
+ },
+ "2026-11-30-vault-review-opruimronde#be3494e4": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Brand Core Performance Grip Socks 2.0 bijwerken beslissen"
+ },
+ "2026-11-30-vault-review-opruimronde#c757b092": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": ".gitignore-regel voor agenda.json naar het nieuwe pad aanpassen",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#cd93bd09": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "vault_nav.py aanpassen (themamap-notities niet als wees tellen, wezenlijst printen)",
+  "wat_jij_doet": "resultaat controleren en testen"
+ },
+ "2026-11-30-vault-review-opruimronde#d04387d4": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "akkoord geven op het opruimvoorstel of per soort aanpassen"
+ },
+ "2026-11-30-vault-review-opruimronde#d8f5db50": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "opschoning van verweesde id's in CONTROLE.json/UITVOERBAAR.json via acties.py voorbereiden",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#f2ceda08": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "rugby-accentkleur en sjabloon beslissen"
+ },
+ "2026-11-30-vault-review-opruimronde#f9cd1966": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "computerpaden in de 38 notities weghalen",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-vault-review-opruimronde#fa0bbef8": {
+  "beoordeeld": "2026-12-01",
+  "claude": "ja",
+  "wat_claude_doet": "Leerregels-Ads-Design markeren als vervangen, verwijzingen toevoegen, Performance Days-uitzondering archiveren",
+  "wat_jij_doet": "resultaat controleren"
+ },
+ "2026-11-30-weekoverzicht#09f6a538": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "structurele oplossing voor de notitie-bewaartermijn vaststellen"
+ },
+ "2026-11-30-weekoverzicht#5a5f008c": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "GA4-koppeling herstellen of vervangen beslissen"
+ },
+ "2026-11-30-weekoverzicht#70bf4114": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "early-access-pagina's op noindex zetten of een permanente meta description kiezen"
+ },
+ "2026-11-30-weekoverzicht#75b0fa53": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een Operations/Stafchef-sweep voor de resterende notities inplannen"
+ },
  "backlog#01dc4258": {
   "beoordeeld": "2026-09-26",
   "claude": "nee",
@@ -4595,6 +5123,12 @@
   "wat_claude_doet": "Conceptteksten voor verzendbeleid/retourbeleid/terugbetalingsbeleid en de oude policies-pagina's, gelijkgetrokken",
   "wat_jij_doet": "Teksten in Instellingen → Policies plakken en publiceren"
  },
+ "backlog#2d855719": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "identiteit van de voordelenpagina vastleggen"
+ },
  "backlog#2e5c5044": {
   "beoordeeld": "2026-11-10",
   "claude": "deels",
@@ -4630,6 +5164,12 @@
   "claude": "ja",
   "wat_claude_doet": "GA4/Shopify-data naast elkaar leggen en een advies voor de volgende CRO-test schrijven",
   "wat_jij_doet": "Advies beoordelen en de CRO-test plannen"
+ },
+ "backlog#442c0a41": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "conceptalt-teksten voor de 1.0-productfoto's voorbereiden in de vault",
+  "wat_jij_doet": "concept beoordelen en in Shopify doorvoeren"
  },
  "backlog#456f3072": {
   "beoordeeld": "2026-10-15",
@@ -4684,6 +5224,18 @@
   "claude": "ja",
   "wat_claude_doet": "Bouwt de verzenddrempel-balk (Liquid + CSS + vanilla JS, rekent mee per pack) in het testthema.",
   "wat_jij_doet": "Testthema bekijken en live publiceren."
+ },
+ "backlog#78ef046e": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "B2B-outreach weer aanzetten of niet beslissen"
+ },
+ "backlog#7dcb21a5": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "blog-SEO-stappenplan alsnog uitvoeren of niet beslissen"
  },
  "backlog#886d413d": {
   "beoordeeld": "2026-11-10",
@@ -4787,6 +5339,12 @@
   "wat_claude_doet": "Nieuwe titel/meta voor /pages/ontdek-jouw-sport voorbereiden in het testthema",
   "wat_jij_doet": "Controleren en live zetten"
  },
+ "backlog#c49417a5": {
+  "beoordeeld": "2026-12-01",
+  "claude": "deels",
+  "wat_claude_doet": "conceptcollectiebeschrijving met interne links en 3500+ voorbereiden in de vault",
+  "wat_jij_doet": "concept beoordelen en op de live collectiepagina plaatsen"
+ },
  "backlog#c51a9579": {
   "beoordeeld": "2026-10-20",
   "claude": "ja",
@@ -4823,11 +5381,23 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "Merchant API aanzetten in Google Cloud, de servicesleutel als lezer toevoegen in Merchant Center en het account-ID invullen in instellingen.json"
  },
+ "backlog#dbdea34f": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "voorraadbeleid beslissen"
+ },
  "backlog#df9a37ab": {
   "beoordeeld": "2026-11-10",
   "claude": "ja",
   "wat_claude_doet": "het waardebalk-blok overzetten naar het huidige testthema en koppelen aan templates/product.json",
   "wat_jij_doet": "beoordelen en eventueel live zetten"
+ },
+ "backlog#e39e7cc2": {
+  "beoordeeld": "2026-12-01",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "homepage-herontwerp beslissen"
  },
  "backlog#e920d0ff": {
   "beoordeeld": "2026-11-10",

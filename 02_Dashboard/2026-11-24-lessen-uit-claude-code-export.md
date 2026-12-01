@@ -29,7 +29,7 @@ Bron: export van 91 Claude Code-sessies (11-10 t/m 24-11-2026, 940 berichten van
 ## Acties
 - [ ] P1 · Besluit: mag Denzel uitvoerbaar werk (fix, push naar werkthema, kleine mailaanpassing) zelf in de hoofdsessie doen met de hoofdagent-skill geladen, zoals Claude Code /website-agent deed? Nu blijft dat bij één kaart voor de hoofdagent.
 - [ ] P2 · Besluit: kaartworkers mogen in unattended modus geen scripts/browser draaien en kunnen dus niet zelf een screenshot maken; ruimer zetten (alleen browser/Playwright) of zo laten?
-- [ ] P2 · Stafchef: leerregels uit de tabel hieronder bij de juiste agent vastleggen.
+- [x] P2 · Stafchef: leerregels uit de tabel hieronder bij de juiste agent vastleggen.
 - [ ] P3 · higrip-vault-skill (24 KB, laadt bij elke taak in alle profielen) op dezelfde manier inkorten.
 
 ## Bevindingen

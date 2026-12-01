@@ -39,7 +39,7 @@ Zoek gericht; lees dit niet in zijn geheel.
 
 - Ads: 36 notities
 - B2B-en-leveranciers: 2 notities
-- Growth-radar: 17 notities
+- Growth-radar: 21 notities
 - Onderzoek: 8 notities
 - Onderzoeksnotities (datum-id in de bestandsnaam): 25 notities
 - Routines: 16 notities

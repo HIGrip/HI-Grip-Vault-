@@ -24,6 +24,12 @@
 
 - 2026-11-30 | Campagnes (teammeeting): december = december sale 2+1 gratis, Tigo plant december zelf vol, dus geen ideeën voor december meer. Januari = teamorders bij de kernsporten; begin februari (eerste thuisinterland 6 feb, nog bevestigen) tot begin maart = rugby HÏ Grip Athletes rond de interlands, voor ouders en kinderen. Naar voren gehaald door Tigo op 30-11. Kies in die periodes waar het kan een invalshoek die bij de lopende campagne past, en herhaal de campagneconcepten niet. Plan: `04_Social_Agent/Strategie & Planning/2026-11-30 Campagneplan december tot maart.md`. | Tigo, 30-11-2026
 
+- 2026-11-30 | Zet soms ook een LinkedIn-idee in Buffer (`TITEL | LINKEDIN | DATUM`). Daar is de lange caption het belangrijkst; beeld mag een foto zijn. Smaak: announcements en updates (teamorder-announcement, statusupdate van de afgelopen periode, jaarafsluiting, video met een partner zoals de brandvideo met Confinz). Werkwijze: sectie LinkedIn in het promptbestand. | Tigo, 30-11-2026
+
+- 2026-11-30 | LinkedIn-posts gaan niet over de HÏ Grip Athletes. Houd LinkedIn bij zakelijke announcements en updates (teamorders, HÏ Grip Zakelijk, status, partners). | Tigo wees ONZE ATHLETES IN DE INTERLANDPERIODE af
+
+- 2026-11-30 | Callsheet altijd in tijdcodes, per blokje van 1 tot 3 seconden: `00:01 - 00:03 = wat er gebeurt, emotie en shot` (close shot, shot vanaf achter, establishing shot, heel dichtbij). Laatste regel: zwart scherm met tekst. Geen genummerde SHOT-lijst meer. | Tigo gaf het format van zijn kerstvideo als voorbeeld
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).
@@ -120,3 +126,15 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-11-30 | feedback | algemeen | 0 NAAR 100 PUSH-UPS: DAG 1 | REEL | 4 JAN | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0c3d8c95a904b42263254b)
 2026-11-30 | feedback | voetbal | WAAROM DRAGEN PROFS HUN SCHOENEN TE KLEIN? | REEL | 12 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0d252e9de6499d38914e6d)
 2026-11-30 | feedback | padel, tennis, voetbal | STORK TEST: WIE STAAT HET LANGST MET OGEN DICHT? | REEL | 18 DEC | verwijderen | Tigo: op zich leuk, maar niet goed genoeg (Buffer-ID 6b0d252e620ec5ec0a0750dc)
+2026-11-30 | linkedin | algemeen | BRANDVIDEO MET CONFINZ | LINKEDIN | 3 DEC | open | op verzoek van Tigo, voorbeeld van de LinkedIn-smaak (Buffer-ID 6b0dbc7299b03345df79c9e4)
+2026-11-30 | linkedin | algemeen | JAARAFSLUITING 2026 | LINKEDIN | 30 DEC | open | op verzoek van Tigo (Buffer-ID 6b0dbc72bde18dada2f5d334)
+2026-11-30 | linkedin | kernsporten | TEAMORDERS VOOR CLUBS | LINKEDIN | 7 JAN | open | op verzoek van Tigo, hoort bij de teamorder-campagne (Buffer-ID 6b0dbc73a7f4f73410f96456)
+2026-11-30 | linkedin | algemeen | STATUSUPDATE: WAAR STAAT HÏ GRIP NU? | LINKEDIN | 4 MRT | open | op verzoek van Tigo, vaste vorm ongeveer elk kwartaal (Buffer-ID 6b0dbc73bde18dada2f5d342)
+2026-11-30 | trend | algemeen | SPORTRECLAME IN MIJN SLAAPKAMER, €0 BUDGET | REEL | 6 JAN | open | op verzoek van Tigo uitgewerkt uit twee voorbeeldvideo's van de trend "grote sportreclame nagemaakt in mijn kamer" (BTS-hook, filmisch met letterbox, gear aantrekken, trainen in de kamer, eindkaart); geen merknaam van anderen in beeld; vervangt het lege idee NIKE AD IN SLAAPKAMER NAMAKEN (Buffer-ID 6b0dd11b66af86222e3aca0c)
+2026-11-30 | linkedin | rugby | ONZE ATHLETES IN DE INTERLANDPERIODE | LINKEDIN | 2 FEB | open | op verzoek van Tigo, LinkedIn-opener van de athlete-fase met uitnodiging aan jeugdclubs; de LinkedIn-plek voor begin februari is hiermee gevuld (Buffer-ID 6b0dd3a8ce32cd8df0092af3)
+2026-11-30 | feedback | rugby | ONZE ATHLETES IN DE INTERLANDPERIODE | LINKEDIN | 2 FEB | verwijderen | Tigo: moet niet over de HÏ Grip Athletes gaan (Buffer-ID 6b0dd3a8ce32cd8df0092af3)
+2026-11-30 | linkedin | kernsporten | DE HELE CLUB OP HÏ GRIP, MET EIGEN LOGO | LINKEDIN | 2 FEB | open | vervangt het athlete-idee; afsluiter van de teamorders, stap naar HÏ Grip Zakelijk (Buffer-ID 6b0dd470160e927b475e7426)
+2026-11-30 | linkedin | kernsporten | WAT HET ONDERZOEK ECHT ZEGT OVER GRIPSOKKEN | LINKEDIN | 20 JAN | open | op verzoek van Tigo, eerlijke uitleg van de bronnen (Apps 2022, IJKHE 2023, Friedl 2023 gemengd) (Buffer-ID 6b0dd598fc9392da099439a6)
+2026-11-30 | linkedin | algemeen | DRIE FOUNDERS, DRIE ROLLEN: WIE ZIT ER ACHTER HÏ GRIP? | LINKEDIN | 10 FEB | open | op verzoek van Tigo, teamintro met rollen uit het feitenbestand (Buffer-ID 6b0dd59980af68f52006b161)
+2026-11-30 | linkedin | algemeen | WORD VERKOOPPUNT VAN HÏ GRIP | LINKEDIN | 17 FEB | open | op verzoek van Tigo, retail-oproep via HÏ Grip Zakelijk (Buffer-ID 6b0dd5996084c88a872f2b1b)
+2026-11-30 | trend | algemeen | SPORTRECLAME IN MIJN SLAAPKAMER, €0 BUDGET | REEL | 6 JAN | open | opnieuw gemaakt met callsheet in tijdcodes op verzoek van Tigo; vorige versie (6b0dd11b66af86222e3aca0c) mag weg (Buffer-ID 6b0dd5d06084c88a872f2fd4)

@@ -1,12 +1,12 @@
 ---
 type: kennis
 gebied: brand-core
-bijgewerkt: 2026-10-20
+bijgewerkt: 2026-11-30
 ---
 
 # Strategische Keuzes — HÏ Grip
 
-> De marketingstrategie van HÏ Grip: uitgangspunt, tactiek en uitvoering. **Bron (leidend sinds 30-9-2026):** Canva-document *MERK & STRATEGIE — HÏ Grip*, deel 3 (hoofdstuk 12): https://canva.link/a48n60z2ay1g7bp. Voor missie en visie: zie [[Brand Identity Overview]]. Voor de doelgroep: zie [[Doelgroep & Persona's]].
+> De marketingstrategie van HÏ Grip: uitgangspunt, tactiek en uitvoering. **Bron (leidend sinds 30-9-2026):** Canva-document *MERK & STRATEGIE — HÏ Grip*, deel 3 (hoofdstuk 12): https://canva.link/a48n60z2ay1g7bp. Laatste export (30-11-2026): `00_Brand_Core/MERK & STRATEGIE - HÏ Grip.pdf`. Voor missie en visie: zie [[Brand Identity Overview]]. Voor de doelgroep: zie [[Doelgroep & Persona's]].
 
 ---
 
@@ -14,12 +14,31 @@ bijgewerkt: 2026-10-20
 
 > **HÏ GRIP ONTWIKKELT EN LEVERT TECHNISCH HOOGWAARDIGE PERFORMANCE SPORTSWEAR DIE PRESTATIEGERICHTE SPORTERS EMOTIONEEL EN FUNCTIONEEL EEN EXTRA EDGE GEEFT, DOOR INNOVATIE, COMFORT EN VERTROUWEN VOORTDUREND TE COMBINEREN.**
 
-### Hoe de sporter bij HÏ Grip uitkomt
+### Merkgevoel in de praktijk
 
 - **95 / 5:** 95% van de sporters zoekt niet actief, maar is er voor de langere termijn; 5% zoekt wel actief. Merkbekendheid bouwen we dus voor de 95%, vindbaarheid (SEO, marketplaces) voor de 5%.
-- **Trigger:** angst om te verliezen. Die komt terug in heel veel momenten, vooral de belangrijke (een wedstrijd, een toernooi, een selectie).
-- **Category entry point (het rijdende karretje):** *"Ik wil een edge hebben."* De vraag die elke uiting beantwoordt: waarom is HÏ Grip die edge?
-- **Distinctive brand assets:** de elementen waaraan sporters ons direct herkennen en die merkgevoel in de praktijk brengen (embleem, kleuren, Poppins, headlines, zie [[Logo & Kleurenpalet]] en [[Design Elementen]]).
+- **Trigger:** wat zet iemand aan het denken?
+- **Category entry point (het rijdende karretje):** in welke situatie ontstaat de behoefte aan de productcategorie, en wat maakt dat HÏ Grip op dat moment de waarde invult?
+- **Werkwijze:** klanten benaderen met de vraag "wat waardeer je het meest aan HÏ Grip?". Daarna kiezen we welke kant we als merk op gaan, en die laten we overal terugkomen (distinctive brand assets).
+
+> [!warning] Nog open (versie 30-11-2026)
+> Het Canva-document zet trigger en entry point weer open. De eerdere invulling ("angst om te verliezen" als trigger, *"ik wil een edge hebben"* als entry point) is één van de richtingen, geen vastgestelde keuze meer. Richtingen waar we op kunnen gaan:
+> - Waardering van sporters
+> - Comfort
+> - Doorzetter / alles geven: we moeten bij alle doorzetters te zien zijn
+> - Iets nieuws = jezelf goed voelen, dus vertrouwen
+> - Angst om te verliezen
+
+### Distinctive brand assets
+
+De elementen waaraan sporters ons direct moeten herkennen:
+
+- **"Ga door waar anderen stoppen."**
+- **Sportswear van 110%**
+- **De drie founders:** Timo, Lars en Tigo
+- **De HÏ Grip sporter** ([[Doelgroep & Persona's]])
+
+De visuele herkenning (embleem, kleuren, Poppins, headlines) staat in [[Logo & Kleurenpalet]] en [[Design Elementen]].
 
 ### Tactiek — de brug tussen de strategie en de doelgroep: wie doet wat
 
@@ -43,9 +62,9 @@ Onze eigen kanalen. De webshop zorgt dat sporters ons vinden op het moment dat z
 | | SEO / site | E-mail |
 |---|---|---|
 | **Waarom dit kanaal** | SEO maakt HÏ Grip autoritair en vertrouwd. De webshop is het fundament onder alle kanalen: ads, social, flyers en vouchers landen op higrip.nl. | E-mail zorgt voor recurring revenue. |
-| **Wat doen ze / moments of truth** | Mensen die op zoek zijn naar iets nieuws gaan googelen. | Kortingscodes, early access en campagnes. |
-| **Welke waarde leveren we** | Technisch en sportief aantrekkelijk; de funnel moet vlekkeloos zijn. SEO moet aansluiten op het focussegment. | Eerst feedback geven, dan krijgen klanten korting. |
-| **Hoofd-KPI** | Aantal Google-bezoekers · percentage dat op een vervolgpagina klikt | CTR van mail naar site |
+| **Wat doen ze / moments of truth** | Mensen die op zoek zijn naar iets nieuws gaan googelen. | Terugkomen en kopen. |
+| **Welke waarde leveren we** | Technisch en sportief aantrekkelijk; de funnel moet vlekkeloos zijn. SEO moet aansluiten op het focussegment. | Eerst feedback geven, dan krijgen klanten korting. Kortingscodes, early access en campagnes. |
+| **Hoofd-KPI** | Webshop: percentage dat op een vervolgpagina klikt · SEO: aantal Google-bezoekers | CTR van mail naar site |
 
 **Voor nu:**
 - **SEO:** eerst de technische fouten eruit, dan bouwen.
@@ -68,26 +87,37 @@ Hier ziet een sporter HÏ Grip voor het eerst, online en op straat. Content bouw
 | **Meta ads** | Zichtbaarheid, informatie en conversie | Educatie en features | CTR |
 | **Guerilla** | Zichtbaarheid en merkidentiteit | Amusement waarin ons merk voorkomt | Views en shares, en of het geslaagd is |
 
-**Doel 2031:** door de mix van influencers, ads, guerilla-series en organische content is **@higrip.nl** een bekend en gewaardeerd account met een grote community (Performance Academy), veel volgers met hoge engagement en een hoge conversie. We plaatsen hoogwaardige content die uitstraalt waar HÏ Grip voor staat: innovatie, doorzetten, jong sportmerk, altijd op zoek naar iets beters.
+**Doel 2031:** door de mix van influencers, ads, guerilla-series en organische content is **@higrip.nl** een bekend en gewaardeerd account met een grote community (Performance Academy), veel volgers met hoge engagement en een hoge conversie. We plaatsen hoogwaardige content die uitstraalt waar HÏ Grip voor staat: innovatie, doorzetten, jong sportmerk, altijd op zoek naar iets beters. In elke post en story blijft de sfeer persoonlijk, doorzettend en presterend.
+
+Tegen die tijd draaien er meerdere accounts, één per afdeling. **Ambitie, deze accounts bestaan nog niet** (bestaande handles: alleen [[Feiten & Actuele Staat]]):
+
+| Account (plan 2031) | Inhoud |
+|---|---|
+| @higrip.nl | NL-kanaal |
+| @higripsportswear | Algemeen sportswear |
+| @higrippadel | Padelcontent |
+| @higripfootball | Voetbalcontent |
+| @higriprugby | Rugbycontent |
+| @higriptennis | Tenniscontent |
 
 ### Organisch — het merk bouwen via @higrip.nl
 
-Het hoofdkanaal van de socials; de community komt hier. Persoonlijke content en storytelling-video's op TikTok en Meta: dit is trending, kijkt goed weg en vertaalt de identiteit van een jong en doorzettend merk in content. **HÏ LIGHTS OF THE WEEK** is de vaste founders-journey-serie, met daaromheen series, campagnes en announcements. Content van andere kanalen komt hier ook (gedeelde influencer-posts, guerilla-series). LinkedIn is simpel: zakelijke onderwerpen.
+Het hoofdkanaal van de socials; de community komt hier. Persoonlijke content en storytelling-video's op TikTok en Meta: dit is trending, kijkt goed weg en vertaalt de identiteit van een jong en doorzettend merk in content. **HÏ LIGHTS OF THE WEEK** is de vaste founders-journey-serie, met daaromheen series, challenges, campagnes en announcements. Performance-content komt voort uit agency-video's en video's die we zelf maken. LinkedIn is simpel: zakelijke onderwerpen.
 
 **Drie typen content:** persoonlijke content · performance-content · announcement-content. Elk type speelt in op een fase van de funnel:
 
 | Funnelfase | Wat de sporter doet |
 |---|---|
-| **Top** (ontdekken) | Ziet ons voor het eerst, scrolt weer door. |
-| **Mid** (overwegen) | Raakt overtuigd om ons te volgen, gaat over ons nadenken. |
-| **End** (revenue) | Gaat naar onze site, gaat binnenkort bestellen. |
+| **TOFU** (ontdekken) | Ziet ons voor het eerst, scrolt weer door. |
+| **MOFU** (overwegen) | Raakt overtuigd om ons te volgen, gaat over ons nadenken. |
+| **BOFU** (revenue) | Gaat naar onze site, gaat binnenkort bestellen. |
 
 **Structuur van @higrip.nl**
 
 | Platform | Organische planning |
 |---|---|
-| **Meta** | HÏ LIGHTS OF THE WEEK · gedeelde influencer-posts · persoonlijke story's · productcampagnes · (guerilla-)series · performance pics / vids · story's met Trustpilot, zakelijk en e-mail |
-| **TikTok** | HÏ LIGHTS OF THE WEEK · productcampagnes · (guerilla-)series · persoonlijke story's · performance pics / vids · trending, topics, "if you're" |
+| **Meta** | HÏ LIGHTS OF THE WEEK · gedeelde influencer-posts · persoonlijke story's · productcampagnes · trending, series, challenges · performance pics / vids · story's met Trustpilot, zakelijk en e-mail |
+| **TikTok** | HÏ LIGHTS OF THE WEEK · productcampagnes · persoonlijke story's · performance pics / vids · trending, series, challenges |
 | **LinkedIn** | Zakelijke announcements · productcampagnes · statusposts |
 
 | Format | Platform | Wat |
@@ -95,9 +125,8 @@ Het hoofdkanaal van de socials; de community komt hier. Persoonlijke content en 
 | **HÏ LIGHTS OF THE WEEK** | Meta / TikTok | De beste momenten en prestaties van de week. |
 | **Gedeelde influencer-content** | Meta | Influencers delen content die ook op ons account komt te staan. |
 | **(Product)campagnes** | Meta / TikTok | Productlaunches en campagnes die iets aankondigen. |
-| **(Guerilla-)series** | Meta / TikTok | Creatieve en authentieke series die onze community blijven boeien. |
+| **Trending, series, challenges** | Meta / TikTok | Inspelen op trends, "if you're"-video's, series en greenscreen-topics die aansluiten bij onze doelgroep. |
 | **Persoonlijke story's** | Meta / TikTok | Echte verhalen, behind the scenes van onze momenten. |
-| **Trending, topics, "if you're"** | TikTok | Inspelen op trends, "if you're"-video's en greenscreen-topics die aansluiten bij onze doelgroep. |
 | **Trustpilot, B2B & mail** | Story | Reviews van onze community, "HÏ Grip bij jou op locatie?" en "Join de Performance Academy". |
 
 Beheren en ideeën: **Buffer**.
@@ -140,10 +169,11 @@ Eén deal bereikt een hele club of een hele winkel. We bellen, mailen en present
 
 **De zakelijke pipeline — elke stap in het CRM:** lead → kennismaking → sample → offerte → order → herhaalorder.
 
+**Waarom dit kanaal:** grote volumes · vertrouwen en social proof · zichtbaarheid · validatie.
+
 | | Retail | Sportclubs |
 |---|---|---|
-| **Waarom dit kanaal** | Validatie · grote volumes | Zichtbaarheid · vertrouwen en social proof |
-| **Welke waarde leveren we** | Innovatieve features · goede prijs-kwaliteitverhouding | Vervullen van de vraag van leden naar gripsokken · personaliseren en uniformiteit |
+| **Welke waarde leveren we** | Goede prijs-kwaliteitverhouding · innovatieve features | Personaliseren en uniformiteit · vervullen van de vraag van leden naar gripsokken |
 | **Hoofd-KPI** | Orders, omzet en aantal positieve leads voor validatie | Orders, omzet en aantal positieve leads voor validatie |
 
 **Tactiek bij benadering**
@@ -163,11 +193,11 @@ Niet elke sporter komt naar higrip.nl. Op bol.com kopen ze waar ze al een accoun
 | | bol.com | TikTok Shop |
 |---|---|---|
 | **Waarom dit kanaal** | Bol doet marketing voor je · vertrouwd platform en toegang tot honderdduizenden sporters | Groeiend platform waar we vroeg bij kunnen zijn, gemakkelijk toegang tot creators · toegang tot honderdduizenden sporters |
-| **Welke waarde leveren we** | Hoge kwaliteit · bundels en kortingen · goede prijs-kwaliteitverhouding | We zijn een van de eerste sportmerken met grip socks op TikTok Shop |
+| **Welke waarde leveren we** | Hoge kwaliteit · bundels en kortingen | We zijn een van de eerste sportmerken met grip socks op TikTok Shop · goede prijs-kwaliteitverhouding |
 | **Hoofd-KPI** | Aantal orders | Aantal orders en het aantal creators dat het product promoot |
 
 **Voor nu:**
-- **bol.com:** eerst de technische fouten eruit, daarna bol-SEO optimaliseren.
+- **bol.com:** eerst de technische fouten eruit, daarna bol-SEO optimaliseren met trucjes.
 - **TikTok Shop:** live gaan en de mogelijkheden testen.
 
 Productnamen op marketplaces volgen de webshop (zie [[Brand Voice & Tone of Voice]]).
@@ -208,7 +238,7 @@ We bouwen aan de Performance Academy door persoonlijke organische content te pla
 
 We testen met al onze kanalen op drie kernsporten (**tennis/padel, voetbal, rugby**), kiezen er één, en bouwen vanuit daar de komende jaren naar nieuwe sporten, landen en producten. Aan andere sporten besteden we zo min mogelijk resources. Volledig: [[Beachhead Strategie]].
 
-**Volgorde van inzet per kernsport:** influencers > ads > organisaties > retail.
+**Voor nu:** bij tennis/padel en voetbal pakken Timo en Tigo retailers en clubs op en Lars de influencers. Bij rugby is de volgorde van inzet: influencers > ads > organisaties > retail.
 
 ---
 

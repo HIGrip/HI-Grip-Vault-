@@ -8,7 +8,7 @@
 |---|---|
 | **Feiten** (prijzen, handles, URL's, ID's, verzending, claims) | `00_Brand_Core/Feiten & Actuele Staat.md`. **Lees dit eerst.** Zet feiten nooit in een prompt. |
 | Productwaarheid 2.0 (maten, EAN, B2B-prijzen) | `00_Brand_Core/Performance Grip Socks 2.0.md` |
-| Merk en strategie (verhaal, stem, kleuren, design, kanalen) | **Leidend: Canva-document *MERK & STRATEGIE — HÏ Grip*** (https://canva.link/a48n60z2ay1g7bp). Uitgewerkt in `00_Brand_Core/`; begin bij `Home.md`. |
+| Merk en strategie (verhaal, stem, kleuren, design, kanalen) | **Leidend: Canva-document *MERK & STRATEGIE — HÏ Grip*** (https://canva.link/a48n60z2ay1g7bp; laatste PDF-export in `00_Brand_Core/MERK & STRATEGIE - HÏ Grip.pdf`). Uitgewerkt in `00_Brand_Core/`; begin bij `Home.md`. |
 | Onderzoek (alle routines + losse onderzoeken) | `02_Dashboard/`. De procedure staat in `02_Dashboard/_build/PROCEDURE.md`. |
 | Ads maken of beoordelen (bewezen formats, beoordelingskaart) | `04_Social_Agent/Visuele Productie/Ads Bouwboek — bewezen elementen.md` |
 | Acties (één backlog) | `02_Dashboard/_backlog/ACTIEBACKLOG.md` |

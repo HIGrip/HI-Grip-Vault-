@@ -1,14 +1,14 @@
 ---
 type: kennis
 gebied: brand-core
-bijgewerkt: 2026-10-20
+bijgewerkt: 2026-11-30
 ---
 
 # Brand Identity Overview — HÏ Grip
 
 > Centrale bron voor oerverhaal, filosofie, missie, visie, kernwaarden, waarden en de pitch. Alle andere bestanden linken hier naartoe; dit is de enige plek waar deze informatie staat.
 >
-> **Bron (leidend sinds 30-9-2026):** Canva-document *MERK & STRATEGIE — HÏ Grip* (36 pagina's, hoofdstuk 01–02): https://canva.link/a48n60z2ay1g7bp. Spreekt iets in de vault dit document tegen, dan wint het Canva-document.
+> **Bron (leidend sinds 30-9-2026):** Canva-document *MERK & STRATEGIE — HÏ Grip* (hoofdstuk 01–02): https://canva.link/a48n60z2ay1g7bp. Laatste export (30-11-2026, 35 pagina's): `00_Brand_Core/MERK & STRATEGIE - HÏ Grip.pdf`. Spreekt iets in de vault dit document tegen, dan wint het Canva-document.
 
 ---
 
@@ -16,8 +16,8 @@ bijgewerkt: 2026-10-20
 
 1. **We zijn gestart vanuit de passie voor sporten en presteren.** We hebben altijd al ons eigen pad moeten graven en geven nooit op.
 2. **We geloven dat sportswear nooit een obstakel mag zijn voor presteren.**
-3. **We geloven in de toekomst.** We geloven in impact maken. We geloven in een vitaal en gezond Nederland. We geloven in doorzetten.
-4. **Je sportkleding is het fundament van presteren**, waarop spelers kunnen bouwen en een extra zetje krijgen.
+3. **Je sportkleding is het fundament van presteren**, waarop spelers kunnen bouwen en een extra zetje krijgen.
+4. **We geloven in de toekomst.** We geloven in impact maken. We geloven in een vitaal en gezond Nederland. We geloven in doorzetten.
 
 ### Filosofie
 
@@ -65,9 +65,9 @@ HÏ Grip maakt sportswear het fundament van performance. We ontwikkelen technisc
 | # | Pijler | Inhoud |
 |---|---|---|
 | 01 | **Ons geloof** | Sportswear mag nooit een obstakel zijn voor presteren. Het moet het fundament zijn waarop iedere sporter kan bouwen om het maximale uit zichzelf te halen. Daarom ontwikkelen we sportswear die verder gaat dan wat er al is: technisch, comfortabel en innovatief, zodat sporters kunnen doorgaan waar anderen stoppen en hun eigen grenzen kunnen verleggen. |
-| 02 | **Maatschappelijke impact** | We investeren in maatschappelijke sportinitiatieven. We willen kinderen, tieners en studenten verbinden door sport en bijdragen aan een toekomst waarin toegang tot sport, bewegen, presteren, vitaliteit en gezond leven vanzelfsprekend onderdeel zijn van het dagelijks leven. |
-| 03 | **Meervoudige waarde** | Team HÏ Grip creëert meervoudige waarde door verantwoord te produceren, transparant te communiceren en langdurige samenwerkingen op te bouwen met atleten, leveranciers, clubs, scholen en universiteiten. Onze producten worden continu ontwikkeld en wetenschappelijk getest, terwijl we samen met onze partners blijven zoeken naar wat beter kan. |
-| 04 | **Team & cultuur** | Binnen Team HÏ Grip bouwen we aan een veilige, hands-on cultuur waarin mensen zich verbonden voelen, verantwoordelijk initiatief nemen en samen vooruitgaan. We hebben een toekomstbestendige bedrijfsstructuur waarin eerlijkheid, innovatie en teamgeest centraal staan. |
+| 02 | **Meervoudige waarde** | Team HÏ Grip creëert meervoudige waarde door verantwoord te produceren, transparant te communiceren en langdurige samenwerkingen op te bouwen met atleten, leveranciers, clubs, scholen en universiteiten. Onze producten worden continu ontwikkeld en wetenschappelijk getest, terwijl we samen met onze partners blijven zoeken naar wat beter kan. |
+| 03 | **Maatschappelijke impact** | We investeren in maatschappelijke sportinitiatieven. We willen kinderen, tieners en studenten verbinden door sport en bijdragen aan een toekomst waarin toegang tot sport, bewegen, presteren, vitaliteit en gezond leven vanzelfsprekend onderdeel zijn van het dagelijks leven. |
+| 04 | **Team & cultuur** | Binnen Team HÏ Grip bouwen we aan een veilige, hands-on cultuur waarin mensen zich verbonden voelen, verantwoordelijk initiatief nemen en samen vooruitgaan. We hebben een toekomstbestendige bedrijfsstructuur waarin eerlijkheid, innovatie en teamgeest centraal staan. We doen het met z'n allen. We zijn er voor elkaar. |
 
 ### De vier ambities
 
@@ -76,7 +76,7 @@ HÏ Grip maakt sportswear het fundament van performance. We ontwikkelen technisc
 | 01 | **Performance Academy** | Eigen HÏ Grip sportevents, meebeslissen over nieuwe producten en toegang tot ons educatieve sportplatform met workouts en tips. Uitwerking: [[Strategische Keuzes]] (community). |
 | 02 | **Onderwijs & impact** | Samenwerken met universiteiten en onderwijsinstellingen: maatschappelijke impact en wetenschappelijk bewezen vooruitgang. |
 | 03 | **Kwaliteitsassortiment** | Hoogwaardig assortiment met de beste prijs-kwaliteitverhouding. Ook gepersonaliseerd voor clubs en beschikbaar bij de grootste retailers in Europa. |
-| 04 | **Eigen R&D-team** | Altijd de focus op innovatie en vernieuwing door ons eigen R&D-team. Als onderdeel van de **HÏ Grip Performance Campus**, waar ook onze office is met gym, magazijn en spa. |
+| 04 | **Eigen R&D-team** | Altijd de focus op innovatie en vernieuwing door ons eigen R&D-team. Met ook ons eigen contentteam gaat de merkbeleving next level. Dit alles heeft één HQ: de **HÏ Grip Performance Campus**, waar ook onze office is met faciliteiten. |
 
 ---
 

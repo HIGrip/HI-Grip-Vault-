@@ -1,7 +1,7 @@
 ---
 type: kennis
 gebied: brand-core
-bijgewerkt: 2026-10-01
+bijgewerkt: 2026-11-30
 ---
 	
 # Doelgroep & Persona's — HÏ Grip
@@ -24,7 +24,7 @@ Onze doelgroep is **de prestatiegerichte sporter**. Omdat die sporter in allerle
 | Serieus als het erop aankomt | Self-improvement |
 | Vaste routine | Doorzetter |
 | Eigenwijs | Uiterlijk |
-| Altijd op zoek naar iets nieuws, naar iets beters | |
+| Altijd op zoek naar iets nieuws, naar iets beters | Harde werker |
 
 Aanvullend uit het merkhoofdstuk (hoe ziet de HÏ Grip sporter eruit?): **op zoek naar een edge**, houdt van **producten die een stap extra geven**, en wil **gezien worden**.
 

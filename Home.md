@@ -7,7 +7,7 @@ bijgewerkt: 2026-10-25
 
 Bron van waarheid voor kennis. Open eerst de map-index die bij je taak past; lees daarna alleen de notitie die je nodig hebt. Feiten (prijzen, handles, claims): alleen [[Feiten & Actuele Staat]].
 
-Leidend voor merk en strategie: Canva *MERK & STRATEGIE — HÏ Grip* (30-9-2026): https://canva.link/a48n60z2ay1g7bp. Spreekt de vault dit tegen, dan wint Canva.
+Leidend voor merk en strategie: Canva *MERK & STRATEGIE — HÏ Grip* (30-9-2026): https://canva.link/a48n60z2ay1g7bp. Laatste PDF-export (30-11-2026): `00_Brand_Core/MERK & STRATEGIE - HÏ Grip.pdf`. Spreekt de vault dit tegen, dan wint Canva.
 
 ## De 10 blokken
 

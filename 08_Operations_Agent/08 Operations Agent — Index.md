@@ -39,6 +39,8 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-11-24]]
 
 ### _archief
+- [[Agent Werk & Kwaliteit Overzicht — archief tot 2026-11-01]]
+- [[Feedback & Iteratie Log — archief tot 2026-10-06]]
 - [[Stappenplan — Verdere Bouw (Claude Code-tijd)]]
 
 > Map: [[Home]]

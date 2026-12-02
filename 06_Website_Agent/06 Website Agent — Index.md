@@ -206,4 +206,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Technische Procedures]]
 - [[Update Log]]
 
+### Technisch/_archief
+- [[Update Log — archief tot 2026-10-26]]
+
 > Map: [[Home]]

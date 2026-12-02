@@ -6,7 +6,7 @@ bijgewerkt: 2026-10-12
 
 # Muziek & Licenties — HÏ Grip
 
-> Spotify-playlists per content type. Voor de muziekstijlen en audio-identiteit: zie [[Brand Symbolen]].
+> Spotify-playlists per content type. **Welke bestanden we per contenttype nodig hebben en hoe de agent kiest: [[Boodschappenlijst audio en beeld per contenttype]].** Voor de muziekstijlen en audio-identiteit: zie [[Brand Symbolen]].
 
 ---
 

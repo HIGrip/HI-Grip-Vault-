@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P2
 samenvatting: "Team HÏ Grip beoordeelde 22 eigen feed-ads. De psychologie-winnaars zijn in beide sporten dezelfde vijf formats: checklist, kleedkamerbord, founderbrief, chat met probleem en oplossing, en vergelijking. De visuele winnaars bij voetbal staan allemaal op een echte shootfoto, met bewegingscontrast (voetbal 9) als topper; rugby blijft zonder eigen foto's op prima. De ontleding staat als Ads Bouwboek in 04_Social_Agent, met formats, maten, anti-patronen, een beoordelingskaart en hypothesen per maatstaf. Het bouwboek is gekoppeld aan de Ads Agent, de Content Maker, Content-QA, de leerregels en de vault-CLAUDE.md. Geen van de 22 ads heeft gedraaid, dus alles is team-oordeel tot er Meta-data is."
-gerelateerd: [2026-11-16-ads-funnel-trio-rugby-voetbal, 2026-11-15-ads-campagne-zes-foto-ads-merkstijl, 2026-11-15-ads-tien-losse-ads-rugby-voetbal]
+gerelateerd: [2026-11-16-ads-funnel-trio-rugby-voetbal, 2026-11-15-ads-campagne-zes-foto-ads-merkstijl, 2026-11-15-ads-tien-losse-ads-rugby-voetbal, 2026-12-02-meta-ads-winnaars-en-video-opzet]
 vervangt: []
 bronbestand: "C:\\Users\\Test\\Werk\\HI-Grip-Vault-\\04_Social_Agent\\Visuele Productie\\Ads Bouwboek — bewezen elementen.md"
 deadline: ""

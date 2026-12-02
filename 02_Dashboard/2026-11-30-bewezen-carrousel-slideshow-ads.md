@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P2
 samenvatting: "De carrousels met gepubliceerde resultaten zijn bijna allemaal productcarrousels: elke kaart één product of keuze, zelfde sjabloon, duidelijke prijs en een eigen link; een verhaal- of raadselcarrousel heeft geen bewijs. Voor HÏ Grip betekent dat een carrousel per sport (of per pack) met de 3-pack-prijs op elke kaart, getest naast een video in dezelfde set, en niet het raadselconcept uit het eerste plan."
-gerelateerd: [2026-11-29-meta-roas-3-plan, 2026-11-16-ad-library-creatieve-analyse]
+gerelateerd: [2026-11-29-meta-roas-3-plan, 2026-11-16-ad-library-creatieve-analyse, 2026-12-02-meta-ads-winnaars-en-video-opzet]
 vervangt: []
 bronbestand: ""
 deadline: ""

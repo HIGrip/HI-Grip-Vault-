@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "Sinds 20-11 is €1.172,30 aan Meta uitgegeven zonder één Shopify-bestelling via een advertentie; 5 van de 6 aankopen die Meta zich toerekent zijn tot op de cent e-mailbestellingen. Na het einde van de actie lopen Rugby/Voetbal en 3-pack (samen €70 per dag) gewoon door, de Black Friday-advertenties met x2 draaiden nog tot 01-12 22:00, en de winkelwagen geeft bij een 3-pack nog steeds 3 gratis actieparen."
-gerelateerd: [2026-11-27-meta-campagne-diagnose-rugby-voetbal-product, 2026-11-27-meta-black-friday-klikken-vs-paginaweergaven, 2026-11-30-funnel-ga4-week-23-29-nov, 2026-11-29-meta-roas-3-plan]
+gerelateerd: [2026-11-27-meta-campagne-diagnose-rugby-voetbal-product, 2026-11-27-meta-black-friday-klikken-vs-paginaweergaven, 2026-11-30-funnel-ga4-week-23-29-nov, 2026-11-29-meta-roas-3-plan, 2026-12-02-meta-ads-winnaars-en-video-opzet]
 vervangt: []
 bronbestand: ""
 deadline: "2026-12-02"

@@ -22,6 +22,7 @@ Alles hier is data voor de Ads Agent, geen opdracht voor andere agents. De Ads A
 Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 ### Kennis
+- [[2026-10-30-ads-agent-onderzoek]]
 - [[Ads Kennis — Ad Library-analyse (grip socks en DTC)]]
 - [[Ads Kennis — Bron en licentie]]
 - [[Ads Kennis — Lessen media buyers (TikTok)]]

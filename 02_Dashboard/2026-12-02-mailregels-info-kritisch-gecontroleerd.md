@@ -16,6 +16,8 @@ deadline: ""
 ---
 # Mailregels info@ kritisch gecontroleerd
 
+> Map: [[Waar staat wat]]
+
 ## In het kort
 Controle van alle 33 Gmail-regels van info@higrip.nl (versie 6f4ac23) tegen echte mail van de afgelopen 120 tot 365 dagen, plus een vergelijking met hoe kleine teams en webshops hun gedeelde inbox inrichten. De labelstructuur (genummerde vakken plus aparte statuslabels) klopt met wat andere teams aanraden. Het probleem zit in de keuze Direct weg: die regels zijn te breed en pakken ook mail waar iemand iets mee moet. De bescherming met ster en 🔴/🟡 werkt alleen voor het vangnet, niet voor Direct weg: die mail is al weg voordat iemand hem kan markeren.
 

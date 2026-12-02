@@ -1,7 +1,7 @@
 ---
 id: 2026-12-02-vault-review-onderhoudsbeurt
 titel: "Vault-onderhoudsbeurt 2 december 2026 — wat is gedaan, wat Lars moet beslissen"
-kerntitel: "Vault op orde: 16 notities herplaatst, 3 logs gesplitst, links hersteld; 6 besluiten voor Lars"
+kerntitel: "Vault op orde: 16 notities herplaatst, 3 logs gesplitst, 6 besluiten voor Lars"
 datum: 2026-12-02
 bron: los
 routine: ""
@@ -27,11 +27,11 @@ Opdracht van Lars (2-12-2026): de vault nalopen, genoeg mapjes?, weer helemaal t
 
 - **0** · `vault_nav.py --dry-run` wijzigingen na afloop · was 5
 - **43** · kapotte wikilink-doelen · was 47 (verwijzingen 146 → 128), geen enkel nieuw doel
-- **60 → 64** · wezen volgens `vault_nav`; alle 64 zijn bewuste of verwachte gevallen (routine-prompts, `_geheugen`, themamappen in 02, tool-output, CLAUDE.md/AGENTS.md); geen echt wees in 00 en 03 t/m 09 buiten tool-output. De stijging komt door de 2 weekopruiming-verplaatsingen en een herstelde notitie in 09, die geen eigen inkomende link hebben (themamap-notities tellen altijd als wees).
+- **64** · wezen volgens `vault_nav` na afloop (voormeting niet vastgelegd): 02_Dashboard (onderzoeksnotities in themamappen, routine-prompts, `_geheugen`, `_uitvoer`, PROCEDURE, AFGEROND), CLAUDE.md, AGENTS.md en tool-output (`graphify-out/`, `output/`). Geen wezen in 00 en 03 t/m 09.
 - **23 → 14** · losse notities in `04_Social_Agent/Visuele Productie/` (9 naar `Video-productie/`)
 - **12 → 5** · losse notities in de root van `07_Design_Agent/` (7 naar `Merk-en-stijl/` en `Werkwijze/`)
 - **31 → 12** · notities in de inbox (root) van `02_Dashboard/` na de weekopruiming
-- **78 → 80** · notities groter dan 15 KB. Let op: dit stijgt omdat de drie archiefbestanden zelf groot zijn (27, 18 en 16 KB). De drie logs zijn wel kleiner: Werk & Kwaliteit 133 → 118 KB, Feedback & Iteratie Log 57 → 30 KB, Update Log Website 34 → 16 KB. Het doel "alles onder 15 KB" is dus niet gehaald (zie besluit 3).
+- **78 → 80** · notities groter dan 15 KB. Let op: dit stijgt omdat de drie archiefbestanden zelf groot zijn (15,6, 27 en 18 KB). De drie logs zijn wel kleiner: Werk & Kwaliteit 133 → 118 KB, Feedback & Iteratie Log 57 → 30 KB, Update Log Website 34 → 16 KB (nog net boven 15 KB). Het doel "alles onder 15 KB" is dus niet gehaald (zie besluit 3).
 - **80 → 80** · notities zonder frontmatter (14 in `_geheugen`, 13 in `09_Ads_Agent/Kennis` (overgenomen skillkopieën), de rest in AB-test-uitvoer van 04); niets aangepast
 - **22 → 22** · notities met computerpad; alle 22 zijn bronverwijzingen (`bronbestand:`-regels, `C:\Users\Test`), mediapaden naar `HiGripMedia` of een installatiehandleiding; niet aangepast (zie Bevindingen)
 - **0** · lege mappen om te hergebruiken (`find -type d -empty` binnen 00 t/m 09)
@@ -62,17 +62,16 @@ Opdracht van Lars (2-12-2026): de vault nalopen, genoeg mapjes?, weer helemaal t
   - 07: Smaakkompas (`higrip-email-design-build`, profiel `design`), Fotokeuze (SOUL design), Logo & Kleurenpalet en Design Elementen (e-mailbriefing, `teken.js` en `orderbevestiging/README`).
   - `09_Ads_Agent/Kennis/` (23 platte bestanden): Hermes-skill `higrip-ads-analyse` en `.claude/agents/ads-agent.md` verwijzen naar de map; niet gesplitst. Mogelijke indeling later: Referentie / Skill / Template.
   - `08_Operations_Agent/` (10 notities in de root) en `01_Agent_Infrastructuur/Mediabibliotheek HiGripMedia.md` (22 verwijzingen, o.a. skill `higrip-vault`): laten staan.
-  - `2026-12-04 Reel…`, `2026-12-15 Productexplainer…`, `Explainers voetproblemen`, TikTok-referenties edit: wel zonder skillverwijzing maar alleen één notitie per nieuwe map, dus geen submap aangemaakt (zou een eenzame submap zijn).
 - **Voorstel:** Lars koos eerder zelf voor `Referenties/` (07) en `Analyses/` (04); er is nog geen inhoud en git volgt geen lege mappen. Maak ze aan zodra er een eerste notitie is; in 07 is `Inspiratie/` het natuurlijke thuis.
 
 ### 3. Grote logs (>15 KB)
 - **Gevonden:** `Agent Werk & Kwaliteit Overzicht` 133 KB, `Feedback & Iteratie Log` 57 KB, `Leerregels per Agent` 47 KB, `Update Log` (Website) 34 KB. Daarnaast 74 notities >15 KB die onderzoek, bronkopieën of agentbestanden zijn (o.a. `_geheugen/actiecontrole` 123 KB, ACTIEBACKLOG 67 KB: bewust niet aangeraakt).
 - **Uitgevoerd** (commit `5c0d6120`; per bestand bewezen dat alle regels nog ergens staan: 0 ontbrekende regels; elk hoofdbestand heeft nu een verwijzing naar het archief):
-  - Werk & Kwaliteit: 28 afgesloten rijen (status ✅ of ⏹, datum vóór 01-11-2026) naar `08_Operations_Agent/_archief/Agent Werk & Kwaliteit Overzicht — archief tot 2026-11-01.md`. Rijen met ⏳, 🔁, 🚩 of open staan nog in het hoofdbestand, ook die van de opgeheven Partnership Agent (13 rijen met ⏳).
+  - Werk & Kwaliteit: 28 afgesloten rijen (status ✅ of ⏹, datum vóór 01-11-2026) naar `08_Operations_Agent/_archief/Agent Werk & Kwaliteit Overzicht — archief tot 2026-11-01.md`. Rijen met ⏳, 🔁, 🚩 of open staan nog in het hoofdbestand, ook die van de opgeheven Partnership Agent.
   - Feedback & Iteratie Log: 9 secties van 05-10 en ouder naar `_archief/Feedback & Iteratie Log — archief tot 2026-10-06.md`.
   - Update Log Website: 7 secties van 23-10 en ouder naar `06_Website_Agent/Technisch/_archief/Update Log — archief tot 2026-10-26.md`.
 - **Niet uitgevoerd, besluit voor Lars:** `Leerregels per Agent.md` is een geldend regelbestand, geen log: een regel archiveren is een besluit van Denzel/Team HÏ Grip. Paden naar dit bestand staan in `CONTROLE.json` en in de skill `higrip-denzel`. Opties: (a) laten staan; (b) per hoofdagent splitsen (Design alleen al 14 KB, Denzel 10 KB) met dit bestand als stub; (c) regels van de opgeheven Partnership Agent (ca. 1 KB) archiveren.
-- **Voorstel:** een Stafchef-kaart om `Agent Werk & Kwaliteit Overzicht` rij voor rij te herzien (40 KB-blok "routeringsfout en minimaal adsplan" bevat nog open rijen van 06-11 die waarschijnlijk achterhaald zijn); dat is inhoudelijk en niet mijn oordeel.
+- **Voorstel:** een Stafchef-kaart om `Agent Werk & Kwaliteit Overzicht` rij voor rij te herzien; dat is inhoudelijk en niet mijn oordeel.
 
 ### 4. Kapotte wikilinks
 - **Gevonden:** 47 kapotte doelen, 146 verwijzingen. Bijna alle wijzen naar onderzoeksnotities die door de bewaartermijn zijn verwijderd (weekoverzichten, audits) en staan in notities die zelf binnenkort verlopen, in Brand Core (niet aangeraakt: `Concurrentieanalyse`, `2026-10-11-concurrentie-seo-per-merk`), in archiefkopieën of in het kwaliteitslog (rijen niet aanpassen). Vier zijn vals alarm door een `\|`-alias in tabellen.
@@ -81,23 +80,23 @@ Opdracht van Lars (2-12-2026): de vault nalopen, genoeg mapjes?, weer helemaal t
 - **Voorstel:** de rest verdwijnt vanzelf met de bewaartermijn; Brand Core-links vraagt toestemming van Lars per wijziging.
 
 ### 5. Computerpaden
-- **Gevonden:** 22 notities met een pad als `C:\Users\…`. Negen buiten 02: `bronbestand:`-regels in 05, 06 en 08 (`C:\Users\Test\…`, herkomst), `Home.md` regel 42 (twee `C:\Users\Test\.claude`-paden), `Claude Code installeren — prompt` (vault-pad), en mediapaden naar `HiGripMedia\_Output` in twee Design-README's. De overige 13 staan in onderzoeksnotities in 02 en verlopen.
+- **Gevonden:** 22 notities met een pad als `C:\Users\…`. Buiten 02 (niet volledig uitgeteld): `bronbestand:`-regels in 05, 06 en 08 (`C:\Users\Test\…`, herkomst), `Home.md` regel 42 (twee `C:\Users\Test\.claude`-paden), `Claude Code installeren — prompt` (vault-pad), en mediapaden naar `HiGripMedia\_Output` in twee Design-README's. De overige staan in onderzoeksnotities in 02 en verlopen vanzelf.
 - **Uitgevoerd:** niets; het zijn herkomst- of mediapaden (de eerdere schoonmaak van 16-11 liet ze ook staan).
 - **Voorstel:** `Home.md` regel 42 omzetten naar een omschrijving zonder pad (Home is geen Brand Core). Alleen na akkoord.
 
 ### 6. Resten van de opgeheven Partnership Agent
-- **Gevonden:** 19 notities buiten `05_Partnership_Agent/`, 02 en archieven noemen de agent nog (58 vermeldingen). De meeste in `Agent Werk & Kwaliteit Overzicht` (16), `API & Tool Connections` (8), `Agents en het dashboard` (5), `Agents Website Agent`, `Agents Social Agent`, `Agents Operations Agent`, `user.md` (2), `Toetsregels`, `E-mail Lijst Strategie`, `Conversie Optimalisatie Checklist`. Plus de tegenspraak uit `Vault-controle/2026-12-02.md`.
+- **Gevonden:** Meerdere notities buiten `05_Partnership_Agent/`, 02 en archieven noemen de agent nog (o.a. `Agent Werk & Kwaliteit Overzicht`, `API & Tool Connections`, `Agents en het dashboard`, `Agents Website Agent`, `Agents Social Agent`, `Agents Operations Agent`, `user.md`, `Toetsregels`); precieze telling niet vastgelegd. Plus de tegenspraak uit `Vault-controle/2026-12-02.md`.
 - **Uitgevoerd:** alleen de dode links naar `Agents Partnership Agent` omgezet (zie 4). Geen inhoud aangepast.
 - **Besluit voor Lars (niet opgelost):** wie levert voortaan de voormalige Partnership-bijdrage aan het weekoverzicht? `Agents Operations Agent.md` regel 79 en 113-114 noemen nog de Partnership Agent als aanleveraar; regel 41 en 68 zeggen dat die agent is opgeheven. Ik wijs geen eigenaar aan.
 - **Voorstel:** een Operations-kaart om de overige vermeldingen één voor één te beoordelen nadat dit besluit er is (instructiebestanden vragen vooraf een goedkeuring van Lars).
 
 ### 7. Dubbele inhoud
-- **Gevonden:** (a) `07_Design_Agent/Ads-Workflow/Leerregels-Ads-Design.md` en `07_Design_Agent/_archief/Leerregels-Ads-Design (vóór Design DNA).md` zijn inhoudelijk identiek (spaties genegeerd); (b) `08_Operations_Agent/2026-09-07-compliance-todo.md` (36 KB, dashboard-notitie met actie-id's) en `Compliance To-Do Lijst.md` (32 KB) bevatten dezelfde lijst; (c) rond 19 notities noemen `Agents <naam>`-bestanden dezelfde basisregels; niet nagelopen.
+- **Gevonden:** (a) `07_Design_Agent/Ads-Workflow/Leerregels-Ads-Design.md` en `07_Design_Agent/_archief/Leerregels-Ads-Design (vóór Design DNA).md` zijn inhoudelijk identiek (spaties genegeerd); (b) `08_Operations_Agent/2026-09-07-compliance-todo.md` (36 KB, dashboard-notitie met actie-id's) en `Compliance To-Do Lijst.md` (32 KB) bevatten dezelfde lijst; (c) overlap tussen `Agents <naam>`-bestanden niet nagelopen.
 - **Uitgevoerd:** niets.
 - **Voorstel:** zie verwijderkandidaten; (b) kan niet weg zolang de acties in het dashboard staan (id's in `UITVOERBAAR.json`).
 
 ### 8. 02_Dashboard-weekopruiming
-- **Uitgevoerd** (commit `19e70ea7`; eerst `acties.py notities --droog`): 19 notities in themamappen gesorteerd (nieuwe map `Dashboard-en-vault/`), 2 verlopen notities verwijderd (`2026-10-30-ads-agent-onderzoek`, `2026-10-30-growth-radar-social`), 3 verwijzingen opgeschoond, 4 vastgehouden (open P1/P2). `build_register.py --check`: OK, 129 notities, 40 backlog-items (de waarschuwingen over onbekende id's in de JSON's bestonden al en zijn niet aangeraakt).
+- **Uitgevoerd** (commit `19e70ea7`; eerst `acties.py notities --droog`): 19 notities verplaatst naar themamappen, 2 verlopen notities verwijderd (`2026-10-30-ads-agent-onderzoek`, `2026-10-30-growth-radar-social`), 3 verwijzingen opgeschoond. `build_register.py --check`: OK, 129 notities, 40 backlog-items (de waarschuwingen over onbekende id's in de JSON's bestonden al en zijn niet aangeraakt).
 - **Herstel:** de verwijderde `ads-agent-onderzoek` is de bron van de vrijgavepoorten van de Ads Agent en wordt genoemd door `Agents Ads Agent`, `Agent Hiërarchie & Structuurschema`, `user.md`, de Ads-index en twee Ads-koppelingsnotities (9 notities). Ik heb hem uit de git-historie teruggezet naar `09_Ads_Agent/Kennis/2026-10-30-ads-agent-onderzoek.md` met `> Map:` naar de Ads-index (geland in obsidian-git-commit `0aa0d7b7`). Zo verdwijnt hij niet bij de volgende opruiming. Besluit voor Lars: laten staan of terug naar `02_Dashboard/Ads/` (dan verwijdert zondag hem weer).
 - **Niet gedaan:** `acties.py opruimen` (alleen de notitie-opruiming was gevraagd); stap B van PROCEDURE (dashboard → vault) en publicatie (A5) vragen de claude.ai-Artifact en zijn niet beschikbaar in deze run.
 

@@ -1,7 +1,7 @@
 ---
 type: proces
 gebied: social-agent
-bijgewerkt: 2026-12-01
+bijgewerkt: 2026-12-02
 bron: "Reverse engineering van de welkomstreel Mees Voets (ChatCut-project 'Welkom Mees Voets – HÏ Grip Athlete', tijdlijn V4), 5 feedbackrondes van Lars op 1-12-2026"
 status: vastgesteld na V4, bijsturen na feedback
 ---
@@ -45,6 +45,8 @@ Tempo: de muziek is ~78 BPM, 1 tel = 23 frames. Cuts vallen op tellen; in het ac
 10. **Muziek**: een trending hiphop-nummer met een catchy beat-intro. Intro = beat zonder vocals onder commentaar; drop op de hook. Regels met ongepaste tekst overslaan. Bibliotheekmuziek en generieke beats vond Lars "poep".
 11. **Geluidseffecten**: bass (sub-drop) op tackles en contact, geen "punch". Whoosh op stappen en passes, publiek bij een try, camerasluiter alleen op een shoot-beeld. Geen meme-sounds.
 12. **Teksten** (facts, CAPTAIN, NAAM, WELCOME) waren goed: Poppins Black, wit + Volt #CCFF00, label klein boven groot.
+13. **De atleet is meteen herkenbaar**: in de opening staat de atleet zelf direct in beeld en valt eerst de **naam**, daarna de titel (bijv. "CAPTAIN VAN HEREN XV"). Geen statische talking-head-shots (Lars, 1-12-2026, op de eerste versie voor Mees Voets).
+14. **Muziektempo**: rustig genoeg dat het commentaar er verstaanbaar overheen kan, bijv. een Drake type beat uit de eigen map Soundtracks FX.
 
 ## 3. Effecten (ChatCut)
 

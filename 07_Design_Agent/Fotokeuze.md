@@ -2,7 +2,7 @@
 type: werkwijze
 gebied: design-agent
 status: geldend (besluit Lars 30-11-2026: twee routes, Lars keurt altijd vóór er gezocht of gebouwd wordt)
-bijgewerkt: 2026-11-30
+bijgewerkt: 2026-12-02
 ---
 
 # Fotokeuze
@@ -29,6 +29,14 @@ Geldt voor **elk ontwerp met een foto**: social, ads, website en e-mail. Hoort b
 - Origineel op de Drive blijft onaangeroerd; bewerkt werk lokaal in `_Output` (zie [[Mediabibliotheek HiGripMedia]]).
 - Lever de bewerking op naast het origineel, met wat je hebt gedaan.
 - Gebruikte foto: `gebruikt_in` in de catalogus aanvullen (als hij erin staat).
+
+## Editstijl-opties (rouleren, geen standaard)
+
+Lars (30-11-2026) wil voorbeelden van soorten edittechnieken, **geen vaste stijl**: wissel ze af.
+- **T5 (tennis, zwart-wit met kleur-sporter):** achtergrond zwart-wit en strak (diepe zwarten, niet mat), sporter uitgeknipt met `rembg` (`isnet-general-use`) in scherpe kleur, de sok als lichtste punt in een dun accentkader, kop vrij in de lege ruimte (niet door racket of lichaam). Geen retro (geen opgetilde zwarten, grof grain of warm-koele filmtoon) en geen halo rond de uitsnede.
+- **Pinterest-aesthetic (ads):** donker en filmisch, gloed van lichtmasten, grote Poppins-kop die deels achter de sporter mag staan, kleine regels in de hoeken, één accent. Niet de nette advertentie-look. Een kop achter de sporter mag nooit een letter of cijfer zo verbergen dat de boodschap of een feit verandert ("3500+" las als "350+").
+- **Niet doen:** tekst in nep-perspectief op de ondergrond plakken.
+- **Beste bronnen tot nu toe** (zoek niet alleen in `Sporten/`): `B2B - HÏ Grip/SPORTCLUBS/CONCORDIA/` (avondtraining onder lichtmasten, IMG_0200 tot 0300, lage hoek, filmisch), verder SPORTCLUBS/LYRA, SPIRIT, SVS, `Content/Confinz Shootday` en `Campagnes   Events/FOTO'S TVB OPEN 2026` (tennis). "AI model"-productfoto's en BRANDPICS HUISSTIJL zijn AI: niet als held.
 
 ## Route B: fotobrief, akkoord, zoeken
 

@@ -76,6 +76,7 @@ Ondertitels nooit in de onderste ~20% of de rechterrand (knoppen van Instagram e
 ## Transitions
 
 - **Basis: schone cut op de tel.** De meeste cuts zijn gewone cuts op de beat.
+- **Een overgang is grammatica, geen versiering** (TikTok @rabinn.fx, 2-12-2026): cut = in het moment blijven, dissolve = tijd verstreken, fade naar zwart = einde. Een overgang alleen als tijd, plek of idee verandert, of op een echt impactmoment. Een overgang tussen elke clip oogt goedkoop.
 - **Zoom- en whip-overgangen** op de momenten die erom vragen: zoom-punch op een contact of kernwoord, whip bij een wissel van plek of sport, glitch bij een nieuw hoofdstuk, flash-frame tussen tekstschermen.
 - Overgangen 6 tot 8 frames, nooit dezelfde opvallende overgang twee cuts achter elkaar, bewegingsrichting loopt door over de cut.
 - Geen trage fades of willekeurige effecten zonder aanleiding.

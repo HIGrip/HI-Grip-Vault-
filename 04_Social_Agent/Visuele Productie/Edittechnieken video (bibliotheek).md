@@ -20,6 +20,7 @@ Eén gereedschapskist voor **alle** HÏ Grip-video's (welkomstreel, performance,
 ## Pro-toets (vóór elke preview)
 
 - Elke opvallende techniek is te verklaren met een moment in het beeld of de muziek (contact, drop, gesproken kernwoord, hoofdstukwissel).
+- Elke overgang betekent iets: alleen als tijd, plek of idee verandert of bij een echt impactmoment. Verder een cut op de tel. Een overgang tussen elke clip oogt goedkoop (TikTok @rabinn.fx, 2-12-2026).
 - Contrast tussen snel en traag: niet alle shots even lang; het trage shot valt op het moment dat de kijker iets moet zien.
 - Hooguit één signatuurtechniek (speed ramp, tekst achter de sporter, freeze-frame) per ongeveer 5 seconden; de rest zijn schone cuts op de tel.
 - Overgangen 6 tot 8 frames; niets blijft hangen of stottert.
@@ -122,6 +123,16 @@ Samenvatting van de eerste vijf TikToks en wat waarvoor bruikbaar is: [[TikTok-r
 - ChatCut: motion graphic, wit met Volt voor het actieve nummer, onder het logo.
 - Geluid: UI Spring Pop bij elk nieuw nummer.
 - Past vooral bij: explainer, HÏ LIGHTS.
+- Getest in: nog niet.
+
+### Overgangen als grammatica
+- Bron: https://vm.tiktok.com/ZGd4jCrfW/ (@rabinn.fx, ontvangen 2-12-2026, van Lars)
+- Wat je ziet: uitleg dat een overgang een betekenis heeft: cut = in het moment blijven, dissolve = tijd verstreken, fade naar zwart = einde.
+- Wanneer gebruiken: bij elke overgangskeuze. Whip bij een wissel van plek of sport; dissolve of light leak bij een sprong in tijd (bijvoorbeeld ochtend naar wedstrijd in HÏ LIGHTS); zoom-punch op een echt impactmoment; fade naar zwart alleen vlak voor de endcard.
+- Niet als: er niets verandert; dan een cut op de tel.
+- ChatCut: cut (geen transitie); whip `curated:tr-diagonal-whip`; tijdsprong `curated:tr-grain-dissolve` of `curated:tr-light-leak-dissolve`; impact `curated:tr-impact-jitter`.
+- Geluid: whoosh bij een whip, niets of een zachte swoosh bij een dissolve.
+- Past vooral bij: alle video's.
 - Getest in: nog niet.
 
 ### Gedempte muziek onder spraak (low-pass)

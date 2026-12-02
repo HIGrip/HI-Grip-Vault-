@@ -8,7 +8,7 @@ bron: "5 TikToks van Lars (2-12-2026), lokaal bekeken: beelden per 0,7 s en tran
 
 # TikTok-referenties edit en strategie (02-12-2026)
 
-Lars stuurde 5 TikToks over contentmaken. Alle vijf zijn bekeken. Per video: wat het is en welke agent er iets aan heeft. Voorbeelden van andere makers: alleen structuur en techniek overnemen, nooit hun kleuren, branding of tekst (leerregel Lars 20-11-2026). De technieken staan als kaarten in [[Edittechnieken video (bibliotheek)]].
+Lars stuurde 6 TikToks over contentmaken (de zesde later op de dag). Alle zes zijn bekeken. Per video: wat het is en welke agent er iets aan heeft. Voorbeelden van andere makers: alleen structuur en techniek overnemen, nooit hun kleuren, branding of tekst (leerregel Lars 20-11-2026). De technieken staan als kaarten in [[Edittechnieken video (bibliotheek)]].
 
 ## Overzicht: wat is waarvoor bruikbaar
 
@@ -19,6 +19,7 @@ Lars stuurde 5 TikToks over contentmaken. Alle vijf zijn bekeken. Per video: wat
 | 3 | [@johnbucog_, The Triangle of Editing](https://vm.tiktok.com/ZGd4jXjxE/) (30 s) | Editprincipe + voorbeeld kinetische typografie | Edit-agent | Geluid, tempo en beweging horen bij elkaar; contrast tussen snel en traag geeft ritme. |
 | 4 | [@lacedmedia, Hooks are overrated](https://vm.tiktok.com/ZGd4jBByU/) (54 s) | Social-strategie (script) | Social Agent, caption- en scriptschrijvers, edit-agent | Een hook pakt aandacht, re-hooks midden in de video houden hem vast. |
 | 5 | [@anderson.tai, muffled music effect](https://vm.tiktok.com/ZGd4jMEBk/) (26 s) | Edittechniek (audio) | Edit-agent | Muziek onder spraak dof maken met een EQ (300 tot 600 Hz), zodat zang en stem niet botsen. |
+| 6 | [@rabinn.fx, Why your transitions make your edit look cheap](https://vm.tiktok.com/ZGd4jCrfW/) (49 s) | Editprincipe + voorbeeld + social-tactiek | Edit-agent, Social Agent (CTA) | Een overgang is grammatica, geen versiering: cut als standaard, een overgang alleen als tijd, plek of idee verandert. |
 
 ## 1. Zwart-wit lyric-montage (@subthisiscrazy)
 
@@ -67,6 +68,17 @@ Tip: alle drie mogen in één video.
 
 **Bruikbaar voor:**
 - **Edit-agent:** in ChatCut kan dit met `builtin:audio-effect-low-pass` (of `builtin:audio-effect-equalizer`) op het muziekspoor. Kaart in de bibliotheek. Lost het probleem uit het Mees-recept op ("nooit commentaar over vocals heen"): met een low-pass kan commentaar wel over een stuk met zang. Ook bruikbaar als overgang: dof tijdens spraak, open op de drop.
+
+## 6. Overgangen zijn grammatica (@rabinn.fx)
+
+**Wat er gezegd wordt:** vroege editors gebruikten overgangen als leestekens. Een harde cut houdt je in het moment, een dissolve betekent dat er tijd verstreken is, een fade naar zwart betekent dat het voorbij is. De cut was de standaard; een overgang kwam er alleen als er echt iets veranderde, dus elke overgang betekende iets. Tegenwoordig zet men een overgang tussen elke clip; dan betekent hij niets meer, het brein leest hem als versiering en dat oogt goedkoop. Dus: cut als standaard, een overgang alleen als tijd, plek of idee verschuift. Eindigt met "comment CUT" om meer te krijgen.
+
+**Wat je ziet:** voice-over zonder gezicht van de maker, met een redactionele collage in rood en wit: uitgesneden foto's, tijdlijnen, kaders en losse woorden die met de stem meelopen. Ongeveer 10 cuts in 49 s, rustig tempo.
+
+**Bruikbaar voor:**
+- **Edit-agent:** dit is de belangrijkste les over "professioneel ogen". Toegevoegd aan de Pro-toets en de overgangsregels in [[Editing Stijl Gids Video]] en [[Edit-presets video (ChatCut)]]: whip bij wissel van plek of sport, zoom-punch alleen op een echt impactmoment, glitch bij een nieuw hoofdstuk, fade naar zwart alleen aan het einde; verder een cut op de tel.
+- **Voorbeeld:** de collagestijl (uitgesneden foto's met tekst) kan een variant zijn voor explainers, in onze kleuren en Poppins.
+- **Social Agent:** de "comment [woord]"-CTA (reageer met een woord en krijg iets) is een tactiek voor bereik en reacties. Alleen te gebruiken als iemand daarna echt iets stuurt; zonder automatisering is dat handwerk. Voorstel, geen besluit.
 
 ## Nog niet gedaan
 

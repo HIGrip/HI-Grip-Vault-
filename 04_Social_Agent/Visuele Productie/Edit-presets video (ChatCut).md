@@ -18,7 +18,7 @@ Vaste editstijl per content pillar voor de Video & Visuele Productie Agent als h
 | Formaat | 9:16 en ook een 4:5-versie voor de feed. |
 | Zwarte balken | Altijd: zwarte balk boven en onder het beeld. |
 | Kleur en look | Cinematic stijl. Eerst witbalans en belichting gelijktrekken, dan één look voor de hele video; huid blijft natuurlijk. |
-| Overgangen | Zoom- en whip-overgangen. |
+| Overgangen | Zoom- en whip-overgangen, maar alleen waar tijd, plek of idee verandert of op een echt impactmoment; verder een cut op de tel (2-12-2026, zie [[Edittechnieken video (bibliotheek)]]). |
 | Geluidseffecten | Overal veel (whoosh, boom, hit), bij alle pilaren. |
 | Ondertitels: stijl | Groot en opvallend, ALLES HOOFDLETTERS, wit met zwarte rand of schaduw, Poppins Bold of ExtraBold. |
 | Ondertitels: per keer | 2 tot 4 woorden. |

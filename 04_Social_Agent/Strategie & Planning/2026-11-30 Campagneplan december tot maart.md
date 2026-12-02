@@ -33,7 +33,7 @@ Al in Buffer en passend als opener van de teamorder-fase: WAAROM KNIPPEN PROFS G
 
 ## Keuzes en waarom
 
-- **Teamorders:** de koper is één persoon (aanvoerder of teammanager) die het voor 5 tot 50 man regelt. Content richt zich op zijn probleem (gedoe met maten en betalen) en op het team als geheel (eenheid, sociale bewijskracht van gelijken). Geen prijzen in beeld; voorwaarden komen uit het feitenbestand en worden vóór plaatsen live gecontroleerd.
+- **Teamorders:** de koper is één persoon (aanvoerder of teammanager) die het voor 5 tot 50 man regelt. Content richt zich op zijn probleem (gedoe met maten en betalen) en op het team als geheel (eenheid, sociale bewijskracht van gelijken). Geen prijzen in beeld; voorwaarden komen uit het feitenbestand en worden vóór plaatsen live gecontroleerd. Volledig campagneconcept (regelaar en teamgenoten, kanalen, kit): [[2026-12-02 Campagneconcept Teamorder - Wie doet er mee]].
 - **Athletes:** ouders kopen, kinderen kiezen. Eén bezoek aan een jeugdtraining levert twee reels op (touwtrekken en interview). Doorzetten zit in elk concept.
 - **Toestemming:** bij elke opname met jeugdspelers vooraf schriftelijke toestemming van ouders, ook voor plaatsen.
 

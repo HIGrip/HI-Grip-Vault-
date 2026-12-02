@@ -1155,7 +1155,7 @@ window.HI_RESEARCH = {
   }
  ],
  "controle": {
-  "laatste_run": "2026-12-02T04:03:11+01:00",
+  "laatste_run": "2026-12-02T04:28:29+01:00",
   "runs": [
    "2026-11-19",
    "2026-11-20",
@@ -1176,7 +1176,7 @@ window.HI_RESEARCH = {
    "dubbel": 23,
    "gedaan": 35,
    "handmatig": 389,
-   "ongecontroleerd": 0,
+   "ongecontroleerd": 8,
    "open": 84
   },
   "vandaag_gedaan": [
@@ -2322,9 +2322,142 @@ window.HI_RESEARCH = {
    "toegepast": 1
   }
  },
- "gebouwd": "2026-12-02T03:26:59+00:00",
+ "gebouwd": "2026-12-02T09:37:43+00:00",
  "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 36 notities\n- B2B-en-leveranciers: 2 notities\n- Growth-radar: 21 notities\n- Onderzoek: 8 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 26 notities\n- Routines: 16 notities\n- SEO: 15 notities\n- Social-en-video: 1 notities\n- Website-CRO: 5 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 4 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
+  {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#97c696fc",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Nagaan of het klantverzoek om annulering en terugbetaling van 23-11 (label Webshop-bestellingen, direct gearchiveerd) is afgehandeld",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#2d345c05",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Regel Bevestigingen Team HÏ Grip beperken tot afzender store@t.shopifyemail.com of info@higrip.nl, zodat klantantwoorden in de inbox blijven",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#efd6b600",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Shopify-systeemmeldingen van Direct weg naar Na lezen weg en weekoverzicht op \"deze week\" laten matchen",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#a4843c1a",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Verificatiecodes en beveiligingsmeldingen (TikTok-register, Google Workspace-alerts, Google-account, Hetzner, Coolblue-logincode) naar Inlogcodes en beveiliging met Na lezen weg",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#3a993ff7",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Meta-meldingen splitsen: alleen goedgekeurd en rapport Direct weg, de rest Na lezen weg",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#32541279",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Coolblue uit Bonnetjes halen: alleen factuur naar Facturen in, de rest naar Leveringen in met Na lezen weg",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#839f8fdf",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Nieuwe regels voor geldmail zonder label: Mollie, Qeld-creditcardfactuur via paybylink.com en UPV Textiel",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd#7569bc16",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "bol-facturen naar Facturen in en DPD-bezorgmeldingen naar Leveringen in met Na lezen weg",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# Mailregels info@ kritisch gecontroleerd\n\n## In het kort\nControle van alle 33 Gmail-regels van info@higrip.nl (versie 6f4ac23) tegen echte mail van de afgelopen 120 tot 365 dagen, plus een vergelijking met hoe kleine teams en webshops hun gedeelde inbox inrichten. De labelstructuur (genummerde vakken plus aparte statuslabels) klopt met wat andere teams aanraden. Het probleem zit in de keuze Direct weg: die regels zijn te breed en pakken ook mail waar iemand iets mee moet. De bescherming met ster en 🔴/🟡 werkt alleen voor het vangnet, niet voor Direct weg: die mail is al weg voordat iemand hem kan markeren.\n\n## Kerncijfers\n- **1** · Klantmail met verzoek om annulering en terugbetaling direct gearchiveerd (23-11)\n- **11** · Shopify-meldingen over geld of beveiliging die onder Direct weg vallen (afgelopen jaar)\n- **4** · TikTok-verificatiecodes direct uit de inbox (120 dagen)\n- **0** · Regels die mail missen: elk filter plakt zijn label goed (30 dagen)\n\n## Acties\n- [ ] P1 · Nagaan of het klantverzoek om annulering en terugbetaling van 23-11 (label Webshop-bestellingen, direct gearchiveerd) is afgehandeld\n- [ ] P1 · Regel Bevestigingen Team HÏ Grip beperken tot afzender store@t.shopifyemail.com of info@higrip.nl, zodat klantantwoorden in de inbox blijven\n- [ ] P1 · Shopify-systeemmeldingen van Direct weg naar Na lezen weg en weekoverzicht op \"deze week\" laten matchen\n- [ ] P1 · Verificatiecodes en beveiligingsmeldingen (TikTok-register, Google Workspace-alerts, Google-account, Hetzner, Coolblue-logincode) naar Inlogcodes en beveiliging met Na lezen weg\n- [ ] P2 · Meta-meldingen splitsen: alleen goedgekeurd en rapport Direct weg, de rest Na lezen weg\n- [ ] P2 · Coolblue uit Bonnetjes halen: alleen factuur naar Facturen in, de rest naar Leveringen in met Na lezen weg\n- [ ] P2 · Nieuwe regels voor geldmail zonder label: Mollie, Qeld-creditcardfactuur via paybylink.com en UPV Textiel\n- [ ] P3 · bol-facturen naar Facturen in en DPD-bezorgmeldingen naar Leveringen in met Na lezen weg\n\n## Bevindingen\n\n### 1. Een klantmail verdween direct uit de inbox\nDe regel Bevestigingen Team HÏ Grip kijkt alleen naar het onderwerp \"is bevestigd bij Team HÏ Grip\", niet naar de afzender. Een klant antwoordde op de orderbevestiging met een verzoek om annulering en terugbetaling. Het antwoord kreeg hetzelfde onderwerp (met \"Re:\") en ging direct naar het archief. In 120 dagen was dit de enige echte mail die deze regel pakte; de kopieën van Shopify vangt de regel Shopify-bestelmeldingen al. Een regel zonder afzender met Direct weg is het grootste risico in de set.\n\n### 2. Shopify-systeemmeldingen zijn te breed voor Direct weg\nAlles van mailer@shopify.com behalve drie woorden gaat direct weg. Het afgelopen jaar viel daaronder: een waarschuwing om bedrijfsgegevens bij te werken om uitbetalingen te blijven ontvangen (19 dagen termijn), een gewijzigde bankrekening voor uitbetalingen, gewijzigde betaalinstellingen, een klantenexport, tweestapsverificatie, een nieuwe passkey, vier keer \"nieuw apparaat ingelogd\" en een wijziging in Shopify Tax-kosten. Ook mist het weekoverzicht de enkelvoudsvorm \"Binnen: 1 bestelling deze week\" (2 keer), die daardoor onder Tools & accounts valt.\n\n### 3. Codes en beveiligingsmeldingen staan bij de verkeerde regel\nregister@account.tiktok.com (4 verificatiecodes) en google-workspace-alerts-noreply@google.com (melding dat de primaire beheerder is gewijzigd) staan in Systeemmeldingen met Direct weg. Een code die direct verdwijnt, is onbruikbaar en een beheerderswissel is precies wat je wilt zien. Coolblue-logincodes vallen onder Bonnetjes (Direct weg). Google-accountmeldingen (\"Kritieke beveiligingsmelding\") en Hetzner-codes hebben geen regel en worden met de hand gelabeld.\n\n### 4. Meta-meldingen verbergen de verzamelmelding\nVan 20 Meta-meldingen in 120 dagen waren er 12 \"goedgekeurd\" (ruis), maar 5 keer \"Je advertentieaccounts hebben 10+ nieuwe meldingen\". Daarin zitten afkeuringen en betaalproblemen. Die gaan nu direct weg.\n\n### 5. Bonnetjes en bol mengen soorten mail\nno-reply@coolblue.nl stuurt facturen, maar ook logincodes, bezorgmeldingen en reclame; alles komt nu in Facturen in. automail@bol.com stuurt naast nieuwe bestellingen ook \"Factuur voor verkopen via bol.com\" (3 keer in 60 dagen), die nu bij Marketplace-bestellingen staat in plaats van bij Facturen in.\n\n### 6. Geldmail zonder regel\nMollie (factuur, uitbetaling, betaallink betaald, aan sales@), de Qeld-creditcardfactuur via noreply@paybylink.com (\"Betaal vandaag uw Qeld creditcardfactuur\") en UPV Textiel (\"Unpaid invoice\" voor de textielbijdrage) hebben geen regel. Ze blijven in de inbox, maar zonder label, of worden met de hand gelabeld. DPD-bezorgmeldingen (4 keer) worden met de hand onder Leveringen in gezet.\n\n### 7. Wat goed is\n- Elk filter plakt zijn label: geen enkele regel miste mail in 30 dagen.\n- De indeling in genummerde vakken plus aparte statuslabels volgt wat gidsen voor gedeelde inboxen aanraden: één onderwerpslabel en één status, nooit statussen als onderwerp.\n- Supabase op Blijft bleek terecht: \"Your Supabase Project HIGRIPDASHBOARD has been paused\".\n- Search Console splitst goed nieuws (weg) van problemen (blijft).\n\n### 8. Wat andere teams doen\n- Direct archiveren alleen bij smalle criteria (exact afzenderadres) en altijd met een label; brede regels zijn de bekende oorzaak van gemiste mail.\n- Mail van mensen die je niet wilt missen krijgt een label, maar blijft in de inbox.\n- Risicomail (chargebacks, annuleringen, voorraad) juist zichtbaar maken; ontvangstbewijzen, track-en-trace en rapporten bundelen.\n- Statussen los van onderwerpen, met een vaste eigenaar per mail; \"gelezen\" is niet \"afgehandeld\".\n- Na een regelwijziging na ongeveer twee weken controleren of het werkt; daarna vaste momenten voor de inbox.\n- Geen automatische acties op financiële of juridische mail tot bewezen is dat het veilig gaat.\n\nLes voor info@: Direct weg alleen voor bekende ruis van no-reply-adressen, nooit op alleen een onderwerp, en geld-, beveiligings- en accountmail minstens Na lezen weg.\n\n### 9. Kleinere punten\n- info@myparcel.nl staat in Track-en-trace met Direct weg. Het is ook het supportadres van MyParcel: een antwoord van support zou direct verdwijnen.\n- MyParcel-mededelingen staan in het hoofdlabel 04 Logistiek terwijl 04 Logistiek/Vervoerders & offertes leeg is; Meta staat in het hoofdlabel 05 Marketing.\n- 06 Financiën/Facturen in/Orderbevestiging (5 gesprekken), 🟢 3. Archief (1) en Sent Items (oud) worden nauwelijks gebruikt.\n- Bounces (mailer-daemon), \"Verifieer je zakelijke e-mailadres\" van Facebook en de Shopify Payments-voorwaarden (email@email.shopify.com) hebben geen regel; in de inbox laten is hier juist goed.\n\n## Wat niet lukte\nHet Research Dashboard hoort bij info@ en is vanaf dit account niet te lezen of te publiceren: sync (B) en publicatie overgeslagen, de notitie komt bij de volgende routine-run op het dashboard. Het signaal \"door een mens teruggehaald\" zegt nog weinig: de filters draaien pas sinds 30-11. Gmail gaf bij zoeken geen labels per gesprek terug; labels zijn bepaald met label-zoekopdrachten. De webbronnen zijn vooral blogs van leveranciers van inbox-tools.\n\n## Bronnen\n- Gmail info@higrip.nl (alleen lezen), zoekopdrachten per regel over 30 tot 365 dagen\n- `01_Agent_Infrastructuur/Beheer/mailregels/regels.json` (33 regels, versie 6f4ac23)\n- [Inbox Zero: shared mailbox management best practices](https://www.getinboxzero.com/blog/post/shared-mailbox-management-best-practices)\n- [Shopify Community: important customer emails buried](https://community.shopify.com/t/how-do-growing-shopify-stores-keep-important-customer-emails-from-getting-buried/654099)\n- [Canary Mail: shared inbox best practices](https://canarymail.io/blog/shared-inbox-best-practices)\n- [Drag: shared mailbox best practices](https://www.dragapp.com/blog/shared-mailbox-best-practices/)\n- [Notion: Gmail filters](https://www.notion.com/es-es/blog/gmail-filters)\n- [Google Workspace: filters voor werk](https://support.google.com/a/users/answer/9300019)\n\n## Aantekeningen",
+   "bron": "los",
+   "bronbestand": "01_Agent_Infrastructuur/Beheer/mailregels/regels.json",
+   "bronbestand_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/01_Agent_Infrastructuur/Beheer/mailregels/regels.json",
+   "categorie": "Techniek",
+   "datum": "2026-12-02",
+   "deadline": "",
+   "gerelateerd": [],
+   "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "Klantmail met verzoek om annulering en terugbetaling direct gearchiveerd (23-11)",
+     "verschil": "",
+     "waarde": "1"
+    },
+    {
+     "label": "Shopify-meldingen over geld of beveiliging die onder Direct weg vallen (afgelopen jaar)",
+     "verschil": "",
+     "waarde": "11"
+    },
+    {
+     "label": "TikTok-verificatiecodes direct uit de inbox (120 dagen)",
+     "verschil": "",
+     "waarde": "4"
+    },
+    {
+     "label": "Regels die mail missen: elk filter plakt zijn label goed (30 dagen)",
+     "verschil": "",
+     "waarde": "0"
+    }
+   ],
+   "kerntitel": "Klantmail en verificatiecodes verdwijnen direct uit de inbox van info@",
+   "prioriteit": "P1",
+   "routine": "",
+   "samenvatting": "Vijf van de vijftien Direct weg-regels halen mail uit de inbox die iemand moet zien: een klantverzoek om annulering, verificatiecodes, een Google-beheerdersmelding, Shopify-meldingen over uitbetalingen en beveiliging, en Meta-meldingen. De labelindeling zelf is logisch, maar Direct weg moet alleen nog gelden voor bekende ruis van no-reply-adressen, en geld- en beveiligingsmail moet minstens Na lezen weg worden.",
+   "status": "nieuw",
+   "titel": "Mailregels info@ kritisch gecontroleerd",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-mailregels-info-kritisch-gecontroleerd.md",
+   "vervangt": [],
+   "wat_niet_lukte": "Het Research Dashboard hoort bij info@ en is vanaf dit account niet te lezen of te publiceren: sync (B) en publicatie overgeslagen, de notitie komt bij de volgende routine-run op het dashboard. Het signaal \"door een mens teruggehaald\" zegt nog weinig: de filters draaien pas sinds 30-11. Gmail gaf bij zoeken geen labels per gesprek terug; labels zijn bepaald met label-zoekopdrachten. De webbronnen…"
+  },
   {
    "acties": [
     {
@@ -18177,9 +18310,9 @@ window.HI_RESEARCH = {
  ],
  "stats": {
   "open_per_prioriteit": {
-   "P1": 191,
-   "P2": 228,
-   "P3": 60
+   "P1": 195,
+   "P2": 231,
+   "P3": 61
   },
   "per_categorie": {
    "B2B": 2,
@@ -18189,7 +18322,7 @@ window.HI_RESEARCH = {
    "Product": 2,
    "SEO": 22,
    "Social": 53,
-   "Techniek": 20
+   "Techniek": 21
   },
   "per_week": [
    {
@@ -18248,12 +18381,12 @@ window.HI_RESEARCH = {
     "week": "2026-W48"
    },
    {
-    "aantal": 23,
+    "aantal": 24,
     "start": "2026-11-30",
     "week": "2026-W49"
    }
   ],
-  "totaal_notities": 125
+  "totaal_notities": 126
  },
  "vault_branch": "HÏ-Grip-Vault-obsidian"
 };

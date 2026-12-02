@@ -31,6 +31,8 @@ Eén gereedschapskist voor **alle** HÏ Grip-video's (welkomstreel, performance,
 
 ## De gereedschapskist
 
+> **Geluid (vaste regel Lars, 02-12-2026):** de kolom Geluid noemt alleen het *soort* geluid. Gebruik nooit effecten uit de ChatCut-bibliotheek of door ChatCut gegenereerd: ze kraken en klinken goedkoop. Alleen eigen effecten uit de Drive-map `Soundtracks   FX/SFX/`; staat daar niets passends, dan geen effect. Zie [[Geluidseffecten Bibliotheek]].
+
 | Techniek | Wanneer (meetbaar signaal) | Niet als | ChatCut-functie | Geluid (zie [[Geluidseffecten Bibliotheek]]) |
 |---|---|---|---|---|
 | **Speed ramp** | Een duidelijk contactmoment (tackle, schot, sprong, draai) in een clip met aanloop | Het contact niet scherp is of de clip korter dan 1 s | `split_item` vlak voor en na het contact; delen met `playbackRate` 1,0 dan 0,4 dan 1,5; vloeiend met de processor `frame-interpolation` | Whoosh erin, sub-drop op het contact |
@@ -156,7 +158,7 @@ Samenvatting van de eerste vijf TikToks en wat waarvoor bruikbaar is: [[TikTok-r
 | Datum | Video | Opening | Signatuurtechnieken |
 |---|---|---|---|
 | 2026-12-01 | Welkom Mees Voets (V4) | Actie + zwart tekstscherm | Zwart-wit naar kleur, Impact Jitter, slow-mo + zoom-in |
-| 2026-12-02 | Malta sportleven reel V3 (ingekort, 2:53) | Zelfde als V2 | 6 herhalende zinnen weggeknipt met `apply_script` (29 s) |
+| 2026-12-02 | Malta sportleven reel V3 (ingekort, 2:53) | Zelfde als V2 | 6 herhalende zinnen weggeknipt met `apply_script` (29 s); alle ChatCut-geluidseffecten verwijderd na feedback Lars (krakerig, raar einde) |
 | 2026-12-02 | Malta sportleven reel V2 (ChatCut, tijdlijn "V2 (nieuwe regels)") | Stem + tease van 4 shots (0,6 s) | Hoofdstuklabels met glitch (chromatic jitter + Crisp Static Glitch Rip + riser), whip alleen bij plekwissel, grain-dissolve naar de logo-animatie |
 
 > Map: [[04 Social Agent — Index]]

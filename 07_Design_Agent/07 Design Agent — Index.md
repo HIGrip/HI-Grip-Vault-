@@ -12,17 +12,10 @@ Visuele uitwerking van ideeën van Social en Website, met dezelfde HÏ Grip-stij
 Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 ### Hoofdmap
-- [[Brand Symbolen]]
-- [[Creatieve loop]]
-- [[Design DNA]]
 - [[Design Elementen]]
-- [[Fotografie & Art-Direction]]
 - [[Fotokeuze]]
-- [[Iconografie]]
 - [[Logo & Kleurenpalet]]
-- [[Regelvoorstel Design DNA]]
 - [[Smaakkompas]]
-- [[Verbeterplan Design Agent]]
 
 ### Ads-Workflow
 - [[Foto-index]]
@@ -47,6 +40,12 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Ontwerp-analyse]]
 - [[Ontwerptechnieken]]
 - [[Tekst en beeld koppelen]]
+
+### Merk-en-stijl
+- [[Brand Symbolen]]
+- [[Design DNA]]
+- [[Fotografie & Art-Direction]]
+- [[Iconografie]]
 
 ### Ontwerpbestanden
 - [[Carrousel-ad-per-sport-plan-2026-11-30]]
@@ -74,6 +73,11 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 ### Ontwerpbestanden/Prijslijst-retail-2026
 - [[07_Design_Agent/Ontwerpbestanden/Prijslijst-retail-2026/ontwerpfilosofie|Prijslijst-retail-2026/ontwerpfilosofie]]
+
+### Werkwijze
+- [[Creatieve loop]]
+- [[Regelvoorstel Design DNA]]
+- [[Verbeterplan Design Agent]]
 
 ### _archief
 - [[Leerregels-Ads-Design (vóór Design DNA)]]

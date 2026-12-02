@@ -65,13 +65,30 @@ Prioriteit van hoog naar laag, met de rol van elk kanaal.
 | # | Kanaal | Doelgroep | Rol | Uitwerking |
 |---|---|---|---|---|
 | 1 | **E-mail naar bestaande klanten** | Sporters die HÏ Grip al dragen | Grootste kans: zij kennen het product en zijn de natuurlijke regelaar | "Jij draagt ze al. Neem je team mee." Mail met het groepsapp-bericht en kopieerknop. Eerste week januari, herinnering na 10 dagen. |
-| 2 | **`/pages/teamorder`** | Iedereen die op de link klikt | Alles wat de regelaar nodig heeft op één plek | Kopieerknop groepsapp-bericht, poll-tekst, rekenhulp per persoon, maten-tabel, meta description (staat al in de backlog). Alleen in het werkthema bouwen. |
-| 3 | **Meta ads** | Spoor A: regelaars (25 tot 45, kernsporten). Spoor B: sporters in de kernsporten + retargeting | A = actie, B = voorbereiden | A: de "chat vult zich"-ad met kopieerknop als landing. B: korte video's uit de kleedkamer, zodat teamgenoten HÏ Grip al kennen. Uitwerking door de Ads Agent. |
+| 2 | **`/pages/teamorder`** | Iedereen die op de link klikt | Alles wat de regelaar nodig heeft op één plek | **Al gebouwd door Lars.** Alle kanalen sturen hierheen. Alleen nog nagaan welke onderdelen van de kit (groepsapp-bericht, poll-tekst, rekenhulp per persoon) er al op staan; wat ontbreekt kan in de mail en de ads mee. |
+| 3 | **Meta ads (ook vraagtest)** | Spoor A: regelaars (25 tot 45, kernsporten). Spoor B: sporters in de kernsporten + retargeting | A = actie én test of er vraag is naar bestellen als team; B = voorbereiden | A: de "chat vult zich"-ad naar `/pages/teamorder`. B: korte video's uit de kleedkamer, zodat teamgenoten HÏ Grip al kennen. Testopzet: zie "Vraagtest". Uitwerking door de Ads Agent. |
 | 4 | **Instagram en TikTok (organisch)** | Sporters en regelaars | Herkenning en bewijs | De vijf concepten uit Buffer (7 jan tot 2 feb) plus de onderstaande formats. |
-| 5 | **Directe B2B-benadering** | Teammanagers, technische commissies, jeugdcoördinatoren bij clubs in de kernsporten (rugby: 100+ clubs) | Grotere orders, meerdere teams per club | Korte mail + teamorder-kit als bijlage, verstuurd door een mens. Begin december starten, zodat clubs het vóór de herstart weten. |
-| 6 | **LinkedIn** | Clubbestuur, teammanagers | Club-niveau en eigen logo | 7 jan (teamorders voor clubs) en 2 feb (eigen logo), al gepland. |
-| 7 | **Offline en guerilla** | Teams op de club | Zichtbaarheid waar het besluit valt | Founders bezorgen een teamorder bij een avondtraining (gepland 21 jan); QR-kaartje "Je team ook?" in elke webshoporder vanaf half december; poster of kaart in kantines van bestaande B2B-clubs. |
-| 8 | **Atleten en creators** | Volgers in de eigen sport | Bewijs van gelijken | Atleten posten hun eigen team in HÏ Grip, in de stijl "Team van de week". |
+| 5 | **LinkedIn** | Clubbestuur, teammanagers | Club-niveau en eigen logo | 7 jan (teamorders voor clubs) en 2 feb (eigen logo), al gepland. |
+| 6 | **Offline en guerilla** | Teams op de club, en elke individuele koper | Zichtbaarheid waar het besluit valt | Zie "Offline uitgewerkt" hieronder. |
+
+**Bewust afgevallen**
+- **Clubs direct benaderen:** al gedaan. Clubs draaien op vrijwilligers, dus beslissingen lopen traag en contactpersonen wisselen. Daarom loopt deze campagne via de spelers en de regelaar in het team, niet via het clubbestuur.
+- **Atleten en creators:** kan, maar teamorders zijn voor hen weinig relevant. Atleten blijven in de athlete-fase van februari.
+
+## Offline uitgewerkt
+
+- **QR-kaartje "Je team ook?" in elke webshoporder** (vanaf half december, dus ook bij de 2+1 december-sale). Voorkant: foto van een team in HÏ Grip en "Je team ook?". Achterkant: in drie stappen hoe een teamorder werkt, QR naar `/pages/teamorder` met UTM `utm_source=insert&utm_campaign=teamorder`, zodat we zien hoeveel teamorders uit het kaartje komen. Iedere koper in december wordt zo een mogelijke regelaar in januari.
+- **Avondtraining-bezorging** (21 jan): de founders brengen een teamorder persoonlijk langs. Levert content op én het team ziet de doos opengaan.
+- **Kaartje of poster in kantines en kleedkamers** van clubs waar al teams bestelden: zelfde QR. Via de regelaar van dat team ophangen, niet via het clubbestuur.
+- **Kaartje in elke teamorder:** "Welk team van jullie club is de volgende?" met dezelfde QR (andere UTM), zodat één team het volgende team binnenhaalt.
+
+## Vraagtest: willen teams als team bestellen?
+
+De januaricampagne is ook de test of er genoeg vraag is naar teamorders.
+
+- **Wat we meten:** aantal teamorders, gemiddeld aantal paar, en de kosten per teamorder uit spoor A. Daarnaast de trechter: klik op de ad, bezoek aan `/pages/teamorder`, bestelling.
+- **Hoe we het lezen:** veel klikken maar weinig orders betekent wel interesse, maar een drempel in de bestelstap of bij de regelaar. Weinig klikken betekent dat de boodschap of de doelgroep niet raakt. Splits de ads per kernsport, dan zie je ook waar de vraag zit.
+- **Vooraf vastleggen:** budget, looptijd (voorstel: 3 weken in januari) en de grens waarboven de test geslaagd is (bijvoorbeeld kosten per teamorder onder de marge van een gemiddelde teamorder). Dit cijfer bepaalt Team HÏ Grip samen met de Ads Agent vóór de start.
 
 ## Contentformats
 
@@ -85,7 +102,7 @@ Prioriteit van hoog naar laag, met de rol van elk kanaal.
 
 | Wanneer | Wat |
 |---|---|
-| **December, week 49 tot 51** | Besluit teamorder-extra en drempel. Teamorder-kit maken (bericht, poll, lijst, rekenhulp). `/pages/teamorder` in het werkthema aanpassen. QR-kaartje bij webshoporders. Start directe B2B-benadering van clubs. December-sale (2+1) loopt door en botst niet: die richt zich op de individuele koper. |
+| **December, week 49 tot 51** | Besluit teamorder-extra en drempel. Teamorder-kit maken (bericht, poll, lijst, rekenhulp). `/pages/teamorder` in het werkthema aanpassen. QR-kaartje bij webshoporders laten drukken en meesturen. Testgrens en budget voor de vraagtest vastleggen. December-sale (2+1) loopt door en botst niet: die richt zich op de individuele koper. |
 | **Eind december (tussen de feestdagen)** | Spoor B ads aan (voorbereiden): sporters zien HÏ Grip in hun feed vóór de herstart. |
 | **Week 1 januari** | Mail aan bestaande klanten. Spoor A ads aan. 7 jan LinkedIn voor clubs. |
 | **Januari, wekelijks** | 14 jan groepsapp-sketch, 21 jan avondtraining, 28 jan Team van de week. Herinneringsmail na 10 dagen aan wie klikte maar niet bestelde. |
@@ -98,13 +115,12 @@ Prioriteit van hoog naar laag, met de rol van elk kanaal.
 - Klikratio en orders uit de klantenmail.
 - Ads per spoor: kosten per teamorder (A) en bereik onder sporters in de kernsporten (B).
 - Teamorders per kernsport: telt mee voor de keuze van één beachhead.
+- Scans en orders via het QR-kaartje (UTM `insert`).
 
 ## Open besluiten voor Team HÏ Grip
 
 - [ ] Teamorder-extra: bidons of deken, en vanaf hoeveel paar (voorstel 20).
-- [ ] Mag de kopieerknop en rekenhulp op `/pages/teamorder` in het werkthema gebouwd worden (live zetten beslist het team).
-- [ ] Budget en start van de twee ad-sporen.
-- [ ] Wie verstuurt de directe B2B-mails aan clubs (Tigo/Timo).
+- [ ] Budget, looptijd en succesgrens van de vraagtest (spoor A) en start van spoor B.
 - [ ] QR-kaartje "Je team ook?" in webshoporders: ja of nee.
 
 > Map: [[04 Social Agent — Index]]

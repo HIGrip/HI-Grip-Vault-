@@ -37,7 +37,7 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 - [ ] P2 · Actie-hero's een vaste minimale hoogte geven zodat de homepage niet verspringt (CLS 0,449 door `.pdh__copy`)
 - [ ] P2 · Engelse vertaling invullen voor `/en/blogs/hi-grip/welke-maat-gripsokken`, `/en/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen` en `/en/pages/early-access-bedankt` (nu Nederlandse titel)
 - [ ] P2 · Besluit: welke talen krijgt higripsportswear.com vóór de overstap (voorstel: Engels compleet, dan Duits en Frans); nu staat hreflang `nl-DE`, `nl-FR` enz. op Nederlandse tekst
-- [ ] P2 · Polen en Roemenië gelijktrekken: wel in de .com-markt, niet in de verzendlanden van 6 november
+- [x] P2 · Polen en Roemenië gelijktrekken: wel in de .com-markt, niet in de verzendlanden van 6 november
 - [ ] P2 · Voorstel voor opname in vergelijkingslijsten "beste gripsokken" (debeterewereld.nl e.d.) laten schrijven door de Partnership Agent; versturen doet een mens
 - [ ] P3 · Korte feitelijke merkpagina maken die AI-assistenten kunnen citeren (wie, product, maten, prijzen, bron 95% meer grip); `/llms.txt` is nu alleen Shopify's winkelagent-tekst
 

@@ -3020,15 +3020,15 @@
    "uitkomst": "handmatig"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#05ca9962": {
-   "bewijs": "niet te controleren: app-eigen abonnementslimiet (gratis/Essential-plan) niet via de GraphQL-connector leesbaar; app bevestigd aanwezig als 'CWILL(SendWILL) Popup Email'",
-   "controle": "appInstallations gecontroleerd op de CWILL(SendWILL)-popup-app",
+   "bewijs": "niet te controleren: app-eigen abonnementsinstellingen niet via de GraphQL-connector leesbaar",
+   "controle": "EcomSend/CWILL-abonnementslimiet (30 resp. 150 inschrijvers)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#337d9d57": {
-   "bewijs": "niet te controleren: knopstijl van de app-eigen popup niet via de connector leesbaar/te bevestigen",
-   "controle": "zelfde app-check",
+   "bewijs": "niet te controleren: popup-vormgeving wordt door de CWILL-app zelf gerenderd, niet in de theme-bestanden",
+   "controle": "popupknop merkconform (pill/chevron, wit op zwart)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3055,15 +3055,15 @@
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#96bc6d33": {
-   "bewijs": "niet te controleren: popup-frequentie-instelling niet via de connector leesbaar",
-   "controle": "zelfde app-check",
+   "bewijs": "niet te controleren: app-eigen instelling niet via de connector leesbaar",
+   "controle": "EcomSend/CWILL-popupfrequentie na wegklikken",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#c3b10d02": {
-   "bewijs": "niet te controleren: doelgroepinstelling (nieuwe vs. ingelogde bezoekers) niet via de connector leesbaar",
-   "controle": "zelfde app-check",
+   "bewijs": "niet te controleren: app-eigen instelling niet via de connector leesbaar",
+   "controle": "EcomSend/CWILL-popup alleen aan nieuwe bezoekers",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3091,8 +3091,8 @@
    "uitkomst": "gedaan"
   },
   "2026-10-30-snelheid-code-audit-homepage#0d3f9d8c": {
-   "bewijs": "het telefoonnummer +31 6 24 56 65 47 staat nog in een mailto:info@higrip.nl-link, niet in een tel:-link",
-   "controle": "sections/footer-group.json doorzocht op het telefoonnummer",
+   "bewijs": "footer-group.json bevat het telefoonnummer nog als mailto:-link, geen tel:-link",
+   "controle": "footer telefoonlink mailto: naar tel:",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3121,29 +3121,29 @@
    "uitkomst": "handmatig"
   },
   "2026-10-30-snelheid-code-audit-homepage#32cf7103": {
-   "bewijs": "hp_06 heeft nog een losse video_lo_url naast video_m_url; niet te bevestigen of de lichte versie standaard op mobiel wordt ingezet",
-   "controle": "templates/index.json hp_06-sectie (brandvideo) gecontroleerd op mobiele videobestanden",
+   "bewijs": "niet te controleren: video's staan niet als bestand in de thema-assets (extern gehost), bestandsgrootte niet op te vragen via de connector; video_lo_url bestaat nog als los alternatief, niet bevestigd als standaard",
+   "controle": "mobiele merkvideo lichter coderen of lichte versie standaard maken",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#5000cc68": {
-   "bewijs": "niet te controleren: build.py en de CSS-bestandsstructuur van het huidige live-thema niet opgevraagd",
-   "controle": "niet volledig gecontroleerd binnen deze run",
+   "bewijs": "build.py bestaat nog niet in het live-thema",
+   "controle": "build.py voor hp-home.css-splitsing",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#64c67434": {
-   "bewijs": "niet te controleren binnen deze run: de homepage is herbouwd met nieuwe sectie-structuur (block-settings in plaats van losse sizes-attributen), oude sizes-waarden niet terug te vinden",
-   "controle": "templates/index.json van het live-thema doorzocht op hp-09/hp-10/hp-02-instellingen",
+   "bewijs": "hp-09 gebruikt nog sizes:'200px' (niet 160/120px), hp-10 nog '(min-width:900px) 30vw, 92vw' (niet 46vw), hp-02 nog '(min-width:769px) 50vw, 50vw' (niet 38vw op desktop)",
+   "controle": "sizes-attributen hp-09/hp-10/hp-02",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#66ac6df4": {
-   "bewijs": "hpLightbox komt nog 4x voor; chat-drawer-render en hp-urltest.webp zijn wel verwijderd (0x), dus de opruiming is niet compleet",
-   "controle": "assets/hp-home.js doorzocht op de genoemde dode-code-items",
+   "bewijs": "hpLightbox komt nog 3x voor in hp-home.js, hp-urltest.webp bestaat nog in assets/",
+   "controle": "dode code: hpLightbox, hp-urltest.webp e.a.",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3195,8 +3195,8 @@
    "uitkomst": "gedaan"
   },
   "2026-10-30-snelheid-code-audit-homepage#9955ab84": {
-   "bewijs": "niet te controleren: vereist een losse PageSpeed Insights-meting die niet via de Shopify-connector loopt",
-   "controle": "voorwaardelijke actie (PSI-her-run na livegang)",
+   "bewijs": "geen losse PSI-rerun uitgevoerd/vastgelegd deze run",
+   "controle": "PSI mobiel/desktop na livegang vergelijken met nulmeting (76/60)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3432,15 +3432,15 @@
    "uitkomst": "gedaan"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#6b972637": {
-   "bewijs": "niet te controleren: zelfde verouderde werkthema-context, CSS-bestanden van dat thema niet meer relevant voor het huidige live-thema",
-   "controle": "themalijst gecontroleerd op WERKTHEMA 02",
+   "bewijs": "hi-site.css bestaat nog niet, de 3 losse bestanden staan nog naast elkaar in het live-thema",
+   "controle": "hi-sale-price.css/hi-headings.css/hi-app-fixes.css samenvoegen tot hi-site.css",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#9ceb0075": {
-   "bewijs": "productpagina LCP p75 nu 1027 ms (duidelijk lager dan de nulmeting van 5,7 s lab), maar geen nieuwe losse FCP-labmeting voor de 2.0-productpagina uitgevoerd",
-   "controle": "run-analytics-query FROM web_performance (28 dagen) per paginatype",
+   "bewijs": "web_performance (28d) toont product p75 LCP 1027ms (geen losse FCP-meting beschikbaar via de connector)",
+   "controle": "FCP/LCP van de productpagina 2.0 apart",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3460,8 +3460,8 @@
    "uitkomst": "handmatig"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#e7a00e37": {
-   "bewijs": "niet te controleren: renderstijd van de Shopify-cookiebanner is niet via de connector te meten (vereist browser/JS)",
-   "controle": "geprobeerd de cookiebanner-renderstijd te meten",
+   "bewijs": "cart p75 LCP is nu 496ms (sterk verbeterd t.o.v. de eerder gemelde 7,0-7,4s lab-meting), maar geen losse beoordeling van de cookiebanner als LCP-element vastgelegd",
+   "controle": "of de cookiebanner sneller kan renderen (LCP-element winkelwagen/contact)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3521,8 +3521,8 @@
    "uitkomst": "gedaan"
   },
   "2026-11-03-snelheid-werkthema-02#aacd5803": {
-   "bewijs": "niet te controleren: WERKTHEMA 02 is na meerdere livegang-wissels niet meer het huidige werk- of live-thema, velddata-vergelijking op die basis is niet meer uitvoerbaar",
-   "controle": "themalijst gecontroleerd op WERKTHEMA 02 (thema 203928076615)",
+   "bewijs": "geen before/after-vergelijking vastgelegd; huidige web_performance (28d): index 1000ms, product 1027ms, collection 753ms, cart 496ms",
+   "controle": "velddata voor/na livegang (LCP/INP per paginatype)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3542,8 +3542,8 @@
    "uitkomst": "open"
   },
   "2026-11-03-snelheid-werkthema-02#f19dbfa6": {
-   "bewijs": "niet te controleren: zelfde verouderde werkthema-context als de regel hierboven",
-   "controle": "themalijst gecontroleerd op WERKTHEMA 02",
+   "bewijs": "snippets/cart-drawer.liquid in het huidige live-thema bevat geen verwijzing naar een kortingscode of deel-link HI30; geen losse vergelijking gevonden",
+   "controle": "nieuwe winkelwagen vs oude (kortingscode, deel-link HI30)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -3697,8 +3697,8 @@
    "uitkomst": "handmatig"
   },
   "2026-11-05-meta-opbouw-getoetst-start-6-november#fa630e90": {
-   "bewijs": "'Naadloze afwerking, geen blaren' staat nog in de beschrijving; de toetsing/besluit is nog open (zie nieuwe Besluit-actie van 1 december)",
-   "controle": "descriptionHtml van productpagina 2.0 gecontroleerd op de blaren-claim",
+   "bewijs": "zin staat nog in de live descriptionHtml van 2.0 zwart/wit; geen toetsing/besluit vastgelegd",
+   "controle": "'Geen blaren' op productpagina 2.0 tegen de claimregels",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -4156,8 +4156,8 @@
    "uitkomst": "open"
   },
   "2026-11-09-ads-live-check-website#ec609e8b": {
-   "bewijs": "2.0 blijft negatief (zwart -8/-28/-38, wit -10/-20/-36), 1.0 is positief (95/61); geen verklaring voor de negatieve 2.0-voorraad vastgelegd",
-   "controle": "voorraad per variant opgevraagd voor 1.0 en 2.0",
+   "bewijs": "1.0 nu positief (34-39: 95, 40-46: 61); 2.0 nog negatief (zwart -8/-28/-38, wit -10/-20/-36) — geen verklaring voor de negatieve telling vastgelegd",
+   "controle": "voorraad 2.0/1.0 en verklaring van de negatieve telling",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -5231,8 +5231,8 @@
    "uitkomst": "gedaan"
   },
   "2026-11-16-horizon-4-5-update-check#417115ae": {
-   "bewijs": "niet te controleren: het live-thema is sindsdien meerdere keren gewisseld (nu 205814956359 'Live Website 1-12-26'), de oorspronkelijke update-kopie is niet meer te herleiden",
-   "controle": "themalijst gecontroleerd op de Horizon 4.4->4.5-update-context",
+   "bewijs": "geen losse 5x-PSI-meting uitgevoerd; web_performance (28d) toont collectie p75 753ms",
+   "controle": "LCP-winst collectiepagina na livegang (5 PSI-runs)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6121,8 +6121,8 @@
    "uitkomst": "open"
   },
   "2026-11-30-seo-geo-sitemap-audit#0d67c6e6": {
-   "bewijs": "niet te controleren: klasse .pdh__copy niet gevonden in de standaard product-informatiesectie, mogelijk een andere/custom sectie die niet is opgevraagd",
-   "controle": "snippets/product-information-content.liquid van het live-thema doorzocht op .pdh__copy",
+   "bewijs": "geen min-height op .pdh__copy gevonden in sections/hg-pd-hero.liquid",
+   "controle": "vaste minimale hoogte voor .pdh__copy (CLS)",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6156,8 +6156,8 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-seo-geo-sitemap-audit#e0037be5": {
-   "bewijs": "niet te controleren: opslaglocatie van de 2.0-productfoto's (thema-assets vs. Shopify Bestanden) niet nagegaan",
-   "controle": "niet volledig gecontroleerd binnen deze run",
+   "bewijs": "sections/hg-pd-hero.liquid laadt het primaire pad al via image_url/image_tag met widths/sizes, maar heeft nog een statische asset_url-fallback (pd-hero-links/rechts-*.webp) die nog uit de thema-assets laadt",
+   "controle": "productfoto's 2.0-pagina via image_url/srcset i.p.v. theme-assets",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6177,11 +6177,12 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-seo-geo-sitemap-audit#fd801c8a": {
-   "bewijs": "niet te controleren: Market.regions is deprecated in Admin API 2026-10 (conditions.regionConditions vereist), alternatief niet binnen deze run opgezocht",
-   "controle": "markets-query geprobeerd via GraphQL",
+   "bewijs": "EU-markt bevat nu zowel PL als RO als regio én de webPresence higripsportswear.com — verzendlanden en .com-markt zijn gelijkgetrokken",
+   "controle": "Polen/Roemenië in de .com-markt en de verzendlanden gelijktrekken",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
-   "uitkomst": "open"
+   "sinds": "2026-12-02",
+   "uitkomst": "gedaan"
   },
   "2026-11-30-seo-url-wissel-1-0-naar-2-0#111bc9e8": {
    "bewijs": "besluit niet automatisch waar te nemen, vereist expliciete bevestiging door een mens",
@@ -6191,8 +6192,8 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-seo-url-wissel-1-0-naar-2-0#4fdcfe64": {
-   "bewijs": "bestand bestaat nog met hardcoded aggregateRating-fallback (ratingValue 4.5, reviewCount 7 via metafield-default)",
-   "controle": "snippets/product-schema.liquid van het live-thema opgevraagd",
+   "bewijs": "staat nog op regel 44 in zowel het live-thema (205814956359) als het werkthema 'SEO-audit fixes 30-11-2026' (205822394695)",
+   "controle": "ongebruikt aggregateRating-fallback in snippets/product-schema.liquid",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6212,8 +6213,8 @@
    "uitkomst": "open"
   },
   "2026-11-30-seo-url-wissel-1-0-naar-2-0#b5e6a419": {
-   "bewijs": "instellingen betaald_1..3/gratis_1..3 gebruiken product-handles ('performance-gripsokken', 'performance-gripsokken-2-0-zwart', enz.), geen numerieke product-ID's",
-   "controle": "config/settings_data.json van het live-thema (205814956359), block hi-grip-verdubbel",
+   "bewijs": "productvarianten heten 'gratis-actiepaar-performance-gripsokken(-2-0-zwart/-wit)' — handle-gebaseerde koppeling bevestigd",
+   "controle": "of bundel-app/Verdubbel-actie op handle of product-ID werkt",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "sinds": "2026-12-02",
@@ -6564,8 +6565,8 @@
    "uitkomst": "open"
   },
   "2026-12-01-seo-blauwdruk-productpaginas#056b85e8": {
-   "bewijs": "niet te controleren: snippets/hi-pdp-buy.liquid (modelkiezer/?variant=-logica) niet opgevraagd binnen dit budget",
-   "controle": "niet volledig gecontroleerd binnen deze run",
+   "bewijs": "geen 'variant='-querylogica of modelkiezer gevonden in sections/hi-pdp-buy.liquid",
+   "controle": "modelkiezer/kleurwissel met ?variant= in hi-pdp-buy",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6585,8 +6586,8 @@
    "uitkomst": "handmatig"
   },
   "2026-12-01-seo-blauwdruk-productpaginas#70f1becb": {
-   "bewijs": "variesBy bevat alleen 'https://schema.org/size', niet color; color staat wel per variant in het schema maar ontbreekt in de variesBy-lijst",
-   "controle": "snippets/hi-product-schema.liquid van het live-thema opgevraagd",
+   "bewijs": "snippets/hi-product-schema.liquid heeft nog alleen variesBy: [schema.org/size], geen color",
+   "controle": "hi-product-schema variesBy color+size",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6732,8 +6733,8 @@
    "uitkomst": "open"
   },
   "backlog#380ede66": {
-   "bewijs": "niet te controleren: er bestaat geen GraphQL-veld voor Catalog-geschiktheid/Agentic-commerce-controls",
-   "controle": "gezocht naar een GraphQL-veld voor Shopify Catalog-geschiktheid",
+   "bewijs": "niet te controleren: er is geen GraphQL-veld voor Catalog-geschiktheid/Agentic-commerce-controls in de huidige Admin API",
+   "controle": "Shopify Catalog-geschiktheid",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6746,8 +6747,8 @@
    "uitkomst": "handmatig"
   },
   "backlog#442c0a41": {
-   "bewijs": "niet te controleren: Product.images is deprecated in de huidige Admin API (2026-10), media-veld niet binnen deze run opgevraagd",
-   "controle": "alt-teksten van productafbeeldingen 1.0 opvragen via GraphQL",
+   "bewijs": "1 lege alt bevestigd + 'HÏ Grip Gripsokken HÏ Grip' komt 7x identiek voor (meer dan de gemelde 4x), nog niet opgeschoond",
+   "controle": "alt-teksten productafbeeldingen 1.0",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
@@ -6858,15 +6859,15 @@
    "uitkomst": "handmatig"
   },
   "backlog#b1876b36": {
-   "bewijs": "2.0 heeft nog een <code>-tag om 'Voetbalsokken met grip, ook perfect voor tennis, basketbal, fitness en pilates' en noemt geen padel/rugby; 1.0 noemt padel/voetbal/hockey/fitness maar geen tennis/rugby",
-   "controle": "descriptionHtml van Performance Gripsokken 1.0 en 2.0 (zwart/wit) opgevraagd via GraphQL",
+   "bewijs": "1.0 (performance-gripsokken) noemt padel/voetbal/hockey/fitness maar geen tennis/rugby; 2.0 zwart/wit noemt tennis maar geen padel/rugby, en de <code>-tag staat er weer in (eerder als weg gemeld, nu terug)",
+   "controle": "padel/tennis/rugby in productbeschrijvingen + code-tag",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "backlog#b34063f3": {
-   "bewijs": "Bundler-app niet meer in appInstallations, maar het scriptTags-veld blijft 'Access denied' zodat de volledige script-tag-migratie niet te verifiëren is",
-   "controle": "appInstallations (19 apps) gecontroleerd op Bundler-restanten",
+   "bewijs": "Bundler-app staat niet meer in appInstallations (al verwijderd); scriptTags-veld blijft 'access denied', dus de Trustpilot-scriptomzetting zelf is niet te bevestigen",
+   "controle": "script-tag-apps en Bundler-restanten",
    "gecontroleerd": "2026-12-02",
    "methode": "shopify",
    "uitkomst": "open"

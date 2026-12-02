@@ -24,7 +24,7 @@ status: voorraad voor de ochtendroutine
 
 | Nr | Probleem | Haak | Sport | Status |
 |---|---|---|---|---|
-| E1 | Blaren | Je blaar komt niet door wat jij denkt | voetbal, rugby, tennis, padel | open |
+| E1 | Blaren | Je blaar komt niet door wat jij denkt | voetbal, rugby, tennis, padel | gebruikt 2026-12-02 |
 | E2 | Blauwe teennagel | Blauwe teen? Kijk naar de neus van je schoen | tennis, padel, voetbal | open |
 | E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | open |
 | E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | open |

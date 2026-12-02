@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "Geen enkele advertentie heeft aantoonbaar verkocht, dus een winnaar op aankoop bestaat niet; de beste signalen zijn de sporter-ads uit de Kick-off (Timo features, Tigo Grip: CTR 3,1 tot 3,3% tegen 1,2 tot 1,9% voor de rest) en Nooit meer (enige rugby/voetbal-ad met checkouts en de beste ad-landingspagina). Er heeft nog geen echte video-ad gedraaid (hook rate gemiddeld 0,29%, dus de videovelden horen bij beelden of losse plaatsingen), dus de videofase is een schone test: per concept een video, een statische ad en een 3-pack-carrousel in één adset, gemeten op hook rate, hold rate, CTR en Shopify-winkelwagens."
-gerelateerd: [2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-11-29-meta-roas-3-plan, 2026-11-30-bewezen-carrousel-slideshow-ads, 2026-11-16-ads-reverse-engineering-bewezen-elementen]
+gerelateerd: [2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-11-29-meta-roas-3-plan, 2026-11-30-bewezen-carrousel-slideshow-ads, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-12-02-organische-videos-als-ad]
 vervangt: []
 bronbestand: ""
 deadline: ""

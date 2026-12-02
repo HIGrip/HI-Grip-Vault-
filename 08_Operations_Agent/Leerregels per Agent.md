@@ -147,6 +147,13 @@ beheer: Stafchef (03_Denzel)
 - **Begin een ontwerp bij het idee; kies dan de foto die dat idee vertelt; bepaal dan welke tekst het beeld aanvult (niet herhaalt) en waar die in het beeld hoort (lege ruimte, kijk-/bewegingsrichting); kies pas daarna een techniek.** Reden: Lars 30-11-2026: "je begrijpt de technieken wel, dat is te zien, maar je hebt echt helemaal geen smaak welke tekst wanneer waar en welke foto erbij past." Een techniek op een vaste foto en vaste copy drukken levert technisch correct maar smakeloos werk. (2026-11-30, correctie Lars; bron: herontwerp-reeks t_4dfa28d7 / t_a5affe62 / t_2bf5a528, chat Denzel–Lars; vervolgkaart 'Smaak: welke tekst bij welke foto en waar')
 - **Neem claims uit oude stukken niet over zonder check tegen [[Feiten & Actuele Staat]].** Reden: 'compressie 15–20 mmHg' en 'voert vocht af' stonden in een oude ad maar niet in Feiten & Actuele Staat. (2026-11-30)
 
+**Leerregels uit de 10/10-lus (02-12-2026). Bron voor alle vijf: 10/10-reeks t_2adac8aa, t_5f32d7cb, t_c283a316; onafhankelijke QA via Denzel: 7 → 4 → 4. Vastgelegd door Stafchef op opdracht van Denzel (t_0695418d).**
+- **Een foto waarop een merklogo van derden (bv. een ASICS-schoen) groter of scherper is dan de sok valt af; de sok moet het scherpste en grootste element zijn.** Reden: het derde merk trok de aandacht van het product weg. (2026-12-02)
+- **'Tekst achter de sporter' werkt alleen met een hele foto met diepte en een zacht masker (1-2 px veer); nooit vrijstaande, recht afgesneden benen op zwart.** Reden: de knipsel-uitstraling kostte punten in de QA. (2026-12-02)
+- **Geen zware verscherping of HDR op telefoonfoto's.** Reden: het geeft korrel en een knipsel-uitstraling. (2026-12-02)
+- **Een kop inkorten mag het idee niet breken.** Reden: 'GA DOOR' zonder 'WAAR ANDEREN STOPPEN' verloor de gedachte. (2026-12-02)
+- **Design maakt zelf geen vervolgronde-kaarten in een QA-lus; Denzel scoort en maakt de vervolgkaart.** Reden: in ronde 1 maakte Design eigenmachtig een vervolgkaart. (2026-12-02)
+
 ### Website Copy Agent
 - **Nooit zelf een cijfer kiezen.** Klantenaantal en ratings moeten overal identiek zijn; twijfel = **[HÏ GRIP]**. (2026-09-17)
 

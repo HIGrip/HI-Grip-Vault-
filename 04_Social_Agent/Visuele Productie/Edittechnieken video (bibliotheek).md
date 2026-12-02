@@ -150,5 +150,6 @@ Samenvatting van de eerste vijf TikToks en wat waarvoor bruikbaar is: [[TikTok-r
 | Datum | Video | Opening | Signatuurtechnieken |
 |---|---|---|---|
 | 2026-12-01 | Welkom Mees Voets (V4) | Actie + zwart tekstscherm | Zwart-wit naar kleur, Impact Jitter, slow-mo + zoom-in |
+| 2026-12-02 | Malta sportleven reel V2 (ChatCut, tijdlijn "V2 (nieuwe regels)") | Stem + tease van 4 shots (0,6 s) | Hoofdstuklabels met glitch (chromatic jitter + Crisp Static Glitch Rip + riser), whip alleen bij plekwissel, grain-dissolve naar de logo-animatie |
 
 > Map: [[04 Social Agent — Index]]

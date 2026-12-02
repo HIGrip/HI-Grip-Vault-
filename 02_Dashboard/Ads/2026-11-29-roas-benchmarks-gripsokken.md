@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "Bij DTC-merken met een orderwaarde onder $60 is de mediaan Meta-ROAS op de eerste aankoop 1,03 (middelste helft 0,88 tot 1,61). Apparel en sports zitten blended rond 2,3 bij een AOV van ±$89. ROAS 3 is op koud verkeer dus uitzonderlijk, maar wel haalbaar als doel voor retargeting en blended (MER) met de bundel als hoofdaanbod. HÏ Grip zit met 0,31 (Meta, t/m 25-11) ruim onder het onderste kwart; eerst meting en aanbod op orde."
-gerelateerd: [2026-11-29-opzet-meta-roas-3-plan, 2026-11-25-meta-ads-analyse]
+gerelateerd: [2026-11-29-opzet-meta-roas-3-plan, 2026-11-25-meta-ads-analyse, 2026-12-02-funnel-90-dagen-tegen-benchmark]
 vervangt: []
 bronbestand: ""
 deadline: ""

@@ -74,7 +74,7 @@ Logo wit, de hele video bovenin. Endcard 3 s. Geen logo's, watermerken of scoreb
 
 **Contrast is ritme.** Alleen maar snelle cuts voelt na een paar seconden vlak. Het verschil tussen snel en traag maakt dat het trage moment aankomt.
 
-**Geluid is vaak sterker dan beeld voor impact.** Een cut met een geluidseffect precies op het frame voelt veel harder dan dezelfde cut zonder. Daarom zijn effecten niet optioneel.
+**Geluid is vaak sterker dan beeld voor impact.** Een cut met een geluidseffect precies op het frame voelt veel harder dan dezelfde cut zonder. Daarom zijn effecten niet optioneel. **Maar nooit uit de ChatCut-bibliotheek of door ChatCut gegenereerd** (Lars, 02-12-2026): alleen uit de eigen Drive-map met SFX; is daar niets passends, dan geen effect.
 
 **Elke video is een nieuwe kans.** Het algoritme beoordeelt elke video grotendeels los van de vorige; volume naast kwaliteit is een geldige strategie.
 

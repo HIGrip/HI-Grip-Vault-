@@ -7,6 +7,11 @@ bron: "ChatCut-bibliotheek doorzocht met browse_library (516 sound-effects, 2-12
 
 # Geluidseffecten Bibliotheek: HÏ Grip
 
+> [!danger] Vaste regel (Lars, 02-12-2026): geen geluidseffecten uit de ChatCut-bibliotheek
+> Lars vindt ze slecht: whooshes klinken krakerig, en eindes zoals Explosive Flash Impact klinken raar. Gebruik nooit `library:sound:` en geen door ChatCut gegenereerde geluiden (`submit_sound`). Geluidseffecten komen alleen uit de eigen map op de gedeelde Drive (`Soundtracks   FX/SFX/`, zie [[Boodschappenlijst audio en beeld per contenttype]]) of uit een bron die Team HÏ Grip zelf aanlevert. Is daar niets passends, dan geen effect.
+
+> De tabellen hieronder zijn alleen nog naslag voor het soort geluid per actie (contact, stap, drop, logo). Zoek het effect zelf in de eigen Drive-map.
+
 Welk effect bij welke actie, met de exacte naam en ID uit de ChatCut-bibliotheek. Welke techniek bij welk moment hoort: [[Edittechnieken video (bibliotheek)]]. Muziekrechten: [[Muziek & Licenties]].
 
 ## Zo lees je de tabel

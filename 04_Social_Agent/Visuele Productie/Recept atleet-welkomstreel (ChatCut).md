@@ -52,7 +52,7 @@ Tempo: de muziek is ~78 BPM, 1 tel = 23 frames. Cuts vallen op tellen; in het ac
 - **Overgangen**: `curated:tr-impact-jitter` (zoom-punch + belichtingsflits) op drop en contacten, `curated:tr-zoom-cut` en `curated:tr-camera-jitter` op overige cuts, 6 tot 8 frames.
 - **Slow-motion** op de tackle (playbackRate 0,6) en de try-duik (0,7), met een langzame zoom-in (transform-keyframes 100% naar ~120%).
 - **Muziekdynamiek** via volume-keyframes: intro -17 dB onder commentaar, -11 dB op het shoot-beeld, -7 tot -5 dB in de HÏ GRIP ATHLETE-build, -3 dB na de drop, -19 dB tijdens de try met commentaar.
-- **SFX uit de ChatCut-bibliotheek**: cinematic-sub-drop, massive-sub-strike, solid-cinematic-hit, definitive-punch-impact, deep-whoosh-impact, kinetic-punch-whoosh, heavy-sub-bass-glitch, cyberpunk-multi-hit-glitch, deep-arrival-boom, short-bass-push-riser, excited-crowd-cheer, slr-camera-shutter-snap, explosive-flash-impact. Lange SFX inkorten (35 tot 60 frames met fade), anders lopen ze over het commentaar.
+- **SFX: niet meer uit de ChatCut-bibliotheek** (Lars, 02-12-2026: krakerige whooshes, raar einde). Gebruik het soort geluid hieronder, maar dan uit de eigen Drive-map (zie [[Geluidseffecten Bibliotheek]]). Oude lijst ter naslag: cinematic-sub-drop, massive-sub-strike, solid-cinematic-hit, definitive-punch-impact, deep-whoosh-impact, kinetic-punch-whoosh, heavy-sub-bass-glitch, cyberpunk-multi-hit-glitch, deep-arrival-boom, short-bass-push-riser, excited-crowd-cheer, slr-camera-shutter-snap, explosive-flash-impact. Lange SFX inkorten (35 tot 60 frames met fade), anders lopen ze over het commentaar.
 
 ## 4. Werkwijze stap voor stap
 

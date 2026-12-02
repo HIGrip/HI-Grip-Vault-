@@ -30,11 +30,12 @@ Vraag Lars (2-12-2026): zoek het GA4-rapport over waar we klanten verliezen, che
 - **1,5%** · conversie op sessies (Shopify-orders / GA4-sessies, 90 dagen) · Shopify-gemiddelde 1,4%
 - **56%** · aandeel Shopify-orders dat GA4 ziet (22 van 39)
 - **55%** · advertentieklikken die de pagina laden (864 van 1.569, Meta 30 dagen)
-- **6,2 s** · LCP productpagina 2.0 zwart, mobiel (lab, norm < 2,5 s)
+- **~1,0 s** · LCP productpagina mobiel bij echte bezoekers (Shopify p75, norm < 2,5 s)
 
 ## Acties
 - [ ] P1 · Besluit: Meta-budget terug naar testniveau zolang de kosten per aankoop boven de orderwaarde liggen (30 dagen: €1.217 voor 6 aankopen, €203 per aankoop, ROAS 0,2)
-- [ ] P1 · Laadtijd productpagina 2.0 op mobiel onder 2,5 s LCP krijgen vóór nieuw advertentiebudget: 45% van de klikkers haakt af vóór de pagina geladen is
+- [ ] P1 · Per advertentie klik naar landingspaginaweergave vergelijken en advertenties met de laagste aankomst stoppen: laadtijd is niet de oorzaak van de 45% verlies
+- [ ] P3 · INP productpagina mobiel volgen: week van 30-11 op 430 ms (norm 200 ms), de weken ervoor 50 tot 120 ms
 - [ ] P2 · GA4: interne en botverkeer uitsluiten (datafilter intern verkeer, vergelijking alleen NL of EU) zodat funnelcijfers niet met 20% ruis gemeten worden
 - [ ] P2 · Wekelijkse funnelmeting vast tegen deze benchmarks leggen: conversie 1,4% (top 20% 3,2%), add-to-cart 4,6% tot 7%, checkout-voltooiing 45%
 
@@ -69,9 +70,9 @@ Paid Social is een derde van het verkeer en levert in GA4 niets. Meta zelf telt 
 
 ### 3. Paid Social: het lek zit vóór de site
 
-Meta, 30 dagen: €1.217,39 uitgegeven, 112.595 vertoningen, 1.569 linkklikken, 864 landingspaginaweergaven (55%), 73 keer in de wagen, 23 checkouts, 6 aankopen. Een gezonde verhouding klik naar landing is 75% tot 85% (vuistregel, geen harde bron). 45% verlies wijst op laadtijd in de Instagram- en Facebook-browser.
+Meta, 30 dagen: €1.217,39 uitgegeven, 112.595 vertoningen, 1.569 linkklikken, 864 landingspaginaweergaven (55%), 73 keer in de wagen, 23 checkouts, 6 aankopen. Een gezonde verhouding klik naar landing is 75% tot 85% (vuistregel, geen harde bron). Per week: 55% (2-8 nov), 51% (16-22 nov), 50% (23-29 nov), 68% (30 nov-1 dec). Het verbetert dus. Laadtijd is niet de oorzaak (zie hieronder); waarschijnlijker zijn per ongeluk geklikte advertenties en bezoekers die de in-app browser sluiten.
 
-Dat past bij de PageSpeed-meting van vandaag (mobiel, productpagina 2.0 zwart): prestatiescore 75, **LCP 6,2 s**, FCP 2,1 s, CLS 0, TBT 0 ms. Eerder gemeten: 5,7 s (zie [[2026-11-30-weekoverzicht]]). Het knelpunt is dus één groot element (de hoofdafbeelding), niet scripts of verspringen.
+**Correctie (2-12, na melding van een teamlid):** de PageSpeed-labtest (gesimuleerde trage telefoon) geeft LCP 6,2 s (zwart) en 5,0 s (wit), maar echte bezoekers laden de productpagina op mobiel veel sneller. Shopify `FROM web_performance`, p75 LCP productpagina mobiel per week: 1,02 s (19-10), 1,03 s (26-10), 0,92 s (2-11), 1,03 s (9-11), 0,92 s (16-11), 1,09 s (23-11), 1,82 s (30-11, deelweek). Ruim onder de norm van 2,5 s. INP mobiel liep in de week van 30-11 op naar 430 ms; de weken ervoor 32 tot 116 ms.
 
 Wie wel landt, blijft kort: de wit-productpagina krijgt uit Paid Social 235 sessies met gemiddeld 55 seconden en 9 keer in de wagen; zwart 344 sessies en 8 keer in de wagen. Losse advertentielandingen staan op 5 seconden.
 
@@ -94,13 +95,14 @@ De beschikbare benchmarks zijn niet gesplitst naar prijsklasse; er bestaat geen 
 
 ## Wat niet lukte
 - Het GA4-rapport dat Lars via Claude in Chrome maakte, staat niet als opgeslagen verkenning en de tabbladen van die sessie zijn niet zichtbaar. De trechter is daarom opnieuw opgebouwd met de API.
-- PageSpeed-API: dagquotum op; gemeten via pagespeed.web.dev in de browser. Geen velddata (te weinig bezoekers voor CrUX).
+- PageSpeed-API: dagquotum op; gemeten via pagespeed.web.dev in de browser. Die labwaarde bleek niet representatief; velddata komt uit Shopify `web_performance`.
 
 ## Bronnen
 - GA4 property 476032345 via analytics-mcp: trechterrapport, kanaal-, apparaat-, land- en landingspaginarapporten (2-12-2026)
 - Shopify-snapshot `02_Dashboard/_data/shopify.json` (bijgewerkt 2-12-2026 03:16)
 - Meta Ads insights, accountniveau, laatste 30 dagen (alleen lezen)
-- PageSpeed Insights, mobiel, https://www.higrip.nl/products/performance-gripsokken-2-0-zwart (2-12-2026 13:53)
+- PageSpeed Insights, mobiel, productpagina 2.0 zwart en wit (2-12-2026, labtest)
+- Shopify web_performance, LCP en INP p75 per paginatype en apparaat, laatste 6 weken (2-12-2026)
 - Littledata Shopify-benchmarks via [Red Stag](https://redstagfulfillment.com/average-conversion-rate-for-shopify-stores/) en [Blend Commerce](https://blendcommerce.com/en-gb/blogs/shopify/ecommerce-conversion-rate-benchmarks-2025)
 - Add-to-cart per branche: [ClickPost (Dynamic Yield-cijfers)](https://www.clickpost.ai/blog/add-to-cart-conversion-rates-by-industry)
 - Winkelwagen-verlating per apparaat: [Triple Whale](https://www.triplewhale.com/blog/ecommerce-benchmarks)

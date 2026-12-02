@@ -43,7 +43,7 @@ Een deel van de e-mailinhoud mag niet statisch getypt worden, maar moet automati
 
 ## Open technisch punt: e-mail ontbreekt als kanaal in GA4
 
-Bij de funnel-analyse van deze week (zie [[Week 2026-09-14]]) kwam in het kanalenoverzicht geen **"Email"**-kanaal voor — alleen Direct, Organic Search, Organic Social, Referral, Cross-network, Unassigned, AI Assistant. Twee mogelijke verklaringen:
+Bij de funnel-analyse van deze week (zie Week 2026-09-14) kwam in het kanalenoverzicht geen **"Email"**-kanaal voor — alleen Direct, Organic Search, Organic Social, Referral, Cross-network, Unassigned, AI Assistant. Twee mogelijke verklaringen:
 1. Er is simpelweg nog te weinig e-mailverkeer geweest in de gemeten periode, of
 2. **Links in SendWILL-mails hebben geen (juiste) UTM-parameters**, waardoor GA4 kliks vanuit e-mail niet als "Email"-kanaal herkent maar wegschrijft onder Direct/Unassigned.
 
@@ -57,6 +57,6 @@ Bij de funnel-analyse van deze week (zie [[Week 2026-09-14]]) kwam in het kanale
 - [[E-mail Mailflows Artifact]]
 - [[E-mail Lijst Strategie]]
 - [[E-mail Marketing Benchmarks]]
-- [[Week 2026-09-14]] — kanalenoverzicht waar het ontbrekende Email-kanaal opviel
+- Week 2026-09-14 — kanalenoverzicht waar het ontbrekende Email-kanaal opviel
 
 > Map: [[06 Website Agent — Index]]

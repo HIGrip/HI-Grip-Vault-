@@ -27,7 +27,7 @@ Rapport van de claude.ai-routine "website" (`trig_01BKt9WCeR9H92FDcS9HtPvV`, dag
 | "Geen sport-specifieke landingspagina's" | `/pages/gripsokken-padel` bestaat en is goed (SEO-audit 15 sep); voetbalpagina staat lokaal klaar |
 | Alleen witte sok, twee maten 34-39 / 40-46 | Gripsok 1.0 (34-39/40-46) én 2.0 wit/zwart in 35-38/39-42/43-47 ([[Performance Grip Socks 2.0]]) |
 | "Structured data ontbreekt vermoedelijk; voeg Product-schema met aggregateRating toe" | Organization/WebSite/FAQPage zijn gebouwd; `aggregateRating` is juist **verwijderd** omdat er geen zichtbare reviews zijn — eerst reviewapp, dan schema (backlog punt 2) |
-| FAQPage-schema als groeihefboom | Google toont sinds 7 mei 2026 geen FAQ rich results meer ([[2026-09-15-growth-radar-seo-content]]) |
+| FAQPage-schema als groeihefboom | Google toont sinds 7 mei 2026 geen FAQ rich results meer (2026-09-15-growth-radar-seo-content) |
 
 Concurrent "Trusox" komt in de vault niet voor (wel FitSockr, Tapedesign, Optigrip, Proskary) — onbevestigd.
 

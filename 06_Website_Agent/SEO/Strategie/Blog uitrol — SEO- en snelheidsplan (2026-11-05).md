@@ -6,7 +6,7 @@ bijgewerkt: 2026-11-05
 
 # Blog uitrol: 2 blogs per week — SEO-plan en page speed-plan (5-11-2026)
 
-> Voorstel van Claude op verzoek van Lars. Niets gepubliceerd, niets in Shopify of het thema gewijzigd. Bouwt voort op [[Blog SEO-plan (2026-10-02)]] en [[2026-10-12-blogs-stappenplan]]. Feiten: [[Feiten & Actuele Staat]].
+> Voorstel van Claude op verzoek van Lars. Niets gepubliceerd, niets in Shopify of het thema gewijzigd. Bouwt voort op [[Blog SEO-plan (2026-10-02)]] en 2026-10-12-blogs-stappenplan. Feiten: [[Feiten & Actuele Staat]].
 
 ## 1. Waar staan we (live gemeten 5-11)
 
@@ -107,7 +107,7 @@ Gebruik de formuleringsregel uit [[Feiten & Actuele Staat]]: "Wetenschappelijk a
 - Falen op één van drie? Niet de volgende blog publiceren voordat de oorzaak is gevonden.
 
 ## 4. Meten en bijsturen
-- Na **2, 4 en 8 weken**: Search Console per blog-URL (`google_data.py pagina --dagen 28`), vergelijk met de nulmeting in [[2026-10-12-blogs-stappenplan]] (1.815 vertoningen, 23 klikken in 90 dagen op 23 blogs).
+- Na **2, 4 en 8 weken**: Search Console per blog-URL (`google_data.py pagina --dagen 28`), vergelijk met de nulmeting in 2026-10-12-blogs-stappenplan (1.815 vertoningen, 23 klikken in 90 dagen op 23 blogs).
 - Kijk per blog naar: geïndexeerd ja/nee, positie op het hoofdkeyword, CTR, klikken naar sportpagina/product (GA4 `476032345`).
 - Heeft een blog na 6 weken < 20 vertoningen? Titel en H1 herzien, intern meer links, niet direct een nieuwe schrijven.
 - Her-audit van de hele site rond 15-12 (drift-baseline vastleggen na de template-fixes).

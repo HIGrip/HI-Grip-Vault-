@@ -34,14 +34,14 @@ bijgewerkt: 2026-10-01
 
 ## Kanttekening voor HÏ Grip
 
-Met het huidige lage sessievolume (~91 sessies/week, zie [[Week 2026-09-14]]) is het e-maillijst-volume waarschijnlijk ook klein. Bij kleine verzendaantallen (bv. < 200 mails) zijn bovenstaande percentages met een paar mails al flink verstoord — eigen cijfers pas als betrouwbaar behandelen bij een groter volume.
+Met het huidige lage sessievolume (~91 sessies/week, zie Week 2026-09-14) is het e-maillijst-volume waarschijnlijk ook klein. Bij kleine verzendaantallen (bv. < 200 mails) zijn bovenstaande percentages met een paar mails al flink verstoord — eigen cijfers pas als betrouwbaar behandelen bij een groter volume.
 
 ---
 
 ## Gerelateerde bestanden
 
 - [[E-mail Mailflows Artifact]]
-- [[Week 2026-09-14]] — huidige verkeer/conversie-context
+- Week 2026-09-14 — huidige verkeer/conversie-context
 - [[Analytics & KPI Dashboard]]
 
 > Map: [[06 Website Agent — Index]]

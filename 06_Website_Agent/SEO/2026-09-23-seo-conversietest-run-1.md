@@ -52,7 +52,7 @@ De voorwaarden "alleen ongeopend" en "25% herbevoorradingskosten" lijken te bots
 - De oude URL `/blogs/2630309_gripsokken-tijdens-pilates-yoga-optimale-grip-en-comfort-met-hi-grip` staat nog in Google en geeft 404. Nieuwe URL: `/blogs/trends/gripsokken-tijdens-pilates-en-yoga-…`. Dit sluit aan op de "verouderde numerieke URL's" uit [[2026-09-16-seo-onderzoek-cloud-routine-website]].
 - Het Product/Offer-schema mist `shippingDetails`, `hasMerchantReturnPolicy`, SKU en GTIN. Pas invullen als de verzend- en retourinfo gelijk is.
 - Goed: canonicals, hreflang nl/en/x-default en een complete sitemap. `llms.txt`, `agents.md` en de agentic sitemap staan live, maar bevatten alleen standaardtekst van Shopify. AI-agents leunen dus volledig op de productdata.
-- PageSpeed Insights kon niet draaien (dagquotum zonder API-sleutel). De HTML is 324–443 KB per pagina met 2–3× `fetchpriority="high"`. Het WK-promoscript wordt niet meer geladen, wat een deel van het INP-backlogpunt beantwoordt ([[2026-09-21-growth-radar-seo-technisch]]).
+- PageSpeed Insights kon niet draaien (dagquotum zonder API-sleutel). De HTML is 324–443 KB per pagina met 2–3× `fetchpriority="high"`. Het WK-promoscript wordt niet meer geladen, wat een deel van het INP-backlogpunt beantwoordt (2026-09-21-growth-radar-seo-technisch).
 
 ### Producten en content
 - De 2.0-producten hebben geen SEO-titel of meta, dus Shopify gebruikt automatisch 320 tekens uit de beschrijving. Alt-teksten zijn generiek en dubbel ("HÏ Grip Gripsokken HÏ Grip" 7×). Producttype, tags, SKU en barcode zijn leeg. In de 2.0-beschrijving staat een `<code>`-tag rond een zin.
@@ -60,7 +60,7 @@ De voorwaarden "alleen ongeopend" en "25% herbevoorradingskosten" lijken te bots
 - 24 blogartikelen zonder samenvatting (excerpt); veel "u/uw" op zakelijk, FAQ, blogs en in de beleidsteksten. Typfout "VETROUWD DOOR" op /pages/zakelijk.
 
 ### Gemaakt (verborgen)
-- Pagina **Maatgids gripsokken** (`maatgids-gripsokken`, ID 168287863111): antwoord-eerst-opbouw (40–60 woorden onder elke vraag-H2, zie [[2026-09-22-growth-radar-seo-content]]), maattabel voor beide modellen, vergelijkingstabel, interne links. Bevat twee [CHECK]-punten (43–46/47 en retourtermijn).
+- Pagina **Maatgids gripsokken** (`maatgids-gripsokken`, ID 168287863111): antwoord-eerst-opbouw (40–60 woorden onder elke vraag-H2, zie 2026-09-22-growth-radar-seo-content), maattabel voor beide modellen, vergelijkingstabel, interne links. Bevat twee [CHECK]-punten (43–46/47 en retourtermijn).
 
 ## Acties
 

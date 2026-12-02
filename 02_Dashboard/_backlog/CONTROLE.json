@@ -1,5 +1,5 @@
 {
- "laatste_run": "2026-12-02T04:03:11+01:00",
+ "laatste_run": "2026-12-02T04:28:29+01:00",
  "resultaten": {
   "2026-09-03-analytics-kpi-meetgat#872bb605": {
    "bewijs": "kpi.json-weken bevatten nog alleen GA4/GSC-velden (gsc_* en de GA4-gebaseerde velden), geen apart Shopify-omzetveld; shopify.json blijft het losse bestand, ongewijzigd",

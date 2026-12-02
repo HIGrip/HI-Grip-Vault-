@@ -37,7 +37,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 Zoek gericht; lees dit niet in zijn geheel.
 
-- Ads: 36 notities
+- Ads: 38 notities
 - B2B-en-leveranciers: 2 notities
 - Growth-radar: 21 notities
 - Onderzoek: 8 notities

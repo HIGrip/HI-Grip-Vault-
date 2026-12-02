@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P1
 samenvatting: "Claude Code werkte beter omdat het in één sessie zelf uitvoerde, het resultaat zelf bekeek (screenshot mobiel en desktop) en eerlijk meldde wat niet getest was; de Hermes-ketens geven wachttijd, koude workers zonder leerregels en self-reports. Denzel werkt vanaf nu met een vaste werklat, een korte route voor uitvoerbare taken en een 5x kleinere routeringsskill."
-gerelateerd: []
+gerelateerd: [2026-12-02-automatiseringsplan-handwerk]
 vervangt: []
 bronbestand: "C:\\Users\\lars\\Documents\\Hermes_Export\\00_INDEX.md"
 deadline: ""

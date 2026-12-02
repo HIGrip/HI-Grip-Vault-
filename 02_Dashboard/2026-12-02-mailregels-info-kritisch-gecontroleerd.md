@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P1
 samenvatting: "Vijf van de vijftien Direct weg-regels halen mail uit de inbox die iemand moet zien: een klantverzoek om annulering, verificatiecodes, een Google-beheerdersmelding, Shopify-meldingen over uitbetalingen en beveiliging, en Meta-meldingen. De labelindeling zelf is logisch, maar Direct weg moet alleen nog gelden voor bekende ruis van no-reply-adressen, en geld- en beveiligingsmail moet minstens Na lezen weg worden."
-gerelateerd: []
+gerelateerd: [2026-12-02-automatiseringsplan-handwerk]
 vervangt: []
 bronbestand: "01_Agent_Infrastructuur/Beheer/mailregels/regels.json"
 deadline: ""

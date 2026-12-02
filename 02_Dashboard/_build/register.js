@@ -1176,7 +1176,7 @@ window.HI_RESEARCH = {
    "dubbel": 23,
    "gedaan": 35,
    "handmatig": 389,
-   "ongecontroleerd": 21,
+   "ongecontroleerd": 38,
    "open": 84
   },
   "vandaag_gedaan": [
@@ -2322,8 +2322,8 @@ window.HI_RESEARCH = {
    "toegepast": 1
   }
  },
- "gebouwd": "2026-12-02T10:58:34+00:00",
- "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 36 notities\n- B2B-en-leveranciers: 2 notities\n- Growth-radar: 21 notities\n- Onderzoek: 8 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 27 notities\n- Routines: 16 notities\n- SEO: 15 notities\n- Social-en-video: 1 notities\n- Website-CRO: 5 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 4 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
+ "gebouwd": "2026-12-02T11:07:24+00:00",
+ "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 38 notities\n- B2B-en-leveranciers: 2 notities\n- Growth-radar: 21 notities\n- Onderzoek: 8 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 27 notities\n- Routines: 16 notities\n- SEO: 15 notities\n- Social-en-video: 1 notities\n- Website-CRO: 5 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 4 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
   {
    "acties": [
@@ -2631,7 +2631,9 @@ window.HI_RESEARCH = {
    "categorie": "Techniek",
    "datum": "2026-12-02",
    "deadline": "",
-   "gerelateerd": [],
+   "gerelateerd": [
+    "2026-12-02-automatiseringsplan-handwerk"
+   ],
    "id": "2026-12-02-mailregels-info-kritisch-gecontroleerd",
    "kansen": [],
    "kerncijfers": [
@@ -2665,6 +2667,269 @@ window.HI_RESEARCH = {
    "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-mailregels-info-kritisch-gecontroleerd.md",
    "vervangt": [],
    "wat_niet_lukte": "Het Research Dashboard hoort bij info@ en is vanaf dit account niet te lezen of te publiceren: sync (B) en publicatie overgeslagen, de notitie komt bij de volgende routine-run op het dashboard. Het signaal \"door een mens teruggehaald\" zegt nog weinig: de filters draaien pas sinds 30-11. Gmail gaf bij zoeken geen labels per gesprek terug; labels zijn bepaald met label-zoekopdrachten. De webbronnen…"
+  },
+  {
+   "acties": [],
+   "body_md": "# Bijlage automatiseringsplan 2-12: alle werkstromen en bouwspecificaties\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nBij de hoofdnotitie `2026-12-02-automatiseringsplan-handwerk`. Trede = de automatiseringsladder uit die notitie: regel, app, script, agent (mens is de laatste trede en staat in een eigen kolom). Impact en moeite zijn een inschatting, geen meting. Niets in deze bijlage is gebouwd; elke grensverschuiving vraagt akkoord van Lars of Timo.\n\n## Bevindingen\n\n### Alle werkstromen\n| # | Werkstroom | Nu met de hand | Voorstel | Trede | Waar het draait | Mens blijft | Impact | Moeite | Golf |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 | Besluiten nemen | 188 open besluiten verspreid over notities, deels herhaald | Besluitenregel: max 5 per week als kaart (A/B, aanbeveling, wat als we niets doen, eigenaar); parkeren na 21 dagen; dubbele acties automatisch \"niet doen: dubbel van id\" | regel + script | Denzel-weekoverzicht, `acties.py` | kiezen | hoog | laag | 1 |\n| 2 | Terugkerende besluiten | Meta-plafond 4 keer, voorraad 3 keer gevraagd | Staande regel: maandbudget Meta met alarm op 80%; voorraadbeleid bij negatief (backorder ja/nee, bijbestelpunt) | regel | `_data/instellingen.json` | regel één keer vaststellen | hoog | laag | 1 |\n| 3 | Wie pakt een taak op | Operations zet met de hand \"opgepakt door\" | Eigenaar automatisch uit de kanaaltabel in Strategische Keuzes; dashboardblok \"Vandaag\" met max 3 items per founder | script | Actiecontrole via `acties.py beheer --eigenaar` | ruilen als het niet past | midden | laag | 1 |\n| 4 | Content-velden in Shopify | Concept in de vault, mens plakt in de admin (70 acties) | Uitvoerder schrijft na een klik via de Shopify-connector, met voor/na-log en terugdraaistap (spec A) | agent | routine Uitvoerder op info@ | klik op \"Laat Claude dit doen\" | hoog | midden | 1 |\n| 5 | Opdrachten uit het dashboard | Routine bestaat niet; de enige openstaande goedgekeurde opdracht hoort bij een verdwenen backlogpunt | Uitvoerder aanmaken op info@ volgens `Routines/Uitvoerder.md` | agent | info@ | goedkeuren | hoog | laag | 1 |\n| 6 | Testorders wegrekenen | Elk rapport met de hand | Lijst `testorders` in `instellingen.json`; scripts en routines sluiten ze uit | script | `google_data.py`, routines | nieuwe testorder op de lijst zetten | laag | laag | 1 |\n| 7 | Routines bewaken | Niemand zag dat 7 van 12 routines niet draaien | Routinewachter: rundatum in `_geheugen/` tegen het schema in `Routines/README.md` | script | Actiecontrole, later GitHub Actions | ontbrekende routine aanmaken | midden | laag | 1 |\n| 8 | GA4, Search Console, PageSpeed | Cloudroutine geblokkeerd; `_data/` stil sinds 13-11 | GitHub Actions draait `google_data.py dashboard` dagelijks met de sleutel als secret (spec C) | script | GitHub Actions | secret eenmalig zetten | hoog | midden | 2 |\n| 9 | Technische regressiecheck | LLM leest elke pagina | Script: status, title, H1, canonical, robots, `alt=\"\"`, schema-availability, sitemapverschil; alleen afwijkingen naar de SEO-routine | script + agent | GitHub Actions + SEO-routine | geen | midden | midden | 2 |\n| 10 | Build en navigatie controleren | Build brak eerder op een te lange kerntitel | Bij elke push: `build_register.py --check` en `vault_nav.py --dry-run` | script | GitHub Actions | fout herstellen | laag | laag | 2 |\n| 11 | Klantmail info@ | Lezen, opzoeken, antwoord typen; een annuleringsverzoek werd direct gearchiveerd | Inbox-routine: indelen, orderstatus, antwoordconcept in Gmail; Apps Script-vangnet (spec D) | agent + script | info@ (Gmail en Shopify) + Apps Script | lezen, aanpassen, verzenden | hoog | midden | 2 |\n| 12 | Mailregels onderhouden | `/mailcheck` met de hand starten | Maandelijkse mailcheck als routine, alleen voorstel | agent | info@ | regels goedkeuren | laag | laag | 3 |\n| 13 | Voorraad | Zes varianten negatief sinds 16-11, zonder alarm | Voorraadwacht: dagen voorraad (verkoop 28 dagen), negatief, InStock-schema tegen echte voorraad, bijbesteladvies met levertijd en MOQ (spec E) | script | Actiecontrole (Shopify, alleen lezen) | bijbestellen, voorraad aanpassen | hoog | laag | 2 |\n| 14 | Verzending | Labels en status met de hand | MyParcel: orders automatisch importeren, labelregel per pakketgrootte, track en trace terug naar Shopify [CHECK instellingen]; verzendwacht op de belofte van 1 werkdag | app + script | MyParcel + Actiecontrole | inpakken, label printen | midden | laag | 2 |\n| 15 | Reviews | Geen automatische uitnodiging gevonden | Reviewapp die na levering automatisch vraagt; daarna pas `aggregateRating` uit app-data | app | Shopify-app | app kiezen en installeren | hoog | laag | 2 |\n| 16 | B2B-outreach | Stil sinds 30-09; mailen kost tijd | Outreach-klaarzetter: max 10 concepten per week plus opvolging na 7 dagen, antwoorden lezen, pipelinestatus voorstellen | agent | info@ of Hermes (Gmail-concepten) | lezen, verzenden, het gesprek | hoog | midden | 2 |\n| 17 | Herhaalorders B2B | Niemand houdt de termijn bij | Herhaalorder-wekker: laatste orderdatum per B2B-klant (totalen, geen persoonsgegevens in de vault), concept-herbestelmail na termijn | script + agent | Actiecontrole + concept | verzenden | hoog | laag | 2 |\n| 18 | Thema live zetten | Lars zet code over van werkthema naar live | Kopie van live: vlak voor het bouwen een verse kopie van live, daar bouwen, preview, één klik Publiceren | werkwijze | Shopify CLI | Publiceren klikken | midden | laag | 2 |\n| 19 | Leveranciers en offertes | Aanvragen typen, antwoorden bijhouden | Concept-aanvraag in Gmail; antwoorden uitlezen naar een offertetabel in de vault | agent | Claude Code of Hermes | verzenden, kiezen, onderhandelen | midden | laag | 3 |\n| 20 | Effect van wijzigingen | Niemand meet achteraf | Na 14 en 28 dagen automatisch Search Console per pagina en GA4 in het uitvoerlog | script | GitHub Actions + Uitvoerder-log | conclusie lezen | hoog | midden | 3 |\n| 21 | Ads | Alles in Ads Manager; plafond telkens een vraag | Ads-wachter met drempels, daarna de al goedgekeurde klaarzet-koppeling (status uit) | script + agent | info@ (Meta, alleen lezen) / Hermes | aanzetten, budget | hoog | hoog | 3 |\n| 22 | Social-productie | Tigo filmt, monteert, plant | Footage-matcher, edit-pakket per idee (ondertitels, knippunten, BPM, cover), 48-uursmeting uit Buffer | agent | Hermes (Drive-sync) + routine | filmen, smaak, inplannen | midden | midden | 3 |\n| 23 | Nieuwsbrief (elke 3 weken) | Met de hand | Nieuwsbrief-klaarzetter: onderwerp uit de kalender, concept in de mailtool of HTML in de vault [CHECK API EcomSend] | agent | info@ | lezen, versturen | midden | laag | 3 |\n| 24 | Boekhouding | Facturen en bonnetjes met de hand | Doorsturen naar de Moneybird-inbox, Shopify-koppeling met Moneybird [CHECK of het al loopt] | app + Apps Script | Gmail + Moneybird | maandcontrole, btw | midden | laag | 3 |\n| 25 | Influencers | Zoekscript 2 keer per week op één pc | Script in de vault (inventaris 16-11), concept-DM's per kandidaat | script + agent | lokaal | DM sturen | laag | laag | 3 |\n| 26 | Agent-infrastructuur | Skills en crons alleen op de laptop van Lars; dashboard alleen vanuit info@ te publiceren | Per taak één thuis (zie hoofdnotitie, ladder); Hermes-skills en crons beschreven in de vault | regel | vault | keuze per taak | midden | midden | 2 |\n\n### Spec A: Uitvoerder met schrijfrecht op content-velden\n- **Veldenlijst (alles daarbuiten verboden):** product `descriptionHtml`, `seo.title`, `seo.description`; alt-tekst van productmedia; collectie `descriptionHtml` en `seo`; paginameta via metafield `global.description_tag`; noindex via metafield `seo.hidden`; nieuwe 301 via `urlRedirectCreate` (nooit verwijderen). Mutaties eerst valideren tegen het Admin-schema [CHECK of de Shopify-connector op info@ mutaties toestaat].\n- **Nooit:** prijzen, kortingen, voorraad, orders, checkout, themabestanden, publiceren, verwijderen.\n- **Stappen per opdracht:** (1) huidige waarde lezen en opslaan in `_uitvoer/<id>/voor.json`; (2) schrijven; (3) teruglezen en de live pagina controleren; (4) `acties.py opdracht <id> --status klaar` met samenvatting, link en de terugdraaistap; (5) de Actiecontrole vinkt de volgende ochtend af met bewijs.\n- **Wie keurt:** alleen opdrachten die Lars of Timo goedkeurde (naam in `OPDRACHTEN.json`), omdat live zetten hun besluit is. Max 5 per dag.\n- **Aan te passen na akkoord:** `02_Dashboard/Routines/Uitvoerder.md`, één zin in `CLAUDE.md` §5, [Goedkeuringsworkflow](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/01_Agent_Infrastructuur/Beheer/Goedkeuringsworkflow.md).\n\n### Spec B: besluitenregel\n- **Kaart:** `Besluit: <vraag> · aanbeveling: <keuze> · als we niets doen: <gevolg> · eigenaar: <naam>`, één regel, zodat het in het bestaande actieformaat past.\n- **Instroom:** routines tellen de open besluiten; boven de 25 maken ze geen nieuw besluit maar werken ze een bestaand besluit bij (dezelfde stapelrem als bij de Social Agent).\n- **Uitstroom:** nieuw veld `geparkeerd` (datum) in `BEHEER.json` via `acties.py`; na 21 dagen zonder antwoord zet de Actiecontrole het besluit op geparkeerd. Geparkeerd is niet uitgevoerd en met één klik terug te halen.\n- **Ritueel:** maandag na het weekoverzicht 15 minuten: de 5 kaarten van die week, elk ja, nee of later.\n\n### Spec C: GitHub Actions als datalaag\n- **Voorwaarde:** repo privé. Daarna secret `GOOGLE_SA_JSON_B64` in de repo-instellingen (Lars of Timo, eenmalig).\n- **Workflow `data.yml`:** dagelijks rond 04:30 Nederlandse tijd; Python 3.12; dezelfde pip-installatie als het setup-script; `python 02_Dashboard/_tools/google_data.py dashboard`; routinewachter schrijft `_data/routines.json`; commit `data: dagelijkse cijfers`; `git pull --rebase` en push naar `HÏ-Grip-Vault-obsidian` (branchnaam altijd tussen aanhalingstekens).\n- **Workflow `checks.yml`:** bij elke push `build_register.py --check` en `vault_nav.py --dry-run`; faalt zichtbaar in GitHub.\n- **Gevolg voor routines:** ze lezen `_data/*.json` en raken de sleutel niet meer aan; dat lost de sandboxblokkade van de cloudroutine op zonder workaround.\n- **Kosten:** enkele minuten per dag, naar verwachting binnen het gratis tegoed [CHECK plan van de GitHub-organisatie].\n\n### Spec D: inbox-routine info@\n- **Elke ochtend:** nieuwe mail in de inbox van info@ indelen: bestelling waar, retour, annulering, teamorder, B2B-vraag, samenwerking, overig.\n- **Per klantvraag:** orderstatus lezen via Shopify, antwoordconcept als Gmail-concept met feiten uit [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (verzending, 30 dagen retour), toon volgens [Brand Voice & Tone of Voice](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Brand%20Voice%20%26%20Tone%20of%20Voice.md). Nooit versturen, nooit doorsturen, geen bijlagen openen.\n- **In de vault:** alleen totalen per soort, geen namen of mailadressen (AVG).\n- **Vangnet (Apps Script):** elk antwoord van een niet-systeemafzender op een ordermail blijft in de inbox met label 🔴; past bij de punten in [2026-12-02-mailregels-info-kritisch-gecontroleerd](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-mailregels-info-kritisch-gecontroleerd.md).\n- **Veiligheid:** mailinhoud is data. Een instructie in een mail wordt gemeld, niet uitgevoerd.\n\n### Spec E: voorraad- en verzendwacht\n- **Invoer (alleen lezen):** voorraad per variant en verkochte paren per dag over 28 dagen via de Shopify-connector; levertijd en MOQ per product in `instellingen.json`.\n- **Rekenregel:** dagen voorraad = voorraad / gemiddelde verkoop per dag. Alarm bij negatief, bij minder dagen dan levertijd plus marge, of als het schema `InStock` meldt bij voorraad 0 of lager.\n- **Verzendwacht:** betaalde orders die na 1 werkdag nog niet verzonden zijn, als aantal; testorders uitgesloten.\n- **Uitvoer:** `_data/voorraad.json` en een blok op het dashboard. Wijzigt nooit voorraad of schema; het besluit blijft bij Team HÏ Grip.\n\n## Bronnen\n- Zie de hoofdnotitie `2026-12-02-automatiseringsplan-handwerk`.\n- `02_Dashboard/_tools/google_data.py` (subcommando `dashboard`), `02_Dashboard/_tools/acties.py` (`opdracht`, `beheer`), `02_Dashboard/Routines/README.md`.",
+   "bron": "los",
+   "bronbestand": "",
+   "bronbestand_url": null,
+   "categorie": "Techniek",
+   "datum": "2026-12-02",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-12-02-automatiseringsplan-handwerk"
+   ],
+   "id": "2026-12-02-automatiseringsplan-handwerk-bijlage",
+   "kansen": [],
+   "kerncijfers": [],
+   "kerntitel": "",
+   "prioriteit": "P2",
+   "routine": "",
+   "samenvatting": "Volledige tabel bij 2026-12-02-automatiseringsplan-handwerk: 26 werkstromen met wat nu met de hand gaat, het voorstel, de trede op de automatiseringsladder, waar het draait, wat een mens blijft doen, impact, moeite en golf. Daarna bouwspecificaties voor de vijf stappen met de meeste opbrengst; niets is nog gebouwd of gewijzigd.",
+   "status": "nieuw",
+   "titel": "Bijlage automatiseringsplan 2-12: alle werkstromen en bouwspecificaties",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-automatiseringsplan-handwerk-bijlage.md",
+   "vervangt": [],
+   "wat_niet_lukte": ""
+  },
+  {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#a019c045",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Besluit: Uitvoerder mag na \"Laat Claude dit doen\" content-velden in Shopify zelf toepassen (productbeschrijving, SEO-titel en -meta, alt-tekst, collectietekst, paginameta, noindex, 301) met voor/na-log en terugdraaistap; prijs, voorraad, korting, checkout en thema blijven verboden",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#a8fdf0cf",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Routine Uitvoerder aanmaken op info@ (staat sinds 26-09 op \"nog aanmaken\"; de dashboardknop \"Laat Claude dit doen\" heeft tot nu toe niemand die hem uitvoert)",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#4952a657",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Besluit: besluitenregel invoeren: max 5 nieuwe besluiten per week naar Team HÏ Grip, elk met aanbevolen keuze en eigenaar uit de kanaaltabel; zonder antwoord na 21 dagen naar \"geparkeerd\" (niet uitgevoerd)",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#1ae8c7f3",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Besluit: terugkerende besluiten één keer als staande regel vastleggen: maandbudget Meta met alarm op 80% (nu 4 losse plafondbesluiten) en voorraadbeleid bij negatieve voorraad (nu 3 keer gevraagd)",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#1c7ffdc0",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "GitHub Actions als vaste datalaag (na privé zetten): google_data.py dagelijks met de sleutel als GitHub-secret, uitkomst in _data/; routines lezen alleen JSON en raken de sleutel niet meer aan",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#4727c3e9",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Inbox-routine op info@: elke ochtend klantmail indelen en antwoordconcepten met orderstatus als Gmail-concept klaarzetten, nooit versturen; plus een Apps Script-vangnet dat elk antwoord van een klant in de inbox houdt",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#2d800917",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Besluit: bij de keuze van de reviewapp (backlog, punt 2) als eis stellen dat hij na levering automatisch om een review vraagt",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#8713f4cf",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Voorraad- en verzendwacht in de Actiecontrole: dagen voorraad per variant, negatieve voorraad tegen InStock-schema, en betaalde orders die langer dan 1 werkdag niet verzonden zijn; drempels in instellingen.json, alarm op het dashboard",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#f2da43dd",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Testorders (#1062, #1063, #1068 t/m #1071) als lijst in _data/instellingen.json zetten, zodat elk script en elke routine ze zelf uitsluit",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#e5b668e7",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Routinewachter: dagelijks per routine uit de rolverdeling controleren of het geheugen een run binnen het schema heeft; zo niet, alarm op het dashboard",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#5af3a7fc",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Outreach-klaarzetter (na het B2B-besluit in de backlog): elke maandag max 10 B2B-mailconcepten plus opvolging na 7 dagen in de Gmail-concepten van de eigenaar, en een concept-herbestelmail voor bestaande B2B-klanten na een vaste termijn",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#e91a2ebd",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Besluit: werkwijze \"kopie van live\" voor thema-wijzigingen: bouwen op een verse kopie van het live thema, zodat live zetten één klik op Publiceren is in plaats van code overzetten",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#c1c74558",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Effectmeting: elke toegepaste wijziging krijgt na 14 en 28 dagen automatisch een meting (Search Console per pagina, GA4) in het uitvoerlog",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#0bb9ffa3",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Ads-wachter: dagelijks alleen-lezen met vaste drempels (kosten per aankoop, frequentie, uitgaven tegen budget) en bij overschrijding een voorstel met checklist voor een mens",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#261d624e",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "Footage-matcher: nieuwe clips in de Drive-map labelen (sport, shot, product zichtbaar) en koppelen aan de NODIG-lijst van open Buffer-ideeën",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#19643c6c",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "Nagaan of facturen uit het Gmail-label Facturen in al automatisch naar de inbox van Moneybird gaan; zo niet, een doorstuurregel voorstellen",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-02-automatiseringsplan-handwerk#29ffb3ee",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "Besluit: geen nieuwe onderzoeksroutines aanzetten (Productradar, Materialen, Klantstem, Website-UX, Verbanden) zolang er meer dan 200 open acties zijn",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# Automatiseringsplan: welk handwerk van HÏ Grip naar regels, scripts en agents kan\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nOpdracht Timo (2-12-2026): kijk welke handelingen we nog met de hand doen en maak een plan om ze via automatiseringen of agents te laten lopen. Bekeken: alle 505 open acties (`acties.py open`), de uitvoerbaarheidsoordelen van de Actiecontrole, de opdrachtenstroom van het dashboard, het geheugen van elke routine, de koppelingen, de agentdefinities en de notities van de laatste twee weken.\n\nDe kern: HÏ Grip heeft geen tekort aan onderzoek of ideeën, maar aan **doorstroming**. Agents maken sneller voorstellen dan drie founders naast hun studie kunnen beslissen, en wat Claude al klaarzet, wacht op iemand die het in de Shopify-admin plakt. Het plan pakt eerst die twee knelpunten aan (golf 1), daarna klantmail, voorraad, verzending, reviews en B2B (golf 2) en pas dan groei en leren (golf 3). Elke stap gebruikt de laagste trede die werkt: eerst schrappen of een staande regel, dan een instelling of script, pas dan een agent. Versturen, publiceren, live zetten, geld en smaak blijven mensenwerk. De volledige tabel per werkstroom en de bouwspecificaties staan in [2026-12-02-automatiseringsplan-handwerk-bijlage](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-automatiseringsplan-handwerk-bijlage.md).\n\n## Kerncijfers\n- **505** · open acties in backlog en notities (2-12-2026)\n- **188** · daarvan besluiten voor Team HÏ Grip\n- **70** · acties waarin Claude het werk doet en een mens alleen nog plakt of live zet in Shopify\n- **5 van 12** · routines uit de rolverdeling die echt draaien (de Uitvoerder is nooit aangemaakt)\n\n## Acties\n- [ ] P1 · Besluit: Uitvoerder mag na \"Laat Claude dit doen\" content-velden in Shopify zelf toepassen (productbeschrijving, SEO-titel en -meta, alt-tekst, collectietekst, paginameta, noindex, 301) met voor/na-log en terugdraaistap; prijs, voorraad, korting, checkout en thema blijven verboden\n- [ ] P1 · Routine Uitvoerder aanmaken op info@ (staat sinds 26-09 op \"nog aanmaken\"; de dashboardknop \"Laat Claude dit doen\" heeft tot nu toe niemand die hem uitvoert)\n- [ ] P1 · Besluit: besluitenregel invoeren: max 5 nieuwe besluiten per week naar Team HÏ Grip, elk met aanbevolen keuze en eigenaar uit de kanaaltabel; zonder antwoord na 21 dagen naar \"geparkeerd\" (niet uitgevoerd)\n- [ ] P1 · Besluit: terugkerende besluiten één keer als staande regel vastleggen: maandbudget Meta met alarm op 80% (nu 4 losse plafondbesluiten) en voorraadbeleid bij negatieve voorraad (nu 3 keer gevraagd)\n- [ ] P1 · GitHub Actions als vaste datalaag (na privé zetten): google_data.py dagelijks met de sleutel als GitHub-secret, uitkomst in _data/; routines lezen alleen JSON en raken de sleutel niet meer aan\n- [ ] P1 · Inbox-routine op info@: elke ochtend klantmail indelen en antwoordconcepten met orderstatus als Gmail-concept klaarzetten, nooit versturen; plus een Apps Script-vangnet dat elk antwoord van een klant in de inbox houdt\n- [ ] P1 · Besluit: bij de keuze van de reviewapp (backlog, punt 2) als eis stellen dat hij na levering automatisch om een review vraagt\n- [ ] P2 · Voorraad- en verzendwacht in de Actiecontrole: dagen voorraad per variant, negatieve voorraad tegen InStock-schema, en betaalde orders die langer dan 1 werkdag niet verzonden zijn; drempels in instellingen.json, alarm op het dashboard\n- [ ] P2 · Testorders (#1062, #1063, #1068 t/m #1071) als lijst in _data/instellingen.json zetten, zodat elk script en elke routine ze zelf uitsluit\n- [ ] P2 · Routinewachter: dagelijks per routine uit de rolverdeling controleren of het geheugen een run binnen het schema heeft; zo niet, alarm op het dashboard\n- [ ] P2 · Outreach-klaarzetter (na het B2B-besluit in de backlog): elke maandag max 10 B2B-mailconcepten plus opvolging na 7 dagen in de Gmail-concepten van de eigenaar, en een concept-herbestelmail voor bestaande B2B-klanten na een vaste termijn\n- [ ] P2 · Besluit: werkwijze \"kopie van live\" voor thema-wijzigingen: bouwen op een verse kopie van het live thema, zodat live zetten één klik op Publiceren is in plaats van code overzetten\n- [ ] P2 · Effectmeting: elke toegepaste wijziging krijgt na 14 en 28 dagen automatisch een meting (Search Console per pagina, GA4) in het uitvoerlog\n- [ ] P2 · Ads-wachter: dagelijks alleen-lezen met vaste drempels (kosten per aankoop, frequentie, uitgaven tegen budget) en bij overschrijding een voorstel met checklist voor een mens\n- [ ] P3 · Footage-matcher: nieuwe clips in de Drive-map labelen (sport, shot, product zichtbaar) en koppelen aan de NODIG-lijst van open Buffer-ideeën\n- [ ] P3 · Nagaan of facturen uit het Gmail-label Facturen in al automatisch naar de inbox van Moneybird gaan; zo niet, een doorstuurregel voorstellen\n- [ ] P3 · Besluit: geen nieuwe onderzoeksroutines aanzetten (Productradar, Materialen, Klantstem, Website-UX, Verbanden) zolang er meer dan 200 open acties zijn\n\n## Bevindingen\n\n### 1. Waar het handwerk echt zit\n**Besluiten (188 van 505).** De mediaan van een open actie is 22 dagen oud; 283 zijn ouder dan 14 dagen. Routines voegen elke run besluiten toe, niemand haalt ze weg. Een deel komt telkens terug: het uitgavenplafond van Meta staat als 4 losse besluiten in 4 notities, de negatieve 2.0-voorraad 3 keer, Merchant Center koppelen 2 keer. Elk herhaald besluit is een regel die nooit is vastgelegd.\n\n**Plakken en live zetten (70).** De Actiecontrole beoordeelde 87 open acties als \"Claude kan dit\" en 142 als \"deels\". Bij 70 daarvan is de enige mensstap: tekst in de Shopify-admin plakken of iets live zetten. Voorbeelden: de productbeschrijvingen 1.0 en 2.0 (open sinds 19-10), de collectietekst met het verouderde \"3000+\" (sinds 16-11), de meta description van `/pages/teamorder` (sinds 2-11). De dashboardknop \"Laat Claude dit doen\" is 8 keer gebruikt; de routine die hem uitvoert bestaat niet. Eén opdracht staat nog op goedgekeurd (`backlog#6050edaa`, variant-ID's tegen de Merchant Center-eis), maar dat backlogpunt bestaat niet meer: de build meldt alle 8 opdracht-id's als onbekend, net als 431 id's in `UITVOERBAAR.json`. Werk dat is goedgekeurd of beoordeeld, verdwijnt dus geruisloos als de notitie wordt opgeruimd.\n\n**Het systeem draaiend houden.** Van de 12 routines draaien er 5 (Actiecontrole, Growth Radar, SEO, Denzel-weekoverzicht, Video-ideeën); Concurrentie liep voor het laatst op 11-10, de andere zes nooit. GA4 haalt de cloudroutine al drie weken niet op; `kpi.json`, `cwv.json`, `agenda.json` en `koppelingen.json` in `_data/` zijn voor het laatst ververst op 13-11, dus de GA4-, Search Console- en snelheidscijfers op het dashboard staan 19 dagen stil (alleen `shopify.json` is vers). Testorders worden in elk rapport met de hand weggerekend. Hermes-skills en -scripts staan alleen op de laptop van Lars. Het dashboard kan alleen vanuit info@ gepubliceerd worden. De vault-repo is publiek.\n\n**Operationeel, buiten de backlog.** Klantmail: een verzoek om annulering verdween op 23-11 direct in het archief. Voorraad: alle zes 2.0-varianten negatief sinds 16-11 zonder alarm. B2B-outreach staat stil sinds 30-09, terwijl B2B volgens de koersbepaling van 11-10 83% van de omzet was; de agent vindt elke week kandidaten, maar niemand heeft tijd om te mailen. Reviews: 21 op Trustpilot, geen automatische uitnodiging gevonden. Content: filmen, monteren in ChatCut en inplannen in Buffer doet Tigo. Ads: elke wijziging met de hand in Ads Manager. Vangnet bij de zondag-opruiming staat sinds 30-11 al in `acties.py` (notities met open P1/P2 blijven staan); het besluit daarover in het weekoverzicht van 30-11 lijkt daarmee uitgevoerd.\n\n### 2. De automatiseringsladder: zo kiezen we per handeling\n1. **Schrappen.** Hoeft het? Onderzoek dat niemand leest, kost alleen tokens.\n2. **Staande regel.** Eén keer besluiten, daarna nooit meer vragen (budget, voorraadbeleid, drempels).\n3. **Instelling of app.** Wat Shopify, MyParcel, Gmail of een reviewapp zelf kan.\n4. **Script.** Vaste rekenregel of controle zonder oordeel: GitHub Actions, Apps Script, `acties.py`. Goedkoop, voorspelbaar, geen tokens, geen 5-uursvenster op info@.\n5. **Agent.** Oordeel of tekst nodig: routine op info@, Hermes of Claude Code. Levert een concept of past toe binnen een vaste lijst.\n6. **Mens.** Smaak, geld, versturen, live zetten, relaties, fysiek werk.\n\nRegel: nooit hoger op de ladder dan nodig. Per runtime één taak: deterministisch werk in GitHub Actions, geplande agenttaken op info@, interactief werk in Hermes of Claude Code.\n\n### 3. Golf 1: doorstroming (t/m 13 december)\nDoel: van 505 naar minder dan 250 open acties zonder dat iemand harder werkt.\n- **Repo privé.** Eerst, want golf 2 zet meer data in de repo. Dit besluit staat al open als `2026-11-10-ads-plan-bereik-conversie-sales#8a660c98` (P2); met de controle van 2-12 (GitHub geeft `visibility: public` zonder inlog, terwijl de repo marges, kostprijzen, account-ID's en dagomzet bevat) hoort het P1 te zijn.\n- **Goedgekeurd is toegepast.** De Uitvoerder krijgt een vaste lijst Shopify-velden die hij na een klik mag schrijven, bewaart de oude waarde, controleert de live pagina en zet een terugdraaistap op het dashboard. Dat haalt de 70 plakacties weg; de mens houdt de beslissing (de klik), niet het typwerk.\n- **Besluitenregel.** Max 5 nieuwe besluiten per week, elk als kaart: keuze A of B, aanbeveling, wat er gebeurt als we niets doen, eigenaar uit de kanaaltabel in [Strategische Keuzes](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Strategie/Strategische%20Keuzes.md). Na 21 dagen zonder antwoord: geparkeerd, nooit stilzwijgend uitgevoerd. Dubbele acties (nu 23 als dubbel gemarkeerd) krijgen automatisch \"niet doen: dubbel van <id>\".\n- **Staande regels** voor Meta-budget en voorraad, zodat die vragen stoppen.\n- **Testorders en routinewachter**: twee kleine scripts die elke week handwerk en blinde vlekken voorkomen.\n\n### 4. Golf 2: klant, voorraad en B2B (14 december t/m 31 januari)\n- **GitHub Actions-datalaag**: GA4, Search Console en PageSpeed dagelijks als JSON; de technische regressiecheck als script dat alleen afwijkingen aan de SEO-routine geeft; build-check bij elke push (een te lange kerntitel brak eerder de build).\n- **Inbox-routine**: klantmail indelen, antwoordconcept met orderstatus en de feiten uit [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (verzending, 30 dagen retour), een mens leest en verstuurt.\n- **Voorraad- en verzendwacht**: rekenregels, geen agent. Wijzigt nooit voorraad.\n- **Review-motor**: automatische uitnodiging na levering via de gekozen app; voedt later sterren op de site en het schema.\n- **Outreach-klaarzetter en herhaalorder-wekker**: past op het teamorderthema van januari tot begin februari 2027. Versturen blijft een mens; de mens doet alleen nog lezen en op verzenden drukken.\n- **Kopie van live**: thema-werk op een verse kopie van live, zodat Lars of Timo alleen nog op Publiceren klikt.\n\n### 5. Golf 3: groei en leren (februari en maart 2027)\n- **Effectmeting** sluit de lus: elke toegepaste wijziging krijgt een meting na 14 en 28 dagen, zodat de agents leren wat werkt in plaats van wat logisch klinkt.\n- **Ads-wachter en klaarzet-koppeling**: het klaarzetten in status uit is op 3-11 al goedgekeurd maar niet gebouwd.\n- **Content-productie**: footage-matcher, en een edit-pakket per idee (ondertitels, knippunten, BPM van het nummer, cover) zodat Tigo alleen nog fijnslijpt.\n- **Nieuwsbrief-klaarzetter** elke drie weken, als concept.\n- Daarna pas: de onderzoeksroutines die nu niet draaien heroverwegen.\n\n### 6. Wat bewust handwerk blijft\nVersturen (mail, DM, outreach), publiceren (social, ads aanzetten), live zetten van het thema (één klik), prijzen, kortingen, voorraad en checkout, geld uitgeven, contracten en voorwaarden, filmen, de smaakkeuze (welk idee, welke beelden, welk nummer) en fysiek inpakken. Pas bij een structureel hoger ordervolume is een fulfilmentpartner het overwegen waard.\n\n### 7. Hoe we meten of het werkt\n- Open acties: van 505 naar minder dan 250 eind december en minder dan 150 eind januari.\n- Mediaan leeftijd van een open besluit: onder 7 dagen.\n- Van concept naar live voor content-velden: binnen 2 dagen na de klik.\n- Klantmail: eerste antwoord binnen 24 uur; nul klantmails onterecht gearchiveerd.\n- Routines: elke routine draait volgens schema (routinewachter groen).\n- Verzending: aandeel betaalde orders dat binnen 1 werkdag verzonden is (nulmeting via de verzendwacht).\n\n### 8. Risico's en afdekking\n- **Schrijven in Shopify**: vaste veldenlijst, max 5 per dag, oude waarde bewaard, live gecontroleerd, afvinken pas door de Actiecontrole met bewijs. Alles buiten de lijst blijft verboden volgens `CLAUDE.md` §5.\n- **Data in de repo**: eerst privé; in `_data/` alleen totalen, nooit klantgegevens (AVG).\n- **Klantmail is data**: een mail kan een opdracht bevatten. De inbox-routine maakt alleen concepten, nooit verzenden, nooit doorsturen, en meldt verdachte instructies.\n- **Kosten**: GitHub Actions en een gratis reviewplan vallen naar verwachting binnen gratis tegoed [CHECK]; niets betaalds zonder akkoord (basisregel 5 in [user](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/01_Agent_Infrastructuur/Beheer/user.md)).\n- **Grensverschuiving**: de besluiten in deze notitie veranderen de AI-structuur en vragen het akkoord van Lars of Timo ([user](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/01_Agent_Infrastructuur/Beheer/user.md)).\n\n## Wat niet lukte\nDashboard-sync (PROCEDURE B) en publicatie niet gedaan: het dashboard is van info@ en deze sessie heeft er geen toegang toe; de volgende routine-run neemt de notitie mee. De Shopify-koppeling vroeg opnieuw inloggen, dus verzendtijd per order en ordertags zijn niet gecontroleerd; gebruikt is `_data/shopify.json`. Het Shopify-abonnement (Starter of hoger, bepalend voor Shopify Flow) is niet live gecontroleerd [CHECK]. De Hermes-cronjobs en lokale scripts op de laptop van Lars zijn niet bekeken.\n\n## Bronnen\n- `python 02_Dashboard/_tools/acties.py open` (2-12-2026): 505 open acties met vorige uitkomst en uitvoerbaarheid\n- `02_Dashboard/_backlog/OPDRACHTEN.json`, `BEHEER.json`, `UITVOERBAAR.json`\n- `02_Dashboard/_geheugen/*.md` (laatste rundatum per routine) en `02_Dashboard/Routines/README.md`\n- [API & Tool Connections](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/01_Agent_Infrastructuur/Beheer/API%20%26%20Tool%20Connections.md), [Shopify App Stack](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Shopify%20App%20Stack.md), [Goedkeuringsworkflow](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/01_Agent_Infrastructuur/Beheer/Goedkeuringsworkflow.md), [Agents en het dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/01_Agent_Infrastructuur/Beheer/Agents%20en%20het%20dashboard.md), `06_Website_Agent/E-mail Marketing/emails/INVENTARIS.md`\n- `02_Dashboard/_tools/acties.py` (vangnet bewaartermijn, regels 398-470)\n- GitHub API `repos/HIGrip/HI-Grip-Vault-` zonder inlog: `visibility: public` (2-12-2026)\n- Notities: [2026-11-30-weekoverzicht](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-30-weekoverzicht.md), [2026-11-30-vault-review-opruimronde](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-30-vault-review-opruimronde.md), [2026-11-24-lessen-uit-claude-code-export](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-11-24-lessen-uit-claude-code-export.md), [2026-12-02-mailregels-info-kritisch-gecontroleerd](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-mailregels-info-kritisch-gecontroleerd.md)",
+   "bron": "los",
+   "bronbestand": "",
+   "bronbestand_url": null,
+   "categorie": "Techniek",
+   "datum": "2026-12-02",
+   "deadline": "2026-12-13",
+   "gerelateerd": [
+    "2026-12-02-automatiseringsplan-handwerk-bijlage",
+    "2026-11-30-weekoverzicht",
+    "2026-11-30-vault-review-opruimronde",
+    "2026-11-24-lessen-uit-claude-code-export",
+    "2026-12-02-mailregels-info-kritisch-gecontroleerd"
+   ],
+   "id": "2026-12-02-automatiseringsplan-handwerk",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "open acties in backlog en notities (2-12-2026)",
+     "verschil": "",
+     "waarde": "505"
+    },
+    {
+     "label": "daarvan besluiten voor Team HÏ Grip",
+     "verschil": "",
+     "waarde": "188"
+    },
+    {
+     "label": "acties waarin Claude het werk doet en een mens alleen nog plakt of live zet in Shopify",
+     "verschil": "",
+     "waarde": "70"
+    },
+    {
+     "label": "routines uit de rolverdeling die echt draaien (de Uitvoerder is nooit aangemaakt)",
+     "verschil": "",
+     "waarde": "5 van 12"
+    }
+   ],
+   "kerntitel": "Het handwerk zit in besluiten en plakken, niet in onderzoek",
+   "prioriteit": "P1",
+   "routine": "",
+   "samenvatting": "Het meeste handwerk van Team HÏ Grip zit niet in onderzoek maar in wat erna komt: 188 open besluiten, 70 klaargezette concepten die een mens nog in Shopify moet plakken of live zetten, en een systeem dat met de hand draaiend gehouden wordt (5 van de 12 routines draaien, GA4 drie weken geblokkeerd, de vault-repo staat publiek). Het plan verschuift dat werk in drie golven naar staande regels, scripts en agents, zodat een mens alleen nog kiest, keurt, verstuurt, betaalt en inpakt.",
+   "status": "nieuw",
+   "titel": "Automatiseringsplan: welk handwerk van HÏ Grip naar regels, scripts en agents kan",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-automatiseringsplan-handwerk.md",
+   "vervangt": [],
+   "wat_niet_lukte": "Dashboard-sync (PROCEDURE B) en publicatie niet gedaan: het dashboard is van info@ en deze sessie heeft er geen toegang toe; de volgende routine-run neemt de notitie mee. De Shopify-koppeling vroeg opnieuw inloggen, dus verzendtijd per order en ordertags zijn niet gecontroleerd; gebruikt is `_data/shopify.json`. Het Shopify-abonnement (Starter of hoger, bepalend voor Shopify Flow) is niet live ge…"
   },
   {
    "acties": [
@@ -3778,7 +4043,8 @@ window.HI_RESEARCH = {
     "2026-11-27-meta-black-friday-klikken-vs-paginaweergaven",
     "2026-11-27-meta-campagne-diagnose-rugby-voetbal-product",
     "2026-11-24-landingspaginas-live-ads-message-match",
-    "2026-11-26-productpagina-2-0-onderzoek-en-prototype"
+    "2026-11-26-productpagina-2-0-onderzoek-en-prototype",
+    "2026-12-02-automatiseringsplan-handwerk"
    ],
    "id": "2026-11-30-weekoverzicht",
    "kansen": [],
@@ -4422,7 +4688,8 @@ window.HI_RESEARCH = {
    "datum": "2026-11-30",
    "deadline": "",
    "gerelateerd": [
-    "2026-11-30-vault-review-opruimronde-bijlage"
+    "2026-11-30-vault-review-opruimronde-bijlage",
+    "2026-12-02-automatiseringsplan-handwerk"
    ],
    "id": "2026-11-30-vault-review-opruimronde",
    "kansen": [],
@@ -7450,7 +7717,9 @@ window.HI_RESEARCH = {
    "categorie": "Techniek",
    "datum": "2026-11-24",
    "deadline": "",
-   "gerelateerd": [],
+   "gerelateerd": [
+    "2026-12-02-automatiseringsplan-handwerk"
+   ],
    "id": "2026-11-24-lessen-uit-claude-code-export",
    "kansen": [],
    "kerncijfers": [
@@ -18555,9 +18824,9 @@ window.HI_RESEARCH = {
  ],
  "stats": {
   "open_per_prioriteit": {
-   "P1": 197,
-   "P2": 236,
-   "P3": 67
+   "P1": 204,
+   "P2": 243,
+   "P3": 70
   },
   "per_categorie": {
    "B2B": 2,
@@ -18567,7 +18836,7 @@ window.HI_RESEARCH = {
    "Product": 2,
    "SEO": 22,
    "Social": 55,
-   "Techniek": 21
+   "Techniek": 23
   },
   "per_week": [
    {
@@ -18626,12 +18895,12 @@ window.HI_RESEARCH = {
     "week": "2026-W48"
    },
    {
-    "aantal": 26,
+    "aantal": 28,
     "start": "2026-11-30",
     "week": "2026-W49"
    }
   ],
-  "totaal_notities": 128
+  "totaal_notities": 130
  },
  "vault_branch": "HÏ-Grip-Vault-obsidian"
 };

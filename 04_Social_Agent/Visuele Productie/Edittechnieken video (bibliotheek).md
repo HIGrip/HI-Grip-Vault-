@@ -20,6 +20,7 @@ Eén gereedschapskist voor **alle** HÏ Grip-video's (welkomstreel, performance,
 ## Pro-toets (vóór elke preview)
 
 - Elke opvallende techniek is te verklaren met een moment in het beeld of de muziek (contact, drop, gesproken kernwoord, hoofdstukwissel).
+- Contrast tussen snel en traag: niet alle shots even lang; het trage shot valt op het moment dat de kijker iets moet zien.
 - Hooguit één signatuurtechniek (speed ramp, tekst achter de sporter, freeze-frame) per ongeveer 5 seconden; de rest zijn schone cuts op de tel.
 - Overgangen 6 tot 8 frames; niets blijft hangen of stottert.
 - De bewegingsrichting loopt door over de cut (whip naar rechts, volgend shot beweegt naar rechts).
@@ -71,7 +72,67 @@ Iemand van Team HÏ Grip stuurt een TikTok over een edittechniek. De agent:
 
 ## Kaarten
 
-_Nog geen TikToks ontvangen. De eerste kaarten komen hier._
+Samenvatting van de eerste vijf TikToks en wat waarvoor bruikbaar is: [[TikTok-referenties edit en strategie (02-12-2026)]].
+
+### Songtekst woord voor woord
+- Bron: https://vm.tiktok.com/ZGd4jfVGy/ (@subthisiscrazy, ontvangen 2-12-2026, van Lars)
+- Wat je ziet: elk gezongen woord staat los, klein, wit en gecentreerd in beeld, precies op de zang.
+- Wanneer gebruiken: sfeerstukken zonder spraak waarin de songtekst iets toevoegt (atleetintro, HÏ LIGHTS-opening).
+- Niet als: de tekst ongepast is, er ook ondertitels van spraak staan, of de video uitleg geeft.
+- ChatCut: zang transcriberen (`trigger_transcript`), ondertitels per woord met `edit_captions` (1 woord per kaart, Poppins, klein, midden).
+- Geluid: geen extra; de muziek draagt het.
+- Past vooral bij: welkomstreel, HÏ LIGHTS, sfeervideo team of club.
+- Getest in: nog niet.
+
+### Zwart-wit filmlook met vignet en korrel
+- Bron: https://vm.tiktok.com/ZGd4jfVGy/ (@subthisiscrazy, 2-12-2026)
+- Wat je ziet: alles in zwart-wit met hoog contrast, donkere hoeken en filmkorrel, in een 4:3-venster.
+- Wanneer gebruiken: een hele sfeervideo, of een opbouw die op de drop naar kleur gaat.
+- Niet als: het product of de sokkleur moet opvallen.
+- ChatCut: `color:correction` (verzadiging 0, contrast omhoog), `color:texture` (korrel aan), vignet via `color:look` of `curated:fx-cinema-film-frame`.
+- Geluid: geen extra.
+- Past vooral bij: welkomstreel, HÏ LIGHTS, milestone.
+- Getest in: zwart-wit naar kleur in Welkom Mees Voets (V4).
+
+### Contrast snel en traag (ritme)
+- Bron: https://vm.tiktok.com/ZGd4jXjxE/ (@johnbucog_, 2-12-2026)
+- Wat je ziet: reeksen hele korte shots afgewisseld met één langer of trager shot; het verschil maakt het ritme.
+- Wanneer gebruiken: in elke video met muziek; het trage shot op het moment dat de kijker iets moet zien (contact, product, kernwoord).
+- Niet als: alles even snel is, dan wordt het vermoeiend en vlak.
+- ChatCut: shotlengtes variëren op de beat-grid van `detect_beats` (bijvoorbeeld 4 shots van een halve tel, dan 1 shot van 2 tellen of slow-mo).
+- Geluid: whoosh op de snelle reeks, impact op het trage shot.
+- Past vooral bij: alle video's.
+- Getest in: nog niet.
+
+### Kinetische typografie (kernwoorden groot)
+- Bron: https://vm.tiktok.com/ZGd4jXjxE/ (@johnbucog_) en https://vm.tiktok.com/ZGd4jBaSP/ (@wsdmr.media), 2-12-2026
+- Wat je ziet: het gesproken kernwoord vult het beeld, draait om de persoon heen of loopt achter hem langs.
+- Wanneer gebruiken: hook, kernclaim of de 2 tot 3 belangrijkste woorden van een explainer of announcement.
+- Niet als: de hele video zo is; dan wordt het onrustig.
+- ChatCut: motion graphic (skill chatcut-create-motion-graphics), Poppins, wit, zwart of Volt; tekst achter de persoon met `builtin:item-mask` portrait cutout.
+- Geluid: Snappy UI Pop-In of Solid Cinematic Hit op het woord.
+- Past vooral bij: explainer, announcement, hook van performance.
+- Getest in: nog niet.
+
+### Genummerde voortgang bovenin
+- Bron: https://vm.tiktok.com/ZGd4jBByU/ (@lacedmedia, 2-12-2026)
+- Wat je ziet: rondjes 1, 2, 3 bovenin; het actieve nummer licht op met een klein label eronder.
+- Wanneer gebruiken: video's met een lijstje (3 tips, 3 fouten, 3 redenen).
+- Niet als: er geen lijst is.
+- ChatCut: motion graphic, wit met Volt voor het actieve nummer, onder het logo.
+- Geluid: UI Spring Pop bij elk nieuw nummer.
+- Past vooral bij: explainer, HÏ LIGHTS.
+- Getest in: nog niet.
+
+### Gedempte muziek onder spraak (low-pass)
+- Bron: https://vm.tiktok.com/ZGd4jMEBk/ (@anderson.tai, 2-12-2026)
+- Wat je ziet: muziek klinkt dof zolang iemand praat, zodat zang en stem niet botsen.
+- Wanneer gebruiken: spraak of commentaar over een nummer met zang; ook als overgang (dof tijdens spraak, open op de drop).
+- Niet als: de muziek het hoofdmoment is (drop, hook).
+- ChatCut: `builtin:audio-effect-low-pass` op het muziekspoor, cutoff 300 tot 600 Hz; daarna het volume op de stem afstemmen. Openen naar de drop door de cutoff hoog te zetten of het effect daar te beëindigen.
+- Geluid: riser naar het moment dat de muziek weer open gaat.
+- Past vooral bij: welkomstreel (commentaar), HÏ LIGHTS, explainer met muziek.
+- Getest in: nog niet.
 
 ## Logboek (tegen herhaling)
 

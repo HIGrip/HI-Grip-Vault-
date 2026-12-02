@@ -55,6 +55,11 @@ Het hoofdverhaal. Snel gemonteerd, harde cuts, muziek als ruggengraat.
 - **Product shot:** meerdere hoeken, materiaaldetails, in gebruik
 - **BTS:** sfeershots + 1 kernmoment
 
+**Re-hooks in gesproken video's** (bron: TikTok @lacedmedia, 2-12-2026; zie [[TikTok-referenties edit en strategie (02-12-2026)]]). Een hook pakt aandacht, deze zinnen houden hem vast. Gebruik er één tot drie per video, op het moment dat de aandacht zakt:
+1. **Het ontbrekende stuk:** "Maar er is één ding dat bijna iedereen vergeet."
+2. **Escalatie:** "En dat is nog niet eens het belangrijkste."
+3. **De methode:** "En zo pak je het precies aan."
+
 ### 3. Afsluiter (laatste 2-3 sec)
 - Brand slogan als tekst-overlay (zie [[Brand Voice & Tone of Voice]])
 - HÏ Grip logo fade-in op zwarte achtergrond

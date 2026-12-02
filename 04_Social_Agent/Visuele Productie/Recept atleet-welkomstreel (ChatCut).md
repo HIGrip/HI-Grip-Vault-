@@ -10,6 +10,8 @@ status: vastgesteld na V4, bijsturen na feedback
 
 Hoe we een "NIEUWE HÏ GRIP ATHLETE"-reel maken, teruggerekend uit de Mees Voets-edit (1-12-2026). Basisstijl: de Vikas Meijer-reel (@higrip.nl, 11-11-2026). Effecten-referentie: https://www.youtube.com/shorts/UwICOphzZHc. Algemene presets blijven gelden: [[Edit-presets video (ChatCut)]], werkwijze in fases: [[Productieproces video ChatCut]].
 
+> **Werkverdeling (besluit Lars 2-12-2026):** Team HÏ Grip kiest de beelden (map van de atleet) en het nummer; de agent bouwt de edit in ChatCut en levert een preview ter goedkeuring. De agent kiest geen nummer zelf. Wat per contenttype nodig is: [[Boodschappenlijst audio en beeld per contenttype]].
+
 ## 1. Eindopbouw (26 s, 30 fps, 9:16)
 
 Tempo: de muziek is ~78 BPM, 1 tel = 23 frames. Cuts vallen op tellen; in het actiedeel 1 tot 2 tellen per shot.

@@ -10,6 +10,7 @@ bijgewerkt: 2026-11-30
 > **Besluit Lars 30-11-2026: twee routes. De Design Agent bewerkt de foto altijd (uitsnede, grading, compositie met tekst).**
 > - **Route A: Lars kiest de foto.** Hij geeft de foto mee; jij bewerkt hem.
 > - **Route B: eerst de fotobrief.** Geeft Lars geen foto mee, schrijf dan eerst een duidelijke fotobrief: wat moet er te zien zijn (zie stap 1 hieronder). Leg die aan Lars voor en **zoek pas als hij akkoord is**. Daarna zoek je in de catalogus (stap 2), leg je de best passende foto's voor (stap 3) en bewerk je de gekozen foto.
+> Voorkeursroute sinds 2-12-2026 (Lars): **route A**. Team HÏ Grip kiest de foto, de agent zet alle stukken samen. Route B alleen als er geen foto is meegegeven.
 > Nooit zelf een foto kiezen en meteen bouwen zonder akkoord van Lars op de foto of op de fotobrief.
 
 Geldt voor **elk ontwerp met een foto**: social, ads, website en e-mail. Hoort bij [[Creatieve loop]] stap 2. Doel: per design de foto kiezen die doet wat de kop zegt én ruimte laat voor de tekst die erop moet. Een foto is niet goed of slecht; hij past wel of niet bij deze opdracht.

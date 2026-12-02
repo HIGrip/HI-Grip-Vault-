@@ -8,7 +8,7 @@ bron: Gedeelde Drive HÏ GRIP WORKSPACE > Inspiratie - HÏ Grip > Video's > Perf
 
 # Inspiratie — Video-stijlanalyse
 
-> **Status: concept door Denzel.** Nog niet bevestigd door Lars, niet getoetst door de Design-QA of Social. Doel: vastleggen welke stijl uit de voorbeeldvideo's past bij HÏ Grip en waarom, zodat Design en Social (video) er direct mee kunnen werken. Leidend blijven [[Fotografie & Art-Direction]] en [[Editing Stijl Gids Video]]. Deze notitie vervangt ze niet.
+> **Status: concept door Denzel.** Nog niet bevestigd door Lars, niet getoetst door de Design-QA of Social. Doel: vastleggen welke stijl uit de voorbeeldvideo's past bij HÏ Grip en waarom, zodat Design en Social (video) er direct mee kunnen werken. Leidend blijven [[Fotografie & Art-Direction]] en [[Editing Stijl Gids Video]]. Deze notitie vervangt ze niet. Nieuwere technieken uit TikTok-referenties (vanaf 2-12-2026): [[Edittechnieken video (bibliotheek)]].
 
 ## Bevestiging Lars (5-11-2026)
 

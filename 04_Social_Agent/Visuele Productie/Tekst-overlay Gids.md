@@ -7,6 +7,8 @@ bijgewerkt: 2026-10-01
 # Tekst-overlay Gids — HÏ Grip
 
 > Welke tekst-effecten passen bij het merk en wanneer gebruik je ze. Elk effect heeft een visueel voorbeeld zodat je het zelf kunt beoordelen. Voor typografie-regels: zie [[Logo & Kleurenpalet]]. Voor waar tekst in de video staat: zie [[Editing Stijl Gids Video]].
+>
+> **Update 2-12-2026:** ondertitels volgen de preset in [[Edit-presets video (ChatCut)]] (2 tot 4 woorden, gesproken woord in Volt, pop-in). Nieuwe tekstvormen uit TikTok-referenties staan als kaart in [[Edittechnieken video (bibliotheek)]]: kinetische typografie voor kernwoorden, songtekst woord voor woord, genummerde voortgang bovenin, hoofdstuklabels met glitch. "Harde cut-stijl" hieronder: lees "cut op de tel"; zoom- en whip-overgangen zijn inmiddels ook standaard.
 
 ---
 

@@ -1,121 +1,135 @@
 ---
 type: kennis
 gebied: content-agent
-bijgewerkt: 2026-10-01
+bijgewerkt: 2026-12-02
 ---
 
 # Editing Stijl Gids Video — HÏ Grip
 
-> Hoe HÏ Grip video's eruit zien en aanvoelen. Referentie voor elke editor. Voor visuele brand identiteit: zie [[Logo & Kleurenpalet]].
+> Hoe HÏ Grip-video's eruitzien en aanvoelen. Referentie voor elke editor. Bijgewerkt 2-12-2026 naar de geldende regels. Bij tegenspraak gaan voor: [[Edit-presets video (ChatCut)]] (basis per pijler) en [[Edittechnieken video (bibliotheek)]] (welke techniek wanneer). Visuele identiteit: [[Logo & Kleurenpalet]].
+
+---
+
+## Hoofdregel (Lars, 2-12-2026)
+
+- **Professioneel en leuk om naar te kijken** weegt zwaarder dan elke andere regel. De video moet eruitzien alsof professionals hem gemaakt hebben.
+- **De techniek volgt het beeld**, niet het contenttype. Per shot kiest de editor wat past bij wat er gebeurt (contact, drop, kernwoord, hoofdstukwissel). Geen vaste standaardstijl, wel rouleren.
+- **De lengte volgt het verhaal.** De lengtes per pijler zijn een richtlijn.
 
 ---
 
 ## Software
 
-**Standaard (Lars' laptop):**
-- **ffmpeg-motor (EDL-gedreven)** — de edit staat in een EDL (edit decision list); de motor rendert die met ffmpeg tot de Reel. Wat de lokale ffmpeg-build kan staat in [[Video-agent Nulmeting]].
-- **Canva** — voor brand-elementen (logo, kaders, titelkaarten, kleuren). De stijlregels hieronder blijven leidend; visuele identiteit: [[Logo & Kleurenpalet]].
-
-**Optie:** **Adobe Premiere Pro** alleen als het op een andere machine beschikbaar is. Het draait niet op Lars' laptop en is dus geen standaard. Wordt er toch in Premiere gemonteerd, dan gelden dezelfde stijlregels uit deze gids.
+- **ChatCut** (desktop) is de standaard voor video. Werkwijze in fases: [[Productieproces video ChatCut]]. ChatCut-functies per techniek: [[Edittechnieken video (bibliotheek)]].
+- **Canva** voor foto's, carrousels en brand-elementen (logo, kaders, titelkaarten).
+- De oude ffmpeg-motor (EDL) en Adobe Premiere Pro zijn alleen een uitwijkmogelijkheid; dezelfde stijlregels gelden.
 
 ---
 
 ## Tempo & Ritme
 
-**Huidige stijl:** Snel & energiek — veel cuts, korte shots, hoge energie passend bij performance sport.
+Geen saaie momenten: de kijker wordt in het begin gehookt en daarna steeds opnieuw (re-hooks, zie [[Reel & TikTok Format Gids]]).
 
-**Toekomstdoel:** Cinematic storytelling — langere shots, ademruimte, verhaalstructuur in series. Dit bouwen we op zodra productiecapaciteit dit toelaat.
+**Contrast tussen snel en traag maakt het ritme** (bron: TikTok @johnbucog_, 2-12-2026). Niet alle shots even lang: een reeks korte shots op de tel, dan één langer of slow-mo shot op het moment dat de kijker iets moet zien (contact, product, kernwoord). Alles even snel voelt vlak.
 
-| Type content      | Tempo                                                   |
-| ----------------- | ------------------------------------------------------- |
-| Product hype clip | Snel — cut elke 1-2 sec                                 |
-| Atleet in actie   | Snel bij beweging, kort rustmoment bij product close-up |
-| Testimonial       | Normaal tempo — gesproken woord als leidraad            |
-| Behind the scenes | Vrij — sfeer bepaalt het ritme                          |
+| Type content | Tempo (richtlijn) |
+|---|---|
+| Atleet / performance | Snel op de beat, slow-mo of speed ramp op het hoogtepunt |
+| Product / announcement | Opbouw naar een reveal op de drop |
+| Persoonlijk (HÏ LIGHTS, BTS) | Gemiddeld, shots van 0,5 tot 1,5 s, hoofdstukken met een label |
+| Explainer / testimonial | Gesproken woord leidt, jump cuts elke 1 tot 3 s |
+
+Cuts vallen op de beat-grid (ChatCut `detect_beats`).
 
 ---
 
 ## Color Grading
 
-**Stijl:** Koud & scherp — hoog contrast, koele tonen.
+**Stijl: cinematic** (Team HÏ Grip, 30-11-2026). Eerst witbalans en belichting gelijktrekken, dan één look voor de hele video; huid blijft natuurlijk. Donker en hoog contrast; warm alleen als licht of accent, niet als filter over alles. Geen LUT op archiefbeeld.
 
-| Element    | Instelling                                       |
-| ---------- | ------------------------------------------------ |
-| Schaduwen  | Richting zwart duwen                             |
-| Highlights | Schoon en helder houden — richting wit           |
-| Contrast   | Hoog                                             |
-| Saturation | Licht gedempte kleuren — geen oversaturated look |
-| Skin tones | Neutraal houden — niet te warm                   |
+Stijlkeuzes per video (kies wat past):
+- **Zwart-wit filmlook** met vignet en korrel voor sfeerstukken, of **zwart-wit naar kleur op de drop** (zie de bibliotheek).
+- Clean en neutraal voor explainers en uitleg.
 
-> Gebruik geen warme gouden tinten — dat past bij lifestyle merken, niet bij performance sport.
+Volt (#CCFF00) en de sportaccenten komen terug in tekst en graphics, niet in de grade zelf.
 
-Neon Geel (#CCFF00) en Oranje (#FF6A00) komen terug in tekst-overlays en graphics — niet in de grade zelf.
+> Vervangt de oude regel "koud & scherp, geen warme tinten" (1-10-2026).
 
 ---
 
 ## Tekst & Typografie in Video
 
-**Font:** Poppins — zelfde als brand identity.
+**Font:** alleen Poppins.
 
-| Type tekst       | Stijl                             | Wanneer                     |
-| ---------------- | --------------------------------- | --------------------------- |
-| Impact statement | Poppins Bold, hoofdletters, groot | Openingsshot of afsluiter   |
-| Brand slogan     | Poppins Bold, wit of neon geel    | Afsluiter voor logo         |
-| Ondertitels      | Poppins Regular, onderaan beeld   | Testimonials en voice-overs |
-| Statistiek/claim | Groot cijfer + kleine toelichting | Product content             |
+| Type tekst | Stijl | Wanneer |
+|---|---|---|
+| Ondertitels | Poppins Bold/ExtraBold, HOOFDLETTERS, wit met zwarte rand, 2 tot 4 woorden, gesproken woord in Volt, pop-in | Alle spraak (volledig bij Persoonlijk, alleen kernzinnen bij Performance en Announcement) |
+| Kernwoord groot | Kinetische typografie: woord vult het beeld of loopt achter de persoon langs | Hook, kernclaim, 2 tot 3 keer per video |
+| Songtekst | Eén woord tegelijk, klein, wit, midden | Sfeerstukken zonder spraak |
+| Facts / label | Klein label in Volt boven groot wit | Atleet-feiten, statistieken |
+| Hoofdstuklabel | HOOFDLETTERS midden in beeld, met glitch-overgang | HÏ LIGHTS, day in the life |
 
-**Letterafstand:** -40 voor bold tekst (conform brand guide).
-**Kleur tekst:** Wit als basis. Neon Geel (#CCFF00) voor accenten. Zwart op lichte achtergronden.
+Ondertitels nooit in de onderste ~20% of de rechterrand (knoppen van Instagram en TikTok). Effecten per tekstsoort: [[Tekst-overlay Gids]].
 
 ---
 
 ## Transitions
 
-**Standaard: harde cut** — direct van shot naar shot. Clean, snel, professioneel.
+- **Basis: schone cut op de tel.** De meeste cuts zijn gewone cuts op de beat.
+- **Zoom- en whip-overgangen** op de momenten die erom vragen: zoom-punch op een contact of kernwoord, whip bij een wissel van plek of sport, glitch bij een nieuw hoofdstuk, flash-frame tussen tekstschermen.
+- Overgangen 6 tot 8 frames, nooit dezelfde opvallende overgang twee cuts achter elkaar, bewegingsrichting loopt door over de cut.
+- Geen trage fades of willekeurige effecten zonder aanleiding.
 
-> Geen zachte fades of willekeurige overgangen — die verzwakken het energieke gevoel.
-
-**Uitzonderingen toegestaan:**
-- Zoom/push transition bij hoogtepunt of actie-moment
-- Snelle flash cut (wit frame) bij impactmoment
-- Jump cut voor dynamiek in langere shots
+Welke overgang bij welk moment, met de ChatCut-functie: [[Edittechnieken video (bibliotheek)]].
 
 ---
 
 ## Audio & Muziek
 
+Team HÏ Grip kiest het nummer; de agent meet het (BPM, energie- en basverloop, vocals) en monteert erop. Boodschappenlijst per contenttype: [[Boodschappenlijst audio en beeld per contenttype]].
+
 | Situatie | Keuze |
 |---|---|
-| Reel/TikTok voor bereik | Trending audio van dat moment |
-| Brand video / product content | Instrumentale performance beats |
-| Testimonial | Rustige achtergrondmuziek, stem prioriteit |
-| Campagne video | Originele beat passend bij de campagne |
+| Reel/TikTok voor bereik | Trending audio die op een bedrijfsaccount mag ([[Muziek & Licenties]]) |
+| Atleet / performance | Hiphop of drill met een duidelijke drop |
+| Announcement | House of trance ([[Brand Sound]]) |
+| Spraak (HÏ LIGHTS, explainer) | Rustig instrumentaal eronder, of geen muziek (per video kiezen) |
+| Video-ad | Alleen muziek met een commerciële licentie |
 
-**Geluidseffecten:** Voeg impact sounds toe op cuts bij hype content (whoosh, hit, bass drop).
+**Mix:**
+- Spraak ligt altijd boven muziek en effecten.
+- Spraak over een nummer met zang: de muziek dof maken met een low-pass (300 tot 600 Hz), zodat zang en stem niet botsen; op de drop weer open (bron: TikTok @anderson.tai, 2-12-2026).
+- Geen clipping: limiter op de mix, piek onder -1 dB.
+
+**Geluidseffecten:** overal veel, op elk contact, elke overgang en elk tekstmoment, met de piek precies op het juiste frame. Welk effect bij welke actie: [[Geluidseffecten Bibliotheek]].
 
 ---
 
 ## Logo & Branding in Video
 
-- **Logo altijd als afsluiter** — laatste 1-2 sec van de video
-- Logo variant: wit op zwart of zwart op wit — geen gekleurde achtergronden
-- Driehoeksymbool (HG) kan los als watermark gebruikt worden (rechtsonder, laag opacity)
+- **Logo de hele video bovenin**, wit, op de grootte van het watermerk in de laatste HÏ LIGHTS OF THE WEEK.
+- **Endcard:** de logo-animatie, 3 seconden.
+- HÏ LIGHTS heeft een vaste logo-intro; verder geen intro of logo in de hook.
+- Geen logo's, watermerken of scoreborden van andere merken in beeld.
+
+> Vervangt "logo alleen als afsluiter" en "watermark rechtsonder" (1-10-2026).
 
 ---
 
 ## Toekomstige Stijlontwikkeling
 
-Wanneer productiecapaciteit het toelaat, bouwen we toe naar:
-
-- **Cinematic series** — vaste verhaalstructuur per aflevering
-- **Langere shots** met meer emotie en ademruimte
-- **Kleur als storytelling tool** — per campagne eigen kleurpalet binnen brand kleuren
-- **Professionele color grade** met LUT's specifiek voor HÏ Grip
+- **Cinematic series**: vaste verhaalstructuur per aflevering (bijvoorbeeld "deel 1" met een cliffhanger naar deel 2).
+- **Kleur als storytelling tool**: per campagne een eigen look binnen de merkkleuren.
+- **LUT's specifiek voor HÏ Grip** per pijler.
+- De technieken-bibliotheek groeit met elke TikTok-referentie van het team.
 
 ---
 
 ## Gerelateerde bestanden
 
+- [[Edit-presets video (ChatCut)]]
+- [[Edittechnieken video (bibliotheek)]]
+- [[Geluidseffecten Bibliotheek]]
 - [[Logo & Kleurenpalet]]
 - [[Reel & TikTok Format Gids]]
 - [[Video Productie Checklist]]

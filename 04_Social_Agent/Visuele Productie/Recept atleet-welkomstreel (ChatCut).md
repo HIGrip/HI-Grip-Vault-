@@ -41,7 +41,7 @@ Tempo: de muziek is ~78 BPM, 1 tel = 23 frames. Cuts vallen op tellen; in het ac
 6. **Geen logo's of watermerken van anderen** (Dukes-reels hebben "The Dukes"-overlay aan het eind, Ziggo-reels ondertitels en logo). Scoreborden van livestreams wegcroppen (inzoomen, top naar boven schuiven).
 7. **Geen herhaalde beelden**; let op replays in compilatiereels (dezelfde tackle uit een andere hoek telt als herhaling).
 8. **Beste beelden van de nationale ploeg** moeten erin (try, close-up met bal).
-9. **Commentaar met de naam van de atleet hoort erin**, maar alleen waar de muziek zacht is (intro) of waar de muziek bewust wegduikt (de try). Nooit commentaar over de vocals heen.
+9. **Commentaar met de naam van de atleet hoort erin**, maar alleen waar de muziek zacht is (intro) of waar de muziek bewust wegduikt (de try). Nooit commentaar over de vocals heen, tenzij de muziek daar dof is gemaakt met een low-pass (300 tot 600 Hz, `builtin:audio-effect-low-pass`), zie [[Edittechnieken video (bibliotheek)]].
 10. **Muziek**: een trending hiphop-nummer met een catchy beat-intro. Intro = beat zonder vocals onder commentaar; drop op de hook. Regels met ongepaste tekst overslaan. Bibliotheekmuziek en generieke beats vond Lars "poep".
 11. **Geluidseffecten**: bass (sub-drop) op tackles en contact, geen "punch". Whoosh op stappen en passes, publiek bij een try, camerasluiter alleen op een shoot-beeld. Geen meme-sounds.
 12. **Teksten** (facts, CAPTAIN, NAAM, WELCOME) waren goed: Poppins Black, wit + Volt #CCFF00, label klein boven groot.

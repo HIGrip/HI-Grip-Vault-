@@ -7,7 +7,8 @@ bijgewerkt: 2026-11-30
 # Productieproces video in ChatCut
 
 > Werkwijze zoals bij een videobureau: eerst de opbouw goedkeuren, daarna pas afwerken. Wat al is afgewerkt, gaat niet meer terug naar een eerdere fase. Zo verspillen we geen tijd aan kleur en effecten op een versie die nog verandert.
-> Stijl per pilaar: [[Vragenlijst Edit-presets ChatCut]] (later: Edit-recepten per pilaar). Atleet-aankondiging: [[Recept atleet-welkomstreel (ChatCut)]].
+> Stijl per pilaar: [[Edit-presets video (ChatCut)]]. Technieken per shot: [[Edittechnieken video (bibliotheek)]]. Wat het team per contenttype aanlevert: [[Boodschappenlijst audio en beeld per contenttype]]. Atleet-aankondiging: [[Recept atleet-welkomstreel (ChatCut)]].
+> Werkverdeling (Lars, 2-12-2026): het team kiest beelden en nummers, de agent zet alles samen en meet (BPM, energie, scherpte) in plaats van op smaak te kiezen. Professioneel en leuk om naar te kijken weegt het zwaarst.
 
 ## De vier fases en de vier controles
 
@@ -15,7 +16,7 @@ bijgewerkt: 2026-11-30
 |---|---|---|---|---|
 | **0. Brief** | Content Strategie & Video Agent | Idee uit Buffer, pilaar, hook, shotlist, lengte, muzieksfeer | Geen montage | **Check 1 · Brief:** klopt het idee, de hook en de boodschap? (2 min) |
 | **1. Ruwe montage** (rough cut) | Video Agent in ChatCut | Volgorde van de shots, hook, timing, lengte, tijdelijke muziek | Geen kleurcorrectie, effecten, definitieve ondertitels of endcard | **Check 2 · Verhaal (de belangrijkste):** pakt de hook? klopt de volgorde? te lang? de goede beelden? |
-| **2. Fijne montage** (fine cut) | Video Agent + Design + Caption & Copy | Ondertitels in de preset, tekst in beeld, definitieve muziek op de beat, effecten (zooms, speed ramps, geluidseffecten), endcard | Geen kleurcorrectie, geen eindmix | **Check 3 · Stijl en tekst:** ondertitels foutloos? effecten passend? voelt het als HÏ Grip? |
+| **2. Fijne montage** (fine cut) | Video Agent + Design + Caption & Copy | Ondertitels in de preset, tekst in beeld, definitieve muziek op de beat, effecten (zooms, speed ramps, geluidseffecten), endcard | Geen kleurcorrectie, geen eindmix | **Check 3 · Stijl en tekst:** ondertitels foutloos? effecten passend bij het beeld (Pro-toets uit de bibliotheek)? voelt het als HÏ Grip? |
 | **3. Afwerking** (finishing) | Video Agent + Design | Kleurcorrectie (LUT per pilaar), audiomix (muziek onder spraak, geen pieken), export in 9:16 | Er verandert niets meer aan de inhoud | Eerst **Content-QA** (merkregels, claims), dan **Check 4 · Eindcontrole** door een mens. Daarna plaatst een mens de video zelf, rechtstreeks in Instagram, TikTok enzovoort. **Niet via Buffer**, want dat kost te veel kwaliteit |
 
 ## Spelregels
@@ -38,7 +39,7 @@ bijgewerkt: 2026-11-30
 | Soort voorbeeld | Waarom | Waar laten |
 |---|---|---|
 | **Referentievideo's per pilaar** (3 tot 5 per stuk, van andere merken mag) | Tempo, opbouw en de manier van monteren nadoen | Vragenlijst, deel B |
-| **Effectenlijst met voorbeelden**: welke zooms, speed ramps, shakes, flashes, glitches wel en welke niet | Effecten zijn het makkelijkst te ver te trekken | Map `Referenties/Effecten/` of links |
+| **Effectenlijst met voorbeelden**: welke zooms, speed ramps, shakes, flashes, glitches wel en welke niet | Effecten zijn het makkelijkst te ver te trekken | TikTok-links in de chat; de agent maakt per techniek een kaart in [[Edittechnieken video (bibliotheek)]] |
 | **Ondertitelvoorbeeld** dat jullie mooi vinden | De preset daarop bouwen | Vragenlijst, A2 |
 | **Kleurreferentie**: 2 of 3 stills met de gewenste look | Een LUT per pilaar maken | `Referenties/Kleur/` |
 | **Onze eigen beste en slechtste video's**, met waarom | Leren wat bij HÏ Grip werkt | Links met één zin uitleg |
@@ -53,7 +54,7 @@ Alle voorbeelden komen in de gedeelde Drive-map **Inspiratie - HÏ Grip > Video'
 | `Performance content/` (incl. lifestyle, humor, stunts, influencer) | 5 tot 8 | 9 aanwezig, is al geanalyseerd in [[Inspiratie Video-stijlanalyse]] |
 | `Persoonlijke content/` | 5 tot 8 | 1 aanwezig |
 | `Announcement/` | 3 tot 5 | nog aanmaken |
-| `Effecten/` | 1 korte clip per effect (wel én niet), ± 6 tot 10 | nog aanmaken |
+| `Effecten/` | 1 korte clip per effect (wel én niet), ± 6 tot 10 | nog aanmaken; sinds 2-12-2026 ook via TikTok-links met kaarten in [[Edittechnieken video (bibliotheek)]] |
 | `Ondertitels/` | 2 tot 3 | nog aanmaken |
 | `Eigen video's/` | 3 beste + 2 slechtste | nog aanmaken |
 

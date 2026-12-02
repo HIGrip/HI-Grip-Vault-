@@ -2,6 +2,18 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "sok3d-preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5401",
+        "--directory",
+        "C:\\Users\\lars\\Werk\\sok3d-preview"
+      ],
+      "port": 5401
+    },
+    {
       "name": "homepage-herontwerp",
       "runtimeExecutable": "node",
       "runtimeArgs": [

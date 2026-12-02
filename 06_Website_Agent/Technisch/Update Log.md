@@ -14,6 +14,15 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-02 — 3D-sectie Performance Grip Socks 2.0 in werkthema `205342998855`
+
+Nieuwe sectie **Gripsocks 2.0 — 3D** (`sections/gripsocks2-3d.liquid`, `assets/gripsocks2-3d.css/.js`, `assets/higrip-sok-2-0.glb`) toegevoegd aan `templates/product.performance-grip-socks-2.json`, direct na de foto-anatomie. Alleen naar het werkthema gepusht, niet live. Live (`205814956359`) niet aangeraakt.
+- **Model:** de Artec-scan `Sockhighres.obj` (19 MB, 277k vlakken) is omgezet naar een GLB van 0,87 MB: 69k vlakken, Draco-compressie, textuur 2048 px, rechtop gezet, in meters (AR op ware grootte). Bron en GLB (`higrip-sok-2-0-web.glb`) staan op de Drive in `Content - HÏ Grip/Productfoto's/PERFORMANCE GRIP SOCKS 2.0/`. Het conversiescript staat in `06_Website_Agent/Technisch/3d-sok/build.mjs` (voor een latere scan van de zwarte sok). De andere twee OBJ's (`Sockwithoutleg`, `sockOptimized`) hebben geen UV's en zijn dus zonder textuur onbruikbaar.
+- **Werking:** de 7 zones uit de foto-anatomie zijn hotspots op het model. Klik je op een zone of hotspot, dan draait de camera ernaartoe. Het model draait langzaam rond tot iemand het aanraakt. Op een telefoon verschijnt de knop "Bekijk in je ruimte" (AR). model-viewer en het model laden pas als de sectie bijna in beeld is, dus geen effect op LCP. Het podium heeft een vaste beeldverhouding, dus geen CLS. Met prefers-reduced-motion staan rotatie en animatie uit.
+- **Wit/zwart:** het model is de witte sok. Op een product met "zwart" in de handle verschijnt de sectie alleen als er een zwart model is ingevuld (instelling). Waar de 3D-sectie zichtbaar is, wordt de foto-anatomie verborgen (instelling, standaard aan). Op zwart blijft die dus staan.
+- **Gecontroleerd op de preview:** model laadt, 7 hotspots, camera draait per zone, geen Liquid-fouten, theme check gelijk aan de basislijn (9 errors / 121 warnings, allemaal bestaand). Zwart: geen 3D, wel foto-anatomie.
+- **Live zetten:** beslist een mens. Kopieer de 4 bestanden plus het template-blok naar het live-thema of naar een verse kopie van live.
+
 ## 2026-11-18 — Horizon 4.5.0 `204874187079` live gezet
 
 Op uitdrukkelijke opdracht van de gebruiker in de chat ("zet maar live"). Eerst `theme list`: `203954520391` stond live en de update-kopie `204874187079` stond unpublished. Daarna live opnieuw opgehaald en vergeleken met de stand van 16-11: één wijziging, de app-embed Essential A/B Testing was op live aangezet. Die instelling is in de kopie overgenomen (`config/settings_data.json` is daarna identiek aan live), zodat de lopende A/B-test doorloopt. Toen `shopify theme publish`. Nu is `204874187079` live en staat `203954520391` unpublished als terugvaloptie.

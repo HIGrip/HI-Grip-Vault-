@@ -12,6 +12,8 @@ bijgewerkt: 2026-10-29
 
 ## Harde regel — theme-ID's (nooit negeren)
 
+> **Toegevoegd 2026-12-02 (`theme list`, 3D-sectie):** live is nu **`205814956359` "Live Website 1-12-26"** (was op 30-11 nog het unpublished thema "PDP 2.8 test 30-11-2026"). `205415153991` "BLACK FRIDAY werkthema" is unpublished. Werkthema blijft `205342998855`; de 3D-sectie staat daar (lokale kopie: `<gebruikersmap>\Werk\theme-3d-sok`). De live-rij in de tabel hieronder loopt achter: protect live altijd op rol.
+
 > **Toegevoegd 2026-11-30 (SEO-audit, `theme list`):** live is nog steeds **`205415153991` "BLACK FRIDAY werkthema 24-11-2026"**. Nieuw testthema **`205822394695` "SEO-audit fixes 30-11-2026"** (unpublished, kopie van live op 30-11; lokale kopie met git: `<gebruikersmap>\Werk\theme-seo-audit`) met de SEO-fixes uit [[2026-11-30-seo-geo-sitemap-audit]]. Ook `205814956359` "PDP 2.8 test 30-11-2026" bestaat (unpublished).
 
 > **Bijgewerkt 2026-11-26 (`theme list`):** live is nu **`205415153991` "BLACK FRIDAY werkthema 24-11-2026"**. `204874187079` "Live website 23-11-2026" en `205362889031` "Kopie van Live website 23-11-2026" zijn unpublished.

@@ -23,7 +23,7 @@ Vervolg op [[2026-11-27-meta-campagne-diagnose-rugby-voetbal-product]] en [[2026
 
 1. **Meta levert geen aantoonbare verkoop.** 20-11 t/m 01-12: €1.172,30 uitgegeven, 0 Shopify-bestellingen met een advertentie in de klantreis. Meta rekent zich 6 aankopen toe (€241,40, ROAS 0,21). Daarvan zijn er 5 tot op de cent e-mailbestellingen: de vier van 23-11 (Early Access) en #1074 van 30-11 ("Nu live alles x2"). Drie daarvan telt Meta alleen omdat de koper de advertentie zag.
 2. **Na de actie loopt alles door.** Aan Rugby/Voetbal en 3-pack is sinds 26-11 niets veranderd, ook niet op 01-12; samen €70 per dag. De Black Friday-campagne stopte pas op haar eindtijd, 01-12 22:00. De x2-advertenties daarin kostten op 01-12 nog €22,69, terwijl de site geen x2 meer toont.
-3. **De winkelwagen doet nog wel x2.** Een 3-pack krijgt op 01-12 nog 3 gratis actieparen. Dat staat nergens als besluit.
+3. **De winkelwagen deed nog x2.** Een 3-pack kreeg op 01-12 nog 3 gratis actieparen, zonder besluit. Op 02-12 is de Verdubbel-extensie uitgezet; live gecontroleerd (bevinding 7).
 4. **Black Friday is een les.** €263,33 voor 629 linkklikken en 0 winkelwagens. Met doel leads, optimalisatie op paginaweergaven en alleen Facebook vond Meta goedkope paginaladers: 57% van het budget ging naar 65-plussers.
 5. **Rugby/Voetbal had voor het eerst 5 rustige dagen** (27-11 t/m 01-12). Uitkomst: €222,06, 8 winkelwagens volgens Meta (5 volgens Shopify), 0 aankopen. Geen vermoeidheid. Meta stopt 79% van het budget in "Nooit meer" en "Lifestyle rugby".
 6. **GA4 bevestigt het beeld** (toegevoegd 02-12). 0 aankopen uit betaalde social; advertentiebezoekers zijn gemiddeld 10 seconden actief, tegen 54 via Google. GA4 telt per dag bijna precies evenveel winkelwagens als de Meta-pixel in de browser; de extra winkelwagens die Meta vanaf 24-11 alleen via de server kreeg, ziet GA4 niet.
@@ -45,6 +45,7 @@ Advies: Rugby/Voetbal en 3-pack nu pauzeren en het ROAS-3-plan volgen (fase 0 to
 - [ ] P2 · Besluit (Lars): Meta-koppeling op de Mac van Timo met het token in de Mac-sleutelhanger goedkeuren; het token gaat daar via de omgeving van het proces in plaats van rechtstreeks uit de kluis (zie installatiegids)
 - [ ] P3 · Website Agent: de cookiebanner bedekt bij de eerste klik op mobiel de onderste helft van de productpagina (410 van 812 px); nagaan of een compactere banner met dezelfde keuzes (Afwijzen even zichtbaar) de actieve tijd van advertentiebezoekers verhoogt
 - [ ] P3 · Website Agent: nagaan waarom bezoekers uit Nederlandstalige advertenties op Engelse pagina's landen (/en/products/..., 12 sessies in deze campagne) en of dat de bedoeling is
+- [ ] P2 · Op 05-12 in Events Manager AddToCart over 02 t/m 04-12 bekijken: nu de Verdubbel-extensie uit staat, horen browser en server ongeveer gelijk te zijn en gelijk aan add_to_cart in GA4. Is de server nog steeds veel hoger, dan zit de oorzaak ergens anders; dat moet vóór fase 1 van het ROAS-3-plan (07-12) bekend zijn, want die optimaliseert op AddToCart
 - [ ] P3 · In Events Manager (dataset HÏ Grip, tabblad Diagnostische gegevens) de drie gemelde domeinen bevestigen: higrip.nl, raqds3-tb.myshopify.com (eigen winkel, zie Feiten) en higripsportswear.com (eigen domein, hreflang-besluit van Lars staat nog open)
 - [ ] P3 · Nagaan wat advertentieaccount 979664043974745 is: Events Manager opent daar standaard, met twee lege datasets "HÏ Grip ADS" en "HÏ Grip"; de echte pixel (3125677007638719) hangt onder HÏ Grip ADS (581294088143656). Opruimen of in Feiten vastleggen, zodat niemand de verkeerde dataset koppelt
 - [ ] P3 · Timo: de GA4-sleutel op de oude laptop verwijderen voordat die weg of gewist wordt; in Google Cloud alleen intrekken als vaststaat dat Lars en de routines een andere sleutel gebruiken (de Mac heeft sinds 02-12 een eigen sleutel, zie API & Tool Connections)
@@ -121,11 +122,12 @@ Klantreis per webbestelling (Shopify `customerJourneySummary`; alleen ordernumme
 - Doel leads met optimalisatie op paginaweergaven en attributie 1 dag na klik: Meta zocht mensen die een pagina laden, en vond goedkope oudere Facebook-gebruikers. Dit beantwoordt de besluit-actie in de notitie van 27-11 (doel en optimalisatie heroverwegen): deze opzet niet hergebruiken voor verkoop.
 - De x2-advertenties ("Verdubbel Nu je bestelling", "3 + 3 Gratis" twee keer, "2 + 2 Gratis") kregen €115,05 van de €263,33, waarvan €22,69 op 01-12, na het einde van de actie.
 
-### 7. x2 werkt nog in de winkelwagen
+### 7. x2 werkte nog in de winkelwagen (02-12 uitgezet)
 Test op 01-12 rond 23:00, schone browser, mobiel formaat: 3-pack zwart (maat 39-42) in de winkelwagen gelegd. Resultaat: de regel "Gratis actiepaar · Performance Gripsokken 2.0 Zwart" ×3 voor €0, met in de winkelwagen het blok "+3 PAAR GRATIS · Verdubbel je bestelling · €53,85 Gratis". Daarna is de winkelwagen leeggemaakt; er is niets besteld.
 - Productpagina's en de drie ad-landingspagina's tonen geen x2, aftelling of dealstrook meer; de aankondigingsbalk zegt "Gratis verzending boven de €35". De site belooft geen x2, maar levert het wel.
 - Op 01-12 kwam er geen bestelling binnen, dus er is nog niets weggegeven. De gratis actiepaar-producten staan volgens de backlog al licht negatief op voorraad.
 - Zolang de extensie actief is, geeft elke winkelwagenklik een tweede wijziging via de Storefront API (bevinding 12 van 27-11), en daarmee vermoedelijk extra server-AddToCart-events naar Meta.
+- **02-12: uitgezet en gecontroleerd.** Timo meldde rond 12:00 dat de Verdubbel-extensie uit staat. Live test om 12:07: in Chrome (cookies afgewezen, dus geen Meta-events) 3-pack zwart maat 39-42 in de winkelwagen gelegd en daarna de winkelwagenpagina geopend. De winkelwagen (`/cart.js`) bevat alleen die regel: 3 stuks voor €44,95 (bundelkorting €8,90), zonder regel "Gratis actiepaar". Daarna leeggemaakt (0 artikelen); er is niets besteld.
 
 ### 8. Cookiebanner: verschijnt wel in een schone browser
 - Desktop en mobiel formaat (Android Chrome, met fbclid zoals na een advertentieklik): de banner "COOKIETOESTEMMING" verschijnt direct, met Accepteren en Afwijzen even groot.

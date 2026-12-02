@@ -14,6 +14,15 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-02 (eind middag) — 3D-model sok 2.0 naar studio-look
+
+Op verzoek ("combineer met het model op de productpagina"): het live-"model" in de sectie kenmerken is een 360°-reeks van 69 studiofoto's (`hi-pdp-360-s*.webp`, geen 3D). Die oogt strak, de scan klopt in vorm en zones. Combinatie in werkthema `205342998855` (niet live):
+- textuur naar studio-look: stof egaal wit met subtiel breiwerk, zwarte print alleen waar een echt zwarte kern zit (scanschaduw aan rand en teen wordt stof), vloeiende printranden, glansvlekken in de grip dicht;
+- vorm licht gladgestreken (Taubin, sok krimpt niet), beenopening open;
+- licht als de foto's: commerce, neutraal, exposure 0.92, volle schaduw. Model nu 1,7 MB.
+- **Grens:** logo en tekst "HÏ GRIP" op het been blijven wat rafelig; de scan heeft die te laag in resolutie. Scherper kan alleen met een betere scan, een 3D-artiest, of door de 360-foto's als beeld te gebruiken met de zones uit de scan.
+- Script: `06_Website_Agent/Technisch/3d-sok/` (`studio.py`, `build.mjs`).
+
 ## 2026-12-02 (middag) — 3D-model sok 2.0 verbeterd
 
 Close-ups waren lelijk: de sok was grijs (wit stond op ~65% helderheid in de scantextuur), de details waren wazig, bovenaan zat een grijze dop (de scanner had de beenopening dichtgemaakt) en bij de teen zaten vlekken. Nieuw model gepusht naar werkthema `205342998855` (niet live):

@@ -17,6 +17,28 @@ for (const node of root.listNodes()) { if (node.getMesh()) node.setScale([0.001,
 await doc.transform(
   weld(),
   simplify({ simplifier: MeshoptSimplifier, ratio: Number(ratio), error: 0.0005 }),
+);
+// Taubin-smoothing: haalt scanruis (hobbels) uit het oppervlak zonder dat de sok krimpt.
+const SMOOTH = Number(process.env.SMOOTH || 0);
+if (SMOOTH > 0) {
+  for (const mesh of root.listMeshes()) for (const prim of mesh.listPrimitives()) {
+    const pa = prim.getAttribute('POSITION'), arr = pa.getArray(), idx = prim.getIndices().getArray();
+    const n = pa.getCount();
+    // posities kunnen per UV-naad gedupliceerd zijn: groepeer op positie zodat naden niet openscheuren
+    const key = new Map(), grp = new Int32Array(n); let g = 0;
+    for (let i = 0; i < n; i++) { const k = arr[3*i].toFixed(3)+','+arr[3*i+1].toFixed(3)+','+arr[3*i+2].toFixed(3); let id = key.get(k); if (id === undefined) { id = g++; key.set(k, id); } grp[i] = id; }
+    const P = new Float64Array(3*g); for (let i = 0; i < n; i++) { const q = grp[i]; P[3*q]=arr[3*i]; P[3*q+1]=arr[3*i+1]; P[3*q+2]=arr[3*i+2]; }
+    const nb = Array.from({ length: g }, () => new Set());
+    for (let t = 0; t < idx.length; t += 3) { const a=grp[idx[t]], b=grp[idx[t+1]], c=grp[idx[t+2]]; nb[a].add(b).add(c); nb[b].add(a).add(c); nb[c].add(a).add(b); }
+    const nbA = nb.map(s => Int32Array.from(s));
+    const step = (lam) => { const Q = new Float64Array(P); for (let v = 0; v < g; v++) { const N = nbA[v]; if (!N.length) continue; let x=0,y=0,z=0; for (const u of N) { x+=Q[3*u]; y+=Q[3*u+1]; z+=Q[3*u+2]; } x/=N.length; y/=N.length; z/=N.length; P[3*v]+=lam*(x-Q[3*v]); P[3*v+1]+=lam*(y-Q[3*v+1]); P[3*v+2]+=lam*(z-Q[3*v+2]); } };
+    for (let it = 0; it < SMOOTH; it++) { step(0.5); step(-0.53); }
+    for (let i = 0; i < n; i++) { const q = grp[i]; arr[3*i]=P[3*q]; arr[3*i+1]=P[3*q+1]; arr[3*i+2]=P[3*q+2]; }
+    pa.setArray(arr);
+    console.log('smoothed', g, 'vertices x', SMOOTH);
+  }
+}
+await doc.transform(
   normals({ overwrite: true }),
   weld(),
   center({ pivot: 'below' }),

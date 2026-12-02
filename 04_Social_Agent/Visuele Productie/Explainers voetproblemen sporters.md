@@ -173,7 +173,7 @@ Afgesproken met Lars op 02-12-2026: één opname, twee montages. De organische v
 00:05 - 00:11 = duim op de onderarm, huid blijft plakken: "Je huid blijft staan, je bot schuift door. De laag ertussen rekt."
 00:11 - 00:14 = snelle stops en wendingen: "Bij elke stop. Honderden keren."
 00:14 - 00:20 = veters strikken: "Check dus eerst: past je schoen en zit je voet vast?"
-00:20 - 00:25 = slot (zie besluit hieronder). Bronregel: Rushton en Richie, Journal of Athletic Training 2024
+00:20 - 00:25 = logo en "Volg voor meer" (zie slot hieronder). Bronregel: Rushton en Richie, Journal of Athletic Training 2024
 ```
 **[CHECK]** Bron eerst zelf lezen vóór de opname (zie E1).
 
@@ -184,12 +184,10 @@ Afgesproken met Lars op 02-12-2026: één opname, twee montages. De organische v
 00:05 - 00:10 = harde stop in slowmo: "Bij elk afremmen tikt je teen tegen de neus van je schoen."
 00:10 - 00:16 = duim voor de langste teen: "Check: genoeg ruimte? Zit je veter vast bij de wreef?"
 00:16 - 00:20 = "Veel pijn of geen idee waarom? Naar de huisarts."
-00:20 - 00:25 = slot (zie besluit hieronder). Bronregel: Thuisarts.nl (NHG) en AMSSM
+00:20 - 00:25 = logo en "Volg voor meer" (zie slot hieronder). Bronregel: Thuisarts.nl (NHG) en AMSSM
 ```
 
-**Slot, nog te beslissen (Lars):**
-- *Optie A, product neutraal:* sok in de tas, tekst "HÏ Grip. Gemaakt voor sporters die doorgaan." Risico: direct na "blaren" kan het als belofte gelezen worden.
-- *Optie B, alleen logo:* logo en "Volg voor meer". Volledig veilig; doel is bereik, verkoop via retargeting op kijkers (bijvoorbeeld 50% bekeken).
+**Slot (besluit Lars, 02-12-2026, voor A1 en A2):** alleen het logo en "Volg voor meer", geen product in beeld. Doel van deze ads is bereik; verkoop loopt via retargeting op kijkers (bijvoorbeeld 50% bekeken). Afgewezen: product neutraal in beeld, omdat dat direct na blaren of een blauwe teen als belofte gelezen kan worden.
 
 ## Nieuwe explainers toevoegen
 

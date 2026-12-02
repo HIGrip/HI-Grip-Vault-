@@ -1,7 +1,7 @@
 ---
 id: 2026-12-02-organische-videos-als-ad
 titel: "Welke organische TikTok-video van HÏ Grip het best is om als advertentie te draaien (61 posts, peildatum 02-12-2026)"
-kerntitel: "Krikke-meme haalde 479K maar mag niet betaald; Waarom gripsokken is de beste eigen kandidaat"
+kerntitel: "Krikke-meme haalde 479K maar mag niet betaald; Waarom gripsokken is de beste eigen video"
 datum: 2026-12-02
 bron: los
 routine: ""

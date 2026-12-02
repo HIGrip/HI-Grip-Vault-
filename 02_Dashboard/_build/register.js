@@ -1176,7 +1176,7 @@ window.HI_RESEARCH = {
    "dubbel": 23,
    "gedaan": 35,
    "handmatig": 389,
-   "ongecontroleerd": 14,
+   "ongecontroleerd": 19,
    "open": 84
   },
   "vandaag_gedaan": [
@@ -2322,9 +2322,111 @@ window.HI_RESEARCH = {
    "toegepast": 1
   }
  },
- "gebouwd": "2026-12-02T09:57:50+00:00",
+ "gebouwd": "2026-12-02T10:07:46+00:00",
  "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 36 notities\n- B2B-en-leveranciers: 2 notities\n- Growth-radar: 21 notities\n- Onderzoek: 8 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 27 notities\n- Routines: 16 notities\n- SEO: 15 notities\n- Social-en-video: 1 notities\n- Website-CRO: 5 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 4 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
+  {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-02-organische-videos-als-ad#7af62a24",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Besluit: \"Waarom gripsokken dragen tijdens het sporten?\" inkorten tot een 15-secondenversie (9:16, ondertitels, 3-pack als slot) als eerste video-ad voor het concept Nooit meer",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-organische-videos-als-ad#35ff90c1",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Lars: bij de maker van de Bram Krikke-clip en bij Bram Krikke navragen of betaald gebruik mag; zonder schriftelijke toestemming de POV-meme alleen organisch laten staan",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-organische-videos-als-ad#3cc7a25e",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Partnership: schriftelijke toestemming voor betaald gebruik vragen aan Nathan Rutjes, Mike Hansen en Vikas Meijer, zodat hun video's als sporter-ad kunnen draaien",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-organische-videos-als-ad#6d433ee1",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "Design: het POV-format (\"mensen zeggen dat er betere gripsokken zijn\") opnieuw maken met eigen beeld en de sok in beeld, als hooktest naast de Nooit meer-video",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-02-organische-videos-als-ad#5deec308",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "Lars of Timo: het Buffer-token vernieuwen, zodat Instagram-cijfers (weergaven, kijktijd, shares) meegenomen kunnen worden",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# Welke organische video we als advertentie draaien\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nVraag van Lars (02-12): welke van onze organische video's is het best om als advertentie te plaatsen. Gemeten op het openbare TikTok-profiel @higrip.nl (61 posts, weergaven per post; likes, shares en bewaard voor de top 10). Instagram is niet gemeten: Buffer weigert de inlog (token verlopen) en er is geen andere Instagram-koppeling.\n\n1. **Eén uitschieter.** \"MORE GRIP, BETTER PERFORMANCE\" (12-03-2025, 15 s): een POV-meme (\"mensen zeggen dat er betere gripsokken zijn dan die van HÏ Grip\") met tv-beeld van Bram Krikke. 478.700 weergaven, 5.930 likes, 811 shares, 1.124 keer bewaard. Alle andere posts zitten tussen 160 en 3.200 weergaven.\n2. **Maar die mag niet zomaar betaald.** Het beeld is van derden. Betaald gebruik vraagt schriftelijke toestemming van de maker en van Bram Krikke; in de vault staat daar niets over. Bovendien zit er geen product in beeld, en de Meta-analyse van vandaag laat zien dat nieuwsgierigheid zonder product wel klikt maar niet koopt ([2026-12-02-meta-ads-winnaars-en-video-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-meta-ads-winnaars-en-video-opzet.md)).\n3. **Beste kandidaat met eigen beeld: \"Waarom gripsokken dragen tijdens het sporten?\"** (30-10, 73 s, 1.600 weergaven, likeratio 2,4%). Probleem en oplossing met het product, dus het concept Nooit meer. Ingekort tot 15 seconden direct bruikbaar.\n4. **Sporter-concept: Nathan Rutjes** (15-10, 179 s, 2.506 weergaven, likeratio 3,2%, de hoogste van de eigen video's). Alleen met zijn toestemming voor betaald gebruik.\n5. **Niet als ad:** HÏ LIGHTS, Malta, \"POV: marketingbudget €0\" en de hackers-posts. Dat is merk- en teamcontent zonder product of probleem.\n\n## Kerncijfers\n- **478.700** · weergaven POV-meme Bram Krikke (811 shares, 1.124 keer bewaard)\n- **2.506** · weergaven Nathan Rutjes, hoogste eigen video van dit seizoen\n- **1.600** · weergaven \"Waarom gripsokken dragen\", beste productvideo\n- **334** · volgers TikTok op 02-12\n\n## Acties\n- [ ] P2 · Besluit: \"Waarom gripsokken dragen tijdens het sporten?\" inkorten tot een 15-secondenversie (9:16, ondertitels, 3-pack als slot) als eerste video-ad voor het concept Nooit meer\n- [ ] P2 · Lars: bij de maker van de Bram Krikke-clip en bij Bram Krikke navragen of betaald gebruik mag; zonder schriftelijke toestemming de POV-meme alleen organisch laten staan\n- [ ] P2 · Partnership: schriftelijke toestemming voor betaald gebruik vragen aan Nathan Rutjes, Mike Hansen en Vikas Meijer, zodat hun video's als sporter-ad kunnen draaien\n- [ ] P3 · Design: het POV-format (\"mensen zeggen dat er betere gripsokken zijn\") opnieuw maken met eigen beeld en de sok in beeld, als hooktest naast de Nooit meer-video\n- [ ] P3 · Lars of Timo: het Buffer-token vernieuwen, zodat Instagram-cijfers (weergaven, kijktijd, shares) meegenomen kunnen worden\n\n## Bevindingen\n\n### 1. Top 10 op TikTok\n| Video | Datum | Duur | Weergaven | Likes | Shares | Bewaard | Geschikt als ad |\n|---|---|---|---|---|---|---|---|\n| MORE GRIP, BETTER PERFORMANCE (POV-meme, Bram Krikke) | 12-03-2025 | 15 s | 478.700 | 5.930 | 811 | 1.124 | alleen met toestemming; format wel nabouwen |\n| Welke (oud-)prof… (Nathan Rutjes) | 15-10-2026 | 179 s | 2.506 | 81 | 5 | 3 | ja, met toestemming en ingekort |\n| Ga door waar anderen stoppen | 12-10-2026 | 136 s | 1.961 | 52 | 16 | 1 | merkfilm, beperkt (geen product) |\n| HÏ LIGHTS OF THE WEEK #1 | 07-09-2026 | 240 s | 1.802 | 45 | 3 | 1 | nee |\n| Waarom gripsokken dragen tijdens het sporten? | 30-10-2026 | 73 s | 1.600 | 39 | 3 | 1 | **ja, eerste keus** |\n| Voor degene die doorgaan… (rugby) | 06-11-2026 | 112 s | 1.107 | 22 | 0 | 1 | mogelijk, ingekort, voor rugby |\n| Wie doorzet, is een winnaar | 30-11-2026 | 37 s | 830 | 27 | 0 | 1 | mogelijk |\n| GRIP SOCK TRAINING DRILL | 18-09-2026 | 24 s | 654 | 10 | 1 | 0 | als B-roll |\n| Vikas Meijer = HÏ Grip Athlete | 12-11-2026 | 23 s | 389 | 18 | 0 | 1 | sporter-concept, met toestemming |\n| Mike Hansen = HÏ Grip Athlete | 21-11-2026 | 30 s | 377 | 6 | 0 | 1 | sporter-concept, met toestemming |\n\nOrganische weergaven zeggen iets over stoppen en delen, niet over kopen. Kijktijd en volledige weergaven zijn niet openbaar en niet gemeten.\n\n### 2. Waarom de meme werkte (hypothese)\n- Een herkenbaar tv-moment als visuele grap, met binnen een seconde een POV-tekst die de kijker aanspreekt.\n- 15 seconden, dus veel herhaald kijken; veel shares en bewaard wijzen op deelbare humor.\n- Het merk zit in de tekst, maar het product niet in beeld. Als advertentie stopt dit waarschijnlijk goed (hoge hook rate) en verkoopt het zwak.\n\n### 3. Hoe dit in de video-opzet past\nIn de opzet uit [2026-12-02-meta-ads-winnaars-en-video-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-meta-ads-winnaars-en-video-opzet.md) (per concept video, statisch en carrousel in één adset):\n- **Nooit meer:** de ingekorte \"Waarom gripsokken dragen\" als video.\n- **Sporter met één eigenschap:** Nathan Rutjes, Mike Hansen of Vikas Meijer, ingekort, na toestemming.\n- **Hooktest:** een eigen versie van het POV-format met de sok in beeld, naast de Nooit meer-video.\n\n## Wat niet lukte\nBuffer weigerde de inlog (HTTP 401, token verlopen), dus er zijn geen Instagram-cijfers. TikTok is niet gekoppeld in ChatCut; de cijfers komen van het openbare profiel (weergaven per post, en likes, shares en bewaard voor de top 10), zonder kijktijd. Of de Krikke-clip met toestemming is gemaakt, staat niet in de vault.\n\n## Bronnen\n- TikTok @higrip.nl, openbaar profiel en videopagina's, gelezen op 02-12-2026 (61 posts)\n- [2026-12-02-meta-ads-winnaars-en-video-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-meta-ads-winnaars-en-video-opzet.md), [Ads Bouwboek — bewezen elementen](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/04_Social_Agent/Visuele%20Productie/Ads%20Bouwboek%20%E2%80%94%20bewezen%20elementen.md)\n\n## Aantekeningen",
+   "bron": "los",
+   "bronbestand": "",
+   "bronbestand_url": null,
+   "categorie": "Social",
+   "datum": "2026-12-02",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-12-02-meta-ads-winnaars-en-video-opzet"
+   ],
+   "id": "2026-12-02-organische-videos-als-ad",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "weergaven POV-meme Bram Krikke (811 shares, 1.124 keer bewaard)",
+     "verschil": "",
+     "waarde": "478.700"
+    },
+    {
+     "label": "weergaven Nathan Rutjes, hoogste eigen video van dit seizoen",
+     "verschil": "",
+     "waarde": "2.506"
+    },
+    {
+     "label": "weergaven \"Waarom gripsokken dragen\", beste productvideo",
+     "verschil": "",
+     "waarde": "1.600"
+    },
+    {
+     "label": "volgers TikTok op 02-12",
+     "verschil": "",
+     "waarde": "334"
+    }
+   ],
+   "kerntitel": "Krikke-meme haalde 479K maar mag niet betaald; Waarom gripsokken is de beste eigen video",
+   "prioriteit": "P2",
+   "routine": "",
+   "samenvatting": "De POV-meme met Bram Krikke (maart 2025) is met 478.700 weergaven, 811 shares en 1.124 keer bewaard veruit de sterkste organische video, maar bevat beeld van derden en mag zonder toestemming niet als advertentie draaien. De beste kandidaat met eigen beeld is 'Waarom gripsokken dragen tijdens het sporten?' (1.600 weergaven, 73 s): ingekort tot 15 seconden past hij precies op het concept Nooit meer; Nathan Rutjes (2.506 weergaven, hoogste likeratio) volgt als sporter-video zodra er toestemming is.",
+   "status": "nieuw",
+   "titel": "Welke organische TikTok-video van HÏ Grip het best is om als advertentie te draaien (61 posts, peildatum 02-12-2026)",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-organische-videos-als-ad.md",
+   "vervangt": [],
+   "wat_niet_lukte": "Buffer weigerde de inlog (HTTP 401, token verlopen), dus er zijn geen Instagram-cijfers. TikTok is niet gekoppeld in ChatCut; de cijfers komen van het openbare profiel (weergaven per post, en likes, shares en bewaard voor de top 10), zonder kijktijd. Of de Krikke-clip met toestemming is gemaakt, staat niet in de vault."
+  },
   {
    "acties": [
     {
@@ -2394,7 +2496,8 @@ window.HI_RESEARCH = {
     "2026-12-01-meta-rugby-voetbal-na-performance-days",
     "2026-11-29-meta-roas-3-plan",
     "2026-11-30-bewezen-carrousel-slideshow-ads",
-    "2026-11-16-ads-reverse-engineering-bewezen-elementen"
+    "2026-11-16-ads-reverse-engineering-bewezen-elementen",
+    "2026-12-02-organische-videos-als-ad"
    ],
    "id": "2026-12-02-meta-ads-winnaars-en-video-opzet",
    "kansen": [],
@@ -18431,8 +18534,8 @@ window.HI_RESEARCH = {
  "stats": {
   "open_per_prioriteit": {
    "P1": 197,
-   "P2": 233,
-   "P3": 63
+   "P2": 236,
+   "P3": 65
   },
   "per_categorie": {
    "B2B": 2,
@@ -18441,7 +18544,7 @@ window.HI_RESEARCH = {
    "Merk": 1,
    "Product": 2,
    "SEO": 22,
-   "Social": 54,
+   "Social": 55,
    "Techniek": 21
   },
   "per_week": [
@@ -18501,12 +18604,12 @@ window.HI_RESEARCH = {
     "week": "2026-W48"
    },
    {
-    "aantal": 25,
+    "aantal": 26,
     "start": "2026-11-30",
     "week": "2026-W49"
    }
   ],
-  "totaal_notities": 127
+  "totaal_notities": 128
  },
  "vault_branch": "HÏ-Grip-Vault-obsidian"
 };

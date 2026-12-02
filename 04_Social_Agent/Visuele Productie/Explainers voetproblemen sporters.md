@@ -145,6 +145,52 @@ Past bij de ouderfase (februari tot maart, zie [[2026-11-30 Campagneplan decembe
 
 Wel een herkenbare klacht om te toetsen, maar we vonden geen bruikbare bron. Eerst onderzoeken of bij sporters navragen.
 
+## Ad-versies (20 tot 25 s, Meta)
+
+Afgesproken met Lars op 02-12-2026: één opname, twee montages. De organische versie volgt E1 of E2 hierboven; de ad-versie is dezelfde opname, strakker gemonteerd. Achtergrond: [[2026-12-02-meta-ads-winnaars-en-video-opzet]].
+
+**Verschil organisch en ad**
+
+| | Organisch | Ad |
+|---|---|---|
+| Lengte | 30 tot 40 s | 20 tot 25 s |
+| Eerste 2 s | belangrijk | alles: probleem plus tekst in beeld |
+| Toon | persoonlijk, zijsprong mag | zelfde founder, één lijn |
+| Geluid | trending geluid mag | werkt zonder geluid; geen muziek zonder licentie voor betaald gebruik |
+| Slot | vraag voor reacties | logo of product, één handeling |
+| Merk | pas aan het eind | vroeg zichtbaar |
+| Regels | platformregels | plus Meta-toets op gezondheidsclaims, bronregel in beeld, toestemming betaald gebruik |
+| Testen | n.v.t. | 2 of 3 versies met een andere openingszin |
+
+**Opname:** neem elke openingszin in 2 of 3 varianten op en genoeg losse shots van 5 tot 8 seconden, zodat beide montages uit één opname komen.
+
+**Regel 1 geldt ook hier:** geen blaren- of blauwe-teenclaim, ook niet impliciet. De ad is een waarde-ad.
+
+### A1 · Blaren (±25 s)
+```
+00:00 - 00:02 = schoen uit, hand naar de hiel. Tekst: "WEER EEN BLAAR?"
+00:02 - 00:05 = "Je denkt: schuren. Onderzoekers zeggen dat het anders zit."
+00:05 - 00:11 = duim op de onderarm, huid blijft plakken: "Je huid blijft staan, je bot schuift door. De laag ertussen rekt."
+00:11 - 00:14 = snelle stops en wendingen: "Bij elke stop. Honderden keren."
+00:14 - 00:20 = veters strikken: "Check dus eerst: past je schoen en zit je voet vast?"
+00:20 - 00:25 = slot (zie besluit hieronder). Bronregel: Rushton en Richie, Journal of Athletic Training 2024
+```
+**[CHECK]** Bron eerst zelf lezen vóór de opname (zie E1).
+
+### A2 · Blauwe teen (±25 s)
+```
+00:00 - 00:02 = sok met getekende blauwe nagel. Tekst: "HERKEN JE DIT?"
+00:02 - 00:05 = "Bloed onder je nagel. Ook wel tennisteen."
+00:05 - 00:10 = harde stop in slowmo: "Bij elk afremmen tikt je teen tegen de neus van je schoen."
+00:10 - 00:16 = duim voor de langste teen: "Check: genoeg ruimte? Zit je veter vast bij de wreef?"
+00:16 - 00:20 = "Veel pijn of geen idee waarom? Naar de huisarts."
+00:20 - 00:25 = slot (zie besluit hieronder). Bronregel: Thuisarts.nl (NHG) en AMSSM
+```
+
+**Slot, nog te beslissen (Lars):**
+- *Optie A, product neutraal:* sok in de tas, tekst "HÏ Grip. Gemaakt voor sporters die doorgaan." Risico: direct na "blaren" kan het als belofte gelezen worden.
+- *Optie B, alleen logo:* logo en "Volg voor meer". Volledig veilig; doel is bereik, verkoop via retargeting op kijkers (bijvoorbeeld 50% bekeken).
+
 ## Nieuwe explainers toevoegen
 
 Is de voorraad op, dan mag de routine een nieuw voetprobleem uitwerken (bijvoorbeeld uit klantvragen of reviews, zonder personen). Zelfde regels: eerst een betrouwbare bron zelf openen, anders status "wacht op bronnen".

@@ -14,7 +14,10 @@ bijgewerkt: 2026-11-18
 
 ---
 
-## 2026-12-02 (laat) — 3D-sok volledig gegenereerd, scan alleen als referentie
+## 2026-12-02 (laat) — 3D-sok volledig gegenereerd, scan alleen als referentie (TERUGGEDRAAID)
+
+> Afgekeurd door Lars ("10x zo slecht"). Werkthema terug op de versie "glad en in productfoto-houding". Les: een zelf getekende textuur op de scan haalt het productfoto-niveau niet.
+
 
 Lars: "maak het volledig AI, houd de scan er alleen bij als je twijfelt wat waar zit". Geen AI-3D-dienst beschikbaar (betaalde externe koppelingen voegen we niet toe), dus het model is in code gegenereerd. In werkthema `205342998855` (niet live):
 - textuur volledig opnieuw getekend: schone witte stof met ribbels op het been, ademende mesh-zone op de wreef, driehoekengrip (7,8 mm, witte lijnen) op zool en hielkom, HÏ Grip-embleem op het been en de wreef, "HÏ GRIP" bovenaan, R op de teen;

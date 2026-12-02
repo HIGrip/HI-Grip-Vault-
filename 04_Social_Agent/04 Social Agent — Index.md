@@ -53,6 +53,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Tekst-overlay Gids]]
 - [[Template Overzicht]]
 - [[TikTok-referenties e-mail en copy (19-11-2026)]]
+- [[TikTok-referenties edit en strategie (02-12-2026)]]
 - [[Video Productie Checklist]]
 - [[Video-agent Nulmeting]]
 - [[Vragenlijst Edit-presets ChatCut]]

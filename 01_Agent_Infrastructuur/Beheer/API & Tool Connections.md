@@ -1,7 +1,7 @@
 ---
 type: kennis
 gebied: agent-infrastructuur
-bijgewerkt: 2026-10-01
+bijgewerkt: 2026-12-02
 ---
 
 # API & Tool Connections
@@ -126,6 +126,13 @@ Deze token werkt zowel als `X-Shopify-Access-Token`-header voor directe Admin RE
 | Cloud project | `higrip-analytics` — API's aan: `analyticsdata.googleapis.com`, `analyticsadmin.googleapis.com` |
 | GA4 property | `www.higrip.nl` = `properties/476032345` |
 | Tools | `run_report`, `run_realtime_report`, `run_funnel_report`, `run_conversions_report`, `get_account_summaries`, `get_property_details`, `get_custom_dimensions_and_metrics`, `list_google_ads_links`, `list_property_annotations` |
+
+**macOS (Mac van Timo, ingesteld en getest 02-12-2026):**
+- **Eigen sleutel per apparaat.** Elke computer krijgt een eigen JSON-sleutel van hetzelfde serviceaccount `ga4-mcp`: zelfde rechten, zelfde data. Raakt een computer weg, dan trek je alleen die sleutel in en blijven Lars en de routines werken. Google geeft een sleutel maar één keer af, dus kopiëren tussen computers is niet nodig. Sleutel van de Mac van Timo: ID begint met `3c5e12dfe771` (aangemaakt 02-12-2026). Een sleutel-ID is niet geheim; de sleutel zelf nooit in de vault, mail, Drive of chat.
+- **Sleutel maken** (door iemand met toegang tot project `higrip-analytics`): Google Cloud, IAM en beheer, Serviceaccounts, `ga4-mcp`, tabblad Sleutels, Sleutel toevoegen, Nieuwe sleutel maken, JSON. Bestaande sleutels laten staan.
+- **Plek:** `~/.claude/ga4-mcp-key.json`, alleen leesbaar voor de eigen gebruiker (`chmod 600`). `02_Dashboard/_tools/google_data.py` zoekt daar ook vanzelf.
+- **Python:** macOS heeft Python 3.9, `analytics-mcp` vraagt 3.10 of hoger. Zonder beheerdersrechten: `python3 -m pip install --user uv`, daarna `~/Library/Python/3.9/bin/uv tool install --python 3.12 analytics-mcp` (zet `analytics-mcp` in `~/.local/bin`).
+- **Registreren** (gebruikersscope): `claude mcp add --scope user analytics-mcp -e GOOGLE_APPLICATION_CREDENTIALS=<gebruikersmap>/.claude/ga4-mcp-key.json -e GOOGLE_CLOUD_PROJECT=higrip-analytics -- <gebruikersmap>/.local/bin/analytics-mcp`. Controle: `claude mcp list` toont `analytics-mcp` als Connected; `get_account_summaries` toont property `476032345` met `can_edit: false`. Start op de Mac in ongeveer 2 seconden.
 
 **Afwijkingen van het oorspronkelijke plan:**
 - **Geen `gcloud auth application-default login`** (stap 3 van de oude checklist). Google blokkeert de scope `analytics.readonly` voor de gedeelde gcloud client-ID ("deze app is geblokkeerd"). Daarom een **service account met JSON-key** — omzeilt de scope-blokkade en is robuuster voor een achtergrond-MCP (geen token-verval).

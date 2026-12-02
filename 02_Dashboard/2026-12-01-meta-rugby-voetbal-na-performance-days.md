@@ -1,6 +1,6 @@
 ---
 id: 2026-12-01-meta-rugby-voetbal-na-performance-days
-titel: "Vervolgdiagnose Meta rugby/voetbal en Black Friday na de Performance Days (Meta + Shopify + live site, t/m 01-12)"
+titel: "Vervolgdiagnose Meta rugby/voetbal en Black Friday na de Performance Days (Meta + Shopify + GA4 + live site, t/m 01-12)"
 kerntitel: "Actie voorbij maar ads en x2-winkelwagen lopen door; Meta-aankopen blijken e-mailorders"
 datum: 2026-12-01
 bron: los
@@ -26,6 +26,7 @@ Vervolg op [[2026-11-27-meta-campagne-diagnose-rugby-voetbal-product]] en [[2026
 3. **De winkelwagen doet nog wel x2.** Een 3-pack krijgt op 01-12 nog 3 gratis actieparen. Dat staat nergens als besluit.
 4. **Black Friday is een les.** €263,33 voor 629 linkklikken en 0 winkelwagens. Met doel leads, optimalisatie op paginaweergaven en alleen Facebook vond Meta goedkope paginaladers: 57% van het budget ging naar 65-plussers.
 5. **Rugby/Voetbal had voor het eerst 5 rustige dagen** (27-11 t/m 01-12). Uitkomst: €222,06, 8 winkelwagens volgens Meta (5 volgens Shopify), 0 aankopen. Geen vermoeidheid. Meta stopt 79% van het budget in "Nooit meer" en "Lifestyle rugby".
+6. **GA4 bevestigt het beeld** (toegevoegd 02-12). 0 aankopen uit betaalde social; advertentiebezoekers zijn gemiddeld 10 seconden actief, tegen 54 via Google. GA4 telt per dag bijna precies evenveel winkelwagens als de Meta-pixel in de browser; de extra winkelwagens die Meta vanaf 24-11 alleen via de server kreeg, ziet GA4 niet.
 
 Advies: Rugby/Voetbal en 3-pack nu pauzeren en het ROAS-3-plan volgen (fase 0 tot 07-12), in plaats van de nieuwe adset per 01-12 uit de diagnose van 27-11. De meting en het aanbod moeten eerst kloppen, en er is in 25 dagen geen bestelling via Meta aangetoond.
 
@@ -43,6 +44,7 @@ Advies: Rugby/Voetbal en 3-pack nu pauzeren en het ROAS-3-plan volgen (fase 0 to
 - [ ] P2 · Besluit (Lars): Meta-koppeling op de Mac van Timo met het token in de Mac-sleutelhanger goedkeuren; het token gaat daar via de omgeving van het proces in plaats van rechtstreeks uit de kluis (zie installatiegids)
 - [ ] P3 · Website Agent: de cookiebanner bedekt bij de eerste klik op mobiel de onderste helft van de productpagina (410 van 812 px); nagaan of een compactere banner met dezelfde keuzes (Afwijzen even zichtbaar) de actieve tijd van advertentiebezoekers verhoogt
 - [ ] P3 · Website Agent: nagaan waarom bezoekers uit Nederlandstalige advertenties op Engelse pagina's landen (/en/products/..., 12 sessies in deze campagne) en of dat de bedoeling is
+- [ ] P3 · Timo: de GA4-sleutel op de oude laptop verwijderen voordat die weg of gewist wordt; in Google Cloud alleen intrekken als vaststaat dat Lars en de routines een andere sleutel gebruiken (de Mac heeft sinds 02-12 een eigen sleutel, zie API & Tool Connections)
 
 ## Bevindingen
 
@@ -136,12 +138,49 @@ Getoetst aan de vaste lijst in [[Agents Ads Agent]] (sectie 3):
 - Correctie op 27-11: het grote gat tussen Meta- en Shopify-winkelwagens kwam niet alleen door mogelijk dubbel getelde events, maar vooral door toerekening op mail-dagen (bevinding 4).
 - Alle acties uit de notities van 27-11 staan nog open (actiecontrole 01-12: handmatig). Het besluit over het uitgavenplafond is achterhaald (plafond op 27-11 verhoogd); het besluit "tot en met 30-11 niets wijzigen" is verlopen en nageleefd.
 
+### 10. GA4 naast Meta en Shopify (toegevoegd 02-12)
+GA4-property www.higrip.nl, 20-11 t/m 01-12, opgehaald op 02-12 in de ochtend.
+- **Geen aankoop via betaalde social.** GA4 ziet 7 van de 13 webbestellingen (54%; de rest zonder analytics-toestemming): 2 via de Early Access-mail, 3 via Google, 1 direct en 1 via Linktree (eerste bezoek via Instagram zonder UTM). Geen enkele heeft betaalde social als bron van de sessie of van het eerste bezoek. Dat klopt met bevinding 3.
+- **Betaalde social in GA4:** 661 sessies (79% van de 837 die Shopify ziet), 20 keer add_to_cart, 6 keer begin_checkout, 0 aankopen.
+- **Advertentiebezoekers blijven kort.**
+
+| Bron | Gemiddelde actieve tijd per sessie | Betrokken sessies |
+|---|---|---|
+| Betaalde social | 10 s | 41% |
+| Google (organisch) | 54 s | 60% |
+| E-mail | 78 s | 61% |
+
+- **Per advertentie in de rustige periode (27-11 t/m 01-12):**
+  - Nooit meer: 42 sessies, 11 s, 2 winkelwagens, 2 checkouts.
+  - Lifestyle rugby: 44 sessies, 4,5 s, 0 winkelwagens.
+  - 3 pack korting: 30 sessies, 16 s, 1 winkelwagen.
+  - More Grip: 16 sessies, 8 s.
+  - Black Friday, alle advertenties samen: 247 sessies, 7 s, 0 winkelwagens.
+  - Dit sluit aan bij bevinding 5: Nooit meer is in GA4 de enige rugby/voetbal-advertentie met checkouts.
+- **De paginameting van Meta klopt voor deze campagnes.** Rugby/Voetbal had in de rustige periode 98 GA4-sessies, precies de 98 landing page views van Meta. Bij 3-pack is het 53 tegen 54.
+- **Winkelwagens: GA4 en de Meta-pixel tellen hetzelfde, de server van Meta niet.** add_to_cart per dag in GA4 naast de Events Manager-export uit bevinding 11 van [[2026-11-27-meta-campagne-diagnose-rugby-voetbal-product]] (hele site):
+
+| Dag | GA4 | Meta via browser | Meta via server |
+|---|---|---|---|
+| 20-11 | 3 | 3 | 3 |
+| 21-11 | 1 | 1 | 1 |
+| 22-11 | 4 | 4 | 4 |
+| 23-11 | 71 | 73 | 73 |
+| 24-11 | 17 | 15 | 18 |
+| 25-11 | 16 | 16 | 31 |
+| 26-11 | 5 | 6 | 11 |
+
+  GA4 volgt de pixel in de browser bijna één op één (117 tegen 118). De 23 extra server-events vanaf 24-11 ziet GA4 niet. Dat past bij de verklaring uit bevinding 12 van 27-11: die extra events komen niet van een klik van een bezoeker, maar van de Verdubbel-extensie die de gratis regel via de Storefront API aanpast. Het bewijs zelf moet nog uit Events Manager komen; de extensie uitzetten (actie hierboven) haalt de oorzaak ook weg.
+- **iPhone tegen Android:** iPhone 365 sessies en 16 winkelwagens; Android 264 sessies en 1 winkelwagen. Android is vooral Black Friday-verkeer (bevinding 6).
+- **UTM's:** dezelfde Black Friday-campagne staat in GA4 onder drie namen: het campagne-ID, "Black Friday campagne" en "Black+Friday+campagne". Rugby/Voetbal had tot 26-11 daarnaast 85 sessies onder zijn campagne-ID. Dit valt onder meetpoort G4 in [[2026-11-29-meta-roas-3-plan]] (één vaste UTM-opbouw en een koppeltabel). Verder landden 22 sessies uit betaalde social op /en/-pagina's (zie de actie hierboven).
+
 ## Wat niet lukte
-De Meta-koppeling draaide eerst niet op deze laptop (alleen Windows-kluis). Op 01-12 is ze op de Mac van Timo ingesteld met het token in de sleutelhanger en getest (alle zeven tools). Daarna zijn alle Meta-cijfers opgehaald. GA4 (analytics-mcp) is op deze laptop niet ingesteld; de funnel van 23-29 nov staat in de funnelnotitie van 30-11. Events Manager (server-AddToCart met de gratis actiepaar-producten) vraagt inloggen bij Meta en is niet bekeken. Ads-QA: geen QA-agent voor het Ads-domein. Zelf nagerekend: Meta-dagsommen per campagne gelijk aan het accounttotaal (€1.172,22 tegen €1.172,30, afronding), Shopify-dagsommen gelijk aan de totalen, en de bedragen in bevinding 4. Stap B (research-sync) en publicatie van het dashboard overgeslagen: het dashboard staat op het info@-account, deze sessie draait op het persoonlijke account.
+De Meta-koppeling draaide eerst niet op deze laptop (alleen Windows-kluis). Op 01-12 is ze op de Mac van Timo ingesteld met het token in de sleutelhanger en getest (alle zeven tools). Daarna zijn alle Meta-cijfers opgehaald. GA4 (analytics-mcp) is op 02-12 op dezelfde Mac gekoppeld met een eigen sleutel en staat in bevinding 10. Events Manager (server-AddToCart met de gratis actiepaar-producten) vraagt inloggen bij Meta en is niet bekeken. Ads-QA: geen QA-agent voor het Ads-domein. Zelf nagerekend: Meta-dagsommen per campagne gelijk aan het accounttotaal (€1.172,22 tegen €1.172,30, afronding), Shopify-dagsommen gelijk aan de totalen, en de bedragen in bevinding 4. Stap B (research-sync) en publicatie van het dashboard overgeslagen: het dashboard staat op het info@-account, deze sessie draait op het persoonlijke account.
 
 ## Bronnen
 - Meta, alleen-lezen koppeling 1.1.0 (meta_account_info, meta_campaigns, meta_adsets, meta_ads, meta_pixels, meta_activities 27-11 t/m 02-12, meta_insights per account, campagne en advertentie, per dag, per attributievenster en per leeftijd, geslacht, regio, plaatsing, apparaat, uur en frequentie), 20-11 t/m 01-12-2026, peildatum 01-12 rond 23:45
 - Shopify Analytics (ShopifyQL, info@-koppeling): sessies per utm_campaign, utm_content, utm_source/utm_medium en landingspagina; verkopen per verkoopkanaal en herkomst, per dag, 20-11 t/m 01-12-2026
+- GA4-property www.higrip.nl (476032345), analytics-mcp 1.1.0 (`run_report`), opgehaald 02-12-2026: kanaalgroep, sessiebron en -campagne, handmatige advertentie-inhoud, landingspagina, apparaat en besturingssysteem, transactie-ID met sessie- en eerste bron (alleen aantallen en bedragen), events per dag; 20-11 t/m 01-12-2026
 - Shopify Admin API (alleen lezen): bestellingen vanaf 07-11 met `customerJourneySummary` (eerste en laatste bezoek, UTM); geen klantgegevens opgehaald
 - Live test higrip.nl, 01-12-2026 rond 23:00: productpagina zwart, /pages/performance-gripsokken, /pages/gripsokken-rugby, /pages/gripsokken-voetbal, winkelwagen (3-pack, daarna leeggemaakt), cookiebanner in schone browser (desktop en mobiel)
 - Meta-cijfers t/m 26-11 uit [[2026-11-27-meta-campagne-diagnose-rugby-voetbal-product]]; Meta per campagne 23-29 nov uit [[2026-11-30-funnel-ga4-week-23-29-nov]]

@@ -39,6 +39,8 @@ Alles onder `HÏ GRIP WORKSPACE/Content - HÏ Grip/Designen/LOGO SYSTEM/LOGO SYS
 
 ## Deel B: per content pillar
 
+> **Lars, 2-12-2026:** lengtes hieronder zijn een richtlijn; de lengte volgt het verhaal. Technieken kiest de agent per shot uit [[Edittechnieken video (bibliotheek)]], op wat past bij het beeld. Professioneel ogen en leuk om naar te kijken weegt het zwaarst.
+
 ### PERFORMANCE / LIFESTYLE / INFLUENCER CONTENT
 - Lengte 20 tot 30 s. Tempo gemiddeld, met slow-motion of speed ramps.
 - Hook: tease met snelle shots van ±0,6 s door elkaar als korte samenvatting vooraf (stijl UpFront, MrBoost).

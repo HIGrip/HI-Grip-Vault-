@@ -9,3 +9,10 @@ Conversie 3D-scan (OBJ + MTL + textuur) naar webklare GLB voor de 3D-sectie (sta
    Zet de as van het been verticaal (scan stond 20,6 graden scheef), 5 graden naar voren zoals op de productfoto,
    sok op de grond. Draait de hotspot-posities mee en print ze. (snap.mjs: hotspots op dichtstbijzijnde oppervlak.)
 Resultaat ~1,1 MB. Viewer: tone-mapping commerce, environment neutral, exposure 0.92, startbeeld 242deg 82deg (zijaanzicht, teen rechts).
+
+Stand 02-12-2026 avond: volledig gegenereerde textuur (scan alleen als maat/plek-referentie).
+6. node dump.mjs higrip-sok-2-0.glb gen/m      (mesh + UV's naar binaire bestanden)
+7. python raster.py 4096                        (per textuurpixel de 3D-plek en normaal)
+8. python paint.py tex.jpg                       (tekent stof, ribbels, mesh-zone, driehoekengrip, embleem been + wreef,
+   "HÏ GRIP" bovenaan, R op de teen; embleem: Drive > LOGO SYSTEM > ALLEEN EMBLEEM > EMBLEEM (WITTE ACHTERGROND).png)
+9. node settex.mjs higrip-sok-2-0.glb tex.jpg uit.glb

@@ -14,6 +14,14 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-02 (laat) — 3D-sok volledig gegenereerd, scan alleen als referentie
+
+Lars: "maak het volledig AI, houd de scan er alleen bij als je twijfelt wat waar zit". Geen AI-3D-dienst beschikbaar (betaalde externe koppelingen voegen we niet toe), dus het model is in code gegenereerd. In werkthema `205342998855` (niet live):
+- textuur volledig opnieuw getekend: schone witte stof met ribbels op het been, ademende mesh-zone op de wreef, driehoekengrip (7,8 mm, witte lijnen) op zool en hielkom, HÏ Grip-embleem op het been en de wreef, "HÏ GRIP" bovenaan, R op de teen;
+- plekken en maten gemeten uit de scan (embleem been 17 tot 20 cm hoog, wreef-embleem 4 tot 9 cm, tekst bovenste 2,5 cm, grip zool + hiel tot 7 cm);
+- vorm: de gladde, rechtgezette scanvorm (productfoto-houding). Model 2,8 MB.
+- Scripts: `06_Website_Agent/Technisch/3d-sok/` (raster.py, paint.py, settex.mjs).
+
 ## 2026-12-02 (avond) — 3D-model sok 2.0 glad en in productfoto-houding
 
 Feedback Lars: "nog te lelijk, maak de sok helemaal smooth" en "de vorm moet zijn net zoals op een productfoto". In werkthema `205342998855` (niet live):

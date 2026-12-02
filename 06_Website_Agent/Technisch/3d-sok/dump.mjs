@@ -1,0 +1,12 @@
+import { NodeIO } from '@gltf-transform/core';
+import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
+import draco3d from 'draco3dgltf';
+import fs from 'fs';
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'draco3d.decoder': await draco3d.createDecoderModule()});
+const doc = await io.read(process.argv[2]); const p = doc.getRoot().listMeshes()[0].listPrimitives()[0];
+const out = process.argv[3];
+fs.writeFileSync(out+'_pos.bin', Buffer.from(new Float32Array(p.getAttribute('POSITION').getArray()).buffer));
+fs.writeFileSync(out+'_nrm.bin', Buffer.from(new Float32Array(p.getAttribute('NORMAL').getArray()).buffer));
+fs.writeFileSync(out+'_uv.bin', Buffer.from(new Float32Array(p.getAttribute('TEXCOORD_0').getArray()).buffer));
+fs.writeFileSync(out+'_idx.bin', Buffer.from(new Uint32Array(p.getIndices().getArray()).buffer));
+console.log(p.getAttribute('POSITION').getCount(), p.getIndices().getCount()/3);

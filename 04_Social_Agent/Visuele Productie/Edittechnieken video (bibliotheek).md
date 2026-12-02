@@ -51,6 +51,12 @@ Eén gereedschapskist voor **alle** HÏ Grip-video's (welkomstreel, performance,
 
 De vaste basis blijft gelden: [[Edit-presets video (ChatCut)]] (zwarte balken, logo bovenin, ondertitelstijl, endcard) en het kleurrecept in het ChatCut-geheugen (eerst corrigeren, dan één look).
 
+## Valkuilen in ChatCut (geleerd in de praktijk)
+
+- **Inkorten met `apply_script` schuift alleen het spraakspoor en het gekoppelde beeld op** (Malta-reel, 2-12-2026). B-roll, labels, effectblokken, geluidseffecten, memes, logo en muziek blijven op hun oude tijd staan. Noteer vóór het knippen per weggeknipt stuk het begin, het eind en de lengte, en verschuif daarna alle andere sporen met de opgetelde verschuiving. Wat in een weggeknipt stuk valt, verwijder je of kort je in. Controleer met stills op elk hoofdstuklabel.
+- **Overgangen hebben bronmarge nodig.** Clips die precies op hun bronbegin of -einde geknipt zijn, weigeren een overgang (insufficient-handles). Gebruik dan een kort effectblok (`curated:fx-chromatic-jitter`, 8 frames) op een eigen bovenste spoor, plus een geluidseffect.
+- **Een gedupliceerde tijdlijn krijgt nieuwe item-ID's.** Lees de ID's opnieuw uit vóór je iets aanpast.
+
 ## TikTok-intake (zo leert de agent)
 
 Iemand van Team HÏ Grip stuurt een TikTok over een edittechniek. De agent:
@@ -150,6 +156,7 @@ Samenvatting van de eerste vijf TikToks en wat waarvoor bruikbaar is: [[TikTok-r
 | Datum | Video | Opening | Signatuurtechnieken |
 |---|---|---|---|
 | 2026-12-01 | Welkom Mees Voets (V4) | Actie + zwart tekstscherm | Zwart-wit naar kleur, Impact Jitter, slow-mo + zoom-in |
+| 2026-12-02 | Malta sportleven reel V3 (ingekort, 2:53) | Zelfde als V2 | 6 herhalende zinnen weggeknipt met `apply_script` (29 s) |
 | 2026-12-02 | Malta sportleven reel V2 (ChatCut, tijdlijn "V2 (nieuwe regels)") | Stem + tease van 4 shots (0,6 s) | Hoofdstuklabels met glitch (chromatic jitter + Crisp Static Glitch Rip + riser), whip alleen bij plekwissel, grain-dissolve naar de logo-animatie |
 
 > Map: [[04 Social Agent — Index]]

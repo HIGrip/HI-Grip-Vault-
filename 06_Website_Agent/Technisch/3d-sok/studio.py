@@ -22,8 +22,8 @@ m = 1 - w
 # stof: egaal wit + subtiele breistructuur uit het origineel
 knit = L - cv2.GaussianBlur(L, (0, 0), 3.0)
 base = cv2.GaussianBlur(den, (0, 0), 18)
-fabric = 231 + np.clip(knit, -20, 20) * 0.55 + (base - 165) * 0.08
-fabric = np.clip(fabric, 205, 243)
+fabric = 236 + (base - 165) * 0.03
+fabric = np.clip(fabric, 228, 240)
 ink = np.full_like(L, 22.0)
 out = ink * (1 - m) + fabric * m
 cv2.imwrite(dst, np.clip(out, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 95])

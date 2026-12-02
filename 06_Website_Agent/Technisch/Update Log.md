@@ -14,6 +14,14 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-02 (avond) — 3D-model sok 2.0 glad en in productfoto-houding
+
+Feedback Lars: "nog te lelijk, maak de sok helemaal smooth" en "de vorm moet zijn net zoals op een productfoto". In werkthema `205342998855` (niet live):
+- stof volledig egaal wit, vorm sterk gladgestreken (60 Taubin-rondes); geen scanruis of ribbels meer, logo en grip blijven;
+- houding als de productfoto's: het been stond 20,6 graden scheef en is nu verticaal (5 graden naar voren), sok staat op de grond;
+- zones meegedraaid, camera richt vanuit het midden van de sok; startbeeld is het zijaanzicht van de productfoto (teen rechts, logo op het been, grip bij de hiel).
+- Model 1,1 MB. Scripts: `06_Website_Agent/Technisch/3d-sok/`.
+
 ## 2026-12-02 (eind middag) — 3D-model sok 2.0 naar studio-look
 
 Op verzoek ("combineer met het model op de productpagina"): het live-"model" in de sectie kenmerken is een 360°-reeks van 69 studiofoto's (`hi-pdp-360-s*.webp`, geen 3D). Die oogt strak, de scan klopt in vorm en zones. Combinatie in werkthema `205342998855` (niet live):

@@ -1174,15 +1174,14 @@ window.HI_RESEARCH = {
   ],
   "telling": {
    "dubbel": 23,
-   "gedaan": 36,
+   "gedaan": 35,
    "handmatig": 389,
    "ongecontroleerd": 0,
    "open": 84
   },
   "vandaag_gedaan": [
    "2026-11-30-seo-geo-sitemap-audit#fd801c8a",
-   "2026-11-30-seo-url-wissel-1-0-naar-2-0#b5e6a419",
-   "2026-11-30-vault-review-opruimronde#a33fdc4a"
+   "2026-11-30-seo-url-wissel-1-0-naar-2-0#b5e6a419"
   ],
   "volgende_run": "dagelijks 05:00"
  },
@@ -2323,7 +2322,7 @@ window.HI_RESEARCH = {
    "toegepast": 1
   }
  },
- "gebouwd": "2026-12-02T03:19:48+00:00",
+ "gebouwd": "2026-12-02T03:24:17+00:00",
  "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 36 notities\n- B2B-en-leveranciers: 2 notities\n- Growth-radar: 21 notities\n- Onderzoek: 8 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 26 notities\n- Routines: 16 notities\n- SEO: 15 notities\n- Social-en-video: 1 notities\n- Website-CRO: 5 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 4 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
   {
@@ -3538,8 +3537,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "Agent Werk & Kwaliteit Overzicht bevat nog identificeerbare spelersgegevens (bv. Collabs-sheet-rij met 47 spelers, deels minderjarig, club/niveau/handles); nog niet teruggebracht tot organisatienamen en totalen",
-      "controle": "contactgegevens derden in Agent Werk & Kwaliteit Overzicht / Voorbeelden Gevonden Organisaties",
+      "bewijs": "alle 3 bestanden bevatten nog persoonlijke namen/e-mails/telefoonnummers/IG-handles (bv. Armand Salomon, Michael Mbaud, individuele contactpersonen), niet vervangen door alleen organisatienamen/totalen",
+      "controle": "contactgegevens derden in Agent Werk & Kwaliteit Overzicht en de 2 Voorbeelden-notities",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3604,8 +3603,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": ".gitignore regel 19 is nog steeds '05_Research/_data/agenda.json', niet omgezet naar '02_Dashboard/_data/agenda.json'",
-      "controle": ".gitignore agenda.json-regel",
+      "bewijs": ".gitignore bevat nog 05_Research/_data/agenda.json, niet omgezet naar 02_Dashboard/_data/agenda.json",
+      "controle": ".gitignore-regel agenda.json",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3648,12 +3647,11 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "alle 4 bestanden beschrijven de Ads Agent consistent als hoofdagent, uitsluitend adviserend/read-only, geen Ads-creator, conform Agents Ads Agent",
-      "controle": "Ads-status in user.md, Agent Hiërarchie, Routeringsgids en 09-index",
+      "bewijs": "user.md zegt Hermes-profiel ads aangemaakt (niet geactiveerd), Routeringsgids.md zegt Hermes-profiel ads is niet aangemaakt — tegenspraak blijft",
+      "controle": "Ads-status in user.md vs Routeringsgids",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
-      "sinds": "2026-12-02",
-      "uitkomst": "gedaan"
+      "uitkomst": "open"
      },
      "id": "2026-11-30-vault-review-opruimronde#a33fdc4a",
      "prioriteit": "P2",
@@ -3693,8 +3691,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "PROCEDURE.md wijst routinepad nog aan als 01_Agent_Infrastructuur\\Routines (nu 02_Dashboard/Routines), en de open vraag 'mag de Stafchef afvinken' (Routines/README vs PROCEDURE/CLAUDE.md) staat nog niet opgelost",
-      "controle": "PROCEDURE.md/Waar staat wat/Routines/README/_geheugen/README/Actiecontrole.md/Routine-basisregels gelijktrekken",
+      "bewijs": "PROCEDURE.md verwijst nog naar 01_Agent_Infrastructuur/Routines/ (regels 5, 23, 121), terwijl Routines/README.md en Actiecontrole.md zelf al 02_Dashboard/Routines/ gebruiken — niet gelijkgetrokken",
+      "controle": "PROCEDURE.md routinepad vs Routines/README en Actiecontrole.md",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3737,8 +3735,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "de tabel in Technische Procedures (regel 43) noemt live nog 204874187079, terwijl theme list vandaag 205814956359 als live/MAIN geeft (en zelfs het losse 30-11-updateblokje met 205415153991 is alweer achterhaald); historie staat nog niet in _archief",
-      "controle": "Technische Procedures-tabel vs laatste theme list",
+      "bewijs": "Technische Procedures.md noemt live nog 205415153991 (stand 30-11); de Shopify-connector toont vandaag een nieuwe MAIN-rol 205814956359 (Live Website 1-12-26) — tabel is niet bijgewerkt en inmiddels opnieuw achterhaald",
+      "controle": "Technische Procedures theme-tabel vs laatste theme list",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3759,8 +3757,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "Caption Gids, Copy Bank en Testimonials & Social Proof (Social) en Homepage Copy & Structuur, Conversie Optimalisatie Checklist, SEO Strategie & Keywords en het werkdossier (Website) bevatten nog letterlijke 3000+/2.000+-aantallen, geen verwijzing naar Feiten",
-      "controle": "klantenaantal 2.000+/3000+ vervangen door verwijzing naar Feiten",
+      "bewijs": "Caption Gids, Copy Bank en Testimonials & Social Proof bevatten nog letterlijke 3000+/2.000+-tellingen, niet vervangen door een verwijzing naar Feiten & Actuele Staat",
+      "controle": "klantenaantal-verwijzingen naar Feiten in Caption Gids/Copy Bank/Testimonials/SEO Strategie",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3803,7 +3801,7 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "07_Design_Agent/Ads-Workflow/Leerregels-Ads-Design.md heeft geen 'vervangen door Design DNA'-markering (laatst bijgewerkt 16-11, geen verwijzing); Editing Stijl Gids/Tekst-overlay Gids nog niet gecontroleerd op verwijzing naar Logo & Kleurenpalet",
+      "bewijs": "geen vervangen-door-Design-DNA-markering gevonden in Leerregels-Ads-Design.md; Editing Stijl Gids Video en Tekst-overlay Gids verwijzen niet expliciet naar Logo & Kleurenpalet",
       "controle": "Leerregels-Ads-Design markeren als vervangen door Design DNA",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
@@ -3869,8 +3867,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "voorwaarde 'na akkoord' is niet vervuld: nergens in de vault staat een vastgelegd akkoord van Lars op het opruimvoorstel van 2026-11-30-vault-review-opruimronde, dus niets gearchiveerd",
-      "controle": "na akkoord archiveren van genoemde bestanden",
+      "bewijs": "afhankelijk van een akkoord dat nog niet is vastgelegd; genoemde bestanden staan nog niet gearchiveerd",
+      "controle": "archiveren na akkoord (Denzel/weekoverzicht/geheugen/kwaliteitslog)",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3891,8 +3889,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "minstens 4 notities in 02_Dashboard/ alleen al bevatten nog een letterlijk 'C:\\Users\\...'-pad (ACTIEBACKLOG.md, 2026-11-24-lessen-uit-claude-code-export, 2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-12-01-seo-blauwdruk-productpaginas)",
-      "controle": "computerpaden weghalen in 38 notities",
+      "bewijs": "minstens 1 notitie in 02_Dashboard bevat nog een lokaal computerpad; niet volledig opgeschoond",
+      "controle": "computerpaden weghalen uit de 38 gescande notities",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3913,8 +3911,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "vault_nav.py sluit alleen notities direct in 02_Dashboard-root (startend met '02_Dashboard/2') uit van de wezentelling, niet de onderzoeksnotities in de themamappen (SEO/, Growth-radar/, enz.); de wezenlijst zelf wordt nog niet geprint, alleen het aantal",
-      "controle": "vault_nav.py wezenlogica",
+      "bewijs": "het script sluit onderzoeksnotities al uit (wezen excl. onderzoeksnotities: 58), maar print alleen het aantal, niet de lijst van 58 bestandsnamen zelf",
+      "controle": "vault_nav.py: onderzoeksnotities niet als wees tellen + wezenlijst printen",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3935,7 +3933,7 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen bewijs gevonden dat de genoemde kapotte wikilinks (Agents Partnership Agent, verwijderde weekoverzichten/audits, Concurrentieanalyse, 03 Website Agent Index) al herstructureerd of naar platte tekst omgezet zijn",
+      "bewijs": "niet te controleren met een gerichte steekproef: genoemd bestand Agents Partnership Agent.md niet op het verwachte pad gevonden, geen bevestiging van herstel",
       "controle": "kapotte wikilinks herstellen",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
@@ -3957,8 +3955,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen bevinding of notitie gevonden die deze oorzaak vastlegt; nog niet uitgezocht",
-      "controle": "onderzoek waarom zondag-opruiming 29-11 inboxnotities niet sorteerde",
+      "bewijs": "geen vastgelegde conclusie/reden gevonden in de vault; blijft een open onderzoeksvraag",
+      "controle": "waarom de zondag-opruiming van 29-11 bepaalde notities niet sorteerde",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -3979,8 +3977,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "build_register.py meldt nog altijd tientallen tot honderden id's uit CONTROLE.json/UITVOERBAAR.json die naar opgeruimde notities/backlogpunten verwijzen; nog niet opgeschoond",
-      "controle": "CONTROLE.json/UITVOERBAAR.json opschonen",
+      "bewijs": "build_register.py meldt nog steeds exact 440 onbekende ids in CONTROLE.json en 431 in UITVOERBAAR.json, ongewijzigd",
+      "controle": "CONTROLE.json/UITVOERBAAR.json opschonen van ids van opgeruimde notities",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -5028,8 +5026,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen wijziging gevonden in PROCEDURE.md of Routines/README die deze regel (sourceName shopify_draft_order uitsluiten, omzet/kanaal uit Shopify i.p.v. GA4) vastlegt",
-      "controle": "routine/weekoverzicht-regel: omzet uit Shopify, GA4 alleen funnel",
+      "bewijs": "geen wijziging gevonden in PROCEDURE.md of Routines/README die deze regel vastlegt (zelfde bevinding als een eerdere controle)",
+      "controle": "omzet/kanaal uit Shopify i.p.v. GA4, shopify_draft_order uitsluiten",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -7050,8 +7048,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet te controleren: geen SKILL.md voor 'higrip-vault' in deze repository gevonden (hoort bij een MCP-serverprofiel buiten de vault)",
-      "controle": "higrip-vault-skill inkorten",
+      "bewijs": "niet te controleren: dit skill-bestand staat op het lokale apparaat van de gebruiker (Claude Desktop-config), niet in deze cloud-sessie of in de repository",
+      "controle": "higrip-vault-skill inkorten (24 KB)",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -8887,8 +8885,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "vault-root output/ bevat nu 131 bestanden (was 293 op 1-12, 254 op 16-11) — sterk afgenomen maar nog niet leeg/verplaatst naar een domeinmap",
-      "controle": "254 bestanden in vault-root output/ verplaatsen/verwijderen",
+      "bewijs": "output/ bevat nu 131 bestanden (was 254 bij het aanmaken van deze actie), nog niet naar een domeinmap verplaatst of uit de vault gehaald",
+      "controle": "aantal bestanden in vault-root output/",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -10714,7 +10712,7 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet te controleren: lokale MCP-serverconfiguratie op het apparaat van een teamlid, niet in deze vault/repository",
+      "bewijs": "niet te controleren: dit is een lokale MCP-configuratie op het apparaat van de gebruiker, niet bereikbaar vanuit deze cloud-sessie",
       "controle": "Vault-MCP (higrip-vault) toegestane map",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
@@ -15581,8 +15579,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "Upfront wordt alleen genoemd in de oorspronkelijke onderzoeksnotitie zelf, geen apart vastgelegd app-besluit per app in een werkthema-notitie gevonden",
-      "controle": "Upfront.nl-referentie vastleggen in werkthema-notitie",
+      "bewijs": "geen vermelding van Upfront/app-laadbesluiten gevonden in 02_Dashboard/Website-techniek/2026-11-03-snelheid-werkthema-02.md",
+      "controle": "Upfront.nl-referentie en app-besluiten in de werkthema-notitie",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -15603,8 +15601,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen apart vastgelegd doel (PageSpeed 80+, TBT<300ms, lab-LCP<2,5s) buiten de oorspronkelijke onderzoeksnotitie gevonden",
-      "controle": "snelheidsdoel vastleggen in werkthema-notitie",
+      "bewijs": "geen doelstelling teruggevonden in 02_Dashboard/Website-techniek/2026-11-03-snelheid-werkthema-02.md",
+      "controle": "snelheidsdoel (PageSpeed 80+, TBT<300ms, lab-LCP<2,5s) vastleggen in de werkthema-notitie",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -16598,8 +16596,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "Editing Stijl Gids Video.md bevat geen 'hook'/'cuttempo'-regel; staat alleen in de oorspronkelijke onderzoeksnotitie, ongewijzigd t.o.v. 1-12",
-      "controle": "hook-eerst-regel in Editing Stijl Gids Video",
+      "bewijs": "geen hook-eerst gevonden in Editing Stijl Gids Video.md",
+      "controle": "hook-eerst-regel toevoegen aan de stijlgids",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"
@@ -16620,8 +16618,8 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "Editing Stijl Gids Video.md bevat geen 'match-cut'-regel; staat alleen in de oorspronkelijke onderzoeksnotitie, ongewijzigd t.o.v. 1-12",
-      "controle": "match-cut-uitzondering in Editing Stijl Gids Video",
+      "bewijs": "geen match-cut gevonden in Editing Stijl Gids Video.md",
+      "controle": "match-cut als derde uitzondering benoemen in de stijlgids",
       "gecontroleerd": "2026-12-02",
       "methode": "vault",
       "uitkomst": "open"

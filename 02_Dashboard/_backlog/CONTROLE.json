@@ -6678,7 +6678,7 @@
   "backlog#072e2482": {
    "bewijs": "beide pagina's: geen <meta name=description>, geen <meta name=robots> in de HTML",
    "controle": "meta description en robots-meta op /pages/gripsokken-2-0 en /pages/gripsokken-2-1",
-   "gecontroleerd": "2026-12-01",
+   "gecontroleerd": "2026-12-02",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -6886,9 +6886,9 @@
    "uitkomst": "open"
   },
   "backlog#c49417a5": {
-   "bewijs": "https://www.higrip.nl/collections/gripsokken toont in de body nog '3000+ sporters' (meta-description zegt al 3500+) en 0 href's naar /pages/gripsokken-voor-*",
+   "bewijs": "https://www.higrip.nl/collections/gripsokken toont nog '3000+ sporters' in de body (meta-description zegt al 3500+)",
    "controle": "body van /collections/gripsokken op '3000+ sporters' en interne links naar sportpagina's",
-   "gecontroleerd": "2026-12-01",
+   "gecontroleerd": "2026-12-02",
    "methode": "site",
    "uitkomst": "open"
   },

@@ -21,8 +21,31 @@ await doc.transform(
   weld(),
   center({ pivot: 'below' }),
   dedup(), prune(),
-  textureCompress({ encoder: sharp, targetFormat: 'jpeg', resize: [Number(texSize), Number(texSize)], quality: 85 }),
+  textureCompress({ encoder: sharp, targetFormat: 'jpeg', resize: [Number(texSize), Number(texSize)], quality: 88 }),
 );
+
+// Scanner heeft de beenopening dichtgemaakt: dop (bovenste mm's, normaal naar +x in scanruimte) verwijderen.
+const CAP_MM = Number(process.env.CAP_MM || 0);
+if (CAP_MM > 0) {
+  for (const mesh of root.listMeshes()) for (const prim of mesh.listPrimitives()) {
+    const pos = prim.getAttribute('POSITION'), idx = prim.getIndices();
+    let xmax = -Infinity; const v=[0,0,0];
+    for (let i=0;i<pos.getCount();i++){ pos.getElement(i,v); if(v[0]>xmax) xmax=v[0]; }
+    const keep=[]; let removed=0; const a=[0,0,0],b=[0,0,0],c=[0,0,0];
+    for (let t=0;t<idx.getCount();t+=3){
+      const i0=idx.getScalar(t),i1=idx.getScalar(t+1),i2=idx.getScalar(t+2);
+      pos.getElement(i0,a);pos.getElement(i1,b);pos.getElement(i2,c);
+      const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2],vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];
+      const nx=uy*vz-uz*vy, ny=uz*vx-ux*vz, nz=ux*vy-uy*vx; const nl=Math.hypot(nx,ny,nz)||1;
+      const top = a[0]>xmax-CAP_MM && b[0]>xmax-CAP_MM && c[0]>xmax-CAP_MM;
+      if (top && Math.abs(nx/nl) > 0.55) { removed++; continue; }
+      keep.push(i0,i1,i2);
+    }
+    idx.setArray(new Uint32Array(keep));
+    console.log('cap removed', removed, 'xmax', xmax.toFixed(1));
+  }
+}
+
 for (const node of root.listNodes()) { const mesh=node.getMesh(); if(!mesh) continue; transformMesh(mesh, node.getWorldMatrix()); node.setTranslation([0,0,0]).setRotation([0,0,0,1]).setScale([1,1,1]); }
 for (const p of root.listNodes()) { if(!p.getMesh()) { p.setTranslation([0,0,0]).setRotation([0,0,0,1]).setScale([1,1,1]); } }
 for (const m of root.listMaterials()) { m.setMetallicFactor(0); m.setRoughnessFactor(0.92); m.setDoubleSided(true); m.setName('HiGrip_Sock'); }

@@ -14,6 +14,16 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-02 (middag) — 3D-model sok 2.0 verbeterd
+
+Close-ups waren lelijk: de sok was grijs (wit stond op ~65% helderheid in de scantextuur), de details waren wazig, bovenaan zat een grijze dop (de scanner had de beenopening dichtgemaakt) en bij de teen zaten vlekken. Nieuw model gepusht naar werkthema `205342998855` (niet live):
+- textuur schoongemaakt: wit (mediaan nu ~220), diepzwarte grip, kleurruis eruit, breiwerk verscherpt; volle 4096 px;
+- twee keer zoveel detail (135k vlakken), dop van de beenopening verwijderd;
+- licht op `tone-mapping="commerce"` (echte productkleuren), zachtere schaduw;
+- camera zoomt bij een zone minder in en richt tussen zone en midden van de sok; geen kijkhoek recht van boven meer.
+- Model is nu 2,8 MB (was 0,87 MB). Laadt pas als de sectie bijna in beeld is, dus geen effect op de laadsnelheid van de pagina zelf.
+- Script en stappen: `06_Website_Agent/Technisch/3d-sok/`.
+
 ## 2026-12-02 — 3D-sectie Performance Grip Socks 2.0 in werkthema `205342998855`
 
 Nieuwe sectie **Gripsocks 2.0 — 3D** (`sections/gripsocks2-3d.liquid`, `assets/gripsocks2-3d.css/.js`, `assets/higrip-sok-2-0.glb`) toegevoegd aan `templates/product.performance-grip-socks-2.json`, direct na de foto-anatomie. Alleen naar het werkthema gepusht, niet live. Live (`205814956359`) niet aangeraakt.

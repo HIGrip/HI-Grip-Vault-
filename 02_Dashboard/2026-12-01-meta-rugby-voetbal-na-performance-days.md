@@ -69,7 +69,8 @@ Advies: Rugby/Voetbal en 3-pack nu pauzeren en het ROAS-3-plan volgen (fase 0 to
 ### 2. Wat er sinds 27-11 is veranderd (wijzigingsgeschiedenis)
 - 27-11 ochtend: België gepauzeerd, Early Access-advertentie uit, retargetingdoelgroepen ("Retarged wellicht geïntereseerd", "Retarged 2", "Test") en twee vergelijkbare doelgroepen gemaakt, en de Black Friday-campagne opgezet (doel leads, optimalisatie op paginaweergaven, attributie 1 dag na klik, budget delen tussen de sets aan, waarderegels "+100%" voor 18 tot 34 en drie plaatsingen). €1.000 aan saldo toegevoegd.
 - 27-11 23:11: alle zes Black Friday-advertenties kregen nieuwe beelden en UTM's (Shopify ziet de advertentienamen sinds 27-11). De actie voor UTM's in [[2026-11-27-meta-black-friday-klikken-vs-paginaweergaven]] lijkt daarmee uitgevoerd; afvinken laat ik aan de actiecontrole of een mens.
-- **Rugby/Voetbal en 3-pack: geen wijziging sinds 26-11 17:38.** Ook op 01-12 is niets gepauzeerd, omgebouwd of nieuw gestart. De nieuwe adset per 01-12 uit de vorige diagnose is er dus niet. Dat botst niet met het ROAS-3-plan, dat juist wil dat alles vóór 07-12 uitloopt of gepauzeerd is; dat plan is hier leidend.
+- **02-12 10:18 (toegevoegd):** de 3-pack-campagne en de al afgelopen Black Friday-campagne zijn op inactief gezet; de 3-pack kostte op 02-12 daarvoor nog €7,88. Rugby/Voetbal staat nog aan (op 02-12 tot ongeveer 12:30 €19,85). De pauze-actie hierboven is dus voor de helft uitgevoerd.
+- **Rugby/Voetbal en 3-pack: geen wijziging sinds 26-11 17:38** (tot 02-12). Ook op 01-12 is niets gepauzeerd, omgebouwd of nieuw gestart. De nieuwe adset per 01-12 uit de vorige diagnose is er dus niet. Dat botst niet met het ROAS-3-plan, dat juist wil dat alles vóór 07-12 uitloopt of gepauzeerd is; dat plan is hier leidend.
 
 ### 3. Shopify: geen enkele bestelling via Meta aangetoond
 Klantreis per webbestelling (Shopify `customerJourneySummary`; alleen ordernummer, tijd, bedrag en UTM), 20-11 t/m 01-12:

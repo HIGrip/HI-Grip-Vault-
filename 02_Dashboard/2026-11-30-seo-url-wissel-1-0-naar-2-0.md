@@ -35,7 +35,7 @@ Conclusie: ja. Geef 2.0 de versieloze URL `/products/performance-gripsokken`, ve
 
 - [ ] P1 · Besluit: 2.0 als één product met optie Kleur op /products/performance-gripsokken, 1.0 naar /products/performance-gripsokken-1-0 (stappenplan 06_Website_Agent/SEO)
 - [ ] P1 · Besluit: redirectdoel van hi-grip-gripsokken-1 en hi-grip-gripsokken wordt 2.0 (niet 1.0)
-- [ ] P1 · Nagaan of bundel-app en Verdubbel-actie (gratis-actiepaar-performance-gripsokken) op handle of op product-ID werken
+- [x] P1 · Nagaan of bundel-app en Verdubbel-actie (gratis-actiepaar-performance-gripsokken) op handle of op product-ID werken
 - [ ] P1 · Live ads op /products/performance-gripsokken?ad= laten toetsen door de Ads Agent: mogen ze na de wissel op 2.0 landen
 - [ ] P2 · Search Console Links-export maken voor hi-grip-gripsokken-1, hi-grip-gripsokken en performance-gripsokken
 - [ ] P2 · Nagaan waar /products/performance-grip-socks-2-0-zwart heen stuurt

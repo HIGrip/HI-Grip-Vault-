@@ -5087,6 +5087,198 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "een Operations/Stafchef-sweep voor de resterende notities inplannen"
  },
+ "2026-12-01-borduurpartners-gripsokken-personaliseren#23845447": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "aangeven welk vectorbestand nodig is en een vereenvoudigd kleurenschema voorstellen",
+  "wat_jij_doet": "het daadwerkelijke vectorbestand en de borduurversie laten maken (Design Agent/extern)"
+ },
+ "2026-12-01-borduurpartners-gripsokken-personaliseren#6c5823d2": {
+  "beoordeeld": "2026-12-02",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "de fysieke DTF-test uitvoeren (bestellen, persen, wassen)"
+ },
+ "2026-12-01-borduurpartners-gripsokken-personaliseren#73078601": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "offerteaanvraagteksten opstellen voor de 4 borduurpartners",
+  "wat_jij_doet": "de aanvragen versturen en offertes vergelijken"
+ },
+ "2026-12-01-borduurpartners-gripsokken-personaliseren#7b8e1077": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "prijzen voor paper wrap/header card opzoeken en voorstellen",
+  "wat_jij_doet": "bestellen"
+ },
+ "2026-12-01-borduurpartners-gripsokken-personaliseren#867cfeae": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "prijzen van KORRHAUS/Sokkies vergelijken en een voorstel schrijven",
+  "wat_jij_doet": "het besluit nemen"
+ },
+ "2026-12-01-borduurpartners-gripsokken-personaliseren#fdf21ea9": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "voor- en nadelen op een rij zetten als voorstel",
+  "wat_jij_doet": "het besluit nemen"
+ },
+ "2026-12-01-mees-voets-carriere-en-beeldbank#1c5ebdd7": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "het beeldmateriaal controleren als het is aangeleverd",
+  "wat_jij_doet": "het beeldmateriaal aanleveren en de eindcontrole doen"
+ },
+ "2026-12-01-mees-voets-carriere-en-beeldbank#25573232": {
+  "beoordeeld": "2026-12-02",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "het besluit nemen en toestemming vragen aan Mees en The Dukes"
+ },
+ "2026-12-01-mees-voets-carriere-en-beeldbank#f3457c54": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "de voorwaarden van Rugby Europe en Ziggo Sport opzoeken en samenvatten",
+  "wat_jij_doet": "daadwerkelijk toestemming vragen"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#112ebcdd": {
+  "beoordeeld": "2026-12-02",
+  "claude": "ja",
+  "wat_claude_doet": "onderzoeken waarom NL-advertenties naar Engelse pagina's landen (UTM/hreflang/targeting) en rapporteren",
+  "wat_jij_doet": "de gevonden oorzaak laten verhelpen"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#45e500f5": {
+  "beoordeeld": "2026-12-02",
+  "claude": "ja",
+  "wat_claude_doet": "de cookiebanner-overlap onderzoeken en een compactere versie voorbereiden in het testthema",
+  "wat_jij_doet": "controleren en goedkeuren vóór livegang"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#76e3cfd0": {
+  "beoordeeld": "2026-12-02",
+  "claude": "ja",
+  "wat_claude_doet": "de Shopify-klantreis per bestelling ophalen en verwerken in de evaluatie (alleen totalen/ordernummer/tijd/bedrag)",
+  "wat_jij_doet": "controleren of de analyse klopt"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#8ab68133": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "het advies en de onderbouwing voor het pauzeren vastleggen",
+  "wat_jij_doet": "de campagnes daadwerkelijk pauzeren in Ads Manager"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#9404fb1d": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "analyse en voorstel over x2/Verdubbel vastleggen",
+  "wat_jij_doet": "het besluit nemen en uitvoeren"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#ef31b3ee": {
+  "beoordeeld": "2026-12-02",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "de Meta-koppeling op de Mac van Timo goedkeuren en inrichten"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#f5922cff": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "signaleren wanneer een eindtijd niet gelijk staat en een voorstel geven",
+  "wat_jij_doet": "de eindtijd aanpassen in Ads Manager"
+ },
+ "2026-12-01-seo-blauwdruk-productpaginas#03ebb6d2": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een voorstel schrijven (sitemap/redirect) en het in het testthema voorbereiden",
+  "wat_jij_doet": "de wijziging live doorvoeren"
+ },
+ "2026-12-01-seo-blauwdruk-productpaginas#056b85e8": {
+  "beoordeeld": "2026-12-02",
+  "claude": "ja",
+  "wat_claude_doet": "de modelkiezer/kleurwissel bouwen in hi-pdp-buy in het testthema",
+  "wat_jij_doet": "controleren en goedkeuren vóór livegang"
+ },
+ "2026-12-01-seo-blauwdruk-productpaginas#12a1cb02": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "titels/meta's zelf toetsen (Website Copy/QA-rol) en vastleggen",
+  "wat_jij_doet": "akkoord geven en de livegang-timing bepalen"
+ },
+ "2026-12-01-seo-blauwdruk-productpaginas#218ba29e": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een uitgewerkt blauwdrukvoorstel schrijven in de vault",
+  "wat_jij_doet": "het besluit nemen"
+ },
+ "2026-12-01-seo-blauwdruk-productpaginas#70f1becb": {
+  "beoordeeld": "2026-12-02",
+  "claude": "ja",
+  "wat_claude_doet": "hi-product-schema variesBy aanpassen in het testthema",
+  "wat_jij_doet": "controleren en goedkeuren vóór livegang"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#1ec02b88": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "opties vergelijken en een voorstel schrijven",
+  "wat_jij_doet": "het besluit nemen"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#324976c6": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een offerteaanvraagtekst opstellen voor Hidalgo",
+  "wat_jij_doet": "de aanvraag versturen en het proefexemplaar beoordelen"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#5456e8ab": {
+  "beoordeeld": "2026-12-02",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "doorrekenen in het interne margeoverzicht van Timo"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#a49b9623": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptvraag voor Hidalgo opstellen",
+  "wat_jij_doet": "de vraag versturen en antwoord beoordelen"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#a5dc7800": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een offerteaanvraagtekst opstellen voor een stickerdrukker",
+  "wat_jij_doet": "de aanvraag versturen en offertes vergelijken"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#c5a537f6": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptvraag voor de vervoerder opstellen",
+  "wat_jij_doet": "de vraag versturen naar de vervoerder"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#cf0f06fd": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "de externe webshop (11teamsports) raadplegen op prijs/voorraad",
+  "wat_jij_doet": "bestellen en fysiek controleren op een vlak voor de sticker"
+ },
+ "2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten#d3c6d69e": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een offerteaanvraagtekst opstellen in de vault",
+  "wat_jij_doet": "de aanvraag versturen naar Hidalgo en de offerte opvolgen"
+ },
+ "2026-12-01-voetproblemen-sporters-explainers#5d543a48": {
+  "beoordeeld": "2026-12-02",
+  "claude": "ja",
+  "wat_claude_doet": "het artikel opzoeken en de blaren-uitleg samenvatten in de vault",
+  "wat_jij_doet": "controleren of de samenvatting klopt"
+ },
+ "2026-12-01-voetproblemen-sporters-explainers#c3efc61b": {
+  "beoordeeld": "2026-12-02",
+  "claude": "deels",
+  "wat_claude_doet": "een onderbouwd voorstel schrijven over 'geen blaren' in de vault",
+  "wat_jij_doet": "het besluit nemen"
+ },
+ "2026-12-01-voetproblemen-sporters-explainers#d7f19877": {
+  "beoordeeld": "2026-12-02",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "sporters navragen en totalen vastleggen"
+ },
  "backlog#01dc4258": {
   "beoordeeld": "2026-09-26",
   "claude": "nee",

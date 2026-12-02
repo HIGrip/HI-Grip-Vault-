@@ -36,7 +36,7 @@ Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en
 - [ ] P2 · Besluit: feitenbestand bijwerken (dode paden 05_Research naar 02_Dashboard, verlopen Performance Days-actie per 1-12 weg, wijzigingslog ouder dan 2 weken naar archief)
 - [ ] P2 · .gitignore: regel 05_Research/_data/agenda.json omzetten naar 02_Dashboard/_data/agenda.json voordat de agenda gekoppeld wordt (AVG)
 - [ ] P2 · Besluit: Partnership-verwijzingen bijwerken (CLAUDE.md alleen met akkoord van Lars) in CLAUDE.md, SCHEMA.md, Home.md, Agents Operations Agent, Agents Social Agent, Agents en het dashboard, Toetsregels, Claude Code installeren-prompt en .claude/skills/denzel
-- [ ] P2 · Ads-status gelijktrekken in user.md, Agent Hiërarchie, Routeringsgids en 09-index; Agents Ads Agent is leidend
+- [x] P2 · Ads-status gelijktrekken in user.md, Agent Hiërarchie, Routeringsgids en 09-index; Agents Ads Agent is leidend
 - [ ] P2 · Besluit: grote logs splitsen in actueel plus _archief met behoud van alle rijen (harde grens: nooit een rij uit het kwaliteitslog wissen): Agent Werk & Kwaliteit Overzicht (130 KB), _geheugen/actiecontrole (117 KB), Feedback & Iteratie Log (57 KB), Leerregels per Agent (41 KB), _geheugen/seo en growth-radar
 - [ ] P2 · PROCEDURE.md, Waar staat wat, Routines/README, _geheugen/README, Actiecontrole.md en Routine-basisregels gelijktrekken (routinepad, bewaartermijn met vasthouden open P1/P2, backlog 67 KB, Video-ideeën)
 - [ ] P2 · Besluit: mag de Stafchef in het dashboard afvinken (Routines/README) of alleen de actiecontrole en een mens (PROCEDURE, CLAUDE.md)

@@ -19,6 +19,7 @@ status: voorraad voor de ochtendroutine
 6. Eén probleem per video, max 40 seconden, 9:16. Gebracht door een founder.
 7. Vorm: eerst iets wat de sporter herkent, dan wat er echt gebeurt, dan wat je vandaag kunt controleren.
 8. Geen close-ups van echte wonden of nagels van anderen. Teken met stift of gebruik een nagetekende afbeelding.
+9. **Stijl: uitleg zoals Upfront** (Tigo, 2-12-2026). Founder achter een lichte, opgeruimde tafel, recht in de camera; tastbare props die het mechanisme laten zien (zelf gemaakt model, schoen, geprinte bron); grote kernwoorden in beeld (Poppins bold, 1 tot 3 woorden); jump cuts elke 1 tot 3 seconden; geen muziek. De callsheets hieronder zijn nog in de oude stijl: vertaal ze bij gebruik. Uitgewerkt voorbeeld: E1 in Buffer (`WAAROM KRIJG JIJ ECHT BLAREN? | REEL | 29 JAN`).
 
 ## Overzicht
 

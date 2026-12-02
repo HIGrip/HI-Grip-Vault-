@@ -32,6 +32,9 @@
 
 - 2026-12-01 | **Elke ochtend een explainer over een voetprobleem** (blaren, blauwe teen, smalle voeten, te brede schoenen enzovoort) uit `04_Social_Agent/Visuele Productie/Explainers voetproblemen sporters.md`, volgens de sectie Explainers in het promptbestand. Geldt vanaf de eerstvolgende ochtend. Nooit beloven dat een sok blaren of pijn voorkomt. | Tigo, 1-12-2026
 
+- 2026-12-02 | **Explainers in de uitlegstijl van Upfront**, ook in beeld en setting: een founder achter een lichte, opgeruimde tafel, recht in de camera, met tastbare props die het mechanisme laten zien (zelf gemaakt model, schoen, geprinte bron), grote kernwoorden in beeld (Poppins bold, 1 tot 3 woorden) en jump cuts. Vertaal de callsheets uit het explainerbestand naar deze stijl. | Tigo, 2-12-2026, bij WAAROM KRIJG JIJ ECHT BLAREN?
+- 2026-12-02 | **Kijk goed waar ruimte is in de planning.** De planning staat in de ideeënkolom Ingepland (datum in de titel), niet in Buffer-posts. Kies een dag zonder idee, houd zondagen vrij voor HÏLIGHTS OF THE WEEK, tel de datums uit het campagneplan mee, en stapel geen uitlegvideo's (greenscreens en explainers) binnen een paar dagen op elkaar. Noem in het tekstvak kort waarom die datum. | Tigo, 2-12-2026
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).
@@ -153,3 +156,5 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-12-01 | controle | algemeen | DRIE FOUNDERS, DRIE ROLLEN: WIE ZIT ER ACHTER HÏ GRIP? | LINKEDIN | 10 FEB | verdwenen | niet meer in de ideeënlijst, geen reden gegeven (Buffer-ID 6b0dd59980af68f52006b161)
 2026-12-02 | controle | algemeen | WAAROM SPUGEN VOETBALLERS HUN DRINKEN UIT? / WAAROM DRAGEN SPORTERS EEN SPORT-BH? / WAAROM KNIPPEN PROFS GATEN IN HUN SOKKEN? | 15 JAN / 19 JAN / 26 JAN | inplannen | alle drie staan in Ingepland, datums door het team in januari gezet
 2026-12-02 | explainer | voetbal, rugby, tennis, padel | WAAROM KRIJG JIJ ECHT BLAREN? | REEL | 8 JAN | open | explainer E1; bewust geen tweede idee: geen trend of nieuws van deze week gevonden dat sterk genoeg was (Buffer-ID 6b0fc509d02cd98f0096b242)
+2026-12-02 | feedback | voetbal, rugby, tennis, padel | WAAROM KRIJG JIJ ECHT BLAREN? | REEL | 8 JAN | aanpassen | Tigo: inplannen, maar in de uitlegstijl van Upfront (ook beeld en setting) en goed kijken waar ruimte is in de planning; oude versie mag weg (Buffer-ID 6b0fc509d02cd98f0096b242)
+2026-12-02 | explainer | voetbal, rugby, tennis, padel | WAAROM KRIJG JIJ ECHT BLAREN? | REEL | 29 JAN | open | nieuwe versie in Upfront-stijl (tafel, sponsmodel, kernwoorden, jump cuts); 29 JAN omdat 10 tot 19 JAN al vier uitlegvideo's heeft en 28 JAN in het campagneplan staat (Buffer-ID 6b0fc678e5d8fffb434cfe08)

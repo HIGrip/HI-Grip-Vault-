@@ -19,7 +19,7 @@ def lijn(p, q, n=6, a=.12, b=.9):
         t = a + (b - a) * i / (n - 1)
         x1, y1 = p[0][0] + (p[1][0] - p[0][0]) * t, p[0][1] + (p[1][1] - p[0][1]) * t
         x2, y2 = q[0][0] + (q[1][0] - q[0][0]) * t, q[0][1] + (q[1][1] - q[0][1]) * t
-        out.append(f'<path d="M{x1:.0f},{y1 + 10:.0f} L{x2:.0f},{y2 - 8:.0f}"/>')
+        out.append(f'<path d="M{x1:.0f},{y1 + 22:.0f} L{x2:.0f},{y2 - 8:.0f}"/>')
     return ''.join(out)
 rib = lijn(((268, 146), (436, 86)), ((376, 398), (498, 372)))
 svg = f'''<g fill="none" stroke-linecap="round" stroke-linejoin="round">

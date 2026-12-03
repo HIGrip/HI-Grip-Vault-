@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Poppins; font-weight: 800; src: url(../../Meta-batch-2026-11/fonts/Poppins-ExtraBold.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: #111; }
+.foto { position: absolute; inset: 0; background: url(../bron/ad6_bord_trainer_basis.png) 0 0 / 1080px 1350px no-repeat; }
+svg.bord { position: absolute; left: 0; top: 0; mix-blend-mode: multiply; }
+.zwart { fill: #1d1d22; } .rood { fill: #c8102e; }
+.hoofd { stroke: #1d1d22; stroke-width: 9; } .fijn { stroke: #1d1d22; stroke-width: 6; } .vul path { fill: #1d1d22; stroke: #1d1d22; stroke-width: 2.6; }
+</style></head><body>
+<div class="foto"></div>
+<svg class="bord" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <filter id="stift" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="r"/>
+      <feDisplacementMap in="SourceGraphic" in2="r" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="k"/>
+      <feColorMatrix in="k" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -0.55 1.22" result="korrel"/>
+      <feComposite in="d" in2="korrel" operator="in"/>
+    </filter>
+  </defs>
+  <g filter="url(#stift)" opacity=".92">
+    <g transform="rotate(-2.5 230 230)" font-family="Poppins" font-weight="800" letter-spacing="-2.5">
+      <text class="zwart" x="232" y="282" font-size="80">Bestel nu</text>
+      <text class="zwart" x="232" y="372" font-size="80">als team.</text>
+    </g>
+    <path d="M236 396 C 330 388, 470 380, 586 366" fill="none" stroke="#c8102e" stroke-width="7" stroke-linecap="round"/>
+    <g transform="translate(278 386) scale(0.54)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path class="hoofd" d="M259,136 C285,205 335,290 365,370 C385,425 382,500 358,565 C335,625 290,652 250,672 C222,688 214,725 228,744 C240,756 300,754 360,752 C410,750 440,742 462,712 C490,670 512,632 545,585 C575,545 596,505 592,462 C588,430 568,412 540,396 C518,384 506,360 498,320 C485,250 465,160 440,70"/>
+<ellipse class="hoofd" cx="349" cy="101" rx="96" ry="21" transform="rotate(-23 349 101)"/>
+<g class="fijn"><path d="M288,161 L391,387"/><path d="M314,151 L410,383"/><path d="M341,142 L429,379"/><path d="M367,133 L448,375"/><path d="M393,123 L467,371"/><path d="M419,114 L486,367"/>
+<path d="M378,404 C420,392 468,380 506,372"/>
+<path d="M462,396 C485,440 494,500 482,556"/>
+<path d="M292,650 C305,690 302,725 292,752"/>
+<path d="M392,702 C428,694 456,672 472,640"/>
+<path d="M412,664 C440,654 460,632 474,604"/>
+</g>
+<g class="vul"><path d="M387,740 L379,743 L383,746Z"/><path d="M401,734 L393,737 L396,740 L400,741Z"/><path d="M440,733 L435,736 L427,738 L423,741 L420,742 L418,741 L410,744 L407,743 L417,737 L407,734 L405,744 L400,746 L393,742 L390,742 L386,748 L375,747 L373,749 L371,749 L370,748 L373,745 L365,747 L370,748 L371,749 L370,750 L363,750 L362,749 L358,750 L357,749 L358,748 L351,749 L352,750 L351,751 L336,750 L330,752 L329,751 L324,751 L323,752 L319,751 L317,752 L348,752 L349,751 L362,751 L363,750 L373,750 L381,748 L390,748 L403,745 L409,745 L421,741 L426,741Z"/><path d="M419,722 L412,727 L412,728 L419,732 L420,731Z"/><path d="M442,721 L432,731 L432,733 L442,729Z"/><path d="M436,719 L426,718 L426,730 L430,727Z"/><path d="M457,711 L449,715 L449,724Z"/><path d="M439,706 L436,709 L439,712 L440,711Z"/><path d="M450,699 L444,700 L444,709 L447,706Z"/><path d="M455,698 L450,709 L456,704Z"/><path d="M464,692 L459,695 L459,702Z"/><path d="M466,680 L461,689 L466,685Z"/><path d="M463,679 L458,680 L457,688 L459,687Z"/><path d="M474,672 L470,674 L470,681Z"/><path d="M474,659 L471,669 L475,666 L475,660Z"/><path d="M483,651 L478,654 L478,661Z"/><path d="M482,640 L479,649 L484,645Z"/><path d="M520,587 L514,591 L513,598 L514,594 L516,593Z"/><path d="M508,584 L504,592 L509,591Z"/><path d="M522,580 L513,581 L514,587Z"/><path d="M521,565 L519,570 L516,573 L516,575 L523,575 L523,569Z"/><path d="M538,561 L528,563 L528,569 L529,570 L528,574 L533,566Z"/><path d="M386,546 L384,549 L378,553 L371,560 L371,562 L364,568 L364,570 L360,573 L348,589 L377,598 L380,600 L383,600 L383,598 L381,597 L382,594 L380,593 L381,590 L379,589 L380,587 L378,585 L379,583 L377,581 L378,579 L376,578 L377,576 L375,576 L371,580 L372,585 L370,587 L364,586 L361,584 L364,579 L370,573 L372,573 L372,571 L381,562 L383,564 L382,566 L384,570 L386,580 L388,582 L387,584 L389,585 L390,589 L389,592 L391,594 L393,604 L403,608 L404,607 L402,605 L398,585 L396,584 L397,581 L395,580 L396,577 L394,576 L395,573 L393,571 L394,569 L392,567 L393,565 L391,564 L390,560 L391,557 L389,556 L388,552 L389,550 L387,549 L388,547Z"/><path d="M538,542 L530,552 L529,555 L539,555 L540,550Z"/><path d="M557,535 L547,537 L544,539 L546,544 L546,550 L547,550Z"/><path d="M563,534 L552,549 L560,541Z"/><path d="M373,525 L372,525 L359,545 L354,560 L356,555 L359,552 L361,558 L360,559 L361,562 L360,565 L366,558 L364,552 L365,551 L364,544 L365,541 L368,539 L374,530Z"/><path d="M552,515 L551,519 L545,529 L545,531 L551,530 L558,527 L558,525Z"/><path d="M578,501 L571,520 L575,517 L576,511 L580,508Z"/><path d="M571,501 L558,509 L558,511 L561,514 L564,520 L566,519 L571,504Z"/><path d="M558,483 L557,483 L557,498 L556,501 L568,493 L568,491Z"/><path d="M588,481 L582,490 L585,498Z"/><path d="M575,462 L578,472 L579,481 L584,474 L584,470 L579,464Z"/><path d="M566,462 L558,473 L571,481 L569,469Z"/><path d="M577,444 L575,453 L583,459 L577,448Z"/><path d="M493,299 L493,305 L492,306 L493,310 L491,316 L492,319 L490,325 L491,327 L490,328 L490,335 L489,336 L487,354 L492,352 L491,349 L493,343 L492,340 L494,334 L493,333 L495,325 L494,322 L496,319 L503,330 L502,331 L502,345 L501,346 L510,344 L508,339 L504,338 L504,330 L505,329 L503,326 L502,319 L501,320 L499,319 L495,311 L495,304Z"/><path d="M433,83 L431,85 L432,92 L425,98 L423,96 L422,90 L418,92 L422,110 L426,108 L425,100 L432,95 L434,99 L434,102 L436,101 L436,95Z"/><path d="M437,80 L436,83 L438,87 L440,98 L441,93 L438,80Z"/></g>
+</g></g>
+    <g transform="rotate(-2 220 880)" font-family="Poppins">
+      <text class="zwart" x="190" y="884" font-size="38" font-weight="700">vanaf</text>
+      <text class="rood" x="338" y="898" font-size="76" font-weight="800" letter-spacing="-3">€13,95</text>
+      <text class="zwart" x="372" y="950" font-size="36" font-weight="700">per paar</text>
+      <path d="M452 818 C 530 816, 600 840, 594 878 C 588 918, 500 926, 414 920 C 340 914, 314 890, 324 860 C 336 826, 402 812, 482 814" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
+</body></html>

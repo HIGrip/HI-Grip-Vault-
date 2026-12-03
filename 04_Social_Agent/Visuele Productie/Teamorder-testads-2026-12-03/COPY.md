@@ -24,6 +24,14 @@ Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/page
 - Beeld: AI (Canva generate-image), echt gebruikt whiteboard op witte tegels, één paar witte gripsokken met de grip naar voren aan een magneet, stiften op de rand. Geen mensen (gezichten maakten het nep) → `bron/ad5_bord_basis_v1.png`.
 - Psychologie: het echte paar sokken op het bord is het onverwachte object (scrollstop) en laat in één blik zien wat het is; de rode pijl koppelt de regel aan het product; de omcirkelde prijs zegt hoe. Sociale norm en eenheid zitten in de kop.
 - Bordtekst (Poppins als stift, multiply): Iedereen dezelfde gripsokken. (zwart) · rode pijl naar de sokken · Als team bij HÏ Grip · vanaf €13,95 per paar (bedrag rood omcirkeld). Geen tekst onder het bord.
+- v2 (feedback Lars: sokken klopten niet, iets uitzoomen): opnieuw gegenereerd met de echte productfoto `bron/ref_sok_wit.png` als referentie (geribbeld, beeldmerk, zwarte driehoekgrip) en meer tegelwand en bank rond het bord → `bron/ad5_bord_basis_v2.png`. Strepen van een ander merk op de jas aan de kapstok weggeretoucheerd → `bron/ad5_bord_basis_v2_retouche.png`.
+- Let op: de kleine tekst op de sok (HÏ GRIP op de boord, op de zool) is door de AI vervormd; in de realistische versie de echte sok gebruiken.
 - PNG: `png/teamorder_ad5_bord_4x5.png` (bron `html/ad5_bord.html`).
+
+## Ad 6 · Trainer tekent het aanbod (F2, getekend) · status: concept
+- Beeld: foto van Lars (`bron/ad6_bord_trainer_basis.png`): trainer met stift bij een leeg bord, spelers in het zwart kijken toe, HÏ Grip-beeldmerk op de muur.
+- Bord, alles in stiftstijl (Poppins met stiftruis via SVG-filter, multiply op het bord): Bestel nu als team. (zwart, rode stiftstreep eronder) · stifttekening van de witte 2.0, overgetrokken van de productfoto (`bron/ad6_ref_sok_wit_productfoto.png`) met ribbels, HÏ, beide logo's en de gripdriehoekjes · vanaf €13,95 per paar (bedrag rood omcirkeld). Prijs = staffel 5+ (feitenbestand, live 3-12-2026).
+- Bouw: `html/ad6/sok_svg.py` (tekening, `controle.html` legt hem over de foto) → `html/ad6/build.py` → `python html/render.py ad6_bord`.
+- PNG: `png/teamorder_ad6_bord_4x5.png`.
 
 > Map: [[04 Social Agent — Index]]

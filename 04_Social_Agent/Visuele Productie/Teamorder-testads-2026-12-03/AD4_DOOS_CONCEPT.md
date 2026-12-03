@@ -51,6 +51,13 @@ Photorealistic, shot on a 35mm lens, natural skin, real fabric texture, warm tun
 - Ad: `html/ad4_doos.html` → `png/teamorder_ad4_doos_4x5.png`.
 - Let op voor de realistische versie: het beeldmerk op de muur en op de doos is door de AI vervormd (niet het echte HÏ Grip-merk); de doos is nog vrij klein; voorgrondhoofden links zijn groot.
 
+## Resultaat v2 (3-12-2026): minder AI, echte clubkleedkamer
+- Feedback Lars op v1: te veel AI. Inspiratie: echte amateurclub-kleedkamer, van bovenaf (witte tegels, kapstokken, houten bank, tl-licht, trainer bij de tafel, kinderen eromheen).
+- Nieuw beeld (Canva generate-image, alleen tekstprompt, geen referentie): trainer opent een zwarte doos met witte en zwarte gripsokken op een tafel, team in effen donkerblauwe shirts zonder logo buigt zich erover → `bron/ad4_ai_concept_v2.png`.
+- Ad: `html/ad4_doos_v2.html` → `png/teamorder_ad4_doos_v2_4x5.png`. Zwarte tekst op de lichte vloer. Tekst: Ze zijn binnen. / HÏ Grip voor het hele team, vanaf €13,95 per paar.
+- Besluit Lars (3-12-2026): geen HÏ Grip-merk op de doos; het merk staat in de tekstregel. Nog open: tafelpoten lopen door de tekst.
+- Les: clubrealisme (plat licht, tegels, gewone gezichten, rommel) leest echter dan het donkere, filmische v1.
+
 ## Volgende stap
 1. Concept-PNG genereren (Higgsfield GPT Image 2 of ChatGPT) → `bron/ad4_ai_concept.png`.
 2. Tekst als HTML-overlay (zoals Ad 1) → `png/teamorder_ad4_doos_4x5.png`.

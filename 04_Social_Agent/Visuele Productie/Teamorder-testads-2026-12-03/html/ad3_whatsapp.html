@@ -10,8 +10,8 @@
 @font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
 
 /* formaat via ?f=916 (1080x1920), standaard 4:5 (1080x1350). Donkere modus van een groepsapp. */
-:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 290px; --fw: 244px; --lw: 640px; --ph: 500px; --clamp: 2; }
-.f916 { --h: 1920px; --fs: 30px; --pad: 56px; --foto: 520px; --fw: 437px; --lw: 760px; --ph: 600px; --clamp: 4; }
+:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 290px; --fw: 244px; --lw: 640px; --ph: 380px; --clamp: 2; }
+.f916 { --h: 1920px; --fs: 30px; --pad: 56px; --foto: 520px; --fw: 437px; --lw: 760px; --ph: 488px; --clamp: 4; }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: var(--h); overflow: hidden; background: #0B141A; }
@@ -44,7 +44,7 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; co
 .staart.in::before { content: ""; position: absolute; left: -14px; top: 0; border: 0 solid transparent; border-width: 0 14px 18px 0; border-right-color: #1F2C34; }
 .staart.uit { border-top-right-radius: 0; }
 .staart.uit::before { content: ""; position: absolute; right: -14px; top: 0; border: 0 solid transparent; border-width: 0 0 18px 14px; border-left-color: #005C4B; }
-.nieuw { margin-top: 10px; }
+.nieuw { margin-top: 6px; }
 .b strong { font-weight: 700; }
 
 /* preview-afbeelding: screenshot homepage-sectie Teamorders (concept hp_14, testthema 205897498951) */
@@ -73,6 +73,9 @@ body:not(.f916) .chat { padding-top: 12px; }
 .ltekst a { color: #53BDEB; text-decoration: underline; }
 .fotobericht .tijd { position: absolute; right: 18px; bottom: 9px; margin: 0; float: none; }
 
+.extra { display: none; } .f916 .extra { display: block; }
+.in + .in:not(.nieuw) { margin-left: 0; }
+.jesse { color: #E26AB6; } .milan { color: #F7C744; } .thijs { color: #7F66FF; }
 .daan { color: #53BDEB; } .rik { color: #FC9775; } .mo { color: #A5B337; }
 </style>
 </head>
@@ -89,6 +92,9 @@ body:not(.f916) .chat { padding-top: 12px; }
     <div class="b in staart nieuw"><span class="wie daan">Sem</span>Mijn gripsokken zijn toch op. 44, wit<span class="tijd">20:43</span></div>
     <div class="b in staart nieuw"><span class="wie rik">Luuk</span>Ik glij steeds weg in mijn schoenen. 41, zwart<span class="tijd">20:44</span></div>
     <div class="b in staart nieuw"><span class="wie mo">Bram</span>Doe mij ook. 43, zwart<span class="tijd">20:46</span></div>
+    <div class="b in staart nieuw"><span class="wie jesse">Daan</span>Gedaan, 42 wit staat erin<span class="tijd">20:51</span></div>
+    <div class="b in staart nieuw extra"><span class="wie milan">Milan</span>Ik ook. Wie moet er nog?<span class="tijd">20:58</span></div>
+    <div class="b in staart nieuw extra"><span class="wie thijs">Thijs</span>Doe ik straks na de training. 45, zwart<span class="tijd">21:04</span></div>
   </div>
 </div>
 <script>if (location.search.includes('f=916')) document.body.classList.add('f916');</script>

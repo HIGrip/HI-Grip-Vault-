@@ -35,7 +35,7 @@ Dit is een **handmatige hermeting** (op verzoek van Lars, via `google_data.py gs
 ## Acties
 
 - [ ] P2 · Homepage `/`: positie 9,1 → 14,0 (28 dagen: 8,4 → 11,5) bij 243 vertoningen; blijven volgen of dit een blijvende terugval is (de homepage levert nog wel de meeste klikken, vooral via merkzoekopdrachten)
-- [ ] P2 · `/en/products/performance-gripsokken`: 163 vertoningen op positie 8,7 maar 0 klikken (28 dagen: 399 vertoningen, 3 klikken, CTR 0,75%) — titel/meta herschrijven; staat al als open EN-backlogpunt, nu met bijgewerkte cijfers
+- [x] P2 · `/en/products/performance-gripsokken`: 163 vertoningen op positie 8,7 maar 0 klikken (28 dagen: 399 vertoningen, 3 klikken, CTR 0,75%) — titel/meta herschrijven; staat al als open EN-backlogpunt, nu met bijgewerkte cijfers
 
 ## Bevindingen
 

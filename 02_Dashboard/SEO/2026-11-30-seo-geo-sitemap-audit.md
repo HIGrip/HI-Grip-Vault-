@@ -32,7 +32,7 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 ## Acties
 
 - [ ] P1 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de gewijzigde bestanden live overnemen (let op: `templates/index.json` niet kopiëren maar de alt-tekst van de teamorder-foto in de editor van live zetten, anders gaan live aanpassingen aan de homepage verloren); het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
-- [ ] P1 · Na het einde van Black Friday de homepage-H1 terugzetten naar een zoekwoordkop ("Performance gripsokken voor voetbal, tennis, padel en rugby"); actiekoppen voortaan als H2
+- [x] P1 · Na het einde van Black Friday de homepage-H1 terugzetten naar een zoekwoordkop ("Performance gripsokken voor voetbal, tennis, padel en rugby"); actiekoppen voortaan als H2
 - [ ] P2 · Productfoto's van de 2.0-productpagina uit de thema-assets naar Shopify Bestanden zetten en laden met image_url en srcset (PageSpeed: 429 KB besparing, LCP 6,4 s)
 - [ ] P2 · Actie-hero's een vaste minimale hoogte geven zodat de homepage niet verspringt (CLS 0,449 door `.pdh__copy`)
 - [ ] P2 · Engelse vertaling invullen voor `/en/blogs/hi-grip/welke-maat-gripsokken`, `/en/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen` en `/en/pages/early-access-bedankt` (nu Nederlandse titel)

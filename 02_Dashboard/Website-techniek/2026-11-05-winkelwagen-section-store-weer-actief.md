@@ -33,7 +33,7 @@ Daarmee is de winkelwagenwinst uit [[2026-11-03-snelheid-werkthema-02]] weer weg
 - [ ] P1 · Eigen lade staat sinds 6-11 live: eerste toevoeging aan een lege wagen op een echte telefoon nakijken (duur overgang "leeg" naar gevuld)
 - [ ] P3 · Codes die niet samengaan met de pakketkorting (zoals TENNIS20) vervangen die korting; op een 5-pack zou 20% op €89,75 uitkomen op €71,80, duurder dan de pakketprijs van €69,95 (berekend, niet getest)
 - [ ] P2 · Besluit: knoppen in de lade volt laten of naar wit op zwart (merkregel CTA); één variabele in hi-cart.css
-- [ ] P3 · Pagina /cart: kop "Cart" naar Nederlands; prijs staat dubbel in de regel (onder de titel en rechts)
+- [x] P3 · Pagina /cart: kop "Cart" naar Nederlands; prijs staat dubbel in de regel (onder de titel en rechts)
 - [ ] P3 · Cookiebanner: knoppen Accepteren en Afwijzen zijn volt gevuld
 
 ## Bevindingen

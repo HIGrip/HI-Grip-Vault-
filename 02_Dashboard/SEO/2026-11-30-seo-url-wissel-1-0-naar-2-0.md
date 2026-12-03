@@ -38,7 +38,7 @@ Conclusie: ja. Geef 2.0 de versieloze URL `/products/performance-gripsokken`, ve
 - [x] P1 · Nagaan of bundel-app en Verdubbel-actie (gratis-actiepaar-performance-gripsokken) op handle of op product-ID werken
 - [ ] P1 · Live ads op /products/performance-gripsokken?ad= laten toetsen door de Ads Agent: mogen ze na de wissel op 2.0 landen
 - [ ] P2 · Search Console Links-export maken voor hi-grip-gripsokken-1, hi-grip-gripsokken en performance-gripsokken
-- [ ] P2 · Nagaan waar /products/performance-grip-socks-2-0-zwart heen stuurt
+- [x] P2 · Nagaan waar /products/performance-grip-socks-2-0-zwart heen stuurt
 - [ ] P3 · Ongebruikt snippet product-schema.liquid met standaard-aggregateRating verwijderen in het werkthema
 
 ## Bevindingen

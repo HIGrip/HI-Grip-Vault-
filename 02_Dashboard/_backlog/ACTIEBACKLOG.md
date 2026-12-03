@@ -5,8 +5,8 @@
 **Dit is het enige bestand dat je dagelijks hoeft te openen.**
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
-Laatst bijgewerkt: 2 december 2026 (actiecontrole)
-Open: 40 · Afgerond: 20
+Laatst bijgewerkt: 3 december 2026 (actiecontrole)
+Open: 39 · Afgerond: 20 (1 afgevinkt, wordt zondag verplaatst naar AFGEROND.md)
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
 
@@ -183,7 +183,8 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Wat:** SERP-titel en meta description herschrijven zodat ze de zoekintentie dekken (waarschijnlijk een sportkeuze-/overzichtspagina); nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft.
 **Gevonden op:** 30 september 2026 (Search Console & rankings)
 
-### [ ] 22. [search-console] Titel/meta van de blog "waarom HÏ Grip gripsokken" herschrijven (nieuw 8 okt 2026)
+### [x] 22. [search-console] Titel/meta van de blog "waarom HÏ Grip gripsokken" herschrijven (nieuw 8 okt 2026)
+**Bevestigd:** 3 december 2026 door actiecontrole — 301-redirect naar /blogs/hi-grip/wat-zijn-gripsokken; eindpagina heeft titel "HÏ Grip | Wat zijn gripsokken? Waarom gripsokken dragen?" en een meta description.
 **Waarom:** Search Console-meting (routine "Search Console & rankings", derde run): de pagina rankt op gemiddelde positie 7,2 over 28 dagen, met 189 vertoningen en maar 1,06% CTR.
 **Waar:** `/blogs/hi-grip/waarom-hi-grip-gripsokken` — titel en meta description via Shopify admin
 **Wat:** SERP-titel en meta description herschrijven zodat ze de zoekintentie dekken; nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft.

@@ -5153,6 +5153,12 @@
   "wat_claude_doet": "de cookiebanner-overlap onderzoeken en een compactere versie voorbereiden in het testthema",
   "wat_jij_doet": "controleren en goedkeuren vóór livegang"
  },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#490a76f1": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een mens bevestigt dit zelf in Meta Events Manager"
+ },
  "2026-12-01-meta-rugby-voetbal-na-performance-days#76e3cfd0": {
   "beoordeeld": "2026-12-02",
   "claude": "ja",
@@ -5171,6 +5177,18 @@
   "wat_claude_doet": "analyse en voorstel over x2/Verdubbel vastleggen",
   "wat_jij_doet": "het besluit nemen en uitvoeren"
  },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#9e3db622": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een mens zoekt dit zelf uit in Meta Ads Manager"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#cd5e733f": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Timo verwijdert de sleutel zelf van het lokale apparaat"
+ },
  "2026-12-01-meta-rugby-voetbal-na-performance-days#ef31b3ee": {
   "beoordeeld": "2026-12-02",
   "claude": "nee",
@@ -5182,6 +5200,12 @@
   "claude": "deels",
   "wat_claude_doet": "signaleren wanneer een eindtijd niet gelijk staat en een voorstel geven",
   "wat_jij_doet": "de eindtijd aanpassen in Ads Manager"
+ },
+ "2026-12-01-meta-rugby-voetbal-na-performance-days#f76c9b66": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een mens bekijkt dit zelf in Meta Events Manager"
  },
  "2026-12-01-seo-blauwdruk-productpaginas#03ebb6d2": {
   "beoordeeld": "2026-12-02",
@@ -5278,6 +5302,282 @@
   "claude": "nee",
   "wat_claude_doet": "niets",
   "wat_jij_doet": "sporters navragen en totalen vastleggen"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#0bb9ffa3": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptroutine voor de Ads-wachter (alleen-lezen drempels)",
+  "wat_jij_doet": "de drempelwaarden vaststellen en goedkeuren"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#19643c6c": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een mens checkt dit in Gmail/Moneybird (geen toegang voor Claude)"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#1ae8c7f3": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#1c7ffdc0": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concept-workflow/scriptaanpassing in de vault",
+  "wat_jij_doet": "GitHub Actions/secrets instellen en de repo privé zetten (buiten Claude's toegang)"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#261d624e": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptroutine voor het labelen/koppelen van footage",
+  "wat_jij_doet": "Drive-koppeling en goedkeuring"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#29ffb3ee": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#2d800917": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist bij de appkeuze"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#4727c3e9": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptroutineprompt (indeling + antwoordconcepten)",
+  "wat_jij_doet": "de routine aanmaken op info@; Gmail-concepten laten versturen blijft mensenwerk"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#4952a657": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist en voert de regel in"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#5af3a7fc": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptroutine voor B2B-mailconcepten (zodra het B2B-besluit er is)",
+  "wat_jij_doet": "het onderliggende B2B-besluit nemen en de concepten laten versturen"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#8713f4cf": {
+  "beoordeeld": "2026-12-03",
+  "claude": "ja",
+  "wat_claude_doet": "de voorraad-/verzendwacht-logica als toevoeging aan acties.py (concept in de vault)",
+  "wat_jij_doet": "beoordelen en goedkeuren"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#a019c045": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist of de Uitvoerder dit zelf mag toepassen"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#a8fdf0cf": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een mens maakt de geplande cloudroutine aan op info@ (buiten Claude's bereik binnen een sessie)"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#c1c74558": {
+  "beoordeeld": "2026-12-03",
+  "claude": "ja",
+  "wat_claude_doet": "een concept voor automatische effectmeting na 14/28 dagen in de routines",
+  "wat_jij_doet": "beoordelen en in productie nemen"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#e5b668e7": {
+  "beoordeeld": "2026-12-03",
+  "claude": "ja",
+  "wat_claude_doet": "een Routinewachter-concept (vault-script) dat per routine het geheugen controleert",
+  "wat_jij_doet": "beoordelen en in productie nemen"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#e91a2ebd": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars/Team beslist over de werkwijze"
+ },
+ "2026-12-02-automatiseringsplan-handwerk#f2da43dd": {
+  "beoordeeld": "2026-12-03",
+  "claude": "ja",
+  "wat_claude_doet": "het testorders-veld toevoegen aan _data/instellingen.json",
+  "wat_jij_doet": "beoordelen"
+ },
+ "2026-12-02-funnel-90-dagen-tegen-benchmark#187bdb24": {
+  "beoordeeld": "2026-12-03",
+  "claude": "ja",
+  "wat_claude_doet": "de wekelijkse INP-meting via Shopify web_performance, bijgehouden in de actiecontrole",
+  "wat_jij_doet": "niets, is monitoring"
+ },
+ "2026-12-02-funnel-90-dagen-tegen-benchmark#4feaea79": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een mens stelt het datafilter zelf in GA4 in (het analytics-script is geblokkeerd)"
+ },
+ "2026-12-02-funnel-90-dagen-tegen-benchmark#5b89b73c": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "de meting zodra het analytics-script weer werkt",
+  "wat_jij_doet": "besluiten op basis van de uitkomst"
+ },
+ "2026-12-02-funnel-90-dagen-tegen-benchmark#6fe118c0": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een analyse per advertentie via de Ads Agent (alleen-lezen Meta Ads)",
+  "wat_jij_doet": "advertenties met lage aankomst stopzetten in Ads Manager"
+ },
+ "2026-12-02-funnel-90-dagen-tegen-benchmark#f0bb065a": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist en past het budget aan in Ads Manager"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#2d345c05": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concreet voorstel voor de filterregel/criteria",
+  "wat_jij_doet": "de regel zelf aanmaken of aanpassen in Gmail"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#32541279": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concreet voorstel voor de filterregel/criteria",
+  "wat_jij_doet": "de regel zelf aanmaken of aanpassen in Gmail"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#3a993ff7": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concreet voorstel voor de filterregel/criteria",
+  "wat_jij_doet": "de regel zelf aanmaken of aanpassen in Gmail"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#7569bc16": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concreet voorstel voor de filterregel/criteria",
+  "wat_jij_doet": "de regel zelf aanmaken of aanpassen in Gmail"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#839f8fdf": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concreet voorstel voor de filterregel/criteria",
+  "wat_jij_doet": "de regel zelf aanmaken of aanpassen in Gmail"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#97c696fc": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "een mens checkt de Gmail-inbox en Shopify-order (klantgegevens, AVG)"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#a4843c1a": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concreet voorstel voor de filterregel/criteria",
+  "wat_jij_doet": "de regel zelf aanmaken of aanpassen in Gmail"
+ },
+ "2026-12-02-mailregels-info-kritisch-gecontroleerd#efd6b600": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een concreet voorstel voor de filterregel/criteria",
+  "wat_jij_doet": "de regel zelf aanmaken of aanpassen in Gmail"
+ },
+ "2026-12-02-meta-ads-winnaars-en-video-opzet#2db81a64": {
+  "beoordeeld": "2026-12-03",
+  "claude": "ja",
+  "wat_claude_doet": "de landingspagina's per advertentieconcept in het testthema",
+  "wat_jij_doet": "beoordelen, live zetten en koppelen aan de advertenties"
+ },
+ "2026-12-02-meta-ads-winnaars-en-video-opzet#8a5177cc": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een script/storyboard per concept (9-15 sec 9:16 + 4:5-versie)",
+  "wat_jij_doet": "de daadwerkelijke opname en edit"
+ },
+ "2026-12-02-meta-ads-winnaars-en-video-opzet#ab4e3e61": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist welke drie concepten naar fase 1 gaan"
+ },
+ "2026-12-02-meta-ads-winnaars-en-video-opzet#adf3d7be": {
+  "beoordeeld": "2026-12-03",
+  "claude": "ja",
+  "wat_claude_doet": "het hook rate/hold rate/CTR/winkelwagens-rapport na 7 dagen via de Ads Agent (alleen-lezen Meta Ads)",
+  "wat_jij_doet": "het rapport beoordelen en besluiten over opschalen/stoppen"
+ },
+ "2026-12-02-meta-ads-winnaars-en-video-opzet#d21aab77": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars of Timo noteert dit zelf in Ads Manager"
+ },
+ "2026-12-02-organische-videos-als-ad#35ff90c1": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars vraagt zelf toestemming aan de maker/Bram Krikke"
+ },
+ "2026-12-02-organische-videos-als-ad#3cc7a25e": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptbericht voor toestemming aan Nathan Rutjes, Mike Hansen en Vikas Meijer",
+  "wat_jij_doet": "het bericht zelf versturen en de toestemming vastleggen"
+ },
+ "2026-12-02-organische-videos-als-ad#5deec308": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars of Timo vernieuwt het Buffer-token zelf in het Buffer-account"
+ },
+ "2026-12-02-organische-videos-als-ad#6d433ee1": {
+  "beoordeeld": "2026-12-03",
+  "claude": "deels",
+  "wat_claude_doet": "een nieuw storyboard/script voor het POV-format met eigen beeld",
+  "wat_jij_doet": "de daadwerkelijke opname en edit"
+ },
+ "2026-12-02-organische-videos-als-ad#7af62a24": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist of de video wordt ingekort; daarna kan Design een concept-cut maken"
+ },
+ "2026-12-02-vault-review-onderhoudsbeurt#2277dd31": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist de timing; is een afwachten-besluit"
+ },
+ "2026-12-02-vault-review-onderhoudsbeurt#261441b1": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "het werk gebeurt buiten deze vault (Hermes-beheer), buiten Claude's bereik"
+ },
+ "2026-12-02-vault-review-onderhoudsbeurt#8a14487c": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist wie de bijdrage levert"
+ },
+ "2026-12-02-vault-review-onderhoudsbeurt#8a957232": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars kiest eerst: splitsen of alleen vervallen regels archiveren"
+ },
+ "2026-12-02-vault-review-onderhoudsbeurt#c88df2f8": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars beslist of het onderzoek permanent blijft"
+ },
+ "2026-12-02-vault-review-onderhoudsbeurt#f6d1f807": {
+  "beoordeeld": "2026-12-03",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lars keurt de verwijderkandidaten goed of af"
  },
  "backlog#01dc4258": {
   "beoordeeld": "2026-09-26",

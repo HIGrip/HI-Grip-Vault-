@@ -38,7 +38,7 @@ Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/page
 ## Ad 6 · Bestel voor je team (echte shootfoto) · status: concept
 - Foto: eigen shoot, avondtraining op kunstgras, twee spelers in witte HÏ Grip-sokken (aangeleverd door Lars 3-12-2026) → `bron/ad6_foto_training_nacht.jpg`. Uitsnede ingezoomd op benen en sokken, hoofden buiten beeld.
 - Psychologie: twee spelers, dezelfde sokken (sociale norm, eenheid); echte foto (Bouwboek wet 2, D1); één idee, de tekst zegt alleen hoe.
-- Tekst: Bestel voor je team. / Vanaf 5 paar, €13,95 per paar. Altijd gratis verzonden. (feiten Teamorder, live 30-11 en 3-12-2026; vóór livegang opnieuw checken)
+- Tekst bovenin (onderin komt de Meta-balk met "Nu kopen", besluit Lars 3-12-2026): Bestel voor je team. / Vanaf 5 paar, €13,95 per paar. Altijd gratis verzonden. (feiten Teamorder, live 30-11 en 3-12-2026; vóór livegang opnieuw checken)
 - Let op: Robey-, Nike- en Derbystar-logo's zichtbaar; toestemming van de spelers voor betaald gebruik nog bevestigen.
 - PNG: `png/teamorder_ad6_team_4x5.png` (bron `html/ad6_team.html`).
 

@@ -25,7 +25,8 @@ Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/page
 - Psychologie: het echte paar sokken op het bord is het onverwachte object (scrollstop) en laat in één blik zien wat het is; de rode pijl koppelt de regel aan het product; de omcirkelde prijs zegt hoe. Sociale norm en eenheid zitten in de kop.
 - Bordtekst (Poppins als stift, multiply): Iedereen dezelfde gripsokken. (zwart) · rode pijl naar de sokken · Als team bij HÏ Grip · vanaf €13,95 per paar (bedrag rood omcirkeld). Geen tekst onder het bord.
 - v2 (feedback Lars: sokken klopten niet, iets uitzoomen): opnieuw gegenereerd met de echte productfoto `bron/ref_sok_wit.png` als referentie (geribbeld, beeldmerk, zwarte driehoekgrip) en meer tegelwand en bank rond het bord → `bron/ad5_bord_basis_v2.png`. Strepen van een ander merk op de jas aan de kapstok weggeretoucheerd → `bron/ad5_bord_basis_v2_retouche.png`.
-- Let op: de kleine tekst op de sok (HÏ GRIP op de boord, op de zool) is door de AI vervormd; in de realistische versie de echte sok gebruiken.
+- v3 (feedback Lars: sokken nog niet echt): AI-sokken weggehaald en het bord ter plekke opgevuld (`bron/ad5_bord_leeg.png`); daarop twee keer de echte productfoto `bron/ref_sok_wit.png` geplaatst, licht gedraaid, met magneet en slagschaduw → `bron/ad5_bord_basis_v3_echtesok.png`.
+- Let op: de productfoto is een staande studio-opname, dus de sokken hangen niet echt (geen zwaartekracht in de stof). Voor de realistische versie: echte sokken aan een bord fotograferen.
 - PNG: `png/teamorder_ad5_bord_4x5.png` (bron `html/ad5_bord.html`).
 
 ## Ad 6 · Trainer tekent het aanbod (F2, getekend) · status: concept

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Teamorder ad 3 · Groepsapp (WhatsApp-look)</title>
+<style>
+@font-face { font-family: Poppins; font-weight: 400; src: url(../../Meta-batch-2026-11/fonts/Poppins-Regular.ttf); }
+@font-face { font-family: Poppins; font-weight: 500; src: url(../../Meta-batch-2026-11/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: Poppins; font-weight: 600; src: url(../../Meta-batch-2026-11/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
+
+/* formaat via ?f=916 (1080x1920), standaard 4:5 (1080x1350). Donkere modus van een groepsapp. */
+:root { --h: 1350px; --fs: 29px; --pad: 0px; --foto: 330px; }
+.f916 { --h: 1920px; --fs: 31px; --pad: 150px; --foto: 470px; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: var(--h); overflow: hidden; background: #0B141A; }
+body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; color: #E9EDEF; }
+.scherm { position: relative; width: 1080px; height: var(--h); overflow: hidden;
+  background: #0B141A radial-gradient(circle at 20% 30%, rgba(255,255,255,.018) 0 2px, transparent 3px) 0 0 / 46px 46px; }
+
+/* kopbalk van de groep */
+.kop { position: absolute; left: 0; right: 0; top: var(--pad); height: 132px; background: #1F2C34;
+  display: flex; align-items: center; gap: 22px; padding: 0 40px 0 34px; }
+.f916 .kop { top: 0; height: calc(132px + var(--pad)); padding-top: var(--pad); }
+.terug { width: 22px; height: 22px; border-left: 4px solid #AEBAC1; border-bottom: 4px solid #AEBAC1; transform: rotate(45deg); margin-right: 4px; }
+.groep { width: 84px; height: 84px; border-radius: 50%; background: #F2F2F2; display: grid; place-items: center; overflow: hidden; }
+.groep img { width: 56px; }
+.titel { flex: 1; }
+.titel b { display: block; font: 600 34px/1.2 Poppins; color: #E9EDEF; }
+.titel span { display: block; font: 400 24px/1.3 Poppins; color: #8696A0; }
+
+/* berichten */
+.chat { position: absolute; left: 0; right: 0; top: calc(var(--pad) + 132px); padding: 26px 34px 0; display: flex; flex-direction: column; gap: 8px; }
+.dag { align-self: center; margin: 4px 0 14px; padding: 8px 22px; border-radius: 14px; background: #182229; color: #8696A0; font: 500 23px/1 Poppins; }
+.b { position: relative; max-width: 800px; padding: 12px 20px 12px 24px; border-radius: 18px; font: 400 var(--fs)/1.36 Poppins; }
+.b .wie { display: block; font: 600 calc(var(--fs) * .86)/1.3 Poppins; margin-bottom: 2px; }
+.b .tijd { float: right; margin: 14px 0 -10px 18px; font: 400 20px/1 Poppins; color: rgba(233,237,239,.6); white-space: nowrap; }
+.b .vink { color: #53BDEB; letter-spacing: -6px; margin-left: 6px; font-weight: 600; }
+.in { align-self: flex-start; background: #1F2C34; }
+.uit { align-self: flex-end; background: #005C4B; }
+.staart.in { border-top-left-radius: 0; }
+.staart.in::before { content: ""; position: absolute; left: -14px; top: 0; border: 0 solid transparent; border-width: 0 14px 18px 0; border-right-color: #1F2C34; }
+.staart.uit { border-top-right-radius: 0; }
+.staart.uit::before { content: ""; position: absolute; right: -14px; top: 0; border: 0 solid transparent; border-width: 0 0 18px 14px; border-left-color: #005C4B; }
+.nieuw { margin-top: 10px; }
+.b strong { font-weight: 700; }
+
+/* fotobericht: eigen shoot RC Eemland */
+.fotobericht { padding: 8px; }
+.fotobericht .img { width: 600px; height: var(--foto); border-radius: 12px; background: url(../bron/ad2_foto_2244.jpg) 40% 60% / cover no-repeat; }
+.fotobericht .tijd { position: absolute; right: 22px; bottom: 18px; margin: 0; float: none; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+
+.daan { color: #53BDEB; } .rik { color: #FC9775; } .mo { color: #A5B337; }
+</style>
+</head>
+<body>
+<div class="scherm">
+  <div class="kop">
+    <div class="terug"></div>
+    <div class="groep"><img src="../bron/logo_mark_zwart.png" alt=""></div>
+    <div class="titel"><b>Heren 1</b><span>Daan, Mo, Rik, Jij</span></div>
+  </div>
+  <div class="chat">
+    <div class="dag">Vandaag</div>
+    <div class="b in staart"><span class="wie daan">Daan</span>Mijn gripsokken zijn op. Heeft iemand nog een paar over?<span class="tijd">20:41</span></div>
+    <div class="b in staart nieuw"><span class="wie rik">Rik</span>Ik glij ook weg in mijn schoenen<span class="tijd">20:42</span></div>
+    <div class="b in staart nieuw"><span class="wie mo">Mo</span>Zullen we gewoon allemaal dezelfde bestellen?<span class="tijd">20:42</span></div>
+    <div class="b uit staart fotobericht nieuw"><div class="img"></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
+    <div class="b uit">Geregeld. HÏ Grip doet teamorders vanaf 5&nbsp;paar. Dan betaal je <strong>€13,95 per paar</strong>, iedereen in zijn eigen maat.<span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
+    <div class="b uit">Gratis verzonden, binnen 1&nbsp;werkdag. Zet je maat en kleur erachter<span class="tijd">20:45 <span class="vink">✓✓</span></span></div>
+    <div class="b in staart nieuw"><span class="wie daan">Daan</span>44, wit<span class="tijd">20:45</span></div>
+    <div class="b in staart nieuw"><span class="wie rik">Rik</span>41, zwart. Eindelijk<span class="tijd">20:46</span></div>
+  </div>
+</div>
+<script>if (location.search.includes('f=916')) document.body.classList.add('f916');</script>
+</body>
+</html>

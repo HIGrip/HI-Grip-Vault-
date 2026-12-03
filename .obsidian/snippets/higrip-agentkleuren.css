@@ -1,15 +1,15 @@
-/* HÏ Grip — één kleur per agent/map, geen grijs (Lars, 3-12-2026). Zelfde kleuren als Grafiek > Groepen; pas beide aan. */
+/* HÏ Grip — één kleur per agent/map, geen grijs (Lars, 3-12-2026; gedempt + donkere achtergrond 3-12-2026). Zelfde kleuren als Grafiek > Groepen; pas beide aan. */
 body {
-  --hg-brand: #CCFF00;  /* 00_Brand_Core */
-  --hg-infra: #2DC653;  /* 01_Agent_Infrastructuur */
-  --hg-dashboard: #2EC4B6;  /* 02_Dashboard */
-  --hg-denzel: #FFB000;  /* 03_Denzel */
-  --hg-social: #FF4D8D;  /* 04_Social_Agent */
-  --hg-partner: #B5651D;  /* 05_Partnership_Agent */
-  --hg-website: #3A86FF;  /* 06_Website_Agent */
-  --hg-design: #9B5DE5;  /* 07_Design_Agent */
-  --hg-ops: #FF7A00;  /* 08_Operations_Agent */
-  --hg-ads: #E63946;  /* 09_Ads_Agent */
+  --hg-brand: #A3B84A;  /* 00_Brand_Core */
+  --hg-infra: #4F9E66;  /* 01_Agent_Infrastructuur */
+  --hg-dashboard: #4A9E96;  /* 02_Dashboard */
+  --hg-denzel: #C9A040;  /* 03_Denzel */
+  --hg-social: #C46A88;  /* 04_Social_Agent */
+  --hg-partner: #A0714A;  /* 05_Partnership_Agent */
+  --hg-website: #5F86C4;  /* 06_Website_Agent */
+  --hg-design: #8A70B8;  /* 07_Design_Agent */
+  --hg-ops: #C7834A;  /* 08_Operations_Agent */
+  --hg-ads: #B85A60;  /* 09_Ads_Agent */
 }
 
 /* Mappen en bestanden in de kleur van hun agent */
@@ -38,4 +38,22 @@ body {
   font-weight: 700;
   border-left: 3px solid currentColor;
   padding-left: 6px;
+}
+
+/* Donkerdere achtergrond en zachter contrast (Lars, 3-12-2026) */
+.theme-dark {
+  --background-primary: #141414;
+  --background-primary-alt: #101010;
+  --background-secondary: #0e0e0e;
+  --background-secondary-alt: #0b0b0b;
+  --background-modifier-border: #262626;
+  --titlebar-background: #0b0b0b;
+  --titlebar-background-focused: #101010;
+  --text-normal: #cfcfcf;
+  --text-muted: #8e8e8e;
+  --text-faint: #5e5e5e;
+  --interactive-accent: #7f9440;
+  --text-accent: #9fb35a;
+  --graph-node: #8e8e8e;
+  --graph-line: #2a2a2a;
 }

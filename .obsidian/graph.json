@@ -11,84 +11,84 @@
       "query": "file:\"Home\"",
       "color": {
         "a": 1,
-        "rgb": 16777215
+        "rgb": 12105912
       }
     },
     {
       "query": "path:\"00_Brand_Core\"",
       "color": {
         "a": 1,
-        "rgb": 13434624
+        "rgb": 10729546
       }
     },
     {
       "query": "path:\"01_Agent_Infrastructuur\"",
       "color": {
         "a": 1,
-        "rgb": 2999891
+        "rgb": 5217894
       }
     },
     {
       "query": "path:\"02_Dashboard\"",
       "color": {
         "a": 1,
-        "rgb": 3065014
+        "rgb": 4890262
       }
     },
     {
       "query": "path:\"03_Denzel\"",
       "color": {
         "a": 1,
-        "rgb": 16756736
+        "rgb": 13213760
       }
     },
     {
       "query": "path:\"04_Social_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 16731533
+        "rgb": 12872328
       }
     },
     {
       "query": "path:\"05_Partnership_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 11887901
+        "rgb": 10514762
       }
     },
     {
       "query": "path:\"06_Website_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 3835647
+        "rgb": 6260420
       }
     },
     {
       "query": "path:\"07_Design_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 10182117
+        "rgb": 9072824
       }
     },
     {
       "query": "path:\"08_Operations_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 16742912
+        "rgb": 13075274
       }
     },
     {
       "query": "path:\"09_Ads_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 15087942
+        "rgb": 12081760
       }
     },
     {
       "query": "-path:\"00_Brand_Core\" -path:\"01_Agent_Infrastructuur\" -path:\"02_Dashboard\" -path:\"03_Denzel\" -path:\"04_Social_Agent\" -path:\"05_Partnership_Agent\" -path:\"06_Website_Agent\" -path:\"07_Design_Agent\" -path:\"08_Operations_Agent\" -path:\"09_Ads_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 16777215
+        "rgb": 12105912
       }
     }
   ],

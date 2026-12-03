@@ -2,5 +2,6 @@
   "showRibbon": true,
   "enabledCssSnippets": [
     "higrip-agentkleuren"
-  ]
+  ],
+  "theme": "obsidian"
 }

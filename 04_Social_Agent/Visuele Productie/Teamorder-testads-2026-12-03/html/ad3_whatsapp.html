@@ -10,8 +10,8 @@
 @font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
 
 /* formaat via ?f=916 (1080x1920), standaard 4:5 (1080x1350). Donkere modus van een groepsapp. */
-:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 230px; }
-.f916 { --h: 1920px; --fs: 31px; --pad: 150px; --foto: 470px; }
+:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 250px; --fw: 300px; }
+.f916 { --h: 1920px; --fs: 30px; --pad: 150px; --foto: 400px; --fw: 480px; }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: var(--h); overflow: hidden; background: #0B141A; }
@@ -46,10 +46,22 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; co
 .nieuw { margin-top: 10px; }
 .b strong { font-weight: 700; }
 
-/* fotobericht: eigen shoot RC Eemland */
-.fotobericht { padding: 8px; }
-.fotobericht .img { width: 600px; height: var(--foto); border-radius: 12px; background: url(../bron/ad2_foto_2244.jpg) 40% 60% / cover no-repeat; }
-.fotobericht .tijd { position: absolute; right: 22px; bottom: 18px; margin: 0; float: none; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+/* fotobericht: screenshot winkelwagen higrip.nl/pages/teamorder (10 paar, live 3-12-2026) */
+.fotobericht { padding: 8px 8px 34px; }
+body:not(.f916) .dag { display: none; }
+.fotobericht .img { width: var(--fw); height: var(--foto); border-radius: 12px; background: #111 url(../bron/ad3_site_winkelwagen.png) center / contain no-repeat; }
+/* linkbericht met preview (zoals WhatsApp een link toont) */
+.linkbericht { padding: 8px 8px 12px; max-width: 760px; }
+.preview { display: flex; background: #025144; border-radius: 12px; overflow: hidden; }
+.thumb { width: 128px; flex: none; background: #F2F2F2; display: grid; place-items: center; }
+.thumb img { width: 72px; }
+.ptekst { padding: 14px 18px; }
+.ptekst b { display: block; font: 600 calc(var(--fs) * .9)/1.25 Poppins; color: #E9EDEF; }
+.ptekst span { display: block; margin-top: 2px; font: 400 calc(var(--fs) * .76)/1.3 Poppins; color: rgba(233,237,239,.72); }
+.ptekst i { display: block; margin-top: 4px; font: 400 calc(var(--fs) * .72)/1.2 Poppins; font-style: normal; color: rgba(233,237,239,.55); }
+.ltekst { padding: 10px 14px 0 16px; }
+.ltekst a { color: #53BDEB; text-decoration: underline; }
+.fotobericht .tijd { position: absolute; right: 18px; bottom: 9px; margin: 0; float: none; }
 
 .daan { color: #53BDEB; } .rik { color: #FC9775; } .mo { color: #A5B337; }
 </style>
@@ -59,18 +71,17 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; co
   <div class="kop">
     <div class="terug"></div>
     <div class="groep"><img src="../bron/logo_mark_zwart.png" alt=""></div>
-    <div class="titel"><b>Heren 1</b><span>Daan, Mo, Rik, Jij</span></div>
+    <div class="titel"><b>Heren 1</b><span>Bram, Luuk, Sem, Jij</span></div>
   </div>
   <div class="chat">
     <div class="dag">Vandaag</div>
-    <div class="b in staart"><span class="wie daan">Daan</span>Mijn gripsokken zijn op. Heeft iemand nog een paar over?<span class="tijd">20:41</span></div>
-    <div class="b in staart nieuw"><span class="wie rik">Rik</span>Ik glij ook weg in mijn schoenen<span class="tijd">20:42</span></div>
-    <div class="b in staart nieuw"><span class="wie mo">Mo</span>Zullen we gewoon allemaal dezelfde bestellen?<span class="tijd">20:42</span></div>
+    <div class="b in staart"><span class="wie daan">Sem</span>Mijn gripsokken zijn op. Heeft iemand nog een paar over?<span class="tijd">20:41</span></div>
+    <div class="b in staart nieuw"><span class="wie rik">Luuk</span>Ik glij ook weg in mijn schoenen<span class="tijd">20:42</span></div>
+    <div class="b in staart nieuw"><span class="wie mo">Bram</span>Zullen we gewoon allemaal dezelfde bestellen?<span class="tijd">20:42</span></div>
     <div class="b uit staart fotobericht nieuw"><div class="img"></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
-    <div class="b uit">Geregeld. HÏ Grip doet teamorders vanaf 5&nbsp;paar. Dan betaal je <strong>€13,95 per paar</strong>, iedereen in zijn eigen maat.<span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
-    <div class="b uit">Gratis verzonden, binnen 1&nbsp;werkdag. Zet je maat en kleur erachter<span class="tijd">20:45 <span class="vink">✓✓</span></span></div>
-    <div class="b in staart nieuw"><span class="wie daan">Daan</span>44, wit<span class="tijd">20:45</span></div>
-    <div class="b in staart nieuw"><span class="wie rik">Rik</span>41, zwart. Eindelijk<span class="tijd">20:46</span></div>
+    <div class="b uit linkbericht"><div class="preview"><div class="thumb"><img src="../bron/logo_mark_zwart.png" alt=""></div><div class="ptekst"><b>Teamorder · HÏ Grip</b><span>Gripsokken voor jouw team. Vanaf 5 paar teamkorting.</span><i>higrip.nl</i></div></div><div class="ltekst">Met z'n tienen scheelt het €42. Gratis verzonden binnen 1&nbsp;werkdag. Zet je maat erachter<br><a>higrip.nl/pages/teamorder</a></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
+    <div class="b in staart nieuw"><span class="wie daan">Sem</span>44, wit<span class="tijd">20:45</span></div>
+    <div class="b in staart nieuw"><span class="wie rik">Luuk</span>41, zwart. Eindelijk<span class="tijd">20:46</span></div>
   </div>
 </div>
 <script>if (location.search.includes('f=916')) document.body.classList.add('f916');</script>

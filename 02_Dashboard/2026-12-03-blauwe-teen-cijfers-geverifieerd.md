@@ -41,6 +41,12 @@ Bloed onder de nagel door een klap of door vaak veel druk, bijvoorbeeld door te 
 ### Helpen gripsokken tegen blauwe tenen? Deels, en niet bewezen voor de teen zelf
 Op verzoek van Tigo nagegaan. Een blauwe teen komt door druk: bij afremmen schuift de voet naar voren en tikt de teen tegen de neus van de schoen. Apps e.a. (J Sports Sci, 2022) zagen met 3D-motion capture dat gripsokken het schuiven van de voet in de schoen tijdens afremmen verminderden, vooral bij scherpe draaien en vooral bij de voorvoet. Friedl e.a. (Footwear Science, 2023, 12 recreatieve voetballers) vonden géén significante afname van het schuiven in de schoen. Geen enkele studie heeft gemeten of gripsokken minder blauwe tenen geven. Conclusie: we mogen zeggen dat een gripsok je voet stiller in je schoen helpt houden en dat het onderzoek daarover gemengd is; we mogen niet zeggen dat een gripsok blauwe tenen voorkomt. Beide studies zijn klein, dus geen cijfers ervan in beeld. Zo staat het nu in de explainer (Buffer `BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB`, derde versie).
 
+### Omgegooid naar een top 5 (op verzoek van Tigo)
+De video wordt `TOP 5 PROBLEMEN DIE ELKE SPORTER KENT | REEL | 18 FEB`, met het merkverhaal als afsluiter. Extra cijfers, zelf gelezen en uit grote groepen:
+- **Schimmel:** Achilles Project (Mycoses, 2003), 70.497 patiënten bij huisarts of dermatoloog in 16 landen: 57% had minstens één voetaandoening, 34,9% een schimmel aan voet of teennagel. Sporten hing samen met meer voetaandoeningen en schimmel (Achilles-sportanalyse, 2001). Let op: patiënten, niet de hele bevolking.
+- **Blaren:** Damoisy e.a. (J Sports Med Phys Fitness, 2023), 533 traillopers: 29% had na de wedstrijd een blaar. Geen enkele preventiemethode, ook "anti-blaarsokken", beschermde zo goed als een kortere afstand. Let op: traillopers, niet voetballers.
+- Ook gevonden maar niet gebruikt: profvoetballers van een Bundesligaclub hadden vaker voetschimmel (36,9%) dan leeftijdsgenoten (3,2%), maar dat zijn 84 spelers.
+
 ### Niet als cijfer gebruiken (te kleine groep)
 - Pérez Pico e.a. (Healthcare, 2025): 11 van 70 sporters had een blauwe nagel, 10 van die 11 deden een landsport. Te klein en niet per sport uitgesplitst.
 - Song e.a. (Sci Rep, 2024): 10 recreatieve hardlopers. Na 10 km werd de voet smaller en warmer en veranderde de ruimte tussen grote teen en schoenneus per stap. Bruikbaar als uitleg van het mechanisme, niet als cijfer.
@@ -59,6 +65,11 @@ Zelf gelezen (samenvatting op PubMed of de pagina zelf), 3-12-2026:
 - https://www.thuisarts.nl/blauwe-nagel/ik-heb-blauwe-nagel
 - https://pubmed.ncbi.nlm.nih.gov/35648799/ (Apps e.a., 2022, gripsokken en schuiven in de schoen)
 - https://doi.org/10.1080/19424280.2023.2212628 (Friedl e.a., 2023, geen significant minder schuiven)
+- https://pubmed.ncbi.nlm.nih.gov/14641624/ (Achilles Project, 2003)
+- https://pubmed.ncbi.nlm.nih.gov/11730040/ (Achilles, sport, 2001)
+- https://pubmed.ncbi.nlm.nih.gov/37166255/ (Damoisy e.a., 2023, blaren)
+- https://pubmed.ncbi.nlm.nih.gov/29417157/ (Bundesliga, 2018, niet gebruikt)
+- https://www.thuisarts.nl/voetschimmel/ik-heb-voetschimmel
 - https://pubmed.ncbi.nlm.nih.gov/40217994/ (Pérez Pico e.a., 2025, niet als cijfer)
 - https://pubmed.ncbi.nlm.nih.gov/38246957/ (Song e.a., 2024, alleen mechanisme)
 - https://pubmed.ncbi.nlm.nih.gov/38790324/ (Zhu e.a., 2024, alleen mechanisme)

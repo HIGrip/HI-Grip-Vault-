@@ -39,6 +39,9 @@
 
 - 2026-12-03 | **Laat in elke explainer duidelijk zien wat een gripsok wél doet** voor dat probleem, met de bron, en zeg eerlijk wat niet bewezen is (bijvoorbeeld: voet stiller in je schoen, onderzoek gemengd, effect op blauwe tenen niet onderzocht). Geen sokblok als er geen verband is; dan zeg je dat. | Tigo, 3-12-2026, bij de blauwe-teen-explainer
 
+- 2026-12-03 | **Nieuwe vorm voor het tekstvak:** eerst alleen het SCRIPT, de zinnen die de founder zegt, kort en zonder tijdcodes. Daaronder apart het blok PRODUCTIE: hook, tekst op scherm, beeld, setting, sound, afsluiter, nodig, bronnen, planning en [CHECK]. Vervangt de callsheet in tijdcodes van 30-11. | Tigo, 3-12-2026
+- 2026-12-03 | Smaak: video's die herkenbare problemen van sporters met hun schoenen en sokken op een rij zetten en eindigen bij het merkverhaal (sportkleding mag nooit een obstakel zijn, missie: de beweging van iedere sporter versnellen) zijn gewenst. | Tigo gooide de blauwe-teen-explainer om naar TOP 5 PROBLEMEN DIE ELKE SPORTER KENT
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).
@@ -168,3 +171,5 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-12-03 | explainer | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB | open | nieuwe versie met geverifieerde cijfers (Buldt en Menz 2018, NCAA 2009 tot 2015, Thuisarts), Upfront-stijl met cijferkaarten op tafel; 18 FEB is ook vrij en zit verder van de athlete-week (Buffer-ID 6b11387db4e362c1b2bc59fd)
 2026-12-03 | feedback | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB | aanpassen | Tigo: duidelijker maken dat gripsokken hier nuttig zijn, en zeggen als dat niet zo is (Buffer-ID 6b11387db4e362c1b2bc59fd)
 2026-12-03 | explainer | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB | open | derde versie met gripsokblok: voet stiller in je schoen (Apps 2022), ander onderzoek niet (Friedl 2023), effect op blauwe tenen niet onderzocht (Buffer-ID 6b1139d9b587a39cb7a908c8)
+2026-12-03 | feedback | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB | verwijderen | Tigo: concept helemaal omgooien naar een top 5 van herkenbare problemen met sportkleding plus merkverhaal; alle blauwe-teen-versies mogen weg (Buffer-ID's 6b110c22a2f9daba87c8c09d, 6b11387db4e362c1b2bc59fd, 6b1139d9b587a39cb7a908c8)
+2026-12-03 | eigen format | voetbal, rugby, tennis, padel | TOP 5 PROBLEMEN DIE ELKE SPORTER KENT | REEL | 18 FEB | open | top 5 (schimmel, blauwe teen, blaren, pasvorm, voet glijdt) met geverifieerde cijfers uit grote groepen en het merkverhaal als afsluiter; nieuwe vorm met script en productieblok; eerste versie had HI Grip zonder trema en mag weg (6b113d0e901476e0e3f9f987) (Buffer-ID 6b113d24f3d5616da0d195a1)

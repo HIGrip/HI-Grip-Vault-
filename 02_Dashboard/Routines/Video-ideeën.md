@@ -20,7 +20,7 @@ Je bent de Social Agent van HÏ Grip. Elke ochtend zet je **één of twee video-
 ## Explainers over voetproblemen (elke ochtend, sinds 1-12-2026 op verzoek van Tigo)
 - Naast TRENDING, SERIES, CHALLENGES (en LinkedIn) zet je **elke ochtend één explainer over een voetprobleem** in Buffer. Dit gaat vóór een tweede video-idee. Het maximum van twee ideeën per dag blijft: de explainer plus hooguit één ander idee, en dat andere idee alleen als het echt sterk is.
 - Bron: [[Explainers voetproblemen sporters]] (`04_Social_Agent/Visuele Productie/`). Lees de vaste regels en alleen de explainer die je gebruikt. Neem de eerste met status **open**, van boven naar beneden. Sla "wacht op bronnen" over.
-- Neem de tijdcodes over als callsheet en vul titel en datum in. In het tekstvak: DOEL, FUNNEL: TOFU, TYPE: explainer, SPORT, NODIG, Callsheet, de bronregel en de [CHECK]-punten. Houd je aan de vaste regels, vooral: **geen belofte dat een sok blaren, blauwe tenen, schimmel of pijn voorkomt**.
+- Zet de tekst uit het explainerbestand om naar de vorm van stap 5: eerst alleen het SCRIPT (wat de founder zegt), daaronder apart het blok PRODUCTIE (hook, tekst op scherm, beeld, setting, bronnen, [CHECK]-punten). Sinds 3-12-2026 op verzoek van Tigo. Houd je aan de vaste regels, vooral: **geen belofte dat een sok blaren, blauwe tenen, schimmel of pijn voorkomt**.
 - De leerregel "presteren of doorzetten" vul je bij explainers zo in: het DOEL noemt waarom dit probleem je training of wedstrijd raakt. Pas het script er niet voor aan met claims.
 - Tag: PERSOONLIJKE CONTENT. Services: instagram en tiktok.
 - Datum: januari 2027 of later, op een vrije dag, met minstens een week tussen twee explainers. Past de explainer bij een lopende campagne, kies dan die periode.
@@ -94,12 +94,21 @@ NODIG:
 · props en sokken
 · sound (mag voor bedrijfsaccount)
 
-Callsheet
-00:00 - 00:02 = hook: wat er gebeurt, tekst in beeld (max 4 woorden), en welk shot (close shot, van achter, establishing shot, heel dichtbij)
-00:03 - 00:04 = volgende shot: actie, emotie en camerahoek
-… (blokjes van 1 tot 3 seconden, tot het einde)
-00:xx - 00:xx = zwart scherm en tekst of logo
-Lengte: binnen het maximum van het type · Opname: ± 30-60 min · Format: 9:16, reel of story
+SCRIPT (wat de founder zegt)
+Alleen de gesproken zinnen, kort, zin voor zin. Geen tijdcodes, shots of tekst op scherm hier.
+
+---
+PRODUCTIE
+HOOK (0 tot 2 s): wat je ziet en de tekst in beeld (max 4 woorden)
+TEKST OP SCHERM: de kernwoorden per blok, op volgorde
+BEELD: wat er per blok gebeurt (props, actie, shot)
+SETTING: plek, licht, camera
+SOUND: mag voor bedrijfsaccount, of alleen stem
+AFSLUITER: zwart scherm met tekst of logo
+NODIG: wie, props, opnametijd, format (9:16, reel of story)
+BRONNEN: per cijfer de bron met link (zelf gelezen)
+PLANNING: datum en waarom daar ruimte is
+[CHECK]-punten
 ```
 
 ## Stap 6 — Melden aan Tigo

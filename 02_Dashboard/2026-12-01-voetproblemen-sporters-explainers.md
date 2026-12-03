@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "We vonden geen bewijs dat gripsokken blaren voorkomen, dus de explainers beloven dat niet en de zin 'geen blaren' hoort nagekeken te worden. Vijf problemen staan klaar als explainer voor de ochtendroutine, twee wachten op bronnen."
-gerelateerd: [2026-11-30-reel-productfeatures-geschiedenis]
+gerelateerd: [2026-11-30-reel-productfeatures-geschiedenis, 2026-12-03-blauwe-teen-cijfers-geverifieerd]
 vervangt: []
 bronbestand: "04_Social_Agent/Visuele Productie/Explainers voetproblemen sporters.md"
 deadline: ""

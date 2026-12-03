@@ -59,24 +59,13 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 
 ## E2 · Blauwe teennagel
 
-**Titel:** `BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | <datum>`
-**Kern:** een blauwe nagel is bloed onder de nagel, door een klap of door herhaalde druk, bijvoorbeeld van de schoen. Ook bekend als tennisteen. Het gaat vanzelf weg, maar bij een grote teen kan dat ongeveer een jaar duren.
-**Nodig:** Tigo, sportschoen, stift om op een sok een blauwe nagel te tekenen.
-
-```
-00:00 - 00:02 = hook: sok met getekende blauwe nagel in beeld. Tekst: "Herken je dit?" Heel dichtbij.
-00:03 - 00:05 = "Dat is bloed onder je nagel. Sporters noemen het ook wel een tennisteen." Close shot.
-00:06 - 00:09 = voet stopt hard, slowmo: "Elke keer dat je afremt, kan je teen tegen de neus van je schoen tikken." Laag standpunt, van opzij.
-00:10 - 00:13 = herhaling drie keer snel achter elkaar: "Eén keer merk je niks. Honderd keer wel." Heel dichtbij.
-00:14 - 00:18 = duim voor de langste teen in de schoen: "Check dit: heb je genoeg ruimte voor je langste teen?" Close shot.
-00:19 - 00:22 = veters aantrekken bij de wreef: "Zit je schoen los, dan kan je voet naar voren schieten." Heel dichtbij.
-00:23 - 00:26 = nagelknipper in de hand: "Nagels kort en recht, niet te kort." Close shot.
-00:27 - 00:31 = "Weg gaat hij vanzelf, maar bij je grote teen kan dat een jaar duren." Close shot.
-00:32 - 00:36 = ernstig: "Veel pijn, of donker zonder dat je weet waarom? Naar de huisarts." Medium shot.
-00:37 - 00:39 = zwart scherm en tekst: "Check je schoen." Logo.
-```
-**Bronregel in beeld:** Thuisarts.nl (NHG) en AMSSM
-**[CHECK]** De ruimte voor de langste teen en de tip over veters komen uit algemene sportmedische adviezen (zoeksamenvatting), niet uit onderzoek.
+**Status:** gebruikt 2026-12-03. Laatste versie in Buffer: `BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB` (Upfront-stijl, met geverifieerde cijfers, volledige callsheet daar). De ochtendversie van 16 FEB is vervangen.
+**Kern:** een blauwe nagel is bloed onder de nagel, door een klap of door vaak veel druk, bijvoorbeeld van te kleine schoenen of sporten. Gaat vanzelf weg, bij de grote teen soms pas na een jaar.
+**Cijfers in beeld (geverifieerd op 3-12-2026, op verzoek van Tigo alleen cijfers uit grote groepen):**
+- 63 tot 72% van de mensen draagt schoenen die niet passen in lengte of breedte, uit 18 studies samen. Zeg "mensen", niet "sporters". https://pubmed.ncbi.nlm.nih.gov/30065787/
+- NCAA 2009 tot 2015, 1967 voetblessures: gekneusde voet of teen in de top vijf, voetbal bij de sporten met de meeste voetblessures. Zeg "gekneusde voet of teen", niet "blauwe nagel". https://pubmed.ncbi.nlm.nih.gov/31895592/
+- Grote teen tot een jaar, ruimte voor je tenen, huisarts bij twijfel: https://www.thuisarts.nl/blauwe-nagel/ik-heb-blauwe-nagel
+**Onderbouwing:** [[2026-12-03-blauwe-teen-cijfers-geverifieerd]]
 
 ## E3 · Smalle voeten, losse hiel
 

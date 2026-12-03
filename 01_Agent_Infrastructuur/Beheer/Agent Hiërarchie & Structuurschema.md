@@ -20,9 +20,9 @@ Denzel, alleen orchestrator (03_Denzel), geen eigen sub-agents
    │   routeert, bewaakt kwaliteit, één aanspreekpunt, krijgt een kopie van elk QA-verdict
    ▼
 Hoofdagents (01_Agent_Infrastructuur, één Agents-bestand per hoofdagent)
-   ├── Social Agent       → Content Strategie & Planning · Caption & Copy · Video & Visuele Productie · Content Maker · Socials Analyzer · Content-QA
+   ├── Social Agent       → Content Strategie & Planning · Caption & Copy · Content Maker · Socials Analyzer · Content-QA
    ├── Website Agent      → SEO · Website Copy · Conversie & Analyse · E-mail Marketing · Website-QA
-   ├── Design Agent       → visuele uitwerking voor Social en Website (QA nog voorstel)
+   ├── Design Agent       → visuele uitwerking voor Social en Website, video-editing (besluit Lars 2-12-2026) (QA nog voorstel)
    ├── Operations Agent   → Stafchef · Vooruitblik-agent
    └── Ads Agent          → Ads-analyse · Ads-QA (adviserend; voert nooit zelf uit, hooguit klaarzetten na akkoord, zie Agents Ads Agent; geen Ads-creator)
 ```
@@ -67,10 +67,10 @@ Wat niet in een Agents-bestand staat, staat één keer elders: merkregels en fei
 | Idee bedenken en in Buffer zetten, met pillar-tag en globale beschrijving | Content Strategie & Planning Agent |
 | Kiezen welk idee wordt uitgevoerd | Team HÏ Grip, in Buffer |
 | Productieplanning: wanneer filmen, monteren en af | Content Strategie & Planning Agent |
-| Productielijst, edit-instructies, sound en cover-brief | Video & Visuele Productie Agent |
+| Productielijst, edit-instructies, montage, sound en cover | Design Agent (video-editing, besluit Lars 2-12-2026) |
 | Visuele uitwerking van het idee (gevoel en uitstraling) | Design Agent (nieuw, nog uit te werken) |
 | Filmen | Team HÏ Grip |
-| Monteren, foto's bewerken, cover en AI-beeld maken | Content Maker |
+| Foto's bewerken, cover en AI-beeld maken | Content Maker |
 | Caption, CTA en hashtags | Caption & Copy Agent |
 | Toetsen | Content-QA, verdict naar de Social Agent, kopie naar Denzel |
 | Plaatsen | Altijd een mens |

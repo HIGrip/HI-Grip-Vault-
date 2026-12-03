@@ -22,8 +22,8 @@ status: concept
 | Hoofdagent | Sub-agents |
 |---|---|
 | [[Agents Website Agent\|Website Agent]] | SEO, Website Copy, Conversie & Analyse, E-mail Marketing, Website-QA |
-| [[Agents Social Agent\|Social Agent]] | Content Strategie & Planning, Caption & Copy, Video & Visuele Productie, Content Maker, Socials Analyzer, Content-QA |
-| [[Agents Design Agent\|Design Agent]] | visuele uitwerking voor Social en Website (QA nog voorstel) |
+| [[Agents Social Agent\|Social Agent]] | Content Strategie & Planning, Caption & Copy, Content Maker, Socials Analyzer, Content-QA |
+| [[Agents Design Agent\|Design Agent]] | visuele uitwerking voor Social en Website, video-editing (2-12-2026) (QA nog voorstel) |
 | [[Agents Operations Agent\|Operations Agent]] | Stafchef, Vooruitblik-agent |
 
 QA-verdicten gaan naar de eigen hoofdagent en altijd als kopie naar Denzel. Gedeelde toetsregels: [[Toetsregels]].

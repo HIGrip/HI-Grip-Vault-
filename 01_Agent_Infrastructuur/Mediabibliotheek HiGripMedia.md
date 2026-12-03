@@ -41,8 +41,8 @@ bijgewerkt: 2026-11-30
 
 | Agent | Gebruikt het voor |
 |---|---|
-| Social (`content`) | Video's monteren (ffmpeg-motor, EDL), clips kiezen, reels en stories |
-| Design | Posts, thumbnails, e-mailontwerp, brandelementen |
+| Social (`content`) | Clips kiezen voor ideeën, stories |
+| Design | Posts, thumbnails, e-mailontwerp, brandelementen, video's monteren (ChatCut, reels en video-ads; besluit Lars 2-12-2026) |
 | Ads | Advertentiebeeld en -video, varianten per sport |
 | Website | Productfoto's, banners en sfeerbeeld voor higrip.nl |
 

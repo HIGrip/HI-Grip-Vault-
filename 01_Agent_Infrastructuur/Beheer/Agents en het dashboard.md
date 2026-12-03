@@ -33,9 +33,9 @@ bijgewerkt: 2026-10-12
 | CRM › pipeline Partnerships & events | Partnerships & Events Agent |
 | CRM › mail en belscript (concept) | Agent van de betreffende pipeline; Partnership-QA (onder de Partnership Agent) toetst |
 | Content › Ideeën per pilaar | Content Strategie & Planning Agent |
-| Content › idee uitwerken (shotlist, materiaal, locatie) | Video & Visuele Productie Agent (productielijst) |
+| Content › idee uitwerken (shotlist, materiaal, locatie) | Design Agent, video-editing (productielijst, besluit Lars 2-12-2026) |
 | Content › caption | Caption & Copy Agent |
-| Content › beeld en video | Content Maker |
+| Content › beeld | Content Maker; video: Design Agent (besluit Lars 2-12-2026) |
 | Content › bereik en klikken na 48 uur | Socials Analyzer |
 | Webshop › Analyse | Conversie & Analyse Agent |
 | Webshop › Site & SEO | SEO Agent en de routine SEO-regressiecheck |

@@ -9,7 +9,7 @@ categorie: CRO
 status: nieuw
 prioriteit: P3
 samenvatting: "Geen van de vandaag gevonden berichten over productpagina, winkelwagen, checkout, prijsweergave, trust of mobiel haalde de drempel van een primaire bron, nieuwheid of een concrete koppeling aan higrip.nl. Baymard, Shopify-changelog, CXL en trust-badge-/mobiel-desktop-cijfers blijven zonder gedateerde novemberpublicatie of blijven onderling tegenstrijdig."
-gerelateerd: [2026-11-05-growth-radar-cro, 2026-11-26-growth-radar-cro]
+gerelateerd: [2026-11-05-growth-radar-cro, 2026-11-26-growth-radar-cro, 2026-12-03-growth-radar-cro]
 vervangt: []
 bronbestand: ""
 deadline: ""

@@ -42,7 +42,7 @@ Zoek gericht; lees dit niet in zijn geheel.
 - Dashboard-en-vault: 2 notities
 - Growth-radar: 21 notities
 - Onderzoek: 12 notities
-- Onderzoeksnotities (datum-id in de bestandsnaam): 13 notities
+- Onderzoeksnotities (datum-id in de bestandsnaam): 14 notities
 - Routines: 16 notities
 - SEO: 18 notities
 - Social-en-video: 1 notities

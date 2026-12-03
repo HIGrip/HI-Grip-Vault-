@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P1
 samenvatting: "Het meeste handwerk van Team HÏ Grip zit niet in onderzoek maar in wat erna komt: 188 open besluiten, 70 klaargezette concepten die een mens nog in Shopify moet plakken of live zetten, en een systeem dat met de hand draaiend gehouden wordt (5 van de 12 routines draaien, GA4 drie weken geblokkeerd, de vault-repo staat publiek). Het plan verschuift dat werk in drie golven naar staande regels, scripts en agents, zodat een mens alleen nog kiest, keurt, verstuurt, betaalt en inpakt."
-gerelateerd: [2026-12-02-automatiseringsplan-handwerk-bijlage, 2026-11-30-weekoverzicht, 2026-11-30-vault-review-opruimronde, 2026-11-24-lessen-uit-claude-code-export, 2026-12-02-mailregels-info-kritisch-gecontroleerd]
+gerelateerd: [2026-12-02-automatiseringsplan-handwerk-bijlage, 2026-11-30-weekoverzicht, 2026-11-30-vault-review-opruimronde, 2026-11-24-lessen-uit-claude-code-export, 2026-12-02-mailregels-info-kritisch-gecontroleerd, 2026-12-03-dashboard-controle-gedaan-verlopen-dubbel]
 vervangt: []
 bronbestand: ""
 deadline: "2026-12-13"

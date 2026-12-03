@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P1
 samenvatting: "De vault telt 464 notities (561 .md inclusief .claude) en 7.837 bestanden (685 MB); de grootste winst zit in tool-output uit git halen, de vervallen Partnership Agent overal opruimen, contactgegevens van derden verwijderen en vijf te grote logs splitsen. Er is niets opgeruimd: opruimen gebeurt pas na akkoord van Lars, in kleine commits per soort."
-gerelateerd: [2026-11-30-vault-review-opruimronde-bijlage, 2026-12-02-automatiseringsplan-handwerk]
+gerelateerd: [2026-11-30-vault-review-opruimronde-bijlage, 2026-12-02-automatiseringsplan-handwerk, 2026-12-03-dashboard-controle-gedaan-verlopen-dubbel]
 vervangt: []
 bronbestand: ""
 deadline: ""

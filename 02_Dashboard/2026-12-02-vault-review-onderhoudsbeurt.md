@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P2
 samenvatting: "Operations heeft de vault nagelopen (alle notities in 00 t/m 09 en de root), 16 notities in nieuwe submappen gezet, drie logs letterlijk gesplitst naar _archief en 15 dode links hersteld; vault_nav geeft 0 wijzigingen. Verwijderd is niets door mij, behalve twee verlopen onderzoeksnotities via de weekopruiming (één daarvan is hersteld); de verwijderkandidaten staan hieronder voor Lars."
-gerelateerd: []
+gerelateerd: [2026-12-03-dashboard-controle-gedaan-verlopen-dubbel]
 vervangt: []
 bronbestand: ""
 deadline: ""

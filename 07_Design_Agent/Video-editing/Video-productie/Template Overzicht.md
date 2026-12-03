@@ -51,4 +51,4 @@ Feed-ads en feedposts (4:5): bewezen formats, design-elementen en de beoordeling
 - [[Logo & Kleurenpalet]] — Visuele regels
 - [[Content Strategie]] — Welk contenttype op welk sjabloon
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

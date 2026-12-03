@@ -74,6 +74,27 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### Ontwerpbestanden/Prijslijst-retail-2026
 - [[07_Design_Agent/Ontwerpbestanden/Prijslijst-retail-2026/ontwerpfilosofie|Prijslijst-retail-2026/ontwerpfilosofie]]
 
+### Video-editing
+- [[Boodschappenlijst audio en beeld per contenttype]]
+- [[Edit-presets video (ChatCut)]]
+- [[Edittechnieken video (bibliotheek)]]
+- [[Geluidseffecten Bibliotheek]]
+- [[Muziek & Licenties]]
+- [[Productieproces video ChatCut]]
+- [[Recept atleet-welkomstreel (ChatCut)]]
+- [[TikTok-referenties edit en strategie (02-12-2026)]]
+
+### Video-editing/Video-productie
+- [[Brand Sound]]
+- [[Editing Stijl Gids Video]]
+- [[Reel & TikTok Format Gids]]
+- [[Stock Bronnen]]
+- [[Tekst-overlay Gids]]
+- [[Template Overzicht]]
+- [[Video Productie Checklist]]
+- [[Video-agent Nulmeting]]
+- [[Vragenlijst Edit-presets ChatCut]]
+
 ### Werkwijze
 - [[Creatieve loop]]
 - [[Regelvoorstel Design DNA]]

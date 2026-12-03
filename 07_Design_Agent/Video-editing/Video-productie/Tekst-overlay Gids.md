@@ -229,4 +229,4 @@ Frame 3:  RESULTAAT TELT. ← volledig onthuld
 - [[Logo & Kleurenpalet]] — Kleuren en typografie-regels
 - [[Reel & TikTok Format Gids]] — Waar tekst in de videostructuur valt
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

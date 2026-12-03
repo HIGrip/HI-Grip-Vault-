@@ -161,4 +161,4 @@ Samenvatting van de eerste vijf TikToks en wat waarvoor bruikbaar is: [[TikTok-r
 | 2026-12-02 | Malta sportleven reel V3 (ingekort, 2:53) | Zelfde als V2 | 6 herhalende zinnen weggeknipt met `apply_script` (29 s); alle ChatCut-geluidseffecten verwijderd na feedback Lars (krakerig, raar einde) |
 | 2026-12-02 | Malta sportleven reel V2 (ChatCut, tijdlijn "V2 (nieuwe regels)") | Stem + tease van 4 shots (0,6 s) | Hoofdstuklabels met glitch (chromatic jitter + Crisp Static Glitch Rip + riser), whip alleen bij plekwissel, grain-dissolve naar de logo-animatie |
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

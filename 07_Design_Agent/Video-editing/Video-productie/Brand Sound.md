@@ -39,4 +39,4 @@ bijgewerkt: 2026-10-01
 - [[Brand Symbolen]] — Volledige audio- én geuridentiteit
 - [[Muziek & Licenties]] — Spotify-playlists per content type
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

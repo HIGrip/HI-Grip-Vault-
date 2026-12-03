@@ -90,4 +90,4 @@ Gezocht op 2-12-2026, niet gevonden:
 
 Zet ze op de Drive in `Soundtracks   FX/SFX/` volgens de mapindeling in [[Boodschappenlijst audio en beeld per contenttype]].
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

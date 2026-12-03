@@ -80,4 +80,4 @@ Besluit Lars (1-12-2026): **alle ChatCut-projecten staan en worden bewerkt in** 
 
 Na elke video komt de feedback van Check 2, 3 en 4 kort in het geheugen van de Video Agent (`02_Dashboard/_geheugen/`). Feedback die drie keer terugkomt, wordt een vaste regel in de preset van die pilaar.
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

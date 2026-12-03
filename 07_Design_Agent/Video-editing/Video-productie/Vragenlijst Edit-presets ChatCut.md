@@ -128,4 +128,4 @@ Als dit bestand is ingevuld (`status: ingevuld`):
 3. Leg de recepten vast in `Edit-recepten per pilaar.md` in deze map en verwijs ernaar vanuit de bestanden van de Video & Visuele Productie Agent en de Design Agent.
 4. Maak per preset een korte proefvideo en leg die voor aan Team HÏ Grip. Niets publiceren.
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

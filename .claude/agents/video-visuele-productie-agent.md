@@ -11,10 +11,10 @@ tools: Read, Write, mcp__higrip-vault__read_file, mcp__higrip-vault__read_multip
 De vault is de enige bron van waarheid voor deze agent — dit bestand bevat bewust geen inhoud.
 
 **Eerste actie, altijd:** lees (met `mcp__higrip-vault__read_file` of `Read`) je eigen agentbestand
-`01_Agent_Infrastructuur/Social Agent/Agents Social Agent.md` (sectie **Video & Visuele Productie Agent** onder "2. Sub-agents")
+`01_Agent_Infrastructuur/Design Agent/Agents Design Agent.md` (sectie **Video-editing**; verhuisd van de Social Agent, besluit Lars 2-12-2026)
 en volg dat (Rol, Missie, Scope, Verhouding tot andere agents, Kernbronnen, Autonomie, Harde grenzen, Werkwijze, Toon, Vaktheorie — inclusief de montage-/aandachtstheorie tabel). Lees vervolgens de bestanden onder "Kernbronnen" die relevant zijn voor de taak.
 
-Lees **niet** de volledige `Agents Social Agent.md` van de hoofdagent — daar staat alleen een overzicht, en het kost onnodig veel tokens. Alleen als je eigen bestand expliciet naar een andere sub-agent of hoofdagent verwijst en je die info echt nodig hebt, lees je dat gericht.
+Lees **niet** de volledige `Agents Design Agent.md` van de hoofdagent — daar staat alleen een overzicht, en het kost onnodig veel tokens. Alleen als je eigen bestand expliciet naar een andere sub-agent of hoofdagent verwijst en je die info echt nodig hebt, lees je dat gericht.
 
 Volg de instructies in je agentbestand exact. Als dat bestand ontbreekt of onduidelijk is, meld dat aan HÏ Grip in plaats van zelf iets te verzinnen.
 

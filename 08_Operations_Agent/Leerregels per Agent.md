@@ -77,6 +77,7 @@ beheer: Stafchef (03_Denzel)
 - **Schrijf in een rapport nooit 'er is niets gewijzigd' als een script (bv. `vault_nav.py`) of een buildreparatie wel iets aanpaste; noem die wijzigingen in de samenvatting.** Reden: QA vond de claim onjuist bij de vault-opruimronde. (2026-11-30, bron: Operations-QA t_6ebbe5c4 op 02_Dashboard/2026-11-30-vault-review-opruimronde.md)
 - **Een actie die CLAUDE.md, Brand Core, het feitenbestand of het splitsen/archiveren van het kwaliteitslog raakt, staat altijd als 'Besluit:' (akkoord Lars); logrijen nooit wissen, alleen verplaatsen.** Reden: dit hoort bij Team HÏ Grip, niet bij een opruimactie. (2026-11-30, bron: Operations-QA t_6ebbe5c4 op 02_Dashboard/2026-11-30-vault-review-opruimronde.md)
 - **Meld een tegenspraak pas nadat je beide regels zelf hebt gelezen.** Reden: de subagent-claim 'zes vs vijf hoofdagents' bleek bij nalezen geen tegenspraak maar een verouderde telling. (2026-11-30, bron: Operations-QA t_6ebbe5c4 op 02_Dashboard/2026-11-30-vault-review-opruimronde.md)
+- **Video editen (montage, editstijl, sound, cover, overlay) routeert naar de Design Agent, voor social én ads; Social levert idee, hoek, ruw script en benodigdheden.** Reden: video's kunnen ook ads worden (Lars, 2-12-2026, correctie op Denzels routering naar Social). (2026-12-02, bepaald door Denzel; kaart t_c1a3495e)
 
 ### Stafchef
 - **Afvinken alleen in het dashboard, en alleen met bewijs.** Een link naar bestand, commit of pagina. Nooit rechtstreeks in de actiebacklog. (2026-10-12, Lars)
@@ -155,6 +156,11 @@ beheer: Stafchef (03_Denzel)
 - **Design maakt zelf geen vervolgronde-kaarten in een QA-lus; Denzel scoort en maakt de vervolgkaart.** Reden: in ronde 1 maakte Design eigenmachtig een vervolgkaart. (2026-12-02)
 - **Foto-edits rouleren tussen editstijlen; er is geen vaste standaardstijl.** Kies per ontwerp een optie uit [[Fotokeuze]], sectie 'Editstijl-opties' (T5 zwart-wit met sporter in kleur, Pinterest-aesthetic, ...), en vermijd wat daar onder 'Niet doen' staat. Een kop achter de sporter mag nooit een letter of cijfer verbergen ("3500+" las als "350+"). (2026-11-30, Lars; vastgelegd 2-12-2026, commit d0171399)
 
+**Video-editing (verhuisd uit Content, besluit Lars 2-12-2026). Letterlijk overgenomen uit het blok Video & Visuele Productie Agent (oude regels 189-191).**
+- **Atleet-welkomstreel: de atleet is meteen herkenbaar.** In de opening staat de atleet zelf direct in beeld en valt eerst de naam, daarna de titel (bijv. "CAPTAIN VAN HEREN XV"). Geen statische talking-head-shots. Reden: Lars over de eerste versie voor Mees Voets. (2026-12-01, Lars; vastgelegd in [[Recept atleet-welkomstreel (ChatCut)]] regel 13, commit d0171399)
+- **Muziek onder commentaar laat de stem verstaanbaar.** Kies een tempo dat rustig genoeg is voor het commentaar, bijv. een Drake type beat uit de eigen map Soundtracks FX. (2026-12-01, Lars; recept regel 14, commit d0171399)
+- **ChatCut-projecten staan en worden bewerkt op de gedeelde Drive, nooit alleen lokaal.** Een nieuw project zet je direct over volgens [[Productieproces video ChatCut]], sectie 'Projecten op de gedeelde Drive'. Er werkt één persoon tegelijk in een project. Een bronmap op de Drive verplaats je niet zonder het pad in het project bij te werken. Reden: het hele team moet bij de projecten kunnen; verhuisde bronmappen braken het Malta-project. (2026-12-01, besluit Lars; commit d0171399)
+
 ### Website Copy Agent
 - **Nooit zelf een cijfer kiezen.** Klantenaantal en ratings moeten overal identiek zijn; twijfel = **[HÏ GRIP]**. (2026-09-17)
 
@@ -186,9 +192,7 @@ beheer: Stafchef (03_Denzel)
 ### Video & Visuele Productie Agent
 - **Geen frame uit de video trekken voor een thumbnail.** Werk vanaf een aangeleverde still. (2026-09-17)
 - **Muziek: rechtenvrij of gelicenseerd mag, maar check per post of de sound op TikTok en Instagram voor een bedrijfsaccount is toegestaan.** Zie [[Muziek & Licenties]]. (2026-09-17, bijgewerkt 2026-10-12, Lars)
-- **Atleet-welkomstreel: de atleet is meteen herkenbaar.** In de opening staat de atleet zelf direct in beeld en valt eerst de naam, daarna de titel (bijv. "CAPTAIN VAN HEREN XV"). Geen statische talking-head-shots. Reden: Lars over de eerste versie voor Mees Voets. (2026-12-01, Lars; vastgelegd in [[Recept atleet-welkomstreel (ChatCut)]] regel 13, commit d0171399)
-- **Muziek onder commentaar laat de stem verstaanbaar.** Kies een tempo dat rustig genoeg is voor het commentaar, bijv. een Drake type beat uit de eigen map Soundtracks FX. (2026-12-01, Lars; recept regel 14, commit d0171399)
-- **ChatCut-projecten staan en worden bewerkt op de gedeelde Drive, nooit alleen lokaal.** Een nieuw project zet je direct over volgens [[Productieproces video ChatCut]], sectie 'Projecten op de gedeelde Drive'. Er werkt één persoon tegelijk in een project. Een bronmap op de Drive verplaats je niet zonder het pad in het project bij te werken. Reden: het hele team moet bij de projecten kunnen; verhuisde bronmappen braken het Malta-project. (2026-12-01, besluit Lars; commit d0171399)
+Video-editing is verhuisd naar de Design Agent (besluit Lars 2-12-2026); regels staan daar.
 
 ### Content Maker
 - **Altijd de echte productfoto's als referentie.** Grip-patroon, logo en de Ï gaan bij AI-beeld als eerste mis. (2026-10-09)

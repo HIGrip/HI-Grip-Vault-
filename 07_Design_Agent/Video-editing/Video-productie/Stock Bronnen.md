@@ -26,4 +26,4 @@ bijgewerkt: 2026-10-01
 - [[Geluidseffecten Bibliotheek]] — SFX-bronnen
 - [[Muziek & Licenties]] — Muziekbronnen en -rechten
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

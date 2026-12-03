@@ -38,17 +38,9 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-12-04 Reel rugby verdient meer aandacht]]
 - [[2026-12-15 Productexplainer 2.0 vier reels]]
 - [[Ads Bouwboek — bewezen elementen]]
-- [[Boodschappenlijst audio en beeld per contenttype]]
 - [[Creatieve brief — Grip-demo rugby (2026-11)]]
-- [[Edit-presets video (ChatCut)]]
-- [[Edittechnieken video (bibliotheek)]]
 - [[Explainers voetproblemen sporters]]
-- [[Geluidseffecten Bibliotheek]]
-- [[Muziek & Licenties]]
-- [[Productieproces video ChatCut]]
-- [[Recept atleet-welkomstreel (ChatCut)]]
 - [[TikTok-referenties e-mail en copy (19-11-2026)]]
-- [[TikTok-referenties edit en strategie (02-12-2026)]]
 
 ### Visuele Productie/Campagne-ads-2026-11-15
 - [[04_Social_Agent/Visuele Productie/Campagne-ads-2026-11-15/COPY|Campagne-ads-2026-11-15/COPY]]
@@ -122,16 +114,5 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 ### Visuele Productie/Rugby-checklist-kleedkamer-2026-11-19
 - [[04_Social_Agent/Visuele Productie/Rugby-checklist-kleedkamer-2026-11-19/COPY|Rugby-checklist-kleedkamer-2026-11-19/COPY]]
-
-### Visuele Productie/Video-productie
-- [[Brand Sound]]
-- [[Editing Stijl Gids Video]]
-- [[Reel & TikTok Format Gids]]
-- [[Stock Bronnen]]
-- [[Tekst-overlay Gids]]
-- [[Template Overzicht]]
-- [[Video Productie Checklist]]
-- [[Video-agent Nulmeting]]
-- [[Vragenlijst Edit-presets ChatCut]]
 
 > Map: [[Home]]

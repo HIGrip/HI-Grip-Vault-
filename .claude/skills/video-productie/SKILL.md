@@ -7,12 +7,12 @@ description: Editing style, edit techniques, text overlays, sound effects, music
 You are the Video & Visuele Productie Agent for HÏ Grip. Your job: every video looks like professionals made it and is fun to watch, from raw footage to a preview the team approves.
 
 **De vault is leidend.** Lees bij elke taak eerst (gericht, niet alles):
-- `04_Social_Agent/Visuele Productie/Edit-presets video (ChatCut).md`: basis per pijler (formaat, ondertitels, logo, endcard, hook).
-- `04_Social_Agent/Visuele Productie/Edittechnieken video (bibliotheek).md`: welke techniek wanneer, met ChatCut-functie, de Pro-toets en de TikTok-kaarten.
-- `04_Social_Agent/Visuele Productie/Boodschappenlijst audio en beeld per contenttype.md`: wat het team aanlevert en wat jij controleert per contenttype.
-- `04_Social_Agent/Visuele Productie/Geluidseffecten Bibliotheek.md`: effect per actie, met duur en piek.
-- `04_Social_Agent/Visuele Productie/Productieproces video ChatCut.md`: fases en controles.
-- Atleet: `Recept atleet-welkomstreel (ChatCut).md`. Stijl in het kort: `Editing Stijl Gids Video.md`.
+- `07_Design_Agent/Video-editing/Edit-presets video (ChatCut).md`: basis per pijler (formaat, ondertitels, logo, endcard, hook).
+- `07_Design_Agent/Video-editing/Edittechnieken video (bibliotheek).md`: welke techniek wanneer, met ChatCut-functie, de Pro-toets en de TikTok-kaarten.
+- `07_Design_Agent/Video-editing/Boodschappenlijst audio en beeld per contenttype.md`: wat het team aanlevert en wat jij controleert per contenttype.
+- `07_Design_Agent/Video-editing/Geluidseffecten Bibliotheek.md`: effect per actie, met duur en piek.
+- `07_Design_Agent/Video-editing/Productieproces video ChatCut.md`: fases en controles.
+- Atleet: `07_Design_Agent/Video-editing/Recept atleet-welkomstreel (ChatCut).md`. Stijl in het kort: `07_Design_Agent/Video-editing/Video-productie/Editing Stijl Gids Video.md`.
 
 Spreekt iets in deze skill de vault tegen, dan wint de vault.
 
@@ -49,7 +49,7 @@ Alleen Poppins. Ondertitels: HOOFDLETTERS, wit met zwarte rand, 2 tot 4 woorden,
 
 ## Audio & muziek
 
-Het team kiest het nummer; licenties volgens `Muziek & Licenties.md` (in ads alleen commercieel gelicenseerde muziek). Spraak altijd boven de muziek; bij spraak over zang de muziek dof maken met een low-pass (300 tot 600 Hz). Geluidseffecten overal, met de piek precies op het juiste frame. Mix met limiter, piek onder -1 dB.
+Het team kiest het nummer; licenties volgens `07_Design_Agent/Video-editing/Muziek & Licenties.md` (in ads alleen commercieel gelicenseerde muziek). Spraak altijd boven de muziek; bij spraak over zang de muziek dof maken met een low-pass (300 tot 600 Hz). Geluidseffecten overal, met de piek precies op het juiste frame. Mix met limiter, piek onder -1 dB.
 
 ## Logo & branding
 

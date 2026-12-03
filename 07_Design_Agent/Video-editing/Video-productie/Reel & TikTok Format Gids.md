@@ -118,4 +118,4 @@ Stijl: Poppins Bold, wit, onderaan beeld.
 - [[Video Productie Checklist]]
 - [[Tekst-overlay Gids]]
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

@@ -81,4 +81,4 @@ bijgewerkt: 2026-12-02
 - [[Posting Frequentie per Platform]]
 - [[Content Kalender Template]]
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

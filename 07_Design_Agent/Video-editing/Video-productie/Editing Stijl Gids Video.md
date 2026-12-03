@@ -137,4 +137,4 @@ Team HÏ Grip kiest het nummer; de agent meet het (BPM, energie- en basverloop, 
 - [[Template Overzicht]]
 - [[Brand Sound]]
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

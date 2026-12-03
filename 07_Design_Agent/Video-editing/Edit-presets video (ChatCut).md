@@ -104,4 +104,4 @@ Referentie van Tigo voor overgangen, SFX en sfeer: [reel @maxryman](https://www.
 - **Logo:** de hele video bovenin, naast de endcard. [[Editing Stijl Gids Video]] zei nog "logo alleen als afsluiter".
 - **Formaat:** naast 9:16 ook altijd 4:5.
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

@@ -243,4 +243,4 @@ De meting onderscheidt dus goed en slecht. Let op: het tempo kwam in de snelle m
 - [ ] P2 · Grip-geluid, karton, tennis en padel, net en fluit opnemen of aanleveren
 - [ ] P2 · Team wijst per contenttype één eigen video aan die goed werkte (nu open bij performance, announcement, milestone)
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

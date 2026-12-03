@@ -85,4 +85,4 @@ Tip: alle drie mogen in één video.
 - Gemini kon de video's niet bekijken (overbelast). Alles hierboven komt uit eigen beelden en transcriptie.
 - Geen cijfers van deze video's (views, kijkduur) opgehaald.
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

@@ -89,4 +89,4 @@ Lever een preview-MP4 en een lijst met per shot: bron, tijd, actie, contactframe
 - Beeldrechten Rugby Europe, Ziggo, DTV en The Dukes (incl. media day) nog vragen vóór publicatie.
 - In de map van Mees zat maar één echte tackle in goede kwaliteit; vraag atleten om eigen actieclips (tackles, passes) bij aanmelding.
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

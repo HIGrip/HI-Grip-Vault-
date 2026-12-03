@@ -39,4 +39,4 @@ Alle audio moet **energiek, trending en sportief** zijn. Voor de uitgebreide bes
 - [[Brand Sound]] — Samenvatting audio-brand
 - [[Platform Richtlijnen]] — Per platform welk type content
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

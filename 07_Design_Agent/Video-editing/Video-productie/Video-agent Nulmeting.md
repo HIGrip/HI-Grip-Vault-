@@ -38,4 +38,4 @@ De AMF-tijd is indicatief: hardware-initialisatie, daadwerkelijke hardwareversne
 ## Bron en conclusie
 Bron: Kanban-taak `t_3973ff61` (uitvoering door Content), met volledige bevindingen overgedragen in `t_484dece9` (vastlegging door Operations). De synthetische encode en beeldextractie zijn geslaagd; productiegeschiktheid, AMF-hardwaregebruik en transcriptie blijven onbevestigd. Geen installatie, publicatie of vrijgave voor productie onderdeel van deze nulmeting.
 
-> Map: [[04 Social Agent — Index]]
+> Map: [[07 Design Agent — Index]]

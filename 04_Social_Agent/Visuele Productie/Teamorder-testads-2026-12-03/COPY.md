@@ -1,0 +1,17 @@
+# Teamorder testads (3-12-2026)
+
+Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/pages/teamorder?ad=NN`. Ad 1 toont de teamprijs (besluit Lars 3-12-2026, live staffel); feiten uit [[Feiten & Actuele Staat]] (sectie Teamorder).
+
+## Ad 1 · Teambord (F2 Kleedkamerbord) · status: klaar
+- Basis: AI-bewerking door Lars in ChatGPT (`bron/ad1_ai_v3.png`): zwarte ruimte, HÏ Grip-beeldmerk op de muur, leeg whiteboard, iedereen in effen zwarte of witte gripsokken (logo op de sok bewust weggelaten, besluit Lars) en verschillende echte schoenen. Uitsnede vanaf y 280 zodat voeten en sokken in beeld zijn. Herkomst van de originele foto nog bevestigen.
+- Bord (HTML-overlay, Poppins, multiply op het bordlicht): TEAMREGELS · 2e seizoenshelft · 1. Op tijd · 2. Geef alles · 3. Iedereen dezelfde gripsokken. (rode stift) · "Van HÏ Grip." met streep, precies vanaf de punt van de stift van de trainer.
+- Prijsblok op het bord onder de hand: Los €17,95 (rood doorgestreept) · Als team vanaf €13,95 per paar · Hoe meer paar, hoe goedkoper. Prijzen live gecontroleerd 3-12-2026; vóór livegang opnieuw checken.
+- Onderin, twee regels: Bestel als team. / 3500+ sporters gingen je voor.
+- PNG: `png/teamorder_ad1_bord_4x5.png`
+
+## Ad 2 · Brief aan de aanvoerder (F3 Founderbrief) · status: klaar
+- Foto: RC Eemland IMG_2244 (eigen shoot, kleedkamer, witte 2.0 en kicksen).
+- Tekst: zie `html/ad2_brief.html`.
+- PNG: `png/teamorder_ad2_brief_4x5.png`
+
+> Map: [[04 Social Agent — Index]]

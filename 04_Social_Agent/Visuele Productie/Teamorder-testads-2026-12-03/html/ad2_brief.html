@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Teamorder ad 2 · Brief aan de aanvoerder</title>
+<style>
+@font-face { font-family: Poppins; font-weight: 400; src: url(../../Meta-batch-2026-11/fonts/Poppins-Regular.ttf); }
+@font-face { font-family: Poppins; font-weight: 500; src: url(../../Meta-batch-2026-11/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Poppins; font-weight: 800; src: url(../../Meta-batch-2026-11/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: Poppins; font-weight: 600; font-style: italic; src: url(../../Meta-batch-2026-11/fonts/Poppins-SemiBoldItalic.ttf); }
+@font-face { font-family: Poppins; font-weight: 900; font-style: italic; src: url(../../Meta-batch-2026-11/fonts/Poppins-BlackItalic.ttf); }
+
+:root { --zwart: #0A0A0A; --bijna: #111111; --wit: #FFFFFF; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--bijna); }
+body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; }
+.ad { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--bijna); }
+
+/* echte kleedkamerfoto onderin, loopt bovenaan weg in het donker */
+.foto { position: absolute; left: 0; right: 0; bottom: 0; height: 860px;
+  background: url(../bron/ad2_foto_2244.jpg) 0 0 / auto 860px no-repeat; }
+.foto::after { content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, var(--bijna) 0, rgba(17,17,17,.85) 18%, rgba(17,17,17,0) 46%),
+    radial-gradient(110% 80% at 45% 70%, rgba(0,0,0,0) 45%, rgba(0,0,0,.35) 100%); }
+
+.logo { position: absolute; right: 72px; top: 64px; display: flex; align-items: center; gap: 12px; }
+.logo img { height: 40px; }
+.logo span { font: 800 27px/1 Poppins; letter-spacing: .5px; color: var(--wit); }
+
+/* de brief: een echt vel papier, licht gedraaid, met slagschaduw */
+.brief { position: absolute; left: 72px; top: 150px; width: 936px;
+  padding: 56px 64px 50px; background: #FBFAF7; color: var(--zwart);
+  transform: rotate(-1.2deg);
+  box-shadow: 0 34px 50px -14px rgba(0,0,0,.7), 0 6px 14px rgba(0,0,0,.35); }
+.aanhef { font: 800 34px/1.1 Poppins; margin-bottom: 26px; }
+.brief p { font: 400 29px/1.42 Poppins; margin-bottom: 20px; }
+.brief p b { font-weight: 700; }
+.onder { display: flex; align-items: center; gap: 14px; margin-top: 30px; }
+.onder img { height: 34px; }
+.onder span { font: italic 900 31px/1 Poppins; letter-spacing: -.01em; }
+.ps { margin-top: 28px; padding-top: 22px; border-top: 2px solid rgba(10,10,10,.12);
+  font: 500 27px/1.38 Poppins; }
+.ps b { font-weight: 800; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="foto"></div>
+  <div class="logo"><img src="../bron/logo_mark_wit.png" alt=""><span>HÏ GRIP</span></div>
+
+  <div class="brief">
+    <div class="aanhef">Beste aanvoerder,</div>
+    <p>Jij regelt al alles voor je team. De appjes, de teamfoto, wie er rijdt.</p>
+    <p>Gripsokken regel je nu in <b>één bestelling</b>. Vanaf 5 paar, iedereen in zijn eigen maat, zwart en wit door elkaar.</p>
+    <p>Gratis verzonden, binnen 1 werkdag.</p>
+    <div class="onder"><img src="../bron/logo_mark_zwart.png" alt=""><span>Team HÏ Grip</span></div>
+    <div class="ps"><b>P.S.</b> Hoe meer paar, hoe lager de prijs per paar.</div>
+  </div>
+</div>
+</body>
+</html>

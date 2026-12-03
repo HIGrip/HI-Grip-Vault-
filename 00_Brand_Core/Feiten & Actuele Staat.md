@@ -74,6 +74,7 @@ Na 30-11 deze sectie leegmaken of naar de volgende actie omzetten.
 |---|---|---|
 | Pagina | `/pages/teamorder`, bestellen direct in de webshop | 2026-11-30 (live site) |
 | Minimum | Vanaf **5 paar**; alle paren in de order tellen samen voor de staffelprijs; elke 5 paar extra goedkoper, tot 50 paar | 2026-11-30 (live site) |
+| Staffel (prijs per paar) | 2.0: 5+ **€13,95** · 10+ €13,75 · 15+ €13,50 · 20+ €13,30 · 25+ €13,05 · 30+ €12,85 · 35+ €12,60 · 40+ €12,40 · 45+ €12,15 · 50+ **€11,95**. 1.0: 5+ **€10,95** tot 50+ **€8,95** (per 5 paar €0,20 tot €0,25 lager). Los paar 2.0: €17,95. Korting staat bij het afrekenen op de bestelling | 2026-12-03 (live site, "Bekijk de staffel") |
 | Combineren | 2.0 zwart, 2.0 wit en 1.0 wit in elke maat in één bestelling | 2026-11-30 (live site) |
 | Verzending | Teamorder altijd gratis verzonden, binnen 1 werkdag; 30 dagen retour | 2026-11-30 (live site) |
 | Meer dan 50 paar of eigen logo | Via HÏ Grip Zakelijk. Eigen logo vanaf 150 stuks, €8,70 tot €6,30 per stuk | 2026-11-30 (live site) |

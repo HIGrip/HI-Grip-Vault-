@@ -1,4 +1,4 @@
-# Ad 4 · De doos is binnen (vervangt de drukke versie van Ad 1) · status: concept, beeld nog genereren
+# Ad 4 · De doos is binnen (vervangt de drukke versie van Ad 1) · status: concept-PNG klaar (3-12-2026)
 
 Aanleiding (Lars, 3-12-2026): het kleedkamerbord (Ad 1) is te druk: bord met regels, prijsblok, kop en subregel strijden om aandacht. Nieuwe uitwerking op basis van dezelfde ruimte (`bron/ad1_ai_v5.png`): iemand komt de kleedkamer binnen met een doos nieuwe gripsokken.
 
@@ -45,6 +45,11 @@ The players on the benches turn their heads and shoulders towards him, curious a
 
 Photorealistic, shot on a 35mm lens, natural skin, real fabric texture, warm tungsten light with deep shadows, documentary sports photography. Portrait 4:5. Keep the bottom quarter of the image as calm dark floor with no objects. No text anywhere in the image.
 ```
+
+## Resultaat v1 (3-12-2026)
+- AI-beeld: Canva generate-image met `bron/ad1_ai_v5.png` als referentie → `bron/ad4_ai_concept_v1.png` (1080×1440, uitsnede onderkant naar 4:5).
+- Ad: `html/ad4_doos.html` → `png/teamorder_ad4_doos_4x5.png`.
+- Let op voor de realistische versie: het beeldmerk op de muur en op de doos is door de AI vervormd (niet het echte HÏ Grip-merk); de doos is nog vrij klein; voorgrondhoofden links zijn groot.
 
 ## Volgende stap
 1. Concept-PNG genereren (Higgsfield GPT Image 2 of ChatGPT) → `bron/ad4_ai_concept.png`.

@@ -14,4 +14,9 @@ Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/page
 - Tekst: zie `html/ad2_brief.html`.
 - PNG: `png/teamorder_ad2_brief_4x5.png`
 
+## Ad 4 · De doos is binnen (rustige opvolger van Ad 1) · status: concept
+- Idee, psychologie en prompt: `AD4_DOOS_CONCEPT.md`.
+- Tekst: Ze zijn binnen. / Bestel als team, vanaf €13,95 per paar.
+- PNG: `png/teamorder_ad4_doos_4x5.png` (AI-concept, nog realistisch maken).
+
 > Map: [[04 Social Agent — Index]]

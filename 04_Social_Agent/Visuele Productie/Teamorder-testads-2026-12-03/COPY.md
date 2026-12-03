@@ -17,6 +17,6 @@ Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/page
 ## Ad 4 · De doos is binnen (rustige opvolger van Ad 1) · status: concept
 - Idee, psychologie en prompt: `AD4_DOOS_CONCEPT.md`.
 - Tekst: Ze zijn binnen. / Bestel als team, vanaf €13,95 per paar.
-- PNG v1 (te AI): `png/teamorder_ad4_doos_4x5.png`. PNG v2 (clubrealisme, voorkeur): `png/teamorder_ad4_doos_v2_4x5.png`, regel: HÏ Grip voor het hele team, vanaf €13,95 per paar.
+- PNG v1 (te AI): `png/teamorder_ad4_doos_4x5.png`. PNG v2 (nog te nep): `png/teamorder_ad4_doos_v2_4x5.png`, PNG v3 (handen, geen gezichten): `png/teamorder_ad4_doos_v3_4x5.png`. Regel: HÏ Grip voor het hele team, vanaf €13,95 per paar.
 
 > Map: [[04 Social Agent — Index]]

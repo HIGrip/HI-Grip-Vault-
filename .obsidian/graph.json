@@ -3,7 +3,7 @@
   "search": "",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
@@ -25,7 +25,7 @@
       "query": "path:\"01_Agent_Infrastructuur\"",
       "color": {
         "a": 1,
-        "rgb": 9413567
+        "rgb": 2999891
       }
     },
     {
@@ -53,7 +53,7 @@
       "query": "path:\"05_Partnership_Agent\"",
       "color": {
         "a": 1,
-        "rgb": 8026746
+        "rgb": 11887901
       }
     },
     {
@@ -83,6 +83,13 @@
         "a": 1,
         "rgb": 15087942
       }
+    },
+    {
+      "query": "-path:\"00_Brand_Core\" -path:\"01_Agent_Infrastructuur\" -path:\"02_Dashboard\" -path:\"03_Denzel\" -path:\"04_Social_Agent\" -path:\"05_Partnership_Agent\" -path:\"06_Website_Agent\" -path:\"07_Design_Agent\" -path:\"08_Operations_Agent\" -path:\"09_Ads_Agent\"",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
     }
   ],
   "collapse-display": true,
@@ -95,6 +102,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.23240906209065665,
+  "scale": 0.22421793085640054,
   "close": true
 }

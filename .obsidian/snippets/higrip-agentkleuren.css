@@ -1,30 +1,30 @@
-/* HÏ Grip — één kleur per agent/map in de bestandenlijst. Zelfde kleuren als de grafiek (graph.json, kleurgroepen).
-   Aanpassen: wijzig hier de kleur én in Grafiek > Groepen. */
+/* HÏ Grip — één kleur per agent/map, geen grijs (Lars, 3-12-2026). Zelfde kleuren als Grafiek > Groepen; pas beide aan. */
 body {
-  --hg-brand: #CCFF00;      /* 00 Brand Core (Volt) */
-  --hg-infra: #8FA3BF;      /* 01 Agent Infrastructuur */
-  --hg-dashboard: #2EC4B6;  /* 02 Dashboard */
-  --hg-denzel: #FFB000;     /* 03 Denzel */
-  --hg-social: #FF4D8D;     /* 04 Social Agent */
-  --hg-partner: #7A7A7A;    /* 05 Partnership (opgeheven) */
-  --hg-website: #3A86FF;    /* 06 Website Agent */
-  --hg-design: #9B5DE5;     /* 07 Design Agent */
-  --hg-ops: #FF7A00;        /* 08 Operations Agent */
-  --hg-ads: #E63946;        /* 09 Ads Agent */
+  --hg-brand: #CCFF00;  /* 00_Brand_Core */
+  --hg-infra: #2DC653;  /* 01_Agent_Infrastructuur */
+  --hg-dashboard: #2EC4B6;  /* 02_Dashboard */
+  --hg-denzel: #FFB000;  /* 03_Denzel */
+  --hg-social: #FF4D8D;  /* 04_Social_Agent */
+  --hg-partner: #B5651D;  /* 05_Partnership_Agent */
+  --hg-website: #3A86FF;  /* 06_Website_Agent */
+  --hg-design: #9B5DE5;  /* 07_Design_Agent */
+  --hg-ops: #FF7A00;  /* 08_Operations_Agent */
+  --hg-ads: #E63946;  /* 09_Ads_Agent */
 }
 
-/* Mapnamen (ook submappen) in de kleur van hun agent; hoofdmap vet met gekleurde streep */
-.nav-folder-title[data-path^="00_Brand_Core"]        { color: var(--hg-brand); }
-.nav-folder-title[data-path^="01_Agent_Infrastructuur"] { color: var(--hg-infra); }
-.nav-folder-title[data-path^="02_Dashboard"]         { color: var(--hg-dashboard); }
-.nav-folder-title[data-path^="03_Denzel"]            { color: var(--hg-denzel); }
-.nav-folder-title[data-path^="04_Social_Agent"]      { color: var(--hg-social); }
-.nav-folder-title[data-path^="05_Partnership_Agent"] { color: var(--hg-partner); }
-.nav-folder-title[data-path^="06_Website_Agent"]     { color: var(--hg-website); }
-.nav-folder-title[data-path^="07_Design_Agent"]      { color: var(--hg-design); }
-.nav-folder-title[data-path^="08_Operations_Agent"]  { color: var(--hg-ops); }
-.nav-folder-title[data-path^="09_Ads_Agent"]         { color: var(--hg-ads); }
+/* Mappen en bestanden in de kleur van hun agent */
+.nav-folder-title[data-path^="00_Brand_Core"], .nav-file-title[data-path^="00_Brand_Core/"] { color: var(--hg-brand); }
+.nav-folder-title[data-path^="01_Agent_Infrastructuur"], .nav-file-title[data-path^="01_Agent_Infrastructuur/"] { color: var(--hg-infra); }
+.nav-folder-title[data-path^="02_Dashboard"], .nav-file-title[data-path^="02_Dashboard/"] { color: var(--hg-dashboard); }
+.nav-folder-title[data-path^="03_Denzel"], .nav-file-title[data-path^="03_Denzel/"] { color: var(--hg-denzel); }
+.nav-folder-title[data-path^="04_Social_Agent"], .nav-file-title[data-path^="04_Social_Agent/"] { color: var(--hg-social); }
+.nav-folder-title[data-path^="05_Partnership_Agent"], .nav-file-title[data-path^="05_Partnership_Agent/"] { color: var(--hg-partner); }
+.nav-folder-title[data-path^="06_Website_Agent"], .nav-file-title[data-path^="06_Website_Agent/"] { color: var(--hg-website); }
+.nav-folder-title[data-path^="07_Design_Agent"], .nav-file-title[data-path^="07_Design_Agent/"] { color: var(--hg-design); }
+.nav-folder-title[data-path^="08_Operations_Agent"], .nav-file-title[data-path^="08_Operations_Agent/"] { color: var(--hg-ops); }
+.nav-folder-title[data-path^="09_Ads_Agent"], .nav-file-title[data-path^="09_Ads_Agent/"] { color: var(--hg-ads); }
 
+/* Hoofdmappen vet met gekleurde streep */
 .nav-folder-title[data-path="00_Brand_Core"],
 .nav-folder-title[data-path="01_Agent_Infrastructuur"],
 .nav-folder-title[data-path="02_Dashboard"],
@@ -39,6 +39,3 @@ body {
   border-left: 3px solid currentColor;
   padding-left: 6px;
 }
-
-/* Opgeheven Partnership-map gedimd */
-.nav-folder-title[data-path^="05_Partnership_Agent"] { opacity: 0.6; }

@@ -19,4 +19,11 @@ Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/page
 - Tekst: Ze zijn binnen. / Bestel als team, vanaf €13,95 per paar.
 - PNG v1 (te AI): `png/teamorder_ad4_doos_4x5.png`. PNG v2 (nog te nep): `png/teamorder_ad4_doos_v2_4x5.png`, PNG v3 (handen, geen gezichten): `png/teamorder_ad4_doos_v3_4x5.png`. Regel: HÏ Grip voor het hele team, vanaf €13,95 per paar.
 
+## Ad 5 · Bord met sokken (F2 opnieuw, rustig) · status: concept
+- Aanleiding: Ad 4 v1 tot v3 te nep; Lars wil terug naar het kleedkamerbord, maar in één oogopslag duidelijk en scrollstoppend.
+- Beeld: AI (Canva generate-image), echt gebruikt whiteboard op witte tegels, één paar witte gripsokken met de grip naar voren aan een magneet, stiften op de rand. Geen mensen (gezichten maakten het nep) → `bron/ad5_bord_basis_v1.png`.
+- Psychologie: het echte paar sokken op het bord is het onverwachte object (scrollstop) en laat in één blik zien wat het is; de rode pijl koppelt de regel aan het product; de omcirkelde prijs zegt hoe. Sociale norm en eenheid zitten in de kop.
+- Bordtekst (Poppins als stift, multiply): Iedereen dezelfde gripsokken. (zwart) · rode pijl naar de sokken · Als team bij HÏ Grip · vanaf €13,95 per paar (bedrag rood omcirkeld). Geen tekst onder het bord.
+- PNG: `png/teamorder_ad5_bord_4x5.png` (bron `html/ad5_bord.html`).
+
 > Map: [[04 Social Agent — Index]]

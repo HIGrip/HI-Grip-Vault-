@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Poppins; font-weight: 800; src: url(../../Meta-batch-2026-11/fonts/Poppins-ExtraBold.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: #ddd; }
+body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; position: relative; }
+.foto { position: absolute; inset: 0; background: url(../bron/ad5_bord_basis_v1.png) 0 -40px / 1080px 1440px no-repeat; }
+.stift { position: absolute; mix-blend-mode: multiply; }
+.kop { left: 132px; top: 176px; transform: rotate(-2deg); transform-origin: left top;
+  font: 800 100px/1.02 Poppins; letter-spacing: -.035em; color: #1b1b1f; opacity: .93; }
+.pijl { left: 590px; top: 228px; width: 170px; height: 120px; }
+.aanbod { left: 140px; top: 820px; transform: rotate(-1.5deg); transform-origin: left top; color: #1b1b1f; opacity: .93; }
+.aanbod .wie { font: 700 52px/1.1 Poppins; letter-spacing: -.02em; }
+.aanbod .prijsregel { position: relative; margin-top: 26px; font: 700 40px/1 Poppins; letter-spacing: -.01em; }
+.aanbod .bedrag { position: relative; display: inline-block; margin: 0 52px 0 46px; font: 800 96px/1 Poppins; letter-spacing: -.04em; color: #c8102e; }
+.cirkel { position: absolute; left: -34px; top: -26px; width: calc(100% + 68px); height: calc(100% + 46px); overflow: visible; }
+</style>
+</head>
+<body>
+  <div class="foto"></div>
+
+  <div class="stift kop">Iedereen<br>dezelfde<br>gripsokken.</div>
+
+  <svg class="stift pijl" viewBox="0 0 170 120" fill="none" stroke="#c8102e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 108 C 60 104, 120 80, 152 20"/>
+    <path d="M118 26 L 154 16 L 162 52"/>
+  </svg>
+
+  <div class="stift aanbod">
+    <div class="wie">Als team bij HÏ Grip</div>
+    <div class="prijsregel">vanaf <span class="bedrag">€13,95<svg class="cirkel" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M58 4 C 88 4, 99 28, 98 50 C 97 80, 72 97, 46 96 C 16 95, 1 76, 2 50 C 3 22, 28 5, 56 4 C 68 4, 79 8, 86 15" fill="none" stroke="#c8102e" vector-effect="non-scaling-stroke" style="stroke-width:6px" stroke-linecap="round"/></svg></span> per paar</div>
+  </div>
+</body>
+</html>

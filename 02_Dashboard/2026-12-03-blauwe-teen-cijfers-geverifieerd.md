@@ -38,6 +38,9 @@ Lievers e.a. (J Athl Train, 2020) analyseerden zes seizoenen NCAA-blessuredata: 
 ### Wat een blauwe nagel is en hoe lang hij blijft (Thuisarts, NHG)
 Bloed onder de nagel door een klap of door vaak veel druk, bijvoorbeeld door te kleine schoenen of tijdens sporten ("runners toe"). Gaat vanzelf weg, maar het duurt een paar maanden of langer, bij de grote teen soms een jaar. Valt de nagel eraf, dan duurt teruggroeien 3 tot 9 maanden. Advies: schoenen met genoeg ruimte voor je tenen. Huisarts bij veel pijn, ontsteking of een donkere nagel zonder bekende oorzaak.
 
+### Helpen gripsokken tegen blauwe tenen? Deels, en niet bewezen voor de teen zelf
+Op verzoek van Tigo nagegaan. Een blauwe teen komt door druk: bij afremmen schuift de voet naar voren en tikt de teen tegen de neus van de schoen. Apps e.a. (J Sports Sci, 2022) zagen met 3D-motion capture dat gripsokken het schuiven van de voet in de schoen tijdens afremmen verminderden, vooral bij scherpe draaien en vooral bij de voorvoet. Friedl e.a. (Footwear Science, 2023, 12 recreatieve voetballers) vonden géén significante afname van het schuiven in de schoen. Geen enkele studie heeft gemeten of gripsokken minder blauwe tenen geven. Conclusie: we mogen zeggen dat een gripsok je voet stiller in je schoen helpt houden en dat het onderzoek daarover gemengd is; we mogen niet zeggen dat een gripsok blauwe tenen voorkomt. Beide studies zijn klein, dus geen cijfers ervan in beeld. Zo staat het nu in de explainer (Buffer `BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB`, derde versie).
+
 ### Niet als cijfer gebruiken (te kleine groep)
 - Pérez Pico e.a. (Healthcare, 2025): 11 van 70 sporters had een blauwe nagel, 10 van die 11 deden een landsport. Te klein en niet per sport uitgesplitst.
 - Song e.a. (Sci Rep, 2024): 10 recreatieve hardlopers. Na 10 km werd de voet smaller en warmer en veranderde de ruimte tussen grote teen en schoenneus per stap. Bruikbaar als uitleg van het mechanisme, niet als cijfer.
@@ -54,6 +57,8 @@ Zelf gelezen (samenvatting op PubMed of de pagina zelf), 3-12-2026:
 - https://pubmed.ncbi.nlm.nih.gov/30065787/ (Buldt en Menz, 2018)
 - https://pubmed.ncbi.nlm.nih.gov/31895592/ (Lievers e.a., 2020)
 - https://www.thuisarts.nl/blauwe-nagel/ik-heb-blauwe-nagel
+- https://pubmed.ncbi.nlm.nih.gov/35648799/ (Apps e.a., 2022, gripsokken en schuiven in de schoen)
+- https://doi.org/10.1080/19424280.2023.2212628 (Friedl e.a., 2023, geen significant minder schuiven)
 - https://pubmed.ncbi.nlm.nih.gov/40217994/ (Pérez Pico e.a., 2025, niet als cijfer)
 - https://pubmed.ncbi.nlm.nih.gov/38246957/ (Song e.a., 2024, alleen mechanisme)
 - https://pubmed.ncbi.nlm.nih.gov/38790324/ (Zhu e.a., 2024, alleen mechanisme)

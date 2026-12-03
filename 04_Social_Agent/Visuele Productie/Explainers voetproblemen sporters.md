@@ -59,12 +59,13 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 
 ## E2 · Blauwe teennagel
 
-**Status:** gebruikt 2026-12-03. Laatste versie in Buffer: `BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB` (Upfront-stijl, met geverifieerde cijfers, volledige callsheet daar). De ochtendversie van 16 FEB is vervangen.
+**Status:** gebruikt 2026-12-03. Laatste versie in Buffer: `BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB` (Upfront-stijl, met geverifieerde cijfers, volledige callsheet daar). De ochtendversie van 16 FEB en de eerste cijferversie zijn vervangen; de laatste versie (Buffer-ID 6b1139d9b587a39cb7a908c8) heeft een eerlijk gripsokblok.
 **Kern:** een blauwe nagel is bloed onder de nagel, door een klap of door vaak veel druk, bijvoorbeeld van te kleine schoenen of sporten. Gaat vanzelf weg, bij de grote teen soms pas na een jaar.
 **Cijfers in beeld (geverifieerd op 3-12-2026, op verzoek van Tigo alleen cijfers uit grote groepen):**
 - 63 tot 72% van de mensen draagt schoenen die niet passen in lengte of breedte, uit 18 studies samen. Zeg "mensen", niet "sporters". https://pubmed.ncbi.nlm.nih.gov/30065787/
 - NCAA 2009 tot 2015, 1967 voetblessures: gekneusde voet of teen in de top vijf, voetbal bij de sporten met de meeste voetblessures. Zeg "gekneusde voet of teen", niet "blauwe nagel". https://pubmed.ncbi.nlm.nih.gov/31895592/
 - Grote teen tot een jaar, ruimte voor je tenen, huisarts bij twijfel: https://www.thuisarts.nl/blauwe-nagel/ik-heb-blauwe-nagel
+- Gripsok: houdt je voet stiller in je schoen. Apps e.a. 2022 zag minder schuiven van de voorvoet bij afremmen (https://pubmed.ncbi.nlm.nih.gov/35648799/), Friedl e.a. 2023 niet (https://doi.org/10.1080/19424280.2023.2212628). Of dat blauwe tenen voorkomt is niet onderzocht: zo zeggen.
 **Onderbouwing:** [[2026-12-03-blauwe-teen-cijfers-geverifieerd]]
 
 ## E3 · Smalle voeten, losse hiel

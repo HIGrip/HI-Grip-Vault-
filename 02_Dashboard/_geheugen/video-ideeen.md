@@ -37,6 +37,8 @@
 
 - 2026-12-03 | **Cijfers in explainers alleen als ze geverifieerd zijn en op een grote groep rusten** (review, groot register of officiële bron zoals Thuisarts), zelf gelezen, met de link in het tekstvak en in de vault. Studies met een handvol mensen alleen voor het mechanisme, nooit als cijfer in beeld. Zeg precies voor wie het cijfer geldt. | Tigo, 3-12-2026, bij de blauwe-teen-explainer
 
+- 2026-12-03 | **Laat in elke explainer duidelijk zien wat een gripsok wél doet** voor dat probleem, met de bron, en zeg eerlijk wat niet bewezen is (bijvoorbeeld: voet stiller in je schoen, onderzoek gemengd, effect op blauwe tenen niet onderzocht). Geen sokblok als er geen verband is; dan zeg je dat. | Tigo, 3-12-2026, bij de blauwe-teen-explainer
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).
@@ -164,3 +166,5 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-12-03 | explainer | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 16 FEB | open | explainer E2 in Upfront-stijl (doosmodel met blokje als teen); 16 FEB omdat 4, 9 en 11 FEB voor de athletes zijn en er ruim twee weken tussen de explainers zit; bewust geen tweede idee: geen trend of nieuws van deze week sterk genoeg (Buffer-ID 6b110c22a2f9daba87c8c09d)
 2026-12-03 | feedback | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 16 FEB | aanpassen | Tigo: wil geverifieerde cijfers die voor veel mensen gelden, met links naar de artikelen; oude versie mag weg (Buffer-ID 6b110c22a2f9daba87c8c09d)
 2026-12-03 | explainer | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB | open | nieuwe versie met geverifieerde cijfers (Buldt en Menz 2018, NCAA 2009 tot 2015, Thuisarts), Upfront-stijl met cijferkaarten op tafel; 18 FEB is ook vrij en zit verder van de athlete-week (Buffer-ID 6b11387db4e362c1b2bc59fd)
+2026-12-03 | feedback | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB | aanpassen | Tigo: duidelijker maken dat gripsokken hier nuttig zijn, en zeggen als dat niet zo is (Buffer-ID 6b11387db4e362c1b2bc59fd)
+2026-12-03 | explainer | tennis, padel, voetbal | BLAUWE TEEN NA HET SPORTEN? DIT GEBEURT ER | REEL | 18 FEB | open | derde versie met gripsokblok: voet stiller in je schoen (Apps 2022), ander onderzoek niet (Friedl 2023), effect op blauwe tenen niet onderzocht (Buffer-ID 6b1139d9b587a39cb7a908c8)

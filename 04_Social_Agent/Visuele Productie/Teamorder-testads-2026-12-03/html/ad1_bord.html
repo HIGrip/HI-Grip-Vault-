@@ -15,41 +15,45 @@ html, body { width: 1080px; height: 1350px; overflow: hidden; background: #111; 
 body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; }
 .ad { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
 
-/* AI-basis 1122x1402, x1.2 geschaald, uitsnede vanaf (120,120) in bronpixels */
+/* AI-basis v5 (standaard 3-12-2026), 1122x1402, x1.2023 geschaald.
+   Bord in bronpixels x 382-762, y 553-1072 = canvas x 324-781, y 328-952. Stiftpunt bron (543,822) = canvas (518,651). */
 .foto { position: absolute; inset: 0;
-  background: url(../bron/ad1_ai_v3.png) -135px -337px / 1349px auto no-repeat; }
+  background: url(../bron/ad1_ai_v5.png) -135px -337px / 1349px auto no-repeat; }
 .foto::after { content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(10,10,10,0) 0, rgba(10,10,10,0) 1130px, rgba(10,10,10,.92) 1350px); }
 
-/* tekst op het whiteboard: kolom rechts van de trainer (x 420 tot 726), multiply zodat het bordlicht erdoorheen valt */
-.bord { position: absolute; left: 435px; top: 349px; width: 290px; color: #141414;
-  mix-blend-mode: multiply; filter: blur(.25px); }
-.titel { font: italic 900 43px/1 Poppins; letter-spacing: -.02em; }
-.label { margin-top: 10px; font: 700 20px/1 Poppins; letter-spacing: 2.5px; text-transform: uppercase; opacity: .7; }
-.regels { list-style: none; margin-top: 30px; display: grid; gap: 12px; }
-.regels li { display: grid; grid-template-columns: 34px 1fr; font: 600 27px/1.2 Poppins; }
+/* alles op het bord: multiply zodat het bordlicht erdoorheen valt, licht gedraaid als handwerk */
+.ink { position: absolute; color: #151515; mix-blend-mode: multiply; filter: blur(.3px); }
+.rood { color: #C8102E; }
+
+.bord { left: 412px; top: 356px; width: 345px; transform: rotate(-.6deg); transform-origin: left top; }
+.titel { font: italic 900 44px/1 Poppins; letter-spacing: -.025em; }
+.label { margin-top: 8px; font: 700 18px/1 Poppins; letter-spacing: 3px; text-transform: uppercase; opacity: .6; }
+.regels { list-style: none; margin-top: 22px; display: grid; gap: 9px; }
+.regels li { display: grid; grid-template-columns: 32px 1fr; font: 600 27px/1.18 Poppins; }
 .regels li b { font-weight: 800; }
-/* regel 3 valt uit de rij: rode stift, groter en zwaarder */
-.regels li.drie { margin-top: 8px; color: #D10A05; font: 700 29px/1.18 Poppins; letter-spacing: -.01em; }
-.regels li.drie em { font-weight: 900; font-style: italic; }
+.regels li.drie { margin-top: 4px; font: 800 28px/1.16 Poppins; letter-spacing: -.012em; }
 
-/* het laatste woord schrijft de trainer nu: begint precies bij de punt van zijn stift */
-.merk { position: absolute; left: 539px; top: 660px; color: #D10A05; mix-blend-mode: multiply; filter: blur(.25px);
-  font: italic 900 35px/1.1 Poppins; letter-spacing: -.02em; white-space: nowrap; }
-.merk::after { content: ""; display: block; margin-top: 8px; height: 6px; width: 100%; border-radius: 4px;
-  background: #D10A05; transform: rotate(-1.5deg); transform-origin: left center; }
+/* het laatste woord schrijft de trainer nu: begint bij de punt van zijn stift */
+.merk { left: 526px; top: 624px; font: italic 900 36px/1 Poppins; letter-spacing: -.02em; white-space: nowrap; }
+.merk::after { content: ""; display: block; margin-top: 9px; height: 6px; width: 104%; border-radius: 4px;
+  background: currentColor; transform: rotate(-1.8deg); transform-origin: left center; }
 
-/* prijsblok onder de hand: los tegen teamprijs (live staffel 3-12-2026) */
-.prijs { position: absolute; left: 435px; top: 748px; width: 300px; color: #141414;
-  mix-blend-mode: multiply; filter: blur(.25px); }
-.los { font: 600 25px/1 Poppins; display: flex; align-items: baseline; gap: 12px; }
+/* stiftlijn tussen regels en prijs */
+.lijn { left: 548px; top: 714px; width: 200px; height: 4px; border-radius: 3px; background: #151515; opacity: .55;
+  transform: rotate(-.8deg); }
+
+/* prijsblok: los tegen teamprijs (live staffel 3-12-2026) */
+.prijs { left: 436px; top: 736px; width: 320px; transform: rotate(-.6deg); transform-origin: left top; }
+.los { font: 600 24px/1 Poppins; display: flex; align-items: baseline; gap: 12px; opacity: .85; }
 .los s { position: relative; text-decoration: none; font-weight: 700; }
-.los s::after { content: ""; position: absolute; left: -4px; right: -4px; top: 50%; height: 4px; border-radius: 3px;
-  background: #D10A05; transform: rotate(-8deg); }
-.team { margin-top: 18px; font: 700 26px/1 Poppins; }
-.bedrag { margin-top: 6px; font: italic 900 58px/1 Poppins; letter-spacing: -.03em; }
-.meer { margin-top: 12px; font: 600 20px/1.2 Poppins; white-space: nowrap; letter-spacing: -.01em; opacity: .8; }
-.bedrag small { font: 600 22px/1 Poppins; letter-spacing: 0; margin-left: 6px; }
+.los s::after { content: ""; position: absolute; left: -5px; right: -5px; top: 52%; height: 4px; border-radius: 3px;
+  background: #C8102E; transform: rotate(-9deg); }
+.team { margin-top: 14px; margin-bottom: 10px; font: 700 26px/1 Poppins; }
+.bedrag { position: relative; display: inline-block; margin-top: 8px; font: italic 900 54px/1 Poppins; letter-spacing: -.03em; }
+.bedrag small { font: 700 21px/1 Poppins; letter-spacing: 0; margin-left: 8px; font-style: normal; }
+.cirkel { position: absolute; left: -22px; top: -12px; width: calc(100% + 54px); height: calc(100% + 26px); overflow: visible; }
+.meer { margin-top: 22px; font: 600 20px/1.2 Poppins; white-space: nowrap; letter-spacing: -.01em; opacity: .75; }
 
 .onder { position: absolute; left: 0; right: 0; bottom: 44px; text-align: center; line-height: 1.15; text-shadow: 0 2px 14px rgba(0,0,0,.7);
   font: 600 26px/1.15 Poppins; color: rgba(255,255,255,.92); letter-spacing: -.005em; }
@@ -60,21 +64,24 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; }
 <div class="ad">
   <div class="foto"></div>
 
-  <div class="bord">
+  <div class="ink bord">
     <div class="titel">TEAMREGELS</div>
     <div class="label">2e seizoenshelft</div>
     <ol class="regels">
       <li><b>1.</b><span>Op tijd</span></li>
       <li><b>2.</b><span>Geef alles</span></li>
-      <li class="drie"><b>3.</b><span>Iedereen dezelfde gripsokken.</span></li>
+      <li class="drie rood"><b>3.</b><span>Iedereen dezelfde gripsokken.</span></li>
     </ol>
   </div>
-  <div class="merk">Van HÏ Grip.</div>
+  <div class="ink merk rood">Van HÏ Grip.</div>
+  <div class="ink lijn"></div>
 
-  <div class="prijs">
+  <div class="ink prijs">
     <div class="los">Los <s>€17,95</s></div>
     <div class="team">Als team vanaf</div>
-    <div class="bedrag">€13,95<small>per paar</small></div>
+    <div class="bedrag">€13,95<small>per paar</small>
+      <svg class="cirkel" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M58 4 C 88 4, 99 28, 98 50 C 97 80, 72 97, 46 96 C 16 95, 1 76, 2 50 C 3 22, 28 5, 56 4 C 68 4, 79 8, 86 15" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke" style="stroke-width:5px"/></svg>
+    </div>
     <div class="meer">Hoe meer paar, hoe goedkoper.</div>
   </div>
 

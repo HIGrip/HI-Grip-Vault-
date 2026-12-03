@@ -10,8 +10,8 @@
 @font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
 
 /* formaat via ?f=916 (1080x1920), standaard 4:5 (1080x1350). Donkere modus van een groepsapp. */
-:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 250px; --fw: 300px; }
-.f916 { --h: 1920px; --fs: 30px; --pad: 150px; --foto: 400px; --fw: 480px; }
+:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 290px; --fw: 244px; }
+.f916 { --h: 1920px; --fs: 30px; --pad: 56px; --foto: 520px; --fw: 437px; }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: var(--h); overflow: hidden; background: #0B141A; }
@@ -22,13 +22,14 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; co
 /* kopbalk van de groep */
 .kop { position: absolute; left: 0; right: 0; top: var(--pad); height: 132px; background: #1F2C34;
   display: flex; align-items: center; gap: 22px; padding: 0 40px 0 34px; }
-.f916 .kop { top: 0; height: calc(132px + var(--pad)); padding-top: var(--pad); }
+.f916 .kop { top: 0; height: calc(116px + var(--pad)); padding-top: var(--pad); }
+.f916 .chat { top: calc(var(--pad) + 116px); }
 .terug { width: 22px; height: 22px; border-left: 4px solid #AEBAC1; border-bottom: 4px solid #AEBAC1; transform: rotate(45deg); margin-right: 4px; }
 .groep { width: 84px; height: 84px; border-radius: 50%; background: #F2F2F2; display: grid; place-items: center; overflow: hidden; }
 .groep img { width: 56px; }
-.titel { flex: 1; }
+.titel { flex: 1; min-width: 0; }
 .titel b { display: block; font: 600 34px/1.2 Poppins; color: #E9EDEF; }
-.titel span { display: block; font: 400 24px/1.3 Poppins; color: #8696A0; }
+.titel span { display: block; font: 400 24px/1.3 Poppins; color: #8696A0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* berichten */
 .chat { position: absolute; left: 0; right: 0; top: calc(var(--pad) + 132px); padding: 18px 34px 0; display: flex; flex-direction: column; gap: 6px; }
@@ -46,10 +47,11 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; co
 .nieuw { margin-top: 10px; }
 .b strong { font-weight: 700; }
 
-/* fotobericht: screenshot winkelwagen higrip.nl/pages/teamorder (10 paar, live 3-12-2026) */
+/* fotobericht: screenshot homepage-sectie Teamorders (concept hp_14, testthema 205897498951) */
 .fotobericht { padding: 8px 8px 34px; }
-body:not(.f916) .dag { display: none; }
-.fotobericht .img { width: var(--fw); height: var(--foto); border-radius: 12px; background: #111 url(../bron/ad3_site_winkelwagen.png) center / contain no-repeat; }
+body:not(.f916) .dag, body:not(.f916) .ptekst span { display: none; }
+body:not(.f916) .chat { padding-top: 12px; }
+.fotobericht .img { width: var(--fw); height: var(--foto); border-radius: 12px; background: #111 url(../bron/ad3_site_teamprijs.png) center / contain no-repeat; }
 /* linkbericht met preview (zoals WhatsApp een link toont) */
 .linkbericht { padding: 8px 8px 12px; max-width: 760px; }
 .preview { display: flex; background: #025144; border-radius: 12px; overflow: hidden; }
@@ -71,7 +73,7 @@ body:not(.f916) .dag { display: none; }
   <div class="kop">
     <div class="terug"></div>
     <div class="groep"><img src="../bron/logo_mark_zwart.png" alt=""></div>
-    <div class="titel"><b>Heren 1</b><span>Bram, Luuk, Sem, Jij</span></div>
+    <div class="titel"><b>Heren 1</b><span>Bram, Daan, Jesse, Luuk, Milan, Noah, Rik, Sem, Stijn, Thijs, Jij</span></div>
   </div>
   <div class="chat">
     <div class="dag">Vandaag</div>
@@ -79,7 +81,7 @@ body:not(.f916) .dag { display: none; }
     <div class="b in staart nieuw"><span class="wie rik">Luuk</span>Ik glij ook weg in mijn schoenen<span class="tijd">20:42</span></div>
     <div class="b in staart nieuw"><span class="wie mo">Bram</span>Zullen we gewoon allemaal dezelfde bestellen?<span class="tijd">20:42</span></div>
     <div class="b uit staart fotobericht nieuw"><div class="img"></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
-    <div class="b uit linkbericht"><div class="preview"><div class="thumb"><img src="../bron/logo_mark_zwart.png" alt=""></div><div class="ptekst"><b>Teamorder · HÏ Grip</b><span>Gripsokken voor jouw team. Vanaf 5 paar teamkorting.</span><i>higrip.nl</i></div></div><div class="ltekst">Met z'n tienen scheelt het €42. Gratis verzonden binnen 1&nbsp;werkdag. Zet je maat erachter<br><a>higrip.nl/pages/teamorder</a></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
+    <div class="b uit linkbericht"><div class="preview"><div class="thumb"><img src="../bron/logo_mark_zwart.png" alt=""></div><div class="ptekst"><b>Teamorder · HÏ Grip</b><span>Gripsokken voor jouw team. Vanaf 5 paar teamkorting.</span><i>higrip.nl</i></div></div><div class="ltekst">Als team €13,95 per paar. Gratis verzonden binnen 1&nbsp;werkdag. Zet je maat erachter<br><a>higrip.nl/pages/teamorder</a></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
     <div class="b in staart nieuw"><span class="wie daan">Sem</span>44, wit<span class="tijd">20:45</span></div>
     <div class="b in staart nieuw"><span class="wie rik">Luuk</span>41, zwart. Eindelijk<span class="tijd">20:46</span></div>
   </div>

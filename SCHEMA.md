@@ -37,6 +37,12 @@ Regel: één plek per feit. Staat iets op twee plekken, dan is één van de twee
 - Mindmap: elke notitie heeft precies één navigatieregel `> Map: [[<index van de eigen map>]]` (Brand Core en indexen: `[[Home]]`). Geen verplichte kruislinks: link alleen als een agent de informatie daar moet ophalen, zodat er niet onnodig veel wordt gelezen. `Agents <naam>.md`-bestanden verwijzen zelf naar Feiten en Tone of voice.
 - Index-secties in mapindexen worden door `vault_nav.py` bijgewerkt, niet met de hand.
 - Sprekende titel + eerste alinea als samenvatting van max. 3 regels, zodat een agent na lezen daarvan kan stoppen.
+- **Samenvatting-callout bij lange notities (Lars, 2026-12-03).** Is een notitie langer dan ongeveer één scherm (~3 KB), zet dan direct onder de titel een callout met de conclusie, met een lege regel ervoor en erna (anders plakt hij aan de `> Map:`-regel vast). Alleen bij nieuwe of bijgewerkte notities; bestaande notities niet massaal omzetten.
+  ```
+  > [!summary] Kern
+  > Conclusie of stand in max. 3 regels. Open besluit voor Lars: ...
+  ```
+  Andere callouts alleen waar het iets toevoegt: `[!warning]` voor een harde grens, `[!todo]` voor open acties. Schema's als Mermaid-codeblok (leesbaar voor agents én mensen), geen Dataview-blokken (agents zien alleen de code, niet het resultaat).
 - **Maximaal ~15 KB per notitie.** Groter: splits in onderwerpen, of zet het archief naast de actuele versie. Groeiende logs: actueel (laatste 2 weken) + `_archief/`.
 - Tegenspraak: nieuwere bron wint, noteer beide met datum en markeer `contested: true`. Rangorde: zie `CLAUDE.md` §1.
 - Geen persoonsgegevens van klanten, geen wachtwoorden, tokens of privédocumenten in de vault.

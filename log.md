@@ -16,3 +16,7 @@
 ## [2026-10-26] update | besluiten Team HÏ Grip op weekoverzicht + interne AI-ontwikkeling
 - Twee besluiten verwerkt uit chat (reactie op [[2026-10-26-weekoverzicht]]): (1) nul-bestellingen-week wordt opgelost door deze week te starten met Ads — backlogpunt 10 (CAPI) opgewaardeerd naar P1, punt 24 (ChatGPT Ads) bijgewerkt; (2) homepage-herontwerp basisbesluit genomen, komt vandaag online — aantekening bij [[2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan]], deelbesluiten (sportersaantal, hero-kop) nog niet gespecificeerd.
 - Aanvulling op het weekoverzicht: de relevante interne AI-ontwikkeling van deze week is de nieuwe vault-/agentstructuur zelf (dit blok 00-08, nieuwe agents, gebruik van Hermes en de terminal) — de routine keek alleen naar externe AI-nieuws.
+
+## [2026-12-03] update | notities overzichtelijker
+- SCHEMA.md, Conventies: samenvatting-callout `[!summary] Kern` bovenaan lange notities (alleen nieuw of bijgewerkt, niet massaal), Mermaid voor schema's, geen Dataview (besluit Lars).
+- Agent Hiërarchie & Structuurschema: tekstboom vervangen door een Mermaid-schema in de agentkleuren. Obsidian-kleuren gedempt en donkerdere achtergrond (snippet higrip-agentkleuren, graph.json).

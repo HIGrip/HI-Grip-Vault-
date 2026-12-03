@@ -1,7 +1,7 @@
 ---
 type: kennis
 gebied: agent-infrastructuur
-bijgewerkt: 2026-10-25
+bijgewerkt: 2026-12-03
 ---
 
 # Agent Hiërarchie & Structuurschema
@@ -12,20 +12,41 @@ bijgewerkt: 2026-10-25
 
 ## De lagen
 
+```mermaid
+flowchart TD
+    T["Team HÏ Grip<br/>Lars · Tigo · Timo<br/><i>beslist; zet altijd zelf de laatste stap:<br/>live, publiceren, versturen, geld, contracten</i>"]
+    D["Denzel — alleen orchestrator<br/><i>routeert, bewaakt kwaliteit, één aanspreekpunt,<br/>krijgt kopie van elk QA-verdict; geen eigen sub-agents</i>"]
+    T --> D
+
+    D --> S["Social Agent"]
+    D --> W["Website Agent"]
+    D --> DE["Design Agent"]
+    D --> O["Operations Agent"]
+    D --> A["Ads Agent<br/><i>adviserend, voert nooit zelf uit</i>"]
+
+    S --> S1["Content Strategie & Planning<br/>Caption & Copy<br/>Content Maker<br/>Socials Analyzer<br/>Content-QA"]
+    W --> W1["SEO<br/>Website Copy<br/>Conversie & Analyse<br/>E-mail Marketing<br/>Website-QA"]
+    DE --> DE1["Visuele uitwerking Social, Website, e-mail, ads<br/>Video-editing (besluit Lars 2-12-2026)<br/>QA: nog voorstel"]
+    O --> O1["Stafchef<br/>Vooruitblik-agent"]
+    A --> A1["Ads-analyse<br/>Ads-QA<br/><i>geen Ads-creator</i>"]
+
+    classDef team fill:#2a2a2a,stroke:#B8B8B8,color:#e0e0e0
+    classDef denzel fill:#2a2418,stroke:#C9A040,color:#e0e0e0
+    classDef social fill:#2a1f24,stroke:#C46A88,color:#e0e0e0
+    classDef website fill:#1c222c,stroke:#5F86C4,color:#e0e0e0
+    classDef design fill:#221e2a,stroke:#8A70B8,color:#e0e0e0
+    classDef ops fill:#2a221a,stroke:#C7834A,color:#e0e0e0
+    classDef ads fill:#2a1c1d,stroke:#B85A60,color:#e0e0e0
+    class T team
+    class D denzel
+    class S,S1 social
+    class W,W1 website
+    class DE,DE1 design
+    class O,O1 ops
+    class A,A1 ads
 ```
-Team HÏ Grip (Lars, Tigo, Timo)
-   │   beslist; zet altijd zelf de laatste stap (live, publiceren, versturen, geld, contracten)
-   ▼
-Denzel, alleen orchestrator (03_Denzel), geen eigen sub-agents
-   │   routeert, bewaakt kwaliteit, één aanspreekpunt, krijgt een kopie van elk QA-verdict
-   ▼
-Hoofdagents (01_Agent_Infrastructuur, één Agents-bestand per hoofdagent)
-   ├── Social Agent       → Content Strategie & Planning · Caption & Copy · Content Maker · Socials Analyzer · Content-QA
-   ├── Website Agent      → SEO · Website Copy · Conversie & Analyse · E-mail Marketing · Website-QA
-   ├── Design Agent       → visuele uitwerking voor Social en Website, video-editing (besluit Lars 2-12-2026) (QA nog voorstel)
-   ├── Operations Agent   → Stafchef · Vooruitblik-agent
-   └── Ads Agent          → Ads-analyse · Ads-QA (adviserend; voert nooit zelf uit, hooguit klaarzetten na akkoord, zie Agents Ads Agent; geen Ads-creator)
-```
+
+Kleuren in het schema = de agentkleuren uit de bestandenlijst en de grafiek. Details per agent: het `Agents`-bestand van die agent.
 
 Met het Ads-besluit van Lars (30-10-2026, `t_f53d0c76`) bevat de structuur Denzel plus zes hoofdagents. Sub-agents werken binnen hun hoofdagent. De onderstaande historische groepschatlimiet van zes deelnemers botst hiermee: technische aansluiting van Ads is niet ingericht en vraagt een besluit, niet stilzwijgend een ruimere limiet.
 

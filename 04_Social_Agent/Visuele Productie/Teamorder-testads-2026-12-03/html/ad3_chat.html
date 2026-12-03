@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Teamorder ad 3 · Groepsapp</title>
+<style>
+@font-face { font-family: Poppins; font-weight: 400; src: url(../../Meta-batch-2026-11/fonts/Poppins-Regular.ttf); }
+@font-face { font-family: Poppins; font-weight: 500; src: url(../../Meta-batch-2026-11/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: Poppins; font-weight: 600; src: url(../../Meta-batch-2026-11/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Poppins; font-weight: 800; src: url(../../Meta-batch-2026-11/fonts/Poppins-ExtraBold.ttf); }
+
+/* formaat via ?f=916 (1080x1920), standaard 4:5 (1080x1350) */
+:root { --w: 1080px; --h: 1350px; --top: 72px; --foto: 600px; --fs: 30px; --gap: 16px; }
+.f916 { --h: 1920px; --top: 290px; --foto: 900px; --fs: 32px; --gap: 18px; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: var(--w); height: var(--h); overflow: hidden; background: #111; }
+body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; }
+.ad { position: relative; width: var(--w); height: var(--h); overflow: hidden; background: #111; }
+
+/* echte foto onderin (eigen shoot RC Eemland), loopt naar boven weg in het donker */
+.foto { position: absolute; left: 0; right: 0; bottom: 0; height: var(--foto);
+  background: url(../bron/ad2_foto_2244.jpg) 38% 62% / cover no-repeat; }
+.foto::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, #111 0, rgba(17,17,17,.88) 22%, rgba(17,17,17,.35) 55%, rgba(17,17,17,.15) 100%); }
+
+/* de chat: geen avatar, tijdstip of leesvinkje (Meta-regel, Bouwboek F5) */
+.chat { position: absolute; left: 64px; right: 64px; top: var(--top); display: flex; flex-direction: column; gap: var(--gap); }
+.b { max-width: 760px; padding: 20px 28px 22px; font: 500 var(--fs)/1.3 Poppins; letter-spacing: -.005em; }
+.b .wie { display: block; margin-bottom: 4px; font: 700 calc(var(--fs) * .74)/1.2 Poppins; }
+.zij { align-self: flex-start; background: #262626; color: #fff; border-radius: 30px 30px 30px 8px; }
+.zij .wie { color: rgba(255,255,255,.55); }
+.ik { align-self: flex-end; background: #fff; color: #0A0A0A; border-radius: 30px 30px 8px 30px; }
+.ik b { font-weight: 800; }
+/* de pointe: het aanbod, met een rode stiftstreep onder de prijs */
+.prijs { position: relative; white-space: nowrap; font-weight: 800; }
+.prijs::after { content: ""; position: absolute; left: -2px; right: -4px; bottom: -3px; height: 5px; border-radius: 3px;
+  background: #C8102E; transform: rotate(-1.2deg); }
+.kort { padding: 16px 26px 18px; }
+.ruimte { height: 10px; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="foto"></div>
+  <div class="chat">
+    <div class="b zij"><span class="wie">Daan</span>Mijn gripsokken zijn op. Heeft iemand nog een paar over?</div>
+    <div class="b zij"><span class="wie">Rik</span>Ik glij ook weg in mijn schoenen</div>
+    <div class="b zij"><span class="wie">Mo</span>Zullen we gewoon allemaal dezelfde bestellen?</div>
+    <div class="ruimte"></div>
+    <div class="b ik">Geregeld. HÏ Grip doet teamorders vanaf 5&nbsp;paar. Dan betaal je <span class="prijs">€13,95 per paar</span>, iedereen in zijn eigen maat.</div>
+    <div class="b ik">Gratis verzonden, binnen 1&nbsp;werkdag. Zet je maat en kleur erachter.</div>
+    <div class="ruimte"></div>
+    <div class="b zij kort"><span class="wie">Daan</span>44, wit</div>
+    <div class="b zij kort"><span class="wie">Rik</span>41, zwart. Eindelijk</div>
+  </div>
+</div>
+<script>if (location.search.includes('f=916')) document.body.classList.add('f916');</script>
+</body>
+</html>

@@ -35,6 +35,7 @@ Vraag Lars (2-12-2026): zoek het GA4-rapport over waar we klanten verliezen, che
 ## Acties
 - [ ] P1 · Besluit: Meta-budget terug naar testniveau zolang de kosten per aankoop boven de orderwaarde liggen (30 dagen: €1.217 voor 6 aankopen, €203 per aankoop, ROAS 0,2)
 - [ ] P1 · Per advertentie klik naar landingspaginaweergave vergelijken en advertenties met de laagste aankomst stoppen: laadtijd is niet de oorzaak van de 45% verlies
+- [ ] P2 · 3-pack-afbeeldingen productpagina (hi-pdp-pack3-zwart/wit.webp, nu PNG van 578 en 760 KB) in een testthema vervangen door echte WebP via image_url met srcset (doel 40 tot 80 KB mobiel), daarna PageSpeed opnieuw meten; live alleen na go van Lars
 - [ ] P3 · INP productpagina mobiel volgen: week van 30-11 op 430 ms (norm 200 ms), de weken ervoor 50 tot 120 ms
 - [ ] P2 · GA4: interne en botverkeer uitsluiten (datafilter intern verkeer, vergelijking alleen NL of EU) zodat funnelcijfers niet met 20% ruis gemeten worden
 - [ ] P2 · Wekelijkse funnelmeting vast tegen deze benchmarks leggen: conversie 1,4% (top 20% 3,2%), add-to-cart 4,6% tot 7%, checkout-voltooiing 45%
@@ -74,6 +75,8 @@ Meta, 30 dagen: €1.217,39 uitgegeven, 112.595 vertoningen, 1.569 linkklikken, 
 
 **Correctie (2-12, na melding van een teamlid):** de PageSpeed-labtest (gesimuleerde trage telefoon) geeft LCP 6,2 s (zwart) en 5,0 s (wit), maar echte bezoekers laden de productpagina op mobiel veel sneller. Shopify `FROM web_performance`, p75 LCP productpagina mobiel per week: 1,02 s (19-10), 1,03 s (26-10), 0,92 s (2-11), 1,03 s (9-11), 0,92 s (16-11), 1,09 s (23-11), 1,82 s (30-11, deelweek). Ruim onder de norm van 2,5 s. INP mobiel liep in de week van 30-11 op naar 430 ms; de weken ervoor 32 tot 116 ms.
 
+**Nieuwe labtest (3-12, PageSpeed mobiel):** zwart score 75, LCP 6,2 s, FCP 2,1 s, Speed Index 3,4 s, TBT 0, CLS 0,004 (desktop 99). Wit: LCP 3,8 s (gisteren 5,0 s), FCP 1,2 s, Speed Index 1,2 s. Het LCP-element is op beide pagina's de 3-pack-afbeelding (`hi-pdp-pack3-zwart.webp` en `hi-pdp-pack3-wit.webp` in de thema-assets). Die bestanden heten .webp maar zijn PNG (Content-Type image/png): zwart 578 KB, wit 760 KB, 1200x1200, zonder srcset, dus elke telefoon laadt het volle bestand. PageSpeed schat 422 KiB besparing op afbeeldingen; daarnaast kost render-blokkerende CSS circa 230 ms en is 65 KiB CSS ongebruikt. Echte bezoekers merken dit minder (snelle verbinding, cache), maar op trage mobiele verbindingen telt het wel.
+
 Wie wel landt, blijft kort: de wit-productpagina krijgt uit Paid Social 235 sessies met gemiddeld 55 seconden en 9 keer in de wagen; zwart 344 sessies en 8 keer in de wagen. Losse advertentielandingen staan op 5 seconden.
 
 ### 4. Orderwaarde tegenover de verzendgrens
@@ -101,7 +104,7 @@ De beschikbare benchmarks zijn niet gesplitst naar prijsklasse; er bestaat geen 
 - GA4 property 476032345 via analytics-mcp: trechterrapport, kanaal-, apparaat-, land- en landingspaginarapporten (2-12-2026)
 - Shopify-snapshot `02_Dashboard/_data/shopify.json` (bijgewerkt 2-12-2026 03:16)
 - Meta Ads insights, accountniveau, laatste 30 dagen (alleen lezen)
-- PageSpeed Insights, mobiel, productpagina 2.0 zwart en wit (2-12-2026, labtest)
+- PageSpeed Insights, mobiel, productpagina 2.0 zwart en wit (2-12-2026 en 3-12-2026, labtest)
 - Shopify web_performance, LCP en INP p75 per paginatype en apparaat, laatste 6 weken (2-12-2026)
 - Littledata Shopify-benchmarks via [Red Stag](https://redstagfulfillment.com/average-conversion-rate-for-shopify-stores/) en [Blend Commerce](https://blendcommerce.com/en-gb/blogs/shopify/ecommerce-conversion-rate-benchmarks-2025)
 - Add-to-cart per branche: [ClickPost (Dynamic Yield-cijfers)](https://www.clickpost.ai/blog/add-to-cart-conversion-rates-by-industry)

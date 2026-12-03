@@ -5,8 +5,86 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "file:\"Home\"",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
+      "query": "path:\"00_Brand_Core\"",
+      "color": {
+        "a": 1,
+        "rgb": 13434624
+      }
+    },
+    {
+      "query": "path:\"01_Agent_Infrastructuur\"",
+      "color": {
+        "a": 1,
+        "rgb": 9413567
+      }
+    },
+    {
+      "query": "path:\"02_Dashboard\"",
+      "color": {
+        "a": 1,
+        "rgb": 3065014
+      }
+    },
+    {
+      "query": "path:\"03_Denzel\"",
+      "color": {
+        "a": 1,
+        "rgb": 16756736
+      }
+    },
+    {
+      "query": "path:\"04_Social_Agent\"",
+      "color": {
+        "a": 1,
+        "rgb": 16731533
+      }
+    },
+    {
+      "query": "path:\"05_Partnership_Agent\"",
+      "color": {
+        "a": 1,
+        "rgb": 8026746
+      }
+    },
+    {
+      "query": "path:\"06_Website_Agent\"",
+      "color": {
+        "a": 1,
+        "rgb": 3835647
+      }
+    },
+    {
+      "query": "path:\"07_Design_Agent\"",
+      "color": {
+        "a": 1,
+        "rgb": 10182117
+      }
+    },
+    {
+      "query": "path:\"08_Operations_Agent\"",
+      "color": {
+        "a": 1,
+        "rgb": 16742912
+      }
+    },
+    {
+      "query": "path:\"09_Ads_Agent\"",
+      "color": {
+        "a": 1,
+        "rgb": 15087942
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,

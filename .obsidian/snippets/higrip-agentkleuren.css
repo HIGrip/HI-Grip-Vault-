@@ -1,0 +1,44 @@
+/* HÏ Grip — één kleur per agent/map in de bestandenlijst. Zelfde kleuren als de grafiek (graph.json, kleurgroepen).
+   Aanpassen: wijzig hier de kleur én in Grafiek > Groepen. */
+body {
+  --hg-brand: #CCFF00;      /* 00 Brand Core (Volt) */
+  --hg-infra: #8FA3BF;      /* 01 Agent Infrastructuur */
+  --hg-dashboard: #2EC4B6;  /* 02 Dashboard */
+  --hg-denzel: #FFB000;     /* 03 Denzel */
+  --hg-social: #FF4D8D;     /* 04 Social Agent */
+  --hg-partner: #7A7A7A;    /* 05 Partnership (opgeheven) */
+  --hg-website: #3A86FF;    /* 06 Website Agent */
+  --hg-design: #9B5DE5;     /* 07 Design Agent */
+  --hg-ops: #FF7A00;        /* 08 Operations Agent */
+  --hg-ads: #E63946;        /* 09 Ads Agent */
+}
+
+/* Mapnamen (ook submappen) in de kleur van hun agent; hoofdmap vet met gekleurde streep */
+.nav-folder-title[data-path^="00_Brand_Core"]        { color: var(--hg-brand); }
+.nav-folder-title[data-path^="01_Agent_Infrastructuur"] { color: var(--hg-infra); }
+.nav-folder-title[data-path^="02_Dashboard"]         { color: var(--hg-dashboard); }
+.nav-folder-title[data-path^="03_Denzel"]            { color: var(--hg-denzel); }
+.nav-folder-title[data-path^="04_Social_Agent"]      { color: var(--hg-social); }
+.nav-folder-title[data-path^="05_Partnership_Agent"] { color: var(--hg-partner); }
+.nav-folder-title[data-path^="06_Website_Agent"]     { color: var(--hg-website); }
+.nav-folder-title[data-path^="07_Design_Agent"]      { color: var(--hg-design); }
+.nav-folder-title[data-path^="08_Operations_Agent"]  { color: var(--hg-ops); }
+.nav-folder-title[data-path^="09_Ads_Agent"]         { color: var(--hg-ads); }
+
+.nav-folder-title[data-path="00_Brand_Core"],
+.nav-folder-title[data-path="01_Agent_Infrastructuur"],
+.nav-folder-title[data-path="02_Dashboard"],
+.nav-folder-title[data-path="03_Denzel"],
+.nav-folder-title[data-path="04_Social_Agent"],
+.nav-folder-title[data-path="05_Partnership_Agent"],
+.nav-folder-title[data-path="06_Website_Agent"],
+.nav-folder-title[data-path="07_Design_Agent"],
+.nav-folder-title[data-path="08_Operations_Agent"],
+.nav-folder-title[data-path="09_Ads_Agent"] {
+  font-weight: 700;
+  border-left: 3px solid currentColor;
+  padding-left: 6px;
+}
+
+/* Opgeheven Partnership-map gedimd */
+.nav-folder-title[data-path^="05_Partnership_Agent"] { opacity: 0.6; }

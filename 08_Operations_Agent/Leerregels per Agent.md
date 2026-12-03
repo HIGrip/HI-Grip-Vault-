@@ -160,6 +160,8 @@ beheer: Stafchef (03_Denzel)
 - **Atleet-welkomstreel: de atleet is meteen herkenbaar.** In de opening staat de atleet zelf direct in beeld en valt eerst de naam, daarna de titel (bijv. "CAPTAIN VAN HEREN XV"). Geen statische talking-head-shots. Reden: Lars over de eerste versie voor Mees Voets. (2026-12-01, Lars; vastgelegd in [[Recept atleet-welkomstreel (ChatCut)]] regel 13, commit d0171399)
 - **Muziek onder commentaar laat de stem verstaanbaar.** Kies een tempo dat rustig genoeg is voor het commentaar, bijv. een Drake type beat uit de eigen map Soundtracks FX. (2026-12-01, Lars; recept regel 14, commit d0171399)
 - **ChatCut-projecten staan en worden bewerkt op de gedeelde Drive, nooit alleen lokaal.** Een nieuw project zet je direct over volgens [[Productieproces video ChatCut]], sectie 'Projecten op de gedeelde Drive'. Er werkt één persoon tegelijk in een project. Een bronmap op de Drive verplaats je niet zonder het pad in het project bij te werken. Reden: het hele team moet bij de projecten kunnen; verhuisde bronmappen braken het Malta-project. (2026-12-01, besluit Lars; commit d0171399)
+- **Geen frame uit de video trekken voor een thumbnail.** Werk vanaf een aangeleverde still. (2026-09-17)
+- **Muziek: rechtenvrij of gelicenseerd mag, maar check per post of de sound op TikTok en Instagram voor een bedrijfsaccount is toegestaan.** Zie [[Muziek & Licenties]]. (2026-09-17, bijgewerkt 2026-10-12, Lars)
 
 ### Website Copy Agent
 - **Nooit zelf een cijfer kiezen.** Klantenaantal en ratings moeten overal identiek zijn; twijfel = **[HÏ GRIP]**. (2026-09-17)
@@ -190,8 +192,6 @@ beheer: Stafchef (03_Denzel)
 - **Geen gedachtestreepjes of andere typische AI-leestekens.** Gewone punten en komma's. (2026-10-12, Lars)
 
 ### Video & Visuele Productie Agent
-- **Geen frame uit de video trekken voor een thumbnail.** Werk vanaf een aangeleverde still. (2026-09-17)
-- **Muziek: rechtenvrij of gelicenseerd mag, maar check per post of de sound op TikTok en Instagram voor een bedrijfsaccount is toegestaan.** Zie [[Muziek & Licenties]]. (2026-09-17, bijgewerkt 2026-10-12, Lars)
 Video-editing is verhuisd naar de Design Agent (besluit Lars 2-12-2026); regels staan daar.
 
 ### Content Maker

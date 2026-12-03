@@ -40,6 +40,7 @@ Doel: met klikken testen of er vraag is naar bestellen als team. Landing: `/page
 - Psychologie: twee spelers, dezelfde sokken (sociale norm, eenheid); echte foto (Bouwboek wet 2, D1); één idee, de tekst zegt alleen hoe.
 - Tekst bovenin (onderin komt de Meta-balk met "Nu kopen", besluit Lars 3-12-2026): Bestel voor je team. / Vanaf 5 paar, €13,95 per paar. Altijd gratis verzonden. (feiten Teamorder, live 30-11 en 3-12-2026; vóór livegang opnieuw checken)
 - Let op: Robey-, Nike- en Derbystar-logo's zichtbaar; toestemming van de spelers voor betaald gebruik nog bevestigen.
-- PNG: `png/teamorder_ad6_team_4x5.png` (bron `html/ad6_team.html`).
+- Opmaak: tekst groter en gecentreerd, wit beeldmerk klein midden boven (Lars 3-12-2026).
+- PNG 4:5: `png/teamorder_ad6_team_4x5.png` (bron `html/ad6_team.html`). PNG 9:16: `png/teamorder_ad6_team_9x16.png` (bron `html/ad6_team_9x16.html`; logo en tekst onder de bovenste 250px, onderste 700px leeg voor de Meta-interface).
 
 > Map: [[04 Social Agent — Index]]

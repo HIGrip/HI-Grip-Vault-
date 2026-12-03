@@ -9,7 +9,7 @@ categorie: SEO
 status: nieuw
 prioriteit: P1
 samenvatting: "Op gripsokken rankt vrijwel uitsluitend een oude URL die doorstuurt naar de productpagina /products/performance-gripsokken, niet de collectie. Nu die eindpagina beschermen en verbeteren; de collectie gefaseerd opbouwen en pas hoofdpagina maken als zij na 90 dagen tractie toont. Concept, niets live."
-gerelateerd: [2026-11-30-seo-geo-sitemap-audit, 2026-11-16-seo-plan-gripsokken-bijlage, 2026-11-16-seo-gsc-nulmeting-gripsokken, 2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-12-01-seo-blauwdruk-productpaginas]
+gerelateerd: [2026-11-30-seo-geo-sitemap-audit, 2026-11-16-seo-plan-gripsokken-bijlage, 2026-11-16-seo-gsc-nulmeting-gripsokken, 2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-12-01-seo-blauwdruk-productpaginas, 2026-12-03-seo-striking-distance]
 vervangt: []
 bronbestand: "02_Dashboard/_uitvoer/2026-11-17-seo-plan-gripsokken-visueel/index.html"
 deadline: ""

@@ -10,8 +10,8 @@
 @font-face { font-family: Poppins; font-weight: 700; src: url(../../Meta-batch-2026-11/fonts/Poppins-Bold.ttf); }
 
 /* formaat via ?f=916 (1080x1920), standaard 4:5 (1080x1350). Donkere modus van een groepsapp. */
-:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 290px; --fw: 244px; }
-.f916 { --h: 1920px; --fs: 30px; --pad: 56px; --foto: 520px; --fw: 437px; }
+:root { --h: 1350px; --fs: 27px; --pad: 0px; --foto: 290px; --fw: 244px; --lw: 640px; --ph: 500px; --clamp: 2; }
+.f916 { --h: 1920px; --fs: 30px; --pad: 56px; --foto: 520px; --fw: 437px; --lw: 760px; --ph: 600px; --clamp: 4; }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: var(--h); overflow: hidden; background: #0B141A; }
@@ -25,7 +25,7 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; co
 .f916 .kop { top: 0; height: calc(116px + var(--pad)); padding-top: var(--pad); }
 .f916 .chat { top: calc(var(--pad) + 116px); }
 .terug { width: 22px; height: 22px; border-left: 4px solid #AEBAC1; border-bottom: 4px solid #AEBAC1; transform: rotate(45deg); margin-right: 4px; }
-.groep { width: 84px; height: 84px; border-radius: 50%; background: #F2F2F2; display: grid; place-items: center; overflow: hidden; }
+.groep { width: 84px; height: 84px; border-radius: 50%; background: url(../bron/ad3_groep_voetbal.jpg) center / cover; }
 .groep img { width: 56px; }
 .titel { flex: 1; min-width: 0; }
 .titel b { display: block; font: 600 34px/1.2 Poppins; color: #E9EDEF; }
@@ -47,11 +47,19 @@ body { font-family: Poppins, sans-serif; -webkit-font-smoothing: antialiased; co
 .nieuw { margin-top: 10px; }
 .b strong { font-weight: 700; }
 
-/* fotobericht: screenshot homepage-sectie Teamorders (concept hp_14, testthema 205897498951) */
+/* preview-afbeelding: screenshot homepage-sectie Teamorders (concept hp_14, testthema 205897498951) */
 .fotobericht { padding: 8px 8px 34px; }
 body:not(.f916) .dag, body:not(.f916) .ptekst span { display: none; }
 body:not(.f916) .chat { padding-top: 12px; }
 .fotobericht .img { width: var(--fw); height: var(--foto); border-radius: 12px; background: #111 url(../bron/ad3_site_teamprijs.png) center / contain no-repeat; }
+/* groot linkbericht, zoals WhatsApp een link met afbeelding toont */
+.linkgroot { width: var(--lw); max-width: none; padding: 6px 6px 12px; }
+.pfoto { height: var(--ph); border-radius: 12px 12px 0 0; background: #000 url(../bron/ad3_site_teamprijs_preview.png) center / cover no-repeat; }
+.pinfo { padding: 16px 20px 16px; background: #0B3D34; border-radius: 0 0 12px 12px; }
+.pinfo b { display: block; font: 600 calc(var(--fs) * .9)/1.3 Poppins; color: #E9EDEF; }
+.pinfo span { display: -webkit-box; -webkit-line-clamp: var(--clamp); -webkit-box-orient: vertical; overflow: hidden; margin-top: 4px; font: 400 calc(var(--fs) * .8)/1.38 Poppins; color: rgba(233,237,239,.62); }
+.pinfo i { display: flex; align-items: center; gap: 10px; margin-top: 12px; font: 400 calc(var(--fs) * .8)/1 Poppins; font-style: normal; color: rgba(233,237,239,.85); }
+.linkgroot .ltekst { padding: 12px 14px 0 16px; }
 /* linkbericht met preview (zoals WhatsApp een link toont) */
 .linkbericht { padding: 8px 8px 12px; max-width: 760px; }
 .preview { display: flex; background: #025144; border-radius: 12px; overflow: hidden; }
@@ -72,18 +80,15 @@ body:not(.f916) .chat { padding-top: 12px; }
 <div class="scherm">
   <div class="kop">
     <div class="terug"></div>
-    <div class="groep"><img src="../bron/logo_mark_zwart.png" alt=""></div>
+    <div class="groep"></div>
     <div class="titel"><b>Heren 1</b><span>Bram, Daan, Jesse, Luuk, Milan, Noah, Rik, Sem, Stijn, Thijs, Jij</span></div>
   </div>
   <div class="chat">
     <div class="dag">Vandaag</div>
-    <div class="b in staart"><span class="wie daan">Sem</span>Mijn gripsokken zijn op. Heeft iemand nog een paar over?<span class="tijd">20:41</span></div>
-    <div class="b in staart nieuw"><span class="wie rik">Luuk</span>Ik glij ook weg in mijn schoenen<span class="tijd">20:42</span></div>
-    <div class="b in staart nieuw"><span class="wie mo">Bram</span>Zullen we gewoon allemaal dezelfde bestellen?<span class="tijd">20:42</span></div>
-    <div class="b uit staart fotobericht nieuw"><div class="img"></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
-    <div class="b uit linkbericht"><div class="preview"><div class="thumb"><img src="../bron/logo_mark_zwart.png" alt=""></div><div class="ptekst"><b>Teamorder · HÏ Grip</b><span>Gripsokken voor jouw team. Vanaf 5 paar teamkorting.</span><i>higrip.nl</i></div></div><div class="ltekst">Als team €13,95 per paar. Gratis verzonden binnen 1&nbsp;werkdag. Zet je maat erachter<br><a>higrip.nl/pages/teamorder</a></div><span class="tijd">20:44 <span class="vink">✓✓</span></span></div>
-    <div class="b in staart nieuw"><span class="wie daan">Sem</span>44, wit<span class="tijd">20:45</span></div>
-    <div class="b in staart nieuw"><span class="wie rik">Luuk</span>41, zwart. Eindelijk<span class="tijd">20:46</span></div>
+    <div class="b uit staart linkgroot"><div class="pfoto"></div><div class="pinfo"><b>Teamorder</b><span>Performance gripsokken gemaakt voor voetbal, tennis, padel en rugby. Meer grip, meer controle, de keuze van 3500+ sporters. Binnen 1 werkdag verzonden.</span><i><svg viewBox="0 0 24 24" width="22" height="22"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>higrip.nl</i></div><div class="ltekst">Yo boys, zag deze gripsokken van HÏ Grip voorbij komen, zullen we die met het team bestellen? Dan krijgen we teamprijs<br><a>higrip.nl/pages/teamorder</a></div><span class="tijd">20:41 <span class="vink">✓✓</span></span></div>
+    <div class="b in staart nieuw"><span class="wie daan">Sem</span>Mijn gripsokken zijn toch op. 44, wit<span class="tijd">20:43</span></div>
+    <div class="b in staart nieuw"><span class="wie rik">Luuk</span>Ik glij steeds weg in mijn schoenen. 41, zwart<span class="tijd">20:44</span></div>
+    <div class="b in staart nieuw"><span class="wie mo">Bram</span>Doe mij ook. 43, zwart<span class="tijd">20:46</span></div>
   </div>
 </div>
 <script>if (location.search.includes('f=916')) document.body.classList.add('f916');</script>

@@ -34,7 +34,7 @@ Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en
 - [ ] P1 · Contactgegevens van derden (ook van minderjarige spelers) uit Agent Werk & Kwaliteit Overzicht en de twee notities Voorbeelden Gevonden Organisaties halen; alleen organisatienamen en totalen
 - [ ] P1 · Besluit: Brand Core Performance Grip Socks 2.0 bijwerken (klantenaantal 3000+ naar 3500+ volgens Feiten, verzending en retour als verwijzing, kleur tennis)
 - [ ] P2 · Besluit: feitenbestand bijwerken (dode paden 05_Research naar 02_Dashboard, verlopen Performance Days-actie per 1-12 weg, wijzigingslog ouder dan 2 weken naar archief)
-- [ ] P2 · .gitignore: regel 05_Research/_data/agenda.json omzetten naar 02_Dashboard/_data/agenda.json voordat de agenda gekoppeld wordt (AVG)
+- [x] P2 · .gitignore: regel 05_Research/_data/agenda.json omzetten naar 02_Dashboard/_data/agenda.json voordat de agenda gekoppeld wordt (AVG)
 - [ ] P2 · Besluit: Partnership-verwijzingen bijwerken (CLAUDE.md alleen met akkoord van Lars) in CLAUDE.md, SCHEMA.md, Home.md, Agents Operations Agent, Agents Social Agent, Agents en het dashboard, Toetsregels, Claude Code installeren-prompt en .claude/skills/denzel
 - [x] P2 · Ads-status gelijktrekken in user.md, Agent Hiërarchie, Routeringsgids en 09-index; Agents Ads Agent is leidend
 - [ ] P2 · Besluit: grote logs splitsen in actueel plus _archief met behoud van alle rijen (harde grens: nooit een rij uit het kwaliteitslog wissen): Agent Werk & Kwaliteit Overzicht (130 KB), _geheugen/actiecontrole (117 KB), Feedback & Iteratie Log (57 KB), Leerregels per Agent (41 KB), _geheugen/seo en growth-radar

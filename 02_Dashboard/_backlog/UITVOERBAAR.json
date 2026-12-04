@@ -5423,6 +5423,12 @@
   "wat_claude_doet": "de meting zodra het analytics-script weer werkt",
   "wat_jij_doet": "besluiten op basis van de uitkomst"
  },
+ "2026-12-02-funnel-90-dagen-tegen-benchmark#661f0d3f": {
+  "beoordeeld": "2026-12-04",
+  "claude": "ja",
+  "wat_claude_doet": "De afbeeldingen optimaliseren (image_url/srcset) in het Shopify-testthema en PageSpeed opnieuw meten",
+  "wat_jij_doet": "Beoordelen en na goedkeuring van Lars live zetten"
+ },
  "2026-12-02-funnel-90-dagen-tegen-benchmark#6fe118c0": {
   "beoordeeld": "2026-12-03",
   "claude": "deels",
@@ -5578,6 +5584,72 @@
   "claude": "nee",
   "wat_claude_doet": "niets",
   "wat_jij_doet": "Lars keurt de verwijderkandidaten goed of af"
+ },
+ "2026-12-03-dashboard-controle-gedaan-verlopen-dubbel#0cb06122": {
+  "beoordeeld": "2026-12-04",
+  "claude": "ja",
+  "wat_claude_doet": "Een conceptwijziging voor Actiecontrole.md schrijven die handmatig-acties wekelijks hertoetst",
+  "wat_jij_doet": "Beoordelen en doorvoeren"
+ },
+ "2026-12-03-dashboard-controle-gedaan-verlopen-dubbel#4097b1c5": {
+  "beoordeeld": "2026-12-04",
+  "claude": "ja",
+  "wat_claude_doet": "Een conceptwijziging voor de routine-instructies schrijven die een branch-check aan het eind toevoegt",
+  "wat_jij_doet": "Beoordelen en doorvoeren"
+ },
+ "2026-12-03-dashboard-controle-gedaan-verlopen-dubbel#6dde57ff": {
+  "beoordeeld": "2026-12-04",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "De 17 vragen zelf beantwoorden"
+ },
+ "2026-12-03-dashboard-controle-gedaan-verlopen-dubbel#6f57cc39": {
+  "beoordeeld": "2026-12-04",
+  "claude": "deels",
+  "wat_claude_doet": "De 5 notities en 6 vinkjes uit de losse branches opzoeken en als concept-wijziging klaarzetten in de vault",
+  "wat_jij_doet": "Beoordelen, samenvoegen en de losse branches opruimen"
+ },
+ "2026-12-03-dashboard-controle-gedaan-verlopen-dubbel#d2a488a4": {
+  "beoordeeld": "2026-12-04",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Het opruimvoorstel beoordelen en zelf uitvoeren of goedkeuren"
+ },
+ "2026-12-03-dashboard-controle-gedaan-verlopen-dubbel#f3cf1a85": {
+  "beoordeeld": "2026-12-04",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Timo/Lars/Tigo toegang geven tot het Research Dashboard"
+ },
+ "2026-12-03-seo-striking-distance#2607c450": {
+  "beoordeeld": "2026-12-04",
+  "claude": "ja",
+  "wat_claude_doet": "Conceptteksten (ingekorte definitie + link) voor beide blogs opstellen",
+  "wat_jij_doet": "Beoordelen en live zetten via de Shopify-connector of blog-editor"
+ },
+ "2026-12-03-seo-striking-distance#2be92724": {
+  "beoordeeld": "2026-12-04",
+  "claude": "ja",
+  "wat_claude_doet": "Conceptsectie voor de productpagina-blauwdruk schrijven in de vault (tekst/structuur voor lange gripsokken/sportsokken/maten)",
+  "wat_jij_doet": "Beoordelen en laten bouwen in het werkthema"
+ },
+ "2026-12-03-seo-striking-distance#390d8330": {
+  "beoordeeld": "2026-12-04",
+  "claude": "ja",
+  "wat_claude_doet": "Concept-link bouwen in het Shopify-testthema (homepage-sectie) en de wijziging beschrijven",
+  "wat_jij_doet": "Beoordelen, goedkeuren en live zetten"
+ },
+ "2026-12-03-seo-striking-distance#4b388eda": {
+  "beoordeeld": "2026-12-04",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit nemen of striking distance een vaste SEO-module wordt"
+ },
+ "2026-12-03-seo-striking-distance#4b68fb83": {
+  "beoordeeld": "2026-12-04",
+  "claude": "ja",
+  "wat_claude_doet": "Concepttussenkoppen voor de blog schrijven",
+  "wat_jij_doet": "Beoordelen en live zetten"
  },
  "backlog#01dc4258": {
   "beoordeeld": "2026-09-26",

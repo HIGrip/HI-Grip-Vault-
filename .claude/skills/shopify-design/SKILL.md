@@ -41,6 +41,8 @@ Before any `shopify theme pull` / `shopify theme push`, run `shopify theme list 
 
 ## Code standard
 
+- **Every new section follows the vault note `06_Website_Agent/Technisch/Sectieformat — standaard instellingen.md`** (decided 4-12-2026): read it before building. Fixed panel order, every setting editable in the theme editor, and phone and laptop fully separate for every visual setting. Existing sections stay as they are.
+
 - BEM-style CSS class naming.
 - User-facing UI chrome strings go in `locales/*.json`, not hardcoded — brand copy inside a section's own settings does not need to be localized this way.
 - Run `shopify theme check` clean before every push. Note the existing baseline offense count first so pre-existing (unrelated) issues aren't mistaken for ones you introduced.

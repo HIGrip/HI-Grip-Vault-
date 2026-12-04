@@ -58,6 +58,7 @@ Bron: Agents Design Agent (oude sub-agent). Gelden voor elk werk in het Shopify-
 - Werkwijze: mobile-first (eerst smal ontwerpen en testen). Alt-teksten met de zoekwoorden van de SEO Agent, aangeleverd via de Website Agent.
 - Tools: skill `/shopify-design`, MCP shopify-dev voor Liquid-validatie vóór push, taste-skills (`design-taste-frontend`, `high-end-visual-design`, `redesign-existing-projects`); de presets `minimalist-ui` en `industrial-brutalist-ui` worden niet gebruikt (passen niet bij de merk-vibe).
 - Code-standaarden: configureerbaar via `schema`, `render` i.p.v. `include`, BEM-naamgeving.
+- **Nieuwe secties volgen [[Sectieformat — standaard instellingen]]** (besloten 4-12-2026): vaste panelen, kleuren uit het merkpalet, telefoon en laptop per instelling volledig apart in te stellen.
 
 ## 3. Hoe de stijl consistent blijft over social, site en e-mail
 

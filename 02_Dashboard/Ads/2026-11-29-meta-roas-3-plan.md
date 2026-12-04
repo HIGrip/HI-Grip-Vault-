@@ -16,6 +16,8 @@ deadline: "2026-12-04"
 ---
 # Meta Ads-plan naar ROAS 3: haalbaarheid, content, adsets en inrichting
 
+> **Stand 04-12-2026 (Timo):** dit plan was een verkenning of ROAS 3 mogelijk is. Fase 1 (07 t/m 20-12) draait niet in december; kersttijd is geen representatieve testperiode. Zie [[2026-12-04-teamorder-ads-voorstel-meta-inrichting]].
+
 > Map: [[Waar staat wat]]
 
 ## In het kort

@@ -1,15 +1,15 @@
 ---
 id: 2026-12-04-teamorder-ads-voorstel-meta-inrichting
 titel: "Teamorder-ads als klik-vraagtest in december: creativecheck, instellingen, drempels en klikinstructie (v2, 04-12-2026)"
-kerntitel: "Twee teamorder-ads als vraagtest op paginaweergave, beoordeeld op teamlinks"
+kerntitel: "Twee teamorder-ads als vraagtest voetbal op klik en bezoek, met GA4 als echtheidscheck"
 datum: 2026-12-04
 bron: los
 routine: ""
 categorie: Social
 status: nieuw
 prioriteit: P1
-samenvatting: "De twee teamorder-ads ('teamorder test') horen bij de klik-vraagtest die Lars op 04-12 voor december besloot, niet bij een verkoopcampagne: advies is één verkeerscampagne op landingspaginaweergaven van 10 t/m 18 december (naast de DM-test), NL 18 tot 44 met voetbalinteresses, alleen Instagram- en Facebook-feed, -stories en Instagram-reels, ±€135, beoordeeld op teamlinks en betrokken sessies in GA4 in plaats van op klikken, omdat paginaweergave-ads in dit account eerder vooral lege klikken gaven. Eerst moet de mobiele teamorderflow één keer volledig getest zijn: de pagina had in 90 dagen 9 bezoekers, nooit een advertentiebezoeker, en de teamorderflow bereikte de checkout nog niet aantoonbaar."
-gerelateerd: [2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-11-29-meta-roas-3-plan, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-12-04-teamorder-staffel-kortingsgevoel]
+samenvatting: "De twee teamorder-ads horen bij de klik-vraagtest die Lars op 04-12 voor december besloot, niet bij een verkoopcampagne: advies is één verkeerscampagne op landingspaginaweergaven, alleen voetbal (besluit Timo), NL 18 tot 44, alleen Instagram- en Facebook-feed, -stories en Instagram-reels, €12 per dag van uiterlijk 10-12 tot en met 20-12, bovenop de €450, beoordeeld op klikratio en kosten per bezoek met de betrokken sessies in GA4 als echtheidscheck tegen lege klikken. Eerst moet de mobiele teamorderflow één keer volledig getest zijn (9 bezoekers in 90 dagen, nooit een advertentiebezoeker). Een tweede opzet uit de sessie van Lars (zelfde dag) is naast deze gelegd in bevinding 9; Timo en Lars kiezen samen."
+gerelateerd: [2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-11-29-meta-roas-3-plan, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-12-04-teamorder-staffel-kortingsgevoel, 2026-12-04-ads-teamorder-klikvraagtest-opzet]
 vervangt: []
 bronbestand: "Drive: HÏ GRIP WORKSPACE/Content - HÏ Grip/Ads/teamorder test (916) vanaf 895.png en teamorder_ad6_team_4x5/9x16 vanaf 895.png"
 deadline: "2026-12-09"
@@ -40,7 +40,7 @@ Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optim
 - [ ] P1 · Design Agent: chat-ad (Heren 1, 4:5 en 9:16) zonder nagemaakte WhatsApp-functies (geen groen, leesvinkjes, tijdstippen, "Vandaag", avatar of terugpijl), in HÏ Grip zwart/grijs, met klein "nagespeeld" zoals de chatvideo in de v2 (bevestigd door Timo 04-12)
 - [ ] P1 · Design Agent: "vanaf €8,95" in beide ads vervangen door "Teamprijs vanaf 5 paar", of "vanaf €8,95 (1.0, bij 50 paar)" met in de chat alleen witte sokken (bevestigd door Timo 04-12; Timo kiest de variant)
 - [ ] P1 · Timo: rechten voor betaald gebruik van de avondfoto (Delft) bevestigen of vastleggen: toestemming van club en herkenbare personen (poort Ads Bouwboek) [CHECK]
-- [ ] P1 · Besluit: wat beslist de vraagtest? Lars zei "met klikken de vraag meten"; advies Ads Agent: teamlinks beslissen als ze de klikken tegenspreken (bevinding 3 en 5)
+- [ ] P1 · Besluit (Timo en Lars samen): welke opzet is leidend voor de vraagtest, deze notitie of [[2026-12-04-ads-teamorder-klikvraagtest-opzet]] (sessie Lars, zelfde dag); advies: samengevoegd volgens bevinding 9
 - [ ] P1 · Website Agent: vóór 9 december de mobiele teamorderflow één keer volledig testen met de advertentie-URL incl. UTM (teamlink maken, delen, lijst, afrekenen met TEAM-code tot de betaalpagina) en in GA4 Realtime controleren dat teamlink_gemaakt de bron meta / paid_social meekrijgt; ook bevestigen dat de cookiebanner in de Instagram- en Facebook-app verschijnt en de Meta-pixel na toestemming PageView stuurt
 - [ ] P2 · Website Agent: teamlink_gemaakt en teamlink_whatsapp ook als Meta-event doorsturen (zelfde klantevents-pixel), zodat Ads Manager per advertentie teamlinks toont
 - [ ] P1 · Besluit: vraagtest 10 t/m 18 december, alleen voetbal (beide ads zijn voetbalbeeld), ±€135, uit de €450 of erbij (open besluit 9 in de v2); rugby alleen mee als Design vóór 9 december een rugbyversie van de foto-ad maakt (dan nog ±€135); zonder rugbyset komt de sportkeuze alleen uit de DM-test
@@ -104,7 +104,7 @@ Een vraagtest op klikken meet dan "Meta vond goedkope klikkers", niet "teams wil
 
 **Advertentieset** `NL_voetbal_18-44`
 - **Optimalisatie:** conversielocatie website, landingspaginaweergaven, laagste kosten.
-- **Budget en looptijd:** €15 per dag, van 10-12 00:00 tot en met 18-12 23:59 (9 dagen, €135).
+- **Budget en looptijd:** €12 per dag, start zodra de controlelijst groen is (8-12, uiterlijk 10-12) tot en met 20-12 23:59: 11 tot 13 dagen, €132 tot €156 (samengevoegd met de opzet uit de sessie van Lars, bevinding 9).
 - **Doelgroep:** Nederland (wonen of recent), 18 tot 44, alle geslachten. Gebruik de oorspronkelijke doelgroepopties (Advantage+ doelgroep uit).
 - **Interesses:** kies wat Ads Manager voor voetbalspelers aanbiedt, bijvoorbeeld amateurvoetbal, zaalvoetbal, voetbalschoenen of KNVB; anders "Voetbal (sport)". Advantage detailtargeting uit als Meta dat toestaat, anders noteren.
 - **Plaatsingen:** zelf kiezen, zoals in bevinding 3. Apparaten: alle.
@@ -135,30 +135,34 @@ Paid social is in GA4 nu verdeeld over fb, facebook en ig. Met één vaste bron 
    - terugdraaien kan: campagne uitzetten, en de kosten tot dan zijn maximaal het budget.
 6. Dan pas zelf aanzetten.
 
-**Waarom €135.** Afgeleid uit wat de test moet zien (leerregel 06-11): minimaal 100 en liefst 150 landingspaginaweergaven, genoeg om te zien of er een paar teamlinks uit komen.
+**Waarom ±€135 tot €156.** Afgeleid uit wat de test moet zien (leerregel 06-11): minimaal 100 en liefst 150 landingspaginaweergaven, genoeg om te zien of er een paar teamlinks uit komen.
 - Black Friday kostte €0,67 per weergave, maar zonder leeftijdsgrens en met 57% van het budget naar 65+.
 - Een verkoopcampagne met een CPM van ±€17, 1,5% CTR en 60% landing komt uit op ±€1,90 per weergave.
 
-Verwacht €0,70 tot €1,90 per weergave: €135 geeft dan 70 tot 190 weergaven. Kost een weergave na dag 3 meer dan €1,35, dan haal je de 100 niet. Langer of hoger is een besluit van een mens.
+Verwacht €0,70 tot €1,90 per weergave (accountgemiddelde €0,99): €132 tot €156 geeft dan 70 tot 220 weergaven, en bij een CPM van ±€9 ruim 4.000 vertoningen voor de klikratio. Kost een weergave na dag 3 meer dan €1,35, dan haal je de 100 niet. Langer of hoger is een besluit van een mens.
 
 **Geen vergelijking per ad.** Twee ads in één set krijgen van Meta geen gelijke verdeling. De cijfers per ad zijn dus alleen een indicatie, en de test meet vraag, niet de beste creative. Wil Timo een eerlijke creativetest, dan is dat de A/B-testfunctie van Meta met twee gelijke sets, tegen het dubbele budget.
 
 **Rugby** alleen met een eigen rugbybeeld. Anders meet je of rugbyers op een voetbalfoto klikken. Met een rugbyversie: een tweede set `NL_rugby_18-44`, zelfde budget, met de interesses uit de Kick-off (rugby (sport), Rugbycompetitie).
 
-**Timing.** De test loopt naast de DM-test (9 t/m 18-12), zodat je beide op 21-12 samen beoordeelt, zoals de v2 vraagt. Teams trainen dan nog. Na ±20-12 begint de winterstop (aanname, niet per competitie gecontroleerd): dan meet je teams die niet bij elkaar zijn.
+**Timing.** De test loopt naast de DM-test (9 t/m 18-12) en stopt op 20-12, zodat je beide op 21-12 samen beoordeelt, zoals de v2 vraagt. Teams trainen dan nog. Na ±20-12 begint de winterstop (aanname, niet per competitie gecontroleerd): dan meet je teams die niet bij elkaar zijn.
 
-### 5. Drempels (voorstel, beslis vóór de start)
-Meet per sport over 10 t/m 18-12. Bron: GA4 met UTM teamorder_vraagtest_dec, plus Meta voor klikratio en kosten. Teamlinks tellen alleen bij bezoekers die cookies accepteren, dus het echte aantal ligt hoger.
+### 5. Drempels (samengevoegd, beslis vóór de start)
+Lars vroeg de vraag te meten **met klikken**. Dat blijft de beslissing. De lat komt uit de opzet van de sessie van Lars ([[2026-12-04-ads-teamorder-klikvraagtest-opzet]]), nu voor één sport. Daarbovenop komt één echtheidscheck tegen botklikken. Teamlinks tellen alleen beschrijvend.
 
-| Uitkomst | Teamlinks gemaakt uit ads | Link-CTR | Betrokken sessies (GA4) | Gevolg voor januari |
+| Wat | Bron | Go | Twijfel | No-go |
 |---|---|---|---|---|
-| Vraag | ≥ 3 | ≥ 1,5% | ≥ 50% | Herhaling door (€450, of €315 als de test uit de €450 komt); deze sport eerst in ads en DM-lijst |
-| Twijfel | 1 tot 2 | 1,0 tot 1,5% | 30 tot 50% | Herhaling kleiner, DM's dragen, tekst of aanbod aanpassen (Social) |
-| Geen vraag via ads | 0 | < 1,0% | < 30% | €450 niet naar herhaling; voorstel aan Team HÏ Grip (v2) |
+| Link-CTR (klikken per 100 vertoningen) | Meta | ≥ 1,5% | 1,0 tot 1,5% | < 1,0% |
+| Kosten per bezoek (landingspaginaweergave) | Meta, gecheckt met GA4-sessies op UTM | ≤ €2,00 | €2,00 tot €3,50 | > €3,50 |
+| Echtheidscheck: betrokken sessies | GA4 (UTM teamorder_vraagtest_dec) | ≥ 50% | 30 tot 50% | < 30% (dan zijn de klikken niet te vertrouwen) |
+| Teamlinks gemaakt | GA4 | alleen tellen, geen lat | | |
 
-Referentie uit het account: link-CTR 1,2 tot 1,9% bij de meeste ads, en 3,1 tot 3,3% bij de sporter-ads uit de Kick-off ([[2026-12-02-meta-ads-winnaars-en-video-opzet]]). Teamlinks worden pas sinds 04-12 gemeten, en tot nu toe alleen door testgebruik, dus de drempel van 3 is een aanname.
+- **Go:** CTR en kosten per bezoek allebei Go, en de echtheidscheck niet No-go. Dan gaat de herhaling in januari door (€450, of €306 tot €318 als de test uit de €450 komt).
+- **Twijfel:** in januari eerst alleen warm publiek, en koud pas in week 3 als de cijfers dat dragen.
+- **No-go:** geen koude teamorder-ads in januari. De DM blijft de motor; Team HÏ Grip beslist over het budget.
+- **Onbeslist:** onder 4.000 vertoningen of 30 bezoeken. Niet bijkopen zonder besluit.
 
-**Wat beslist.** Spreken de kolommen elkaar tegen, dan beslissen de teamlinks; dat is een advies dat afwijkt van Lars' formulering "met klikken" (besluit in Acties). De klikratio meet vooral of de creative werkt, minder of er vraag is. Bij 9 dagen en ±150 weergaven is elke uitkomst een signaal, geen bewijs.
+Referentie uit het account: link-CTR 1,63% over de hele looptijd, en 3,1 tot 3,3% bij de sporter-ads uit de Kick-off ([[2026-12-02-meta-ads-winnaars-en-video-opzet]]). De lat is "niet slechter dan wat we kennen" en meet ook of de creative werkt. Een uitkomst is een signaal, geen bewijs.
 
 ### 6. Advertentietekst
 Regels: jij/je, geen gedachtestreepjes, alleen feiten van de live pagina en uit Feiten. Geen Oranje (v2) en geen "veel teams bestellen al" (v2). De teamlink pas na het besluit om hem in Feiten op te nemen (actie); tot dan de variant zonder teamlink.
@@ -183,12 +187,21 @@ De chatteksten openen met de groepsapp en niet met een meetbare claim: dat wijkt
 - **Fase 1 van het ROAS 3-plan naast de vraagtest.** Ze kunnen naast elkaar draaien. Het zijn aparte campagnes met een eigen landingspagina (3-pack tegen teamorder), een eigen UTM en een andere doelgroep (breed 18 tot 54 tegen voetbal 18 tot 44). Daarmee zijn ze apart te meten; "vertroebelt de meting" in v2 was te zwaar. Advies volgens het plan zelf: 14 dagen, €35 per dag (€490). Start alleen als de poorten van fase 0 groen zijn, vooral de AddToCart-controle van 05-12. Stop uiterlijk 20-12. Start je later, dan wordt de periode korter en gaat het dagbudget niet omhoog. Het plafond moet dan naar ≥ €2.150. Zijn de poorten niet groen, dan draait alleen de vraagtest.
 - **Tijden.** Geen advertentieschema. Dat kan bij Meta alleen met een looptijdbudget, en de data per uur is te dun: 5 van de 6 aankopen tussen 12 en 16 uur is ruis. Vraagtest van 10-12 00:00 tot en met 18-12 23:59, €15 per dag.
 - **Budget van de vraagtest: bovenop de €450.** Lars legde €450 vast voor de herhaling in januari, en de test bepaalt of die €450 überhaupt wordt uitgegeven. Laat de test geen vraag zien, dan bespaar je €450 voor €135. Uit de €450 betaald blijft er voor januari €315 over, ±€12 per dag: te weinig voor 5 tot 7 keer zien. Kosten van de campagne worden dan €685 in plaats van €550. In scenario A ligt quitte dan op ±9 teamorders in plaats van 7. Besluit: Timo of Lars.
-- **Wat Meta optimaliseert en waarop wij beoordelen** zijn twee verschillende dingen:
-  - Meta zoekt mensen die de pagina echt laden (landingspaginaweergave).
-  - Wij beoordelen de vraag in deze volgorde:
-    1. teamlinks gemaakt (GA4);
-    2. betrokken sessies (GA4, 10 seconden of langer, of een actie);
-    3. link-CTR (Meta).
+- **Wat Meta optimaliseert en waarop wij beoordelen** zijn twee verschillende dingen. Meta zoekt mensen die de pagina echt laden (landingspaginaweergave). Wij beoordelen op klikratio en kosten per bezoek (Lars: "met klikken"), met de betrokken sessies in GA4 als echtheidscheck; teamlinks tellen we alleen.
+
+### 9. Twee opzetten op dezelfde dag: verschil en advies
+Rond 14 uur kwam via de vault [[2026-12-04-ads-teamorder-klikvraagtest-opzet]] binnen: een opzet voor dezelfde vraagtest uit de sessie van Lars. Volgens de werkwijze los ik dat niet zelf op. Hieronder het verschil en mijn advies om ze samen te voegen. Timo en Lars beslissen.
+
+| Punt | Sessie Lars | Deze notitie | Advies |
+|---|---|---|---|
+| Sport | Voetbal en rugby, 2 sets | Alleen voetbal | Alleen voetbal (besluit Timo 04-12) |
+| Beeld | Bestaande beelden uit eerdere ads | De twee nieuwe teamorder-ads van Timo | De nieuwe ads: gemaakt voor deze vraag, chat-ad scoort 17 op de kaart |
+| Tekst | Gemak tegen prijs; "iedereen kiest zijn eigen maat" geschrapt omdat de teamlink niet live zou zijn | Met of zonder teamlink | De teamlink staat live (pagina gelezen op 04-12, GA4-meting live sinds 04-12, nu in Feiten). Zijn tekst "Hoe meer paar, hoe goedkoper" is een goede kop voor de foto-ad |
+| Looptijd | 8 t/m 20-12 | 10 t/m 18-12 | Start zodra de controlelijst groen is (8-12, uiterlijk 10-12), stop 20-12 |
+| Budget | €156, uit de €450 | €135, erbovenop | €12 per dag (€132 tot €156), erbovenop (bevinding 8) |
+| Beslissing | CTR en kosten per bezoek | Teamlinks eerst | Zijn lat, plus de echtheidscheck in GA4 (bevinding 5) |
+| Uitsluiten | Kopers van de laatste 180 dagen | Geen uitsluiting | Niet uitsluiten: wie HÏ Grip al draagt, is de beste regelaar |
+| UTM | utm_medium=paid, campagne teamorder-vraagtest | paid_social, teamorder_vraagtest_dec | Eén kiezen. Advies: paid_social, want GA4 deelt dat in als Paid Social |
 
 ## Wat niet lukte
 - **Drive:** de Google Drive-koppeling gaf een authenticatiefout. De beelden zijn gelezen via de lokale Drive-synchronisatie.

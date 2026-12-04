@@ -1,15 +1,15 @@
 ---
 id: 2026-12-04-ads-teamorder-klikvraagtest-opzet
 titel: "Opzet klik-vraagtest teamorders met Meta-ads (8 t/m 20 december, vóór de campagne)"
-kerntitel: "€156 voor 13 dagen, voetbal tegen rugby, gemeten op klik en bezoek; een bestelling kan deze test niet bewijzen"
+kerntitel: "€156 voor 13 dagen, voetbal tegen rugby, gemeten op klik en bezoek, niet op bestelling"
 datum: 2026-12-04
 bron: los
 routine: ""
-categorie: Ads
+categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "Voorstel voor een kleine klik-vraagtest: 2 advertentiesets (voetbal, rugby) met bestaande beelden en nieuwe tekst naar /pages/teamorder, 13 dagen, €156 uit de €450 (€294 blijft voor januari). Meet interesse (link-CTR, kosten per bezoek), geen bestellingen. Go/no-go-lat op CTR en kosten per bezoek (gepoold over beide sets); sportverschil is richting, geen bewijs. 'Stel samen' en 5+ paar zijn alleen in Meta meetbaar als een mens de aangepaste pixel in Shopify Admin plakt, en tellen bij deze omvang alleen beschrijvend. Een mens zet alles klaar en aan; niets is gedaan."
-gerelateerd: [2026-12-04 Teamorder-campagne januari 2027 v2, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-11-29-meta-roas-3-plan]
+gerelateerd: [2026-12-04 Teamorder-campagne januari 2027 v2, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-11-29-meta-roas-3-plan, 2026-12-04-teamorder-ads-voorstel-meta-inrichting]
 vervangt: []
 bronbestand: ""
 deadline: "2026-12-07"

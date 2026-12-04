@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "ROAS 3 op de eerste aankoop bij een orderwaarde van €35 tot €45 is volgens het marktonderzoek (29-11) uitzonderlijk en bij gripsokken niet betrouwbaar aangetoond; HÏ Grip zit op 0,31 volgens Meta (t/m 25-11) en op 0,91 als MER (Shopify ÷ Meta-uitgaven). Een ROAS van 3 is alleen haalbaar als blended doel (prospecting plus retargeting, Shopify-geverifieerd) met de 3-pack als standaardaanbod, en niet vóór februari-maart 2027; dit plan geeft de rekensom, 10 advertentieconcepten met tekst, de campagnestructuur, een inrichtingslijst voor Ads Manager en go/no-go-regels met een maximaal testbudget van €490."
-gerelateerd: [2026-11-29-roas-benchmarks-gripsokken, 2026-11-25-meta-ads-analyse, 2026-11-23-meta-campagnerapport, 2026-11-10-ads-plan-bereik-conversie-sales, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-11-30-bewezen-carrousel-slideshow-ads, 2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-12-02-meta-ads-winnaars-en-video-opzet]
+gerelateerd: [2026-11-29-roas-benchmarks-gripsokken, 2026-11-25-meta-ads-analyse, 2026-11-23-meta-campagnerapport, 2026-11-10-ads-plan-bereik-conversie-sales, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-11-30-bewezen-carrousel-slideshow-ads, 2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-12-04-teamorder-ads-voorstel-meta-inrichting]
 vervangt: []
 bronbestand: ""
 deadline: "2026-12-04"

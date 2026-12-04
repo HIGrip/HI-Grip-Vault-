@@ -34,8 +34,9 @@ Een nieuw, unpublished werkthema (kopie van live `205814956359` "Live Website 1-
 | 8 | Sporten | `hp-07-kies-je-sport` |
 | 9 | Tussensectie zakelijk social proof | `hp-09-logoband` |
 | 10 | Zakelijk | `hp-10-zakelijk` |
-| 11 | FAQ | `hp-11-faq` |
-| 12 | Ga door waar anderen stoppen | combinatie `hp-12-slogan` (home) + `hi-pdp-end` (productpagina) |
+| 11 | Social media | carrousel beste Instagram-video's (selectie: [[2026-12-04-homepage-insta-carrousel-selectie]]); plek bevestigd door Lars 4-12 |
+| 12 | FAQ | `hp-11-faq` |
+| 13 | Ga door waar anderen stoppen | combinatie `hp-12-slogan` (home) + `hi-pdp-end` (productpagina) |
 
 Niet in de volgorde: `hp-04-fotoraster` en `hp-06-brandvideo` gaan uit (disabled, niet verwijderd). Design blijft zoals de huidige homepage; alleen meer funnel.
 
@@ -58,7 +59,7 @@ Niet in de volgorde: `hp-04-fotoraster` en `hp-06-brandvideo` gaan uit (disabled
 | 3 (later) | Website/Design | Hero- en over-ons-video plaatsen zodra af | Video's aangeleverd |
 
 ## Open punten voor Lars
-- Aanname: "social media-sectie" = huidige `hp-04-fotoraster`, wordt de Insta-carrousel bij sectie 7.
+- Besluit Lars 4-12: social media-sectie (Insta-carrousel) staat los op plek 11, tussen Zakelijk en FAQ; sectie 7 houdt alleen de link naar social. Nieuw werkthema: `206120517959` "Homepage funnel 04-12-2026".
 - Aanname: "3D zoals op de productpagina" = de live 360°-weergave, niet het GLB-model uit werkthema `205342998855` (door Lars afgekeurd op 2-12).
 
 ## Voortgang

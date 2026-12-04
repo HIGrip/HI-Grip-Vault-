@@ -13,6 +13,8 @@ Hoe vaak de teamlink op `/pages/teamorder` wordt gemaakt en gedeeld. De teamorde
 
 Bron in code: `assets/to-teamorder.js` (functie `track`) in het thema; werkkopie `C:\Users\lars\teamlink-werkthema`.
 
+**Status:** pixel live en verbonden sinds 4-12-2026; `teamlink_gemaakt` en `teamlink_whatsapp` bevestigd in GA4 Realtime. Telt alleen bezoekers die cookies accepteren.
+
 ## Pixel installeren (eenmalig, door een mens)
 
 Shopify-admin → Instellingen → Klantevents → Aangepaste pixel toevoegen → naam `Teamlink-meting` → machtiging: Analyse → code hieronder plakken → Opslaan → Verbinden.

@@ -13,7 +13,7 @@ Hoe vaak de teamlink op `/pages/teamorder` wordt gemaakt en gedeeld. De teamorde
 
 Bron in code: `assets/to-teamorder.js` (functie `track`) in het thema; werkkopie `C:\Users\lars\teamlink-werkthema`.
 
-**Status:** pixel live en verbonden sinds 4-12-2026; `teamlink_gemaakt` en `teamlink_whatsapp` bevestigd in GA4 Realtime. Telt alleen bezoekers die cookies accepteren.
+**Status:** pixel live en verbonden sinds 4-12-2026; `teamlink_gemaakt` en `teamlink_whatsapp` bevestigd in GA4 Realtime. Telt alleen bezoekers die cookies accepteren. GA4-dimensies `club`, `team` en `bron` (bereik gebeurtenis) aangemaakt op 4-12-2026; data per club vanaf die datum.
 
 ## Pixel installeren (eenmalig, door een mens)
 

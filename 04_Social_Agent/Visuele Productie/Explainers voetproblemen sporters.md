@@ -27,7 +27,7 @@ status: voorraad voor de ochtendroutine
 |---|---|---|---|---|
 | E1 | Blaren | Je blaar komt niet door wat jij denkt | voetbal, rugby, tennis, padel | gebruikt 2026-12-02 |
 | E2 | Blauwe teennagel | Blauwe teen? Kijk naar de neus van je schoen | tennis, padel, voetbal | gebruikt 2026-12-03 |
-| E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | gebruikt 2026-12-04 |
+| E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | verwijderd 2026-12-04 |
 | E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | open |
 | E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | open |
 | E6 | Hielpijn bij jeugdspelers | Je kind heeft hielpijn na rugby | rugby, voetbal (ouders) | wacht op bronnen |
@@ -70,7 +70,7 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 
 ## E3 · Smalle voeten, losse hiel
 
-**Status:** gebruikt 2026-12-04 als `WAAR IS DAT LAATSTE VETERGAATJE VOOR? | REEL | 25 FEB` (Upfront-stijl, script en productieblok, Buffer-ID 6b127051c8c802e47473fc50). Bron zelf gelezen: Hagen en Hennig, J Sports Sci 2009 (20 hardlopers, veteren tot het bovenste gaatje gaf een vastere verbinding tussen voet en schoen; het lusje zelf is niet apart getest), pubmed.ncbi.nlm.nih.gov/19156560. Alleen als mechanisme, geen cijfer in beeld.
+**Status:** verwijderd 2026-12-04. Tigo: een vetertruc concurreert met de effectiviteit van een gripsok, dus niet gebruiken (leerregel in het geheugen). Eerder die ochtend gebruikt als `WAAR IS DAT LAATSTE VETERGAATJE VOOR? | REEL | 25 FEB` (Upfront-stijl, script en productieblok, Buffer-ID 6b127051c8c802e47473fc50). Bron zelf gelezen: Hagen en Hennig, J Sports Sci 2009 (20 hardlopers, veteren tot het bovenste gaatje gaf een vastere verbinding tussen voet en schoen; het lusje zelf is niet apart getest), pubmed.ncbi.nlm.nih.gov/19156560. Alleen als mechanisme, geen cijfer in beeld.
 
 **Titel:** `SMALLE VOETEN? GEBRUIK DAT LAATSTE VETERGAATJE | REEL | <datum>`
 **Kern:** schiet je hiel omhoog, dan kun je met een hielslot (runner's loop) in het bovenste gaatje de hiel strakker zetten. Het helpt alleen als de schoen verder goed past.

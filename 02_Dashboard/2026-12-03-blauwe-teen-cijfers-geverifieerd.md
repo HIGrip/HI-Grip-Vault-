@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P2
 samenvatting: "Voor de blauwe-teen-explainer zijn drie cijfers bruikbaar die op grote groepen rusten: 63 tot 72% draagt schoenen die niet passen (review van 18 studies), en in bijna 2000 NCAA-voetblessures hoort een gekneusde voet of teen bij de top vijf. Een prevalentie van blauwe nagels bij voetballers, tennissers of padelspelers in een grote groep bestaat niet; dat zeggen we dus niet."
-gerelateerd: [2026-12-01-voetproblemen-sporters-explainers]
+gerelateerd: [2026-12-01-voetproblemen-sporters-explainers, 2026-12-04-top-5-sportblessures-veiligheidnl]
 vervangt: []
 bronbestand: "04_Social_Agent/Visuele Productie/Explainers voetproblemen sporters.md"
 deadline: ""

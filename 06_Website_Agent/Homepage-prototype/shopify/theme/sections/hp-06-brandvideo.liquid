@@ -64,12 +64,16 @@
       <span class="hp-06-tc" aria-hidden="true"><span class="hp-06-tc__now">00:00</span> / {{ s.total }}</span>
       <span class="hp-06-progress" aria-hidden="true"><span class="hp-06-progress__fill"></span></span>
     {%- endif -%}
+    {%- assign l_play = s.l_play | default: 'Speel de film af' -%}
+    {%- assign l_pause = s.l_pause | default: 'Pauzeer de film' -%}
+    {%- assign l_on = s.l_sound_on | default: 'Zet het geluid aan' -%}
+    {%- assign l_off = s.l_sound_off | default: 'Zet het geluid uit' -%}
     <div class="hp-06-ctrl">
-      <button class="hp-06-btn hp-06-toggle" type="button" aria-pressed="false" aria-label="{{ s.l_pause | escape }}" data-label-play="{{ s.l_play | escape }}" data-label-pause="{{ s.l_pause | escape }}">
+      <button class="hp-06-btn hp-06-toggle" type="button" aria-pressed="false" aria-label="{{ l_pause | escape }}" data-label-play="{{ l_play | escape }}" data-label-pause="{{ l_pause | escape }}">
         <svg class="hp-06-toggle__pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2.5v9M10 2.5v9" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
         <svg class="hp-06-toggle__play" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2l8 5-8 5z" fill="currentColor"/></svg>
       </button>
-      <button class="hp-06-btn hp-06-sound" type="button" aria-pressed="false" aria-label="{{ s.l_sound_on | escape }}" data-label-on="{{ s.l_sound_on | escape }}" data-label-off="{{ s.l_sound_off | escape }}">
+      <button class="hp-06-btn hp-06-sound" type="button" aria-pressed="false" aria-label="{{ l_on | escape }}" data-label-on="{{ l_on | escape }}" data-label-off="{{ l_off | escape }}">
         <svg class="hp-06-sound__off" viewBox="0 0 16 14" aria-hidden="true"><path d="M1 5h3l4-3v10L4 9H1z" fill="currentColor"/><path d="M11 5l4 4M15 5l-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
         <svg class="hp-06-sound__on" viewBox="0 0 16 14" aria-hidden="true"><path d="M1 5h3l4-3v10L4 9H1z" fill="currentColor"/><path d="M11 4.5c1.2 1.4 1.2 3.6 0 5M13 2.5c2.2 2.6 2.2 6.4 0 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
       </button>

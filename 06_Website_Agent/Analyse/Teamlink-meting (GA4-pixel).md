@@ -1,0 +1,42 @@
+# Teamlink-meting (GA4-pixel)
+
+Hoe vaak de teamlink op `/pages/teamorder` wordt gemaakt en gedeeld. De teamorderpagina stuurt Shopify-klantevents; de aangepaste pixel hieronder stuurt ze door naar GA4 (property `476032345`, meet-ID `G-MP0982HHKM`). Zonder die pixel komen de events niet in GA4: de Google-app van Shopify stuurt alleen standaardevents.
+
+## Events
+
+| Event | Wanneer | Parameters |
+|---|---|---|
+| `teamlink_gemaakt` | Teamlink aangemaakt | `club`, `team` |
+| `teamlink_whatsapp` | WhatsApp geopend om de link te delen | `bron` = `maak_deellink` (knop Maak deellink, opent WhatsApp direct) of `whatsapp_knop` (knop WhatsApp onder de link), `team` |
+| `teamlink_gekopieerd` | Link gekopieerd of via het deelmenu van de telefoon gedeeld | `bron` = `kopieer` of `delen`, `team` |
+| `teamorder_club` | Afrekenen via "Ik kies voor iedereen" met club ingevuld | `club`, `team` |
+
+Bron in code: `assets/to-teamorder.js` (functie `track`) in het thema; werkkopie `C:\Users\lars\teamlink-werkthema`.
+
+## Pixel installeren (eenmalig, door een mens)
+
+Shopify-admin → Instellingen → Klantevents → Aangepaste pixel toevoegen → naam `Teamlink-meting` → machtiging: Analyse → code hieronder plakken → Opslaan → Verbinden.
+
+```js
+const GA_ID = 'G-MP0982HHKM';
+const s = document.createElement('script');
+s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+s.async = true;
+document.head.appendChild(s);
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('js', new Date());
+gtag('config', GA_ID, { send_page_view: false });
+
+['teamlink_gemaakt', 'teamlink_whatsapp', 'teamlink_gekopieerd', 'teamorder_club'].forEach(function (name) {
+  analytics.subscribe(name, function (event) {
+    gtag('event', name, Object.assign({}, event.customData));
+  });
+});
+```
+
+## Uitlezen
+
+- GA4 → Rapporten → Betrokkenheid → Gebeurtenissen → `teamlink_whatsapp` (aantal keer gedeeld via WhatsApp).
+- Uitsplitsen naar `bron` of `club`: registreer in GA4 (Beheer → Aangepaste definities) de dimensies `bron`, `team` en `club` (bereik: gebeurtenis). Werkt pas vanaf het moment van registreren.
+- Eerste data verschijnt in Realtime direct, in de standaardrapporten na 24 tot 48 uur.

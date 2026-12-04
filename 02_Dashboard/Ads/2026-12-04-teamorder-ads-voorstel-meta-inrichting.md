@@ -1,134 +1,195 @@
 ---
 id: 2026-12-04-teamorder-ads-voorstel-meta-inrichting
-titel: "Voorstel Meta-inrichting voor de twee teamorder-ads (chat en foto): creativecheck, instellingen, tekst en klikinstructie (04-12-2026)"
-kerntitel: "Teamorder-ads: eerst chat-ad en vanaf-prijs repareren, dan campagne op winkelwagen"
+titel: "Teamorder-ads als klik-vraagtest in december: creativecheck, instellingen, drempels en klikinstructie (v2, 04-12-2026)"
+kerntitel: "Twee teamorder-ads als vraagtest op paginaweergave, beoordeeld op teamlinks"
 datum: 2026-12-04
 bron: los
 routine: ""
 categorie: Social
 status: nieuw
 prioriteit: P1
-samenvatting: "De twee teamorder-ads kunnen niet zoals ze nu zijn live: de chat-ad bootst WhatsApp na (groene bubbels, leesvinkjes, tijdstippen, avatar), wat ons eigen campagneplan en het Ads Bouwboek verbieden en wat Meta afkeurt, en 'vanaf €8,95' geldt alleen voor 1.0 wit bij 50+ paar terwijl de chat zwarte sokken (2.0, vanaf €11,95) laat bestellen. Na die twee reparaties is het advies één verkoopcampagne op winkelwagen (AddToCart), ABO, NL 18 tot 54 zonder Advantage+ doelgroep, handmatig vijf plaatsingen (IG-feed, -stories en -reels, FB-feed en -stories; IG-feed en -stories hadden de laagste kosten per winkelwagen), plus een kleine retargetingset; start na fase 1 van het ROAS 3-plan, de overlap met fase 2 (januari) is een besluit, en het uitgavenplafond (nog €425,66 ruimte) moet omhoog."
+samenvatting: "De twee teamorder-ads ('teamorder test') horen bij de klik-vraagtest die Lars op 04-12 voor december besloot, niet bij een verkoopcampagne: advies is één verkeerscampagne op landingspaginaweergaven van 10 t/m 18 december (naast de DM-test), NL 18 tot 44 met voetbalinteresses, alleen Instagram- en Facebook-feed, -stories en Instagram-reels, ±€135, beoordeeld op teamlinks en betrokken sessies in GA4 in plaats van op klikken, omdat paginaweergave-ads in dit account eerder vooral lege klikken gaven. Eerst moet de mobiele teamorderflow één keer volledig getest zijn: de pagina had in 90 dagen 9 bezoekers, nooit een advertentiebezoeker, en de teamorderflow bereikte de checkout nog niet aantoonbaar."
 gerelateerd: [2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-11-29-meta-roas-3-plan, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-12-04-teamorder-staffel-kortingsgevoel]
 vervangt: []
-bronbestand: "Drive: HÏ GRIP WORKSPACE/Content - HÏ Grip/Ads/teamorder test (916) vanaf 895.png en teamorder_ad6_team_4x5/9x16 vanaf 895.png; Drive: B2C - HÏ Grip/Teamorder-campagne januari 2027.docx"
-deadline: "2026-12-20"
+bronbestand: "Drive: HÏ GRIP WORKSPACE/Content - HÏ Grip/Ads/teamorder test (916) vanaf 895.png en teamorder_ad6_team_4x5/9x16 vanaf 895.png"
+deadline: "2026-12-09"
 ---
-# Voorstel Meta-inrichting voor de twee teamorder-ads
+# Teamorder-ads als klik-vraagtest in december (v2)
 
 > Map: [[Waar staat wat]]
 
 ## In het kort
-Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive zo goed mogelijk presteren en zet ze klaar in Ads Manager, zodat Timo ze live zet.
+Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optimaal presteren. Daarna: "weet je zeker dat dit het beste is, kijk ook naar waar het linkt en alles eromheen, wees super kritisch". Timo bevestigde dat de chat-ad en de prijs worden aangepast (bevinding 1).
 
-**Klaarzetten doe ik niet.** De Ads Agent voert niets uit in Ads Manager. De klaarzet-koppeling (besluit Lars, 03-11) is nog niet gebouwd en niet getoetst, zie [[Agents Ads Agent]]. Dit voorstel is daarom de complete inrichting als klikinstructie. Timo zet het in ±20 minuten zelf klaar, in status uit.
+**Klaarzetten doe ik niet.** De Ads Agent voert niets uit in Ads Manager; de klaarzet-koppeling (besluit Lars, 03-11) is niet gebouwd. Dit is de inrichting als klikinstructie; Timo zet het in status uit klaar en zet zelf aan.
 
-Basis: de vier beeldbestanden (2 ads × 4:5 en 9:16), het campagneplan *Teamorder-campagne januari 2027* (Drive), [[Feiten & Actuele Staat]] (sectie Teamorder), het Ads Bouwboek en een volledige accountanalyse met de alleen-lezen Meta-koppeling (act_581294088143656, peildatum 04-12, 90 dagen = hele looptijd van het account).
-
-1. **Twee blokkers in de creatives** (bevinding 1 en 2). Eerst repareren, anders afkeuring of een misleidende prijs.
-2. **Het account geeft geen bewijs van verkoop via ads** (6 Meta-aankopen op €1.450,52; volgens [[2026-12-01-meta-rugby-voetbal-na-performance-days]] grotendeels e-mailorders). Optimaliseren op aankoop kan dus niet. Winkelwagen (AddToCart) is het hoogste event met volume.
-3. **Wat in dit account het best werkt** en dus de instellingen bepaalt (bevinding 3): Instagram-feed en -stories, leeftijd 35 tot 54, en geen Audience Network of 55+.
-4. **Timing botst** met fase 1 van [[2026-11-29-meta-roas-3-plan]] (07 t/m 20-12) en met het campagneplan (bereik tussen de feestdagen, retargeting vanaf week 1). Besluit voor Timo.
+**v1 van deze notitie (eerder vandaag) was op de kern fout.** Ik ontwierp een koude verkoopcampagne van zes weken op winkelwagens, met een retargetingset en een succesgrens van €100 per teamorder. Bij nader onderzoek:
+1. Lars besloot op 04-12 in [[2026-12-04 Teamorder-campagne januari 2027 v2]]: ads zijn in december eerst een **klik-vraagtest** (opzet Ads Agent) en in januari **herhaling** bij een warme doelgroep (5 tot 7 keer zien, €250 + €200, ±11 januari tot 5 februari), beoordeeld op frequentie en bereik. De bestanden heten ook "teamorder test". v1 negeerde dat plan.
+2. €100 per teamorder ligt boven de marge (±€84 of ±€32): in strijd met de leerregel van vandaag.
+3. De retargetingset kon niet bestaan: /pages/teamorder had in 90 dagen 9 bezoekers (GA4).
+4. Optimaliseren op winkelwagen past niet bij een groepsbesluit dat dagen duurt en via de teamlink loopt.
+5. GA4 ontbrak als tweede bron (leerregel 25-11), en "spelers van Oranje" stond in de tekst terwijl de v2 Oranje uit dit plan haalt.
 
 ## Kerncijfers
-- **€1.450,52** · Meta-uitgaven tot nu toe, 6 Meta-aankopen (ROAS 0,17) · peildatum 04-12
-- **€8,59** · kosten per winkelwagen op Instagram-feed, tegen €34,73 op Facebook-feed · 90 dagen
-- **€9,42** · kosten per winkelwagen bij 45-54, tegen €34,03 bij 65+ (26% van de uitgaven) · 90 dagen
-- **€425,66** · ruimte onder het uitgavenplafond (€1.876,18) · peildatum 04-12
+- **9** · bezoekers van /pages/teamorder in 90 dagen, 0 uit advertenties (GA4) · peildatum 04-12
+- **€0,67** · per landingspaginaweergave bij Black Friday (paginaweergave-doel), 0 winkelwagens op 392 weergaven · 27-11 t/m 01-12
+- **€425,66** · ruimte onder het Meta-uitgavenplafond · peildatum 04-12
+- **0** · aantoonbare checkouts vanuit de teamorderflow (GA4: 6 winkelwagen-events van 1 gebruiker) · 90 dagen
 
 ## Acties
-- [ ] P1 · Design Agent: chat-ad (Heren 1) ontdoen van nagemaakte WhatsApp-functies: geen groene bubbels of groen kader, geen leesvinkjes, geen tijdstippen, geen "Vandaag"-label, geen groepsavatar en geen terugpijl; zwart/grijs HÏ Grip-chatontwerp volgens Bouwboek F5, in 4:5 en 9:16
-- [ ] P1 · Besluit: prijs in beide teamorder-ads: "vanaf €8,95" (alleen 1.0 wit bij 50+ paar) vervangen door een realistisch teamanker, advies "Teamprijs vanaf 5 paar" met in de tekst het voorbeeld 15 paar (1.0 €9,95, 2.0 €12,95); of €8,95 houden met de toevoeging "1.0, bij 50 paar" en in de chat alleen witte sokken
-- [ ] P1 · Besluit: startdatum teamorder-ads advies 21-12 (na fase 1 van het ROAS 3-plan, vóór de herstart), looptijd tot 14-02; dat overlapt met fase 2 van het ROAS 3-plan (04-01 t/m 31-01): advies teamorder als aparte campagne ernaast met eigen UTM en eigen doelgroep (teamsport-interesses tegen breed), of looptijd inkorten tot 03-01
-- [ ] P1 · Besluit: budget teamorder-ads €448 (koud €5 per dag, retargeting €3 per dag, 21-12 t/m 14-02 = 56 dagen; campagneplan noemt €450) en uitgavenplafond in Ads Manager verhogen naar ≥ €2.500 (nu €425,66 ruimte; uitgegeven €1.450,52 + fase 1 ROAS 3 €490 + teamorder €448 + buffer); dat dekt alleen t/m de teamorder, met fase 2 van het ROAS 3-plan erbij is het ±€3.800
-- [ ] P1 · Timo: in Events Manager een aangepaste conversie "Teamorder bekeken" maken (ViewContent of PageView, URL bevat /pages/teamorder) en een websitedoelgroep "Teamorderpagina 30d" (URL bevat teamorder, 30 dagen) als basis voor retargeting
-- [ ] P1 · [CHECK] Verzendtermijn teamorders tussen 21-12 en 03-01 bevestigen (winterstop staat in het ROAS 3-plan als niet bevestigd); tot dan in de ads "Gratis verzonden, 30 dagen retour" zonder "binnen 1 werkdag"
-- [ ] P2 · Timo: campagne inrichten volgens de klikinstructie in bevinding 5, alles in status uit, daarna één screenshot per niveau in deze notitie of bij de Ads Agent ter controle vóór aanzetten
-- [ ] P2 · Ads Agent: na 7 en na 21 dagen evalueren op Shopify-teamorders (kortingscode TEAM5 t/m TEAM50 plus UTM utm_campaign=teamorder_2027), niet op Meta-aankopen; succesgrens maximaal €100 per teamorder uit het campagneplan
+- [ ] P1 · Design Agent: chat-ad (Heren 1, 4:5 en 9:16) zonder nagemaakte WhatsApp-functies (geen groen, leesvinkjes, tijdstippen, "Vandaag", avatar of terugpijl), in HÏ Grip zwart/grijs, met klein "nagespeeld" zoals de chatvideo in de v2 (bevestigd door Timo 04-12)
+- [ ] P1 · Design Agent: "vanaf €8,95" in beide ads vervangen door "Teamprijs vanaf 5 paar", of "vanaf €8,95 (1.0, bij 50 paar)" met in de chat alleen witte sokken (bevestigd door Timo 04-12; Timo kiest de variant)
+- [ ] P1 · Timo: rechten voor betaald gebruik van de avondfoto (Delft) bevestigen of vastleggen: toestemming van club en herkenbare personen (poort Ads Bouwboek) [CHECK]
+- [ ] P1 · Besluit: wat beslist de vraagtest? Lars zei "met klikken de vraag meten"; advies Ads Agent: teamlinks beslissen als ze de klikken tegenspreken (bevinding 3 en 5)
+- [ ] P1 · Website Agent: vóór 9 december de mobiele teamorderflow één keer volledig testen met de advertentie-URL incl. UTM (teamlink maken, delen, lijst, afrekenen met TEAM-code tot de betaalpagina) en in GA4 Realtime controleren dat teamlink_gemaakt de bron meta / paid_social meekrijgt; ook bevestigen dat de cookiebanner in de Instagram- en Facebook-app verschijnt en de Meta-pixel na toestemming PageView stuurt
+- [ ] P2 · Website Agent: teamlink_gemaakt en teamlink_whatsapp ook als Meta-event doorsturen (zelfde klantevents-pixel), zodat Ads Manager per advertentie teamlinks toont
+- [ ] P1 · Besluit: vraagtest 10 t/m 18 december, alleen voetbal (beide ads zijn voetbalbeeld), ±€135, uit de €450 of erbij (open besluit 9 in de v2); rugby alleen mee als Design vóór 9 december een rugbyversie van de foto-ad maakt (dan nog ±€135); zonder rugbyset komt de sportkeuze alleen uit de DM-test
+- [ ] P1 · Besluit: draait fase 1 van het ROAS 3-plan (07 t/m 20-12, €490) wel of niet? Samen met de vraagtest past dat niet onder het plafond (nog €425,66; alle campagnes stonden op 04-12 uit) en vertroebelt het de meting; advies: fase 1 uitstellen, anders plafond ≥ €2.150 (uitgegeven €1.450,52 + €490 + €135 + 10% van de nieuwe uitgaven), met rugbyset ≥ €2.300
+- [ ] P2 · Besluit: teamlink ("iedereen kiest zelf zijn maat, één iemand rekent af", live op /pages/teamorder) opnemen in [[Feiten & Actuele Staat]] sectie Teamorder, zodat ads en DM's het mogen gebruiken (Brand Core: akkoord Timo of Lars)
+- [ ] P2 · Ads Agent: op 21 december de vraagtest beoordelen met de drempels uit bevinding 5, samen met de DM-test, en daarna de opzet voor de herhaling in januari schrijven (aparte notitie)
+- [ ] P3 · Operations: leerregel Ads voorstellen: lees vóór elk ads-advies de nieuwste campagneplanversie in 04_Social_Agent/Strategie & Planning en de leerregels van dezelfde dag (oorzaak van de fouten in v1 van deze notitie)
 
 ## Bevindingen
 
-### 1. Chat-ad bootst WhatsApp na: afkeurrisico
-De ad "Heren 1" (4:5 en 9:16) toont een groepschat met het groen van WhatsApp, een groepsavatar, een terugpijl, tijdstippen bij elk bericht, dubbele blauwe leesvinkjes en in 9:16 het label "Vandaag". Meta keurt advertenties af die functies nabootsen die niet werken (Advertising Standards, *nonexistent functionality*). Ons eigen campagneplan (sectie *Wie doet er mee?*) en het Ads Bouwboek (F5 en de beoordelingskaart) verbieden precies dit: "Geen WhatsApp-groen of -logo, geen profielfoto, tijdstip of leesvinkjes". Een afkeuring kost leertijd en herhaalde afkeuringen raken het account.
+### 1. De creatives: twee reparaties, verder sterk
+- **Chat-ad.** WhatsApp-groen, leesvinkjes, tijdstippen, avatar, terugpijl en in 9:16 "Vandaag": Meta keurt nagemaakte functies af, en ons eigen campagneplan en het Ads Bouwboek (F5) verbieden ze. Het format zelf is een van de vijf psychologiewinnaars uit het Bouwboek: herkenning in plaats van een advertentie, en de verhaallijn (één stuurt de link, de rest zegt "ik" met maat en kleur) is precies "Wie doet er mee?". In 9:16 vallen de laatste twee berichten in de onderste ±35% die Reels en Stories bedekken; dat is niet erg, het zijn herhalingen.
+- **Prijs.** €8,95 is alleen 1.0 wit bij 50+ paar ([[Feiten & Actuele Staat]]). In de chat bestellen spelers zwart, en dat is altijd 2.0: minimaal €11,95, bij 15 paar €12,95. Een vanaf-prijs moet haalbaar zijn voor wat je laat zien. De landingspagina toont bovenaan ook geen €8,95: wie op de prijs klikt, ziet een andere prijs dan beloofd.
+- **Foto-ad.** Een echte avondfoto op kunstgras (Bouwboek D1, alle visuele winnaars bij voetbal) met een heldere call-out "voor je team". Het format "prijs per paar" scoorde zwak in de teambeoordeling (bord 5). Mijn verwachting: de chat wint op klikratio, de foto trekt prijsklikkers. Dat is een hypothese; de test meet het.
+- **Waar het naartoe linkt.** higrip.nl/pages/teamorder; dat wordt www.higrip.nl, met één redirect. De pagina belooft hetzelfde als de ads: "Gripsokken voor jouw team", "vanaf 5 paar", de teamlink ("iedereen kiest zelf sok en maat, één iemand rekent af"), gratis verzonden binnen 1 werkdag en 30 dagen retour. Maar de pagina is nog nooit door advertentieverkeer gebruikt:
+  - 9 bezoekers in 90 dagen, waarvan 3 mobiel.
+  - De flow bereikte de checkout niet aantoonbaar (GA4).
+  - Paid social is 98,8% mobiele app.
 
-Het format zelf is wel het sterkste dat we hebben. Een chat is een van de vijf psychologiewinnaars uit het Bouwboek: herkenning in plaats van een advertentie. De verhaallijn (één stuurt de link, de rest zegt "ik" met maat en kleur) doet precies wat het campagneplan wil: "ik!" makkelijk maken. Repareren, niet weggooien.
+  **Daarom eerst één volledige mobiele test** (actie).
 
-Kleiner, voor dezelfde ronde:
-- In 9:16 vallen de laatste twee berichten (Milan, Thijs) in de onderste ±35% die Reels en Stories bedekken met tekst en knop. Dat is niet erg, want het zijn herhalingen, maar zet de link-preview en het eerste "ik" boven de 65%.
-- Spelers noemen schoenmaten (41, 44). Wij verkopen maatbereiken (2.0: 35-38, 39-42, 43-47). Dat is geen probleem, want zo praat een team echt, maar gebruik geen maat die niet in een bereik valt.
+**Beoordelingskaart (Ads Bouwboek, sectie 8). Dit is een oordeel van de Ads Agent, geen team-oordeel en geen Meta-data.** Chat-ad na de reparatie / foto-ad:
 
-### 2. "Vanaf €8,95" klopt alleen voor 1.0 wit bij 50+ paar
-Volgens [[Feiten & Actuele Staat]] (Teamorder, live getest 04-12) is €8,95 de laagste stap van 1.0, alleen bij 50 paar of meer. 1.0 bestaat alleen in wit. In de chat-ad bestellen drie van de vier spelers zwart, en zwart is altijd 2.0: daar is de laagste prijs €11,95 en bij een normaal team van 15 paar €12,95. De link-preview zet €8,95 naast "Performance gripsokken ... de keuze van 3500+ sporters".
+| # | Punt | Chat | Foto |
+|---|---|---|---|
+| 1 | Eén focuspunt | 1 (prijsblok en chat concurreren) | 2 (kop) |
+| 2 | Native format | 2 | 0 (ziet eruit als een ad) |
+| 3 | Herkenning | 2 ("ik glij steeds weg", groepsapp) | 1 (avondtraining) |
+| 4 | Eén idee | 2 | 2 |
+| 5 | Beeld en kop zeggen hetzelfde | 2 | 2 |
+| 6 | Echt beeld | 1 (foto klein in de preview) | 2 |
+| 7 | Accent op wat betekenis draagt | 2 (alleen de prijs) | 1 (geen accent) |
+| 8 | Merk in de pointe | 1 | 1 |
+| 9 | Past bij de laag (klikken) | 2 | 2 |
+| 10 | Leesbaar op een telefoon | 2 | 2 |
+| | **Totaal** | **17** (lijkt op de winnaars) | **15** (bruikbaar na aanpassing) |
 
-Een vanaf-prijs moet realistisch te krijgen zijn voor wat je laat zien (ACM, misleidende prijsaanduiding). Daarnaast landt de bezoeker op een pagina waar zijn team meer betaalt dan de ad belooft. Dat is precies het moment waarop een regelaar afhaakt. Advies: geen extreem anker maar een herkenbaar anker. Een team van 15 is de mediaan uit het campagneplan.
+Poort, los van de score: de chat-ad pas na de reparatie, de foto pas als de rechten zijn bevestigd, en de prijs volgens het besluit. Er staat geen knop in beeld, dus de pill-regel speelt niet.
 
-De foto-ad ("Gripsokken voor je team.") zegt hetzelfde "vanaf €8,95" bij witte sokken: dat is verdedigbaar, maar valt onder hetzelfde besluit. "Altijd gratis verzonden" klopt voor teamorders.
+### 2. Waarom geen verkoop- of winkelwagencampagne
+- Over de hele looptijd van het account (90 dagen t/m 04-12, alle uitgaven vanaf 26-10): 80 winkelwagens en 6 Meta-aankopen op €1.450,52. Die 6 aankopen vallen allemaal in 20-11 t/m 01-12, en volgens [[2026-12-01-meta-rugby-voetbal-na-performance-days]] zijn er 5 e-mailorders. GA4 zag op 25-11 18 betaalde winkelwagens, tegen 48 bij Meta.
+- Een teamorder is een groepsbesluit: link maken, delen, wachten tot iedereen op de lijst staat, dan rekent één iemand af. Dat duurt dagen en gebeurt vaak via een andere bezoeker. Winkelwagen en aankoop komen dus laat en zelden. Meta kan daar bij €13 per dag niets van leren.
+- Lars wil in december de vraag meten met klikken. Het juiste doel daarvoor is Verkeer.
+- **Het signaal paginaweergave werkt, maar is afhankelijk van toestemming.** Op 27-11 telde Meta in de eerste uren 3 paginaweergaven op 23 linkklikken (iPhone in de app: 0 events). Over de hele Black Friday-campagne werd het 391 op 629 (62%), en Shopify zag 402 sessies ([[2026-11-27-meta-black-friday-klikken-vs-paginaweergaven]], [[2026-12-01-meta-rugby-voetbal-na-performance-days]]). Controleer daarom na dag 2 de verhouding paginaweergaven per linkklik. Ligt die onder 50%, beoordeel dan alleen op GA4 en Shopify met UTM. Een wissel naar het doel linkklikken is een besluit van een mens.
 
-### 3. Wat het account zegt over de juiste instellingen
-Alleen-lezen Meta-koppeling, 90 dagen t/m 04-12. Alle aantallen per cel zijn klein (1 tot 27 events). Behandel het als richting, niet als bewijs.
+### 3. Het risico van een klikdoel, en hoe je het afdekt
+Klikdoelen leverden in dit account vooral lege klikken op:
+- Product VS Gevoel: 750 klikken en 0 winkelwagens. Paginaweergave-ads gaven bijna 0 seconden op de pagina, vermoedelijk botverkeer ([[2026-11-27-meta-ads-verblijftijd-productpagina]]).
+- Black Friday: 392 paginaweergaven en 0 winkelwagens. 65+ kreeg 26% van alle uitgaven in het account.
+- Audience Network: maar 16% van de klikken landde.
 
-| Keuze | Wat het account laat zien | Advies |
-|---|---|---|
-| Optimalisatie-event | 6 aankopen, 80 winkelwagens, 25 checkouts in 90 dagen. Campagnes op paginaweergaven (Black Friday, Product VS Gevoel) gaven 1.380 klikken en 0 winkelwagens. | **AddToCart**. Aankoop heeft te weinig events, LPV trekt lege klikken. |
-| Leeftijd | Kosten per winkelwagen: 18-24 €21,15 · 25-34 €16,03 · 35-44 €14,14 · 45-54 €9,42 · 55-64 €39,19 · 65+ €34,03. 65+ at 26% van het budget. Advantage+ doelgroep stond overal aan. | **18 tot 54, Advantage+ doelgroep uit** (oorspronkelijke opties), zodat de leeftijd een harde grens is. Regelaars zijn aanvoerders (18-35), trainers en ouders (35-54). |
-| Plaatsing | Per winkelwagen: IG-feed €8,59 (3 aankopen) · IG-stories €11,60 (3 aankopen, klik €0,26) · IG-reels €22,06 · FB-feed €34,73 · FB-reels €34,03 · Audience Network 16% landt, 1 winkelwagen. | **Handmatig:** IG-feed, IG-stories, IG-reels, FB-feed, FB-stories. Uit: Audience Network, Messenger, rechterkolom, Marketplace, zoeken, in-stream, Threads, reels-overlay. |
-| Geslacht | Vrouwen €9,99 per winkelwagen tegen mannen €29,11. Volgens de 01-12-notitie zijn hun aankopen e-mailorders. | **Geen filter.** Moeders van jeugdteams zijn regelaars; laat Meta het vinden. |
-| Interesses | Alleen getest in Kick-off (rugby, teamsport): CTR 1,5 tot 3,3%, 0 aankopen op €137. Breed is nergens tegen interesses getest. | **Koud: interesses voetbal, rugby, teamsport, amateurvoetbal** met Advantage detailtargeting aan. Teamorders zijn niche; breed op AddToCart vindt losse sokkenkopers. |
-| Bieden en budget | Alles op laagste kosten zonder limiet; CBO-campagnes gaven budget aan één adset. | **ABO, laagste kosten.** Twee sets met een vast eigen budget. |
-| Attributie | 1 dag klik gaf 3 aankopen, 7 dagen klik ook 3; de standaard telt er 6 door 1 dag zien. | **7 dagen klik + 1 dag zien laten staan** (een teambesluit duurt dagen), maar beoordelen op Shopify. |
-| Tijd van de dag | 5 van 6 aankopen tussen 12 en 16 uur; winkelwagens pieken om 22 uur. Te weinig voor een schema. | **Geen advertentieschema.** |
+Een vraagtest op klikken meet dan "Meta vond goedkope klikkers", niet "teams willen dit". Zo dek je dat af:
+- **Optimaliseer op landingspaginaweergaven**, niet op linkklikken (die tellen ook misklikken).
+- **Harde leeftijd 18 tot 44, Advantage+ doelgroep uit.** Regelaars zijn aanvoerders en teammanagers van volwassen teams. Ouders vallen buiten de ads (v2, open besluit 10).
+- **Kies de plaatsingen zelf:** alleen Instagram-feed, -stories en -reels en Facebook-feed en -stories. Geen Audience Network, Messenger, rechterkolom, Marketplace, zoeken, in-stream of Threads.
+- **Beoordeel op wat een bot niet doet:** teamlinks gemaakt en gedeeld, en betrokken sessies in GA4. Klikken zijn alleen de eerste stap.
 
-De leerfase haalt dit budget niet (50 events per week per set). "Leren beperkt" is dus te verwachten en geen reden om in te grijpen. Elke wijziging in budget, doelgroep of creative zet het leren terug. Wijzig daarom maximaal één keer per week.
+### 4. Inrichting vraagtest (voetbal) en klikvolgorde
+**Campagne** `HG_TEAMORDER-VRAAGTEST_NL_2026-12-10`
+- Doel Verkeer, speciale categorie geen, Advantage-campagnebudget uit.
 
-### 4. Opzet: één campagne, twee sets, twee ads tegen elkaar
-- **Campagne** `HG_TEAMORDER_NL_2026-12-21` · doel Verkoop · handmatig (geen Advantage+ verkoopcampagne) · speciale categorie geen · Advantage-campagnebudget uit.
-- **Set A, koud** `NL_teamsport_18-54` · €5 per dag · conversielocatie website · pixel HÏ Grip (3125677007638719) · AddToCart · NL · 18-54 · interesses zoals hierboven · plaatsingen zoals hierboven · **uitsluiten:** websitedoelgroep "Teamorderpagina 30d" (die gaat naar set B). Bestaande kopers **niet** uitsluiten: zij zijn de beste regelaars ("Jij draagt ze al", campagneplan).
-- **Set B, retargeting** `NL_RT_teamorder_30d` · €3 per dag · AddToCart · doelgroep "Teamorderpagina 30d" plus "Websitebezoekers higrip.nl" (bestaat al) plus Instagram-betrokkenen 60 dagen · 18-65 · Advantage+ doelgroep uit · zelfde plaatsingen. Start pas als Meta de doelgroep op ≥ 1.000 schat; anders gaat de €3 naar set A. Afwijking van het ROAS 3-plan (retargeting op Purchase): bewust AddToCart, omdat er in 90 dagen maar 6 aankopen waren en teamorders nog zeldzamer zijn.
-- **Ads in beide sets:** Ad 1 chat (gerepareerd) en Ad 2 foto, elk met 4:5 voor feed en 9:16 voor stories en reels via *plaatsingen aanpassen*. Twee ads per set is genoeg bij dit budget. Verwachting (hypothese, Bouwboek): de chat wint op link-CTR, de foto op prijs-klikkers. Laat Meta verdelen en haal niets weg vóór dag 7.
-- **UTM op elke ad:** `utm_source=meta&utm_medium=paid_social&utm_campaign=teamorder_2027&utm_content={{ad.name}}`. Landingspagina `https://higrip.nl/pages/teamorder`.
+**Advertentieset** `NL_voetbal_18-44`
+- **Optimalisatie:** conversielocatie website, landingspaginaweergaven, laagste kosten.
+- **Budget en looptijd:** €15 per dag, van 10-12 00:00 tot en met 18-12 23:59 (9 dagen, €135).
+- **Doelgroep:** Nederland (wonen of recent), 18 tot 44, alle geslachten. Gebruik de oorspronkelijke doelgroepopties (Advantage+ doelgroep uit).
+- **Interesses:** kies wat Ads Manager voor voetbalspelers aanbiedt, bijvoorbeeld amateurvoetbal, zaalvoetbal, voetbalschoenen of KNVB; anders "Voetbal (sport)". Advantage detailtargeting uit als Meta dat toestaat, anders noteren.
+- **Plaatsingen:** zelf kiezen, zoals in bevinding 3. Apparaten: alle.
 
-### 5. Klikinstructie Ads Manager (Timo, alles in status uit)
-1. Events Manager > Aangepaste conversies > Maken: "Teamorder bekeken", databron HÏ Grip, gebeurtenis Alle URL-verkeer, URL bevat `/pages/teamorder`.
-2. Doelgroepen > Aangepaste doelgroep > Website: "Teamorderpagina 30d", HÏ Grip, bezoekers van specifieke pagina's, URL bevat `teamorder`, 30 dagen. Ook "IG-betrokkenen 60d" (Instagram-account, iedereen die interactie had, 60 dagen).
-3. Accountinstellingen > Betalingsinstellingen > Uitgavenlimiet account: verhogen volgens het budgetbesluit.
-4. Aanmaken > Verkoop > Handmatige verkoopcampagne. Naam en instellingen zoals bevinding 4. Advantage-campagnebudget uit.
-5. Set A: Conversie > Website > HÏ Grip > Toevoegen aan winkelwagen. Budget €5 per dag, begin 21-12 00:00, eind 14-02 23:59. Doelgroep: *Oorspronkelijke doelgroepopties gebruiken*. Locatie Nederland (mensen die er wonen of recent waren), leeftijd 18-54, alle geslachten, interesses, Advantage detailtargeting aan. Uitsluiten: Teamorderpagina 30d. Plaatsingen: *Handmatige plaatsingen*, alleen de vijf uit bevinding 3. Apparaten: alle.
-6. Advertentie Ad 1: *Afbeelding*, identiteit Facebook-pagina en Instagram HÏ Grip. 4:5 uploaden en daarna *Plaatsingen aanpassen*: stories en reels krijgen 9:16. Tekst uit bevinding 6, knop *Meer informatie*, URL en UTM uit bevinding 4. *Advantage+ creative*: alle verbeteringen uit, in elk geval visuele aanpassingen, tekstverbeteringen en muziek, want die veranderen onze tekst en ons beeld.
-7. Ad 2 idem met de foto-ad en een eigen tekstvariant.
-8. Set B dupliceren uit set A en aanpassen zoals bevinding 4 (doelgroep, budget, leeftijd, geen uitsluiting).
-9. Alles op **uit** laten staan. Controleer met de controlelijst hieronder en zet daarna zelf aan.
+**Ads**
+- Ad 1 (chat) en Ad 2 (foto): 4:5 voor de feed en 9:16 voor stories en reels, via *plaatsingen aanpassen*.
+- Knop "Meer informatie".
+- Zet alle Advantage+ creative-verbeteringen uit, in elk geval visueel, tekst en muziek.
 
-**Controlelijst vóór aanzetten** (uit [[Agents Ads Agent]]): doel en KPI (teamorders via code TEAMx, maximaal €100 per teamorder) · budget, looptijd en plafond volgens besluit · doelgroep en uitsluitingen · creatives door Design gerepareerd (bevinding 1) en prijs volgens besluit (bevinding 2) · claims getoetst aan Feiten · pixel vuurt (laatst 03-12 23:52 UTC); de AddToCart-controle van 05-12 uit [[2026-12-01-meta-rugby-voetbal-na-performance-days]] is gedaan · landingspagina /pages/teamorder werkt op mobiel · besluit over de overlap met fase 2 van het ROAS 3-plan is genomen · verzendtermijn rond de feestdagen bevestigd ([CHECK]) · terugdraaien: campagne uitzetten, kosten tot dan.
+**URL**
+`https://www.higrip.nl/pages/teamorder?utm_source=meta&utm_medium=paid_social&utm_campaign=teamorder_vraagtest_dec&utm_term={{adset.name}}&utm_content={{ad.name}}`
+
+Paid social is in GA4 nu verdeeld over fb, facebook en ig. Met één vaste bron telt de test schoon.
+
+**Klikvolgorde**
+1. Ads Manager > Aanmaken > Verkeer > handmatig.
+2. Campagne: naam en instellingen zoals hierboven.
+3. Advertentieset: zoals hierboven.
+4. Advertenties: zoals hierboven.
+5. Alles op uit laten staan en de controlelijst doorlopen:
+   - de twee Design-reparaties zijn gedaan;
+   - de rechten voor betaald gebruik van de foto zijn geregeld;
+   - de mobiele flowtest is geslaagd en de Website Agent heeft pixel en toestemming in de app bevestigd;
+   - de UTM verschijnt in GA4 Realtime;
+   - het besluit over fase 1 van het ROAS 3-plan is genomen en het plafond is voldoende;
+   - er draait geen andere campagne die de meting vertroebelt;
+   - het akkoord staat schriftelijk in de vault: wie, wanneer, wat en plafond;
+   - terugdraaien kan: campagne uitzetten, en de kosten tot dan zijn maximaal het budget.
+6. Dan pas zelf aanzetten.
+
+**Waarom €135.** Afgeleid uit wat de test moet zien (leerregel 06-11): minimaal 100 en liefst 150 landingspaginaweergaven, genoeg om te zien of er een paar teamlinks uit komen.
+- Black Friday kostte €0,67 per weergave, maar zonder leeftijdsgrens en met 57% van het budget naar 65+.
+- Een verkoopcampagne met een CPM van ±€17, 1,5% CTR en 60% landing komt uit op ±€1,90 per weergave.
+
+Verwacht €0,70 tot €1,90 per weergave: €135 geeft dan 70 tot 190 weergaven. Kost een weergave na dag 3 meer dan €1,35, dan haal je de 100 niet. Langer of hoger is een besluit van een mens.
+
+**Geen vergelijking per ad.** Twee ads in één set krijgen van Meta geen gelijke verdeling. De cijfers per ad zijn dus alleen een indicatie, en de test meet vraag, niet de beste creative. Wil Timo een eerlijke creativetest, dan is dat de A/B-testfunctie van Meta met twee gelijke sets, tegen het dubbele budget.
+
+**Rugby** alleen met een eigen rugbybeeld. Anders meet je of rugbyers op een voetbalfoto klikken. Met een rugbyversie: een tweede set `NL_rugby_18-44`, zelfde budget, met de interesses uit de Kick-off (rugby (sport), Rugbycompetitie).
+
+**Timing.** De test loopt naast de DM-test (9 t/m 18-12), zodat je beide op 21-12 samen beoordeelt, zoals de v2 vraagt. Teams trainen dan nog. Na ±20-12 begint de winterstop (aanname, niet per competitie gecontroleerd): dan meet je teams die niet bij elkaar zijn.
+
+### 5. Drempels (voorstel, beslis vóór de start)
+Meet per sport over 10 t/m 18-12. Bron: GA4 met UTM teamorder_vraagtest_dec, plus Meta voor klikratio en kosten. Teamlinks tellen alleen bij bezoekers die cookies accepteren, dus het echte aantal ligt hoger.
+
+| Uitkomst | Teamlinks gemaakt uit ads | Link-CTR | Betrokken sessies (GA4) | Gevolg voor januari |
+|---|---|---|---|---|
+| Vraag | ≥ 3 | ≥ 1,5% | ≥ 50% | Herhaling door (€450, of €315 als de test uit de €450 komt); deze sport eerst in ads en DM-lijst |
+| Twijfel | 1 tot 2 | 1,0 tot 1,5% | 30 tot 50% | Herhaling kleiner, DM's dragen, tekst of aanbod aanpassen (Social) |
+| Geen vraag via ads | 0 | < 1,0% | < 30% | €450 niet naar herhaling; voorstel aan Team HÏ Grip (v2) |
+
+Referentie uit het account: link-CTR 1,2 tot 1,9% bij de meeste ads, en 3,1 tot 3,3% bij de sporter-ads uit de Kick-off ([[2026-12-02-meta-ads-winnaars-en-video-opzet]]). Teamlinks worden pas sinds 04-12 gemeten, en tot nu toe alleen door testgebruik, dus de drempel van 3 is een aanname.
+
+**Wat beslist.** Spreken de kolommen elkaar tegen, dan beslissen de teamlinks; dat is een advies dat afwijkt van Lars' formulering "met klikken" (besluit in Acties). De klikratio meet vooral of de creative werkt, minder of er vraag is. Bij 9 dagen en ±150 weergaven is elke uitkomst een signaal, geen bewijs.
 
 ### 6. Advertentietekst
-Regels: jij/je, geen gedachtestreepjes, alleen claims uit Feiten. Primaire tekst max. ±125 tekens boven de vouw, kop ≤ 40 tekens.
+Regels: jij/je, geen gedachtestreepjes, alleen feiten van de live pagina en uit Feiten. Geen Oranje (v2) en geen "veel teams bestellen al" (v2). De teamlink pas na het besluit om hem in Feiten op te nemen (actie); tot dan de variant zonder teamlink.
 
-**Ad 1, chat (herkenning).**
-- Primaire tekst A: "Eén bericht in de groepsapp en je hele team staat op grip. Teamorder vanaf 5 paar, iedereen zijn eigen maat en kleur in één bestelling. Hoe meer paren, hoe lager de prijs. Gratis verzonden, 30 dagen retour."
-- Primaire tekst B: "Wie doet er mee? Bestel je gripsokken als team en betaal per paar minder. Bij 15 paar: €9,95 voor 1.0 of €12,95 voor 2.0. Gratis verzonden, 30 dagen retour."
-- Kop: "Wie doet er mee?" · Beschrijving: "Teamorder vanaf 5 paar" · Knop: Meer informatie
+**Ad 1, chat.**
+- A, met teamlink: "Eén bericht in de groepsapp en je hele team staat op grip. Maak een teamlink, iedereen kiest zelf zijn maat en één iemand rekent af. Vanaf 5 paar, hoe meer paar hoe lager de prijs. Gratis verzonden, 30 dagen retour."
+- B, zonder teamlink: "Wie doet er mee? Bestel je gripsokken als team, vanaf 5 paar. Mix wit en zwart, iedereen zijn eigen maat, en hoe meer paar hoe lager de prijs per paar. Gratis verzonden, 30 dagen retour."
+- Kop "Wie doet er mee?", beschrijving "Teamorder vanaf 5 paar".
 
-**Ad 2, foto (aanbod).**
-- Primaire tekst A: "Meer grip in je schoen, meer controle in elke actie. Nu voor je hele team, vanaf 5 paar. Gedragen door spelers van Oranje en de keuze van 3500+ sporters. Gratis verzonden, 30 dagen retour."
-- Primaire tekst B: "Start de tweede seizoenshelft als één team. Bestel vanaf 5 paar, mix wit en zwart, en betaal minder per paar naarmate jullie met meer zijn. Gratis verzonden, 30 dagen retour."
-- Kop: "Gripsokken voor je hele team" · Beschrijving: "Gratis verzonden" ("binnen 1 werkdag" pas na de [CHECK]) · Knop: Meer informatie
+**Ad 2, foto.**
+- "Meer grip in je schoen, nu voor je hele team: vanaf 5 paar, en hoe meer paar hoe lager je prijs per paar. De keuze van 3500+ sporters. Gratis verzonden binnen 1 werkdag."
+- Kop "Gripsokken voor je hele team", beschrijving "Gratis verzonden binnen 1 werkdag".
 
-Retargeting (set B), dezelfde beelden met deze tekst: "Nog even rondvragen in de groep? Verzamel de maten, mix wit en zwart en bestel vanaf 5 paar in één keer. Gratis verzonden, 30 dagen retour." Kop: "Bestel als team vanaf 5 paar". Geen "teamlink" in de ads: die functie staat nog niet in Feiten.
+De chatteksten openen met de groepsapp en niet met een meetbare claim: dat wijkt bewust af van "performance eerst", omdat de ad over het bestellen als team gaat. "Binnen 1 werkdag" klopt voor 10 t/m 18-12, vóór de feestdagen. Het voorbehoud over de winterstop uit v1 vervalt door deze looptijd.
 
-Gebruik in de ads geen percentage grip zonder bronregel; dat mag volgens de formuleringsregel in Feiten alleen met "(Apps et al. 2022)" en de algemene formulering.
-
-### 7. Zo beoordeel je het
-- Dag 7: alleen kijken. Link-CTR per ad (verwacht 1,2 tot 3,3%, zie [[2026-12-02-meta-ads-winnaars-en-video-opzet]]), kosten per winkelwagen (account: €13 tot €18) en het aandeel landingspaginaweergaven per klik (≥ 50%; lager wijst op lege klikken).
-- Dag 21 (beslismoment uit het campagneplan): teamorders in Shopify met code TEAM5 tot TEAM50 en UTM teamorder_2027. Kost een teamorder maximaal €100, dan opschalen met +20% per 3 tot 4 dagen. Anders klein houden en de DM-route laten dragen.
-- Meta-aankopen tellen pas als ze in Shopify een advertentie in de klantreis hebben (leerregel uit de 01-12-notitie).
+### 7. Januari: herhaling (alleen de richting, aparte notitie na 21-12)
+- **Doel Bereik**, met een frequentielimiet van ±2 keer per 7 dagen: ±7 keer in 26 dagen, zoals Lars wil (5 tot 7). Bij Verkeer of Verkoop kun je de frequentie niet begrenzen.
+- **De €200 voor bezoekers van /pages/teamorder uit de v2 kan niet:** dat publiek is nu 9 mensen, en na de vraagtest hooguit enkele honderden. Advies: maak het warme publiek breder en verdeel pas daarna. Denk aan Instagram- en Facebook-betrokkenen van 365 dagen, kijkers van de videoreeks, sitebezoekers van 180 dagen en bezoekers van /pages/teamorder.
+- **Het besluit valt op 21-12**, op basis van bevinding 5.
 
 ## Wat niet lukte
-De Google Drive-koppeling gaf een authenticatiefout ("Incompatible auth server"). De bestanden zijn gelezen via de lokaal gesynchroniseerde Drive. Uit de Meta-koppeling kwamen geen leerfase-status, CAPI- of deduplicatiestatus, grootte van doelgroepen en events per URL: de doelgroepgrootte voor set B en of /pages/teamorder events apart vuurt, zijn dus niet gecontroleerd. Klaarzetten in Ads Manager is niet gedaan: geen gebouwde klaarzet-koppeling (harde grens van de Ads Agent).
+- **Drive:** de Google Drive-koppeling gaf een authenticatiefout. De beelden zijn gelezen via de lokale Drive-synchronisatie.
+- **Meta:** de koppeling geeft geen leerfase, geen CAPI- of deduplicatiestatus, geen doelgroepgroottes en geen lijst met interesses. Welke voetbalinteresses Meta aanbiedt, is dus niet gecontroleerd.
+- **GA4:** kan teamorderweergave en checkout niet in één sessie koppelen. Intern verkeer is mogelijk niet uitgefilterd.
+- **Mobiele flow:** niet door mij getest. Dat vraagt een bestelling op de live site, en dat doet een mens.
 
 ## Bronnen
-- Meta Ads, alleen-lezen koppeling, act_581294088143656: account, pixel, campagnes, adsets, insights (campagne, adset, ad; uitsplitsing leeftijd, geslacht, plaatsing, apparaat, regio, uur; attributievensters), activiteiten; peildatum 04-12-2026
-- Drive: vier beeldbestanden in Content - HÏ Grip/Ads (03-12-2026), campagneplan Teamorder-campagne januari 2027 (02-12-2026)
-- [[Feiten & Actuele Staat]] sectie Teamorder en Claims; Ads Bouwboek, bewezen elementen (F5, beoordelingskaart)
-- [[2026-11-29-meta-roas-3-plan]], [[2026-12-01-meta-rugby-voetbal-na-performance-days]], [[2026-12-02-meta-ads-winnaars-en-video-opzet]]
+- **Meta Ads**, alleen-lezen koppeling (act_581294088143656), 90 dagen t/m 04-12: account, pixel, campagnes, adsets, insights met uitsplitsingen en attributievensters, activiteiten.
+- **GA4** property 476032345 (Conversie & Analyse Agent), 90 dagen t/m 04-12: /pages/teamorder per week, bron, apparaat en land; teamlink-events sinds 04-12; paid-social-sessies over 30 dagen.
+- **Live pagina** higrip.nl/pages/teamorder, gelezen op 04-12: tekst, redirect, consent via Shopify Customer Privacy.
+- **Plannen en meting:** [[2026-12-04 Teamorder-campagne januari 2027 v2]] (besluiten Lars 04-12), Teamlink-meting (GA4-pixel) in 06_Website_Agent/Analyse, Leerregels per Agent (Ads: 25-11, 04-12, 06-11).
+- **Feiten en ads-kennis:** [[Feiten & Actuele Staat]], Ads Bouwboek, [[2026-11-29-meta-roas-3-plan]], [[2026-12-01-meta-rugby-voetbal-na-performance-days]], [[2026-12-02-meta-ads-winnaars-en-video-opzet]], [[2026-11-27-meta-ads-verblijftijd-productpagina]].
 
 ## Aantekeningen

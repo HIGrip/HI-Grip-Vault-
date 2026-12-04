@@ -194,3 +194,15 @@ Ronde 3 (4-12, feedback Lars: "niet mooi genoeg", sectie 3 klopt niet, atleten e
 - Sectie 3 (bewijsbalk): de code is gelijk aan live, alleen groter en met meer ruimte (item 22/34 px).
 - Theme commit `fff087b`.
 - Geen actiefoto staat naast een review, zodat een foto nooit als de reviewer leest.
+
+Ronde 4 (4-12, feedback Lars: social proof "veel te onoverzichtelijk", atleten eerst en het grootst, daarna quotes met sportfoto's; Instagram en slot beter):
+- Sectie 4 (social proof) staat nu op een witte achtergrond en heeft twee delen:
+  - eerst de atleten, met dezelfde kaart als op de productpagina (`.ath` uit hi-pdp.css), alleen groter (laptop: portret 240 px, quote 22 px);
+  - daarna een dambord van drie reviews (Priscilla, Dick, Sharon) met drie sportfoto's ernaast (tennis, padel, voetbal). Op laptop 3 kolommen, op telefoon 2. De foto's zijn voorbeelden; Lars vervangt ze in de editor.
+- De bewijsband 95% staat standaard uit. Volt op wit werkt niet; in het blok kun je hem weer aanzetten.
+- Reviews van Adri, Lydia en Rox en de rugbyfoto zijn uit de sectie gehaald; je kunt ze als blok terugzetten.
+- Instagram (sectie 11): links een vaste kolom met kop, account en knop met pijlen, rechts reels die doorlopen tot de rand.
+- Slot (sectie 13): actiefoto voetbal (Drive VOETBAL IMG_1991) met kop en koopkaart (3-pack, kleur en maat). De kop op laptop is 88 px; bij 112 px liep hij buiten de kolom.
+- Fout gevonden en hersteld: het koopblok in het slot werd niet gestart. Daardoor ging het 3-pack voor €53,85 in de winkelwagen, zonder bundel. Na de fix klopt het: 2.0 zwart 39-42, 3 stuks, €44,95, bundel QUUW/nSrL, en de cart-drawer opent. De winkelwagen is weer leeg.
+- Controle: theme check zonder nieuwe fouten, geen horizontale overloop op 375 en 1280, en live (205814956359) ongewijzigd.
+- Theme commit `a76e29a`.

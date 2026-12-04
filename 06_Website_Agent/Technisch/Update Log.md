@@ -14,6 +14,15 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-04 — Homepage-FAQ: link "Bekijk onze gripsokken" naar de productpagina
+
+Aanleiding: striking-distance-meting [[2026-12-03-seo-striking-distance]]. De NL-homepage rankt zelf voor "grip sokken" (432 vertoningen in 90 dagen, positie 11,6) in plaats van de productpagina. Een interne link met het zoekwoord in de linktekst wijst Google de winnaar aan.
+
+In testthema `206054293831` "Snelheid 3-pack test 03-12-2026" (unpublished, gekozen door Lars; niet live):
+- `templates/index.json`, sectie `hp_11` (Veelgestelde vragen), blok `faq_1` "Wat zijn gripsokken?": `l1_label` = "Bekijk onze gripsokken", `l1_url` = `/products/performance-gripsokken`. Alleen instellingen, geen code.
+- Gecontroleerd in de preview (`?preview_theme_id=206054293831`): link staat in de DOM, geen Liquid error.
+- Live overzetten: in de editor van het live thema dezelfde twee velden invullen bij die FAQ-vraag. Niet het hele index.json kopiëren.
+
 ## 2026-12-02 (laat) — 3D-sok volledig gegenereerd, scan alleen als referentie (TERUGGEDRAAID)
 
 > Afgekeurd door Lars ("10x zo slecht"). Werkthema terug op de versie "glad en in productfoto-houding". Les: een zelf getekende textuur op de scan haalt het productfoto-niveau niet.

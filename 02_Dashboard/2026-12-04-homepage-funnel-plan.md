@@ -25,17 +25,17 @@ Punt uit de correctieopdracht -> wat er nu staat (regelnummer in dit bestand).
 
 | # | Punt | Wat er nu staat | Regel |
 |---|------|-----------------|-------|
-| 1 | Sectie 2 kleur, maat, pack, variant-ID | Kleurkeuze zwart/wit via `product_b`; variant-ID uit maatchip i van het product van de gekozen kleur, plus pack en bundel | @R1 |
-| 2 | Sectie 6 verkoopt 2.0, kleur, maat, pack | 2.0, zwart/wit, maat, pack 1/3/5; witte reeks blijft bij zwart met "Getoond in wit" (PDP doet dat al: zelfde frames in beide kleursets); zwarte reeks als P3 | @R2 |
-| 3 | hp-koop.js zelfstandig | Eigen root `[data-hp-koop]`, dataset, FR/frameSrc/loadFrames en fillForm beschreven | @R3 |
-| 4 | Na "In winkelwagen" | Cartlade opent (thema `cart_type: drawer`, auto-open), zoals PDP | @R4 |
-| 5 | Sectie 4-CTA | Naar sectie 6 `#koop-3d` | @R5 |
-| 6 | Reviews bron | Zes reviews hardcoded in `hi-pdp-reviews.liquid`, platform onbekend: apart blok en bronregel, "4,6 op Trustpilot" zonder aantal | @R6 |
-| 7 | Carrousel | Posters onder toestemmingscheck, P1 edits aanleveren, criterium 6 pas na aanlevering, slide 1 9:16 na snijden, nieuwe kop | @R7 |
-| 8 | Mobiel meetbaar | Tikdoel 44 px, scrollWidth 390, `touch-action: pan-y`, 360 px hoog, sticky koopbalk, Lighthouse max 5 punten onder live | @R8 |
-| 9 | Meting | Geen dataLayer/gtag: geen events bouwen, melden, P3 | @R9 |
-| 10 | Fase 2 en commits | `shopify theme list` vóór elke push als stap 0; 3 commits | @R10 |
-| 11 | Open vragen | Alle acht gesloten (ja/nee of keuze) met standaard | @R11 |
+| 1 | Sectie 2 kleur, maat, pack, variant-ID | Kleurkeuze zwart/wit via `product_b`; variant-ID uit maatchip i van het product van de gekozen kleur, plus pack en bundel | r58 |
+| 2 | Sectie 6 verkoopt 2.0, kleur, maat, pack | 2.0, zwart/wit, maat, pack 1/3/5; witte reeks blijft bij zwart met "Getoond in wit" (PDP doet dat al: zelfde frames in beide kleursets); zwarte reeks als P3 | r77 |
+| 3 | hp-koop.js zelfstandig | Eigen root `[data-hp-koop]`, dataset, FR/frameSrc/loadFrames en fillForm beschreven | r105 |
+| 4 | Na "In winkelwagen" | Cartlade opent (thema `cart_type: drawer`, auto-open), zoals PDP | r60 |
+| 5 | Sectie 4-CTA | Naar sectie 6 `#koop-3d` | r71 |
+| 6 | Reviews bron | Zes reviews hardcoded in `hi-pdp-reviews.liquid`, platform onbekend: apart blok en bronregel, "4,6 op Trustpilot" zonder aantal | r68 |
+| 7 | Carrousel | Posters onder toestemmingscheck, P1 edits aanleveren, criterium 6 pas na aanlevering, slide 1 9:16 na snijden, nieuwe kop | r95 |
+| 8 | Mobiel meetbaar | Tikdoel 44 px, scrollWidth 390, `touch-action: pan-y`, 360 px hoog, sticky koopbalk, Lighthouse max 5 punten onder live | r114 |
+| 9 | Meting | Geen dataLayer/gtag: geen events bouwen, melden, P3 | r126 |
+| 10 | Fase 2 en commits | `shopify theme list` vóór elke push als stap 0; 3 commits | r130 |
+| 11 | Open vragen | Alle acht gesloten (ja/nee of keuze) met standaard | r144 |
 
 ## Stand fase 1
 - Werkthema `206120517959` "Homepage funnel 04-12-2026", unpublished, kopie van live `205814956359` "Live Website 1-12-26". Preview: `https://hi-grip.myshopify.com?preview_theme_id=206120517959`. Live niet aangeraakt (theme list 4-12: live nog `205814956359`).

@@ -9,7 +9,7 @@ categorie: CRO
 status: in-uitvoering
 prioriteit: P1
 samenvatting: "De teamstaffel voelt als weinig korting omdat na de sprong van €17,95 naar €13,95 tien stapjes van €0,20 tot €0,25 volgen en de besparing klein en grijs in de winkelwagen staat. Voorstel: dezelfde begin- en bodemprijs (€13,95 en €11,95), maar vijf stappen van €0,50 (5, 10, 15, 25, 50 paar), korting per paar in procenten en de totale besparing in euro's groot in beeld; de ruimte naar de B2B-staffel blijft gelijk."
-gerelateerd: [2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten]
+gerelateerd: [2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten, 2026-12-04-teamorder-ads-voorstel-meta-inrichting]
 vervangt: []
 bronbestand: "https://higrip.nl/pages/teamorder"
 deadline: ""

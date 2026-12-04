@@ -12,7 +12,7 @@ status: concept v2
 > - Looptijd: DM-test in december (week 50 en 51), campagne van 1 januari tot en met vrijdag 5 februari 2027, evaluatie maandag 8 februari. Vanaf begin februari start een aparte campagne met het Nederlandse rugbyteam; de afsluiter van de teamorder gaat daar soepel in over. Geld: €550, waarvan ads €450 (ongeveer 11 januari tot 5 februari).
 > - Videoreeks (besluit Lars 04-12-2026): 20 video's in 9 weken (7 december tot 5 februari), 2 tot 3 per week op Instagram en TikTok, en elke week minstens 1 specifiek over de teamorder, ook in december als aankondiging en teaser. Gefilmd op 3 dagen: 1 founder-/productdag zonder team en 2 teamdagen (voetbal, rugby). Design: maximaal 3 montages per week.
 > - Eerlijke verwachting: 2 tot 12 teamorders, midden 4 tot 5 (was 2 tot 15 bij 6 weken: minder weken is minder DM's). Dat is een aanname zonder eigen basis (nul teamorders sinds september); de DM-test in december geeft het eerste signaal.
-> - Kostprijs en verzending (open vraag voor Timo en Lars): scenario A marge ongeveer €91, quitte vanaf 7 teamorders; scenario B marge ongeveer €39, quitte vanaf 15. Bij het midden is de campagne in beide scenario's nog niet quitte.
+> - Kostprijs en verzending (open vraag voor Timo en Lars): scenario A marge ongeveer €84, quitte vanaf 7 teamorders; scenario B marge ongeveer €32, quitte vanaf 18. Bij het midden is de campagne in beide scenario's nog niet quitte.
 
 Concept v2, verwerkt na de besluiten van Lars en de sparronde (vervangt v1 van 02-12-2026). Bijgewerkt 04-12-2026 met de videoreeks en de kortere looptijd. Nog niet besloten door Team HÏ Grip. Feiten uit [[Feiten & Actuele Staat]].
 
@@ -48,7 +48,7 @@ Elke teamorder begint met één bericht in de groepsapp: "Wie doet er mee?". Van
 | 5 (1 tot 5 feb) | 3 | 3 | 0 | Afsluiter sluit aan op de rugbycampagne; ads en campagne stoppen vr 5 feb |
 | Totaal | 20 | 17 | 19 | 3 video's wachten op een echte bestelling (V15, V17, V20) |
 
-Grens Design (voorstel, Design bevestigt vóór 8 dec): maximaal 3 nieuwe montages per week; een variant van bestaand beeld telt als 0,5; de 2 statics tellen apart. Gemonteerd wordt in de week vóór plaatsing, behalve de founder- en productvideo's van week 50. Zonder echte bestelling vervallen V15, V17 en V20; dan komt er een lichte variant van de best presterende video voor in de plaats en blijft elke week minstens 1 video over de actie.
+Grens Design (voorstel, Design bevestigt vóór 8 dec): maximaal 3 nieuwe montages per week; een variant van bestaand beeld telt als 0,5 (V04 en V10); de 2 statics tellen apart. Gemonteerd wordt in de week vóór plaatsing, behalve de founder- en productvideo's van week 50. Zonder echte bestelling vervallen V15, V17 en V20; dan komt er een lichte variant van de best presterende video voor in de plaats en blijft elke week minstens 1 video over de actie.
 
 ### Planning
 | Wanneer | Wat | Wie |
@@ -67,10 +67,10 @@ Grens Design (voorstel, Design bevestigt vóór 8 dec): maximaal 3 nieuwe montag
 ### Cijfers
 | Scenario | Marge per teamorder | Quitte (€ 550) | Resultaat bij 2 / 5 / 12 teamorders |
 |---|---|---|---|
-| A: €4 per paar + €8 verzending per teamorder | ongeveer €91 | vanaf 7 | -€368 / -€96 / +€540 |
-| B: €8 per paar inclusief verzending | ongeveer €39 | vanaf 15 | -€472 / -€356 / -€84 |
+| A: €4 per paar + €8 verzending per teamorder | ongeveer €84 | vanaf 7 | -€382 / -€130 / +€458 |
+| B: €8 per paar inclusief verzending | ongeveer €32 | vanaf 18 | -€486 / -€390 / -€166 |
 
-Aannames: 15 paar per teamorder à €13,50 (live staffel 15+), post-deal bij de helft van de teams (€8,50 per teamorder). Zonder tijd voor DM's en zonder herhaalorders. De 100 test-DM's van december staan hier niet in; een bestelling daaruit komt erbij.
+Aannames: 15 paar per teamorder à €12,95 (live staffel 15+, Feiten 04-12-2026), post-deal bij de helft van de teams (€8,50 per teamorder). Zonder tijd voor DM's en zonder herhaalorders. De 100 test-DM's van december staan hier niet in; een bestelling daaruit komt erbij.
 
 ### Open besluiten voor Team HÏ Grip
 1. **Kostprijs en verzending (Timo/Lars):** scenario A of B? Bepaalt of de campagne zichzelf terugverdient.
@@ -88,7 +88,7 @@ Aannames: 15 paar per teamorder à €13,50 (live staffel 15+), post-deal bij de
 
 Elke teamorder begint met één bericht in de groepsapp: "Wie doet er mee?". De campagne maakt dat bericht makkelijk om te sturen en "ik!" makkelijk om te zeggen. De motor is de DM aan de regelaar; content maakt HÏ Grip bekend en geloofwaardig; ads herhalen dat bij mensen die al dichtbij staan. Focus voetbal en rugby (keuze uit v1; Feiten noemt ook tennis/padel als kernsport). Tennis en padel kunnen bestellen, maar krijgen geen eigen versie.
 
-Aanbod (Feiten): teamorder vanaf 5 paar op /pages/teamorder, alle paren tellen samen, elke 5 paar extra goedkoper tot 50 paar (2.0: €13,95 bij 5+, €13,50 bij 15+), gratis verzonden binnen 1 werkdag, 30 dagen retour. Dubbel doel: teamorders verkopen én testen of er vraag is.
+Aanbod (Feiten): teamorder vanaf 5 paar op /pages/teamorder, alle paren tellen samen, goedkoper bij 5, 10, 15, 25 en 50 paar, elke stap €0,50 per paar (2.0: €13,95 bij 5+, €12,95 bij 15+, €11,95 bij 50+), gratis verzonden binnen 1 werkdag, 30 dagen retour. Dubbel doel: teamorders verkopen én testen of er vraag is.
 
 Aansluiting: vanaf begin februari start een aparte campagne met het Nederlandse rugbyteam. Daar hoort deze notitie niets over te bedenken; de interlands en "Oranje" als aanleiding vallen in dit plan af. Alleen de afsluiter (V18, week 5) wordt zo gemaakt dat hij zonder harde stop eindigt. Afstemming met de rugbycampagne volgt zodra die bekend is.
 
@@ -147,7 +147,7 @@ Uit v1: de serie "Die ene teamgenoot" met 5 types (V05, V09, V12, V14, V16), de 
 - **Filmdag voetbal (F1) en filmdag rugby (F2), 14 tot 16 dec,** op een avondtraining van een volwassen team. F1 levert beeld voor V05, V06, V07 (doos open), V08, V12 en V16; F2 voor V09, V10 (doos open), V13 en V14. Eén filmdag per team, ongeveer 2 uur per team (aanname, niet getest). Beeld uiterlijk wo 16 dec bij Design, zodat de montage vooruit kan.
 - **Teams bevestigd vóór 11 dec.** Lukt dat niet, dan vallen de teamvideo's terug naar de eerste trainingsweek van januari (4 tot 8 jan). De ene video per week over de actie blijft dan gehaald met V01, V03, V04 en V11 (en lichte varianten); de serie start later.
 - **Echte teams als bewijs** (Team van de week, uitpakken: V15, V17, V20) komt pas als een team echt bestelt en schriftelijk toestemming geeft. Tot dan staan ze als "zodra beschikbaar" in de lijst.
-- **Montage doet de Design Agent.** Grens (voorstel): maximaal 3 nieuwe montages per week; een variant telt als 0,5. Montages per week staan hieronder; de grens wordt in geen enkele week overschreden.
+- **Montage doet de Design Agent.** Grens (voorstel): maximaal 3 nieuwe montages per week; een variant (V04, V10) telt als 0,5. Montages per week staan hieronder; de grens wordt in geen enkele week overschreden.
 
 | Montageweek | Wat Design monteert | Montages | Klaar uiterlijk |
 |---|---|---|---|
@@ -163,7 +163,7 @@ Het geheel is 19 montages in 9 weken. De drukste weken zijn week 50 en week 4 (p
 
 #### Uitwerking per format
 
-**Founder-uitleg (V01, 9:16, ongeveer 30 s).** Ruw script: hook "Je team heeft één bericht nodig."; teamorder vanaf 5 paar; alle paren tellen samen en elke 5 paar extra is goedkoper; iedereen kiest zelf zijn maat via één link en één iemand rekent af; gratis verzonden binnen 1 werkdag, 30 dagen retour; "Wie doet er mee? Link in bio." Alleen feiten uit Feiten. V04 is de korte versie (hook plus eindkaart).
+**Founder-uitleg (V01, 9:16, ongeveer 30 s).** Ruw script: hook "Je team heeft één bericht nodig."; teamorder vanaf 5 paar; alle paren tellen samen en hoe meer paar, hoe goedkoper per paar; iedereen kiest zelf zijn maat via één link en één iemand rekent af; gratis verzonden binnen 1 werkdag, 30 dagen retour; "Wie doet er mee? Link in bio." Alleen feiten uit Feiten. V04 is de korte versie (hook plus eindkaart).
 
 **"Die ene teamgenoot" (serie, 9:16, 15 tot 20 s).** De hoofdpersoon is mede-eigenaar van de grap, niet het mikpunt, en weet vooraf wat er gefilmd wordt. Vijf types, één per week: (1) die met de gaten in zijn sokken, (2) die altijd iets vergeet (rugby: het bitje), (3) die zijn sokken nooit wast, (4) die bij elke draai onderuit gaat, (5) die nooit op tijd betaalt. Opbouw: close-up van het probleem met tekst "Iedereen heeft er één in het team."; de hoofdpersoon grijnst en laat het zelf aan het team zien; een teamgenoot stuurt het bericht de groepsapp in ("Help hem. Help je team."); de doos gaat open; eindkaart "Wie doet er mee?". Caption: "Tag die ene." Type 4 eindigt niet met een suggestie dat de sok het onderuitgaan oplost: de grap zit in het team.
 
@@ -184,7 +184,7 @@ Doel is frequentie: de warme doelgroep ziet HÏ Grip 5 tot 7 keer, zodat de DM, 
 
 **Rekensom** (eigen Meta-cijfers november: €6 tot €16 per 1.000 vertoningen; bron v1, niet opnieuw gecontroleerd): €450 is ongeveer 28.000 tot 75.000 vertoningen. Bij 6 keer per persoon zijn dat ongeveer 4.700 tot 12.500 mensen. Door de kortere looptijd is dat per dag ongeveer €17 (€250: ongeveer €9,60; €200: ongeveer €7,70), tegen ongeveer €14 bij 33 dagen. Bij 5 tot 7 keer in 26 dagen is dat ongeveer 1,3 tot 1,9 keer per persoon per week. De verdeling €250 + €200 blijft: €250 herhaling van de video's en statics bij de warme doelgroep, €200 voor bezoekers van /pages/teamorder.
 
-**Creatives:** de videoreeks maakt wisselen mogelijk. Bij de start (uiterlijk vr 8 jan) staan klaar: V01, V03, V05, V07, V09 en V11 plus de 2 statics; daarna komt elke week een nieuwe video bij (V12, V14, V16, V18). **Sturing:** op frequentie (5 tot 7) en bereik binnen de doelgroep, niet op kosten per teamorder. De lat van €100 per teamorder vervalt: die lag boven de marge (A ongeveer €91, B ongeveer €39). Boven 7 keer: creative wisselen. Het budget gaat niet omhoog.
+**Creatives:** de videoreeks maakt wisselen mogelijk. Bij de start (uiterlijk vr 8 jan) staan klaar: V01, V03, V05, V07, V09 en V11 plus de 2 statics; daarna komt elke week een nieuwe video bij (V12, V14, V16, V18). **Sturing:** op frequentie (5 tot 7) en bereik binnen de doelgroep, niet op kosten per teamorder. De lat van €100 per teamorder vervalt: die lag boven de marge (A ongeveer €84, B ongeveer €32). Boven 7 keer: creative wisselen. Het budget gaat niet omhoog.
 
 **Overdracht aan de Ads Agent (geen besluit van Social):** objective en frequentielimiet in Meta (voorstel 7 in 26 dagen), doelgroepen en uitsluiting van teams die al bestelden, verdeling over de looptijd, advertentietekst. Risico: de warme doelgroep kan kleiner zijn dan 5.000 mensen en €200 voor bezoekers is mogelijk te veel voor een groep van honderden. De Ads Agent meet dat vóór de start [CHECK]; het budget blijft, de doelgroep wordt breder.
 
@@ -202,11 +202,11 @@ Eerder stond 2 tot 15 (midden 5 tot 6) bij 6 weken; de 8 / 19 / 39 uit v1 is al 
 
 | Teamorders | Omzet excl. btw | Resultaat A | Resultaat B |
 |---|---|---|---|
-| 2 | €335 | -€368 | -€472 |
-| 5 | €837 | -€96 | -€356 |
-| 12 | €2.008 | +€540 | -€84 |
+| 2 | €321 | -€382 | -€486 |
+| 5 | €803 | -€130 | -€390 |
+| 12 | €1.926 | +€458 | -€166 |
 
-Sommen: 15 paar à €13,50 = €202,50 incl. btw = €167,36 excl. btw. Scenario A: 167,36 - 60 (kostprijs 15 × €4, aanname uit v1, geen bron) - 8 (verzending) - 8,50 (post-deal) = €90,86; quitte 550 / 90,86 = 6,05, dus quitte vanaf 7 teamorders (bij 6 nog -€5). Scenario B: 167,36 - 120 (15 × €8) - 8,50 = €38,86; quitte 550 / 38,86 = 14,2, dus quitte vanaf 15 teamorders (bij 14 nog -€6). Budget €550: ads €450, QR-kaartjes €50, film €50 (schattingen uit v1). Bij het midden (4 tot 5) is de campagne in beide scenario's nog niet quitte; in scenario A ligt het verlies dan rond -€96 tot -€187 (bij 4: -€187). Het hoge scenario (12) is alleen in A winstgevend. De campagne is dus ook een vraagtest.
+Sommen: 15 paar à €12,95 (Feiten, 2.0 bij 15+) = €194,25 incl. btw = €160,54 excl. btw. Scenario A: 160,54 - 60 (kostprijs 15 × €4, aanname uit v1, geen bron) - 8 (verzending) - 8,50 (post-deal, aanname uit v1) = €84,04; quitte 550 / 84,04 = 6,5, dus quitte vanaf 7 teamorders (bij 6 nog -€46). Scenario B: 160,54 - 120 (15 × €8) - 8,50 = €32,04; quitte 550 / 32,04 = 17,2, dus quitte vanaf 18 teamorders (bij 17 nog -€5). Budget €550: ads €450, QR-kaartjes €50, film €50 (schattingen uit v1). Bij het midden (4 tot 5) is de campagne in beide scenario's nog niet quitte; in scenario A ligt het resultaat dan rond -€214 tot -€130. Het hoge scenario (12) is in A winstgevend (+€458) en in B nog niet quitte (-€166). De campagne is dus ook een vraagtest.
 
 ### Randvoorwaarden en eigenaren
 
@@ -216,7 +216,7 @@ Sommen: 15 paar à €13,50 = €202,50 incl. btw = €167,36 excl. btw. Scenari
 | Website Agent | Pixel-events en Conversions API getest; UTM per DM-ronde; concept klantenmail (mens verstuurt) | ~28 dec; mail eerste week jan |
 | Timo | Kostprijs en verzending (scenario A of B); of de teamteller kan met de huidige teamlink | 11 dec |
 | Design Agent | Bevestigen: maximaal 3 montages per week. Montage V01 en V02 (do 10 dec), V03 (vr 11 dec), V04 tot V06 (vr 18 dec), V07, V08 en 2 statics (wo 23 dec), V09 tot V11 (do 31 dec), ads-creatives (vr 8 jan), daarna 2 werkdagen vóór plaatsing | 8 dec (bevestigen); zie tabel |
-| Ads Agent | Opzet in Meta en advertentietekst; start pas als de DM's lopen; 6 video's en 2 statics als startset | Opzet klaar 31 dec; start ~11 jan |
+| Ads Agent | Opzet in Meta en advertentietekst; start pas als de DM's lopen; 6 video's en 2 statics als eerste set | Opzet klaar 31 dec; start ~11 jan |
 | Social Agent | DM-tekst en teamlijst; hoek, ruw script, benodigdheden en captions per video; beoordeling DM-test | 8 dec; 21 dec |
 | Team HÏ Grip | 2 volwassen teams (voetbal, rugby) met schriftelijke toestemming; founder in beeld; december-video's goedkeuren; een mens plaatst alles | 11 dec |
 

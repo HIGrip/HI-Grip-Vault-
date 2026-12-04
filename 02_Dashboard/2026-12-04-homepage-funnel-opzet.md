@@ -1,7 +1,7 @@
 ---
 id: 2026-12-04-homepage-funnel-opzet
 titel: "Opzet — homepage vernieuwen naar funnel (nieuwe volgorde, nieuw werkthema)"
-kerntitel: "Homepage krijgt 12 secties in vaste volgorde; bouwen in kopie van live, video's later"
+kerntitel: "Homepage krijgt 13 secties in vaste volgorde; bouwen in kopie van live, video's later"
 datum: 2026-12-04
 bron: los
 routine: ""
@@ -19,7 +19,7 @@ deadline: ""
 > Map: [[Waar staat wat]]
 
 ## Wat is af
-Een nieuw, unpublished werkthema (kopie van live `205814956359` "Live Website 1-12-26" op 4-12) waarin de homepage de 12 secties hieronder in exact deze volgorde toont, met werkende koop-CTA's, gecontroleerd op 390 px en desktop, plus een detailplan (`02_Dashboard/2026-12-04-homepage-funnel-plan.md`). De twee videosecties staan klaar met een videoveld en tonen tot de video's af zijn de huidige inhoud. Lars hoeft alleen te kijken en zelf live te zetten. Live niet aangeraakt.
+Een nieuw, unpublished werkthema (kopie van live `205814956359` "Live Website 1-12-26" op 4-12) waarin de homepage de 13 secties hieronder in exact deze volgorde toont, met werkende koop-CTA's, gecontroleerd op 390 px en desktop, plus een detailplan (`02_Dashboard/2026-12-04-homepage-funnel-plan.md`). De twee videosecties staan klaar met een videoveld en tonen tot de video's af zijn de huidige inhoud. Lars hoeft alleen te kijken en zelf live te zetten. Live niet aangeraakt.
 
 ## Opdracht van Lars (4-12-2026, letterlijk de volgorde)
 | # | Sectie | Bron / ontwerp (aanname Denzel, Website toetst) |
@@ -42,8 +42,8 @@ Niet in de volgorde: `hp-04-fotoraster` en `hp-06-brandvideo` gaan uit (disabled
 
 ## Succescriteria
 1. Nieuw werkthema bestaat, ID en preview-URL genoemd; live en bestaande werkthema's ongewijzigd.
-2. Volgorde 1-12 exact zoals hierboven op preview, 390 px en 1280 px.
-3. Secties 4, 6 en 12 lijken aantoonbaar op hun productpaginabron (screenshot naast elkaar).
+2. Volgorde 1-13 exact zoals hierboven op preview, 390 px en 1280 px.
+3. Secties 4, 6 en 13 lijken aantoonbaar op hun productpaginabron (screenshot naast elkaar).
 4. Minstens product (2) en 3D (6) laten direct kopen (winkelwagen/varianten), getest; geen prijs, korting of voorraad gewijzigd.
 5. Social proof alleen met echte, zichtbare reviews/cijfers uit Feiten; niets verzonnen.
 6. Instagram-carrousel met echte HÏ Grip-video's, gekozen met onderbouwing; geen externe embed-scripts zonder akkoord.
@@ -64,3 +64,4 @@ Niet in de volgorde: `hp-04-fotoraster` en `hp-06-brandvideo` gaan uit (disabled
 
 ## Voortgang
 - 2026-12-04 · opzet geschreven, kaarten fase 1 en 1b aangemaakt.
+- 2026-12-04 · fase 1 klaar: werkthema 206120517959, plan [[2026-12-04-homepage-funnel-plan]], selectie [[2026-12-04-homepage-insta-carrousel-selectie]]. QA (2 read-only children): 2x CORRIGEER (kleurkeuze in koopblokken, hp-koop.js afhankelijk van #hiPdp, carrousel-posters/formaat, mobiele criteria, ontbrekende besluiten). Correctieronde 1 naar Website.

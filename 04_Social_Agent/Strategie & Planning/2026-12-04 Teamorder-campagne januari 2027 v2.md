@@ -28,8 +28,6 @@ Elke teamorder begint met één bericht in de groepsapp: "Wie doet er mee?". Van
 - **Ads:** een kracht van herhaling. De doelgroep moet HÏ Grip 5 tot 7 keer zien. Het advertentiebudget blijft €450 (€250 + €200).
 - **Video:** minimaal 1 video per week over de actie zolang de actie loopt, en daarvoor ook (december). Daarnaast 2 tot 3 video's per week in totaal.
 - **Looptijd:** korter, tot begin februari, omdat daarna een campagne met het Nederlandse rugbyteam start. Uitwerking (aanname Denzel): 1 januari tot en met vrijdag 5 februari, evaluatie maandag 8 februari, ads ongeveer 11 januari tot 5 februari.
-- **Ads eerst als vraagtest (04-12-2026):** vóór de campagne meten we in december met klikken of er vraag is. Opzet: Ads Agent, aparte kaart. De januari-volgorde blijft DM, content, ads.
-- **Netwerk (04-12-2026):** er waren al 2 teamorders via het netwerk, nog geen enkele via de website.
 - **Voorraad** is voldoende. **Kostprijs plus verzending** is ongeveer €8: per teamorder of per paar? Nog onduidelijk, beide scenario's staan hieronder.
 
 ### Drie stappen
@@ -82,13 +80,13 @@ Aannames: 15 paar per teamorder à €12,95 (live staffel 15+, Feiten 04-12-2026
 
 ### Open besluiten voor Team HÏ Grip
 1. **€8 per teamorder of per paar (Timo/Lars):** kostprijs plus verzending, scenario A of B. Bepaalt of de campagne zichzelf terugverdient.
-2. **Budget klik-vraagtest en start di 8 dec (Lars):** A (voorstel Ads): €156 uit de €450, januari €294. B: erbij, totaal €606, boven het plafond. C: kleiner, €100, januari €350. Advies Denzel: A, start di 8 dec.
-3. **Kit live en wie de pixel plakt (vóór 8 dec):** een mens zet de kit live en plakt de aangepaste pixel in Shopify Admin > Klantevents. Anders meet de test alleen klik en bezoek. Advies Denzel: kit live.
+2. **Budget klik-vraagtest en start di 8 dec (Lars):** A (voorstel Ads) €156 uit de €450, januari €294; B €606 totaal, boven het plafond; C €100, januari €350. Advies Denzel: A, start di 8 dec.
+3. **Kit live en wie de pixel plakt (vóór 8 dec):** anders meet de test alleen klik en bezoek. Advies Denzel: kit live.
 4. **15%-korting-popup op /pages/teamorder:** uit of laten staan. Hij ligt op desktop over de kit heen. Advies Denzel: op deze pagina uit.
-5. **Teams:** welke 2 volwassen teams (voetbal, rugby) vragen we eerst, voor filmen en een eerste bestelling, bevestigd vóór 11 dec; en waren de 2 netwerk-teams echte teams (CHECK Lars), wie vraagt hen om toestemming voor beeld en quote en om een introductie?
+5. **Teams:** welke 2 volwassen teams (voetbal, rugby) eerst, bevestigd vóór 11 dec; waren de 2 netwerk-teams echte teams (CHECK Lars) en wie vraagt hen om toestemming en introductie?
 6. **DM's en post-deal:** wie verstuurt de DM's (voorstel: 2 mensen, max 15 per werkdag); 10% extra korting of een gratis paar voor de regelaar, en wie maakt de kortingscodes.
-7. **Film en december:** welke founder staat in beeld, past 3 filmdagen binnen de €50 filmbudget (anders meer budget: besluit Team HÏ Grip), en akkoord dat V01 tot V06 al in december online gaan (een mens plaatst)?
-8. **QR-kaartje en ouders/clubs:** QR-kaartje in webshoporders (ongeveer €50): ja of nee, en wie ontwerpt het; ouders en clubs in januari meenemen (alleen organisch, geen ouders-ads, geen clubbijdrage): ja of nee.
+7. **Film en december:** welke founder in beeld, past 3 filmdagen binnen €50 (anders meer budget), en akkoord dat V01 tot V06 in december online gaan?
+8. **QR-kaartje en ouders/clubs:** QR-kaartje in webshoporders (ongeveer €50): ja of nee, wie ontwerpt het; ouders en clubs in januari meenemen (alleen organisch): ja of nee.
 
 ## 2 Uitwerking
 

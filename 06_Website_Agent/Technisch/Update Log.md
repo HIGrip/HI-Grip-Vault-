@@ -14,6 +14,19 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-04 — Teamorder-staffel naar 5 stappen van €0,50 (LIVE)
+
+Besluit Timo, onderbouwing in [[2026-12-04-teamorder-staffel-kortingsgevoel]].
+
+Live thema `205814956359` "Live Website 1-12-26":
+- `templates/page.teamorder.json`, sectie `samensteller`: staffelblokken `staffel_7` (20+), `staffel_9` t/m `staffel_12` (30+ t/m 45+) verwijderd; `off` van 10+ naar 4,50, 15+ naar 5,00, 25+ naar 5,50. 5+ (4,00) en 50+ (6,00) ongewijzigd. Alleen instellingen, geen code: balk en staffeltabel bouwen zich uit de blokken op.
+- Zelfde bestand, sectie `faq`, blok `qa_1`: zin over de staffel vervangen door "Bij 10, 15, 25 en 50 paar zakt de prijs per paar telkens met 50 cent."
+- Opgeslagen in de code-editor van de Shopify-admin. De Shopify MCP had een verouderde kopie van het live thema (bestanden van vóór 4-12 07:47) en weigerde te publiceren ("changed_on_shopify"); niets overschreven.
+- Kortingscodes: TEAM10 €4,50, TEAM15 €5,00, TEAM25 €5,50; TEAM20, TEAM30, TEAM35, TEAM40, TEAM45 verlopen.
+- Getest: balk, staffeltabel, winkelwagen bij 10, 15 en 25 paar en de checkout met TEAM15.
+
+Ook bijgewerkt (niet live): werkthema's `205897498951` "Teamlink test 01-12-2026" en `206054293831` "Snelheid 3-pack test 03-12-2026". Oudere thema's met de oude staffel: niet publiceren zonder dit template.
+
 ## 2026-12-04 — Homepage-FAQ: link "Bekijk onze gripsokken" naar de productpagina
 
 Aanleiding: striking-distance-meting [[2026-12-03-seo-striking-distance]]. De NL-homepage rankt zelf voor "grip sokken" (432 vertoningen in 90 dagen, positie 11,6) in plaats van de productpagina. Een interne link met het zoekwoord in de linktekst wijst Google de winnaar aan.

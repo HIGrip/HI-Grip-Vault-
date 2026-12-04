@@ -6,7 +6,7 @@ datum: 2026-12-04
 bron: los
 routine: ""
 categorie: CRO
-status: nieuw
+status: in-uitvoering
 prioriteit: P1
 samenvatting: "De teamstaffel voelt als weinig korting omdat na de sprong van €17,95 naar €13,95 tien stapjes van €0,20 tot €0,25 volgen en de besparing klein en grijs in de winkelwagen staat. Voorstel: dezelfde begin- en bodemprijs (€13,95 en €11,95), maar vijf stappen van €0,50 (5, 10, 15, 25, 50 paar), korting per paar in procenten en de totale besparing in euro's groot in beeld; de ruimte naar de B2B-staffel blijft gelijk."
 gerelateerd: [2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten]
@@ -30,12 +30,12 @@ Het probleem zit niet in de hoogte van de korting (bij 16 paar 2.0 is dat al €
 - **€9,88** · Bodem 50+ excl. btw, tegen B2B clubwear 6–59 €8,20
 
 ## Acties
-- [ ] P1 · Besluit: teamstaffel naar 5 stappen van €0,50 (5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; 1.0 €10,95 tot €8,95)
+- [x] P1 · Besluit: teamstaffel naar 5 stappen van €0,50 (5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; 1.0 €10,95 tot €8,95)
 - [ ] P1 · Samensteller in het werkthema: per staffelstap de korting in % tonen, €17,95 doorgestreept per winkelwagenregel en "Teamkorting" met % en bedrag groot bij het totaal
 - [ ] P1 · Hero-tekst /pages/teamorder: "Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden."
 - [ ] P2 · Nudge in de winkelwagen naar % op de hele order: "+5 paar en je krijgt 27% korting op alle 15 paar"
 - [ ] P2 · Deeltekst van de teamlink: prijs per paar met "normaal €17,95" erbij
-- [ ] P2 · Na het besluit: kortingscodes TEAM10, TEAM15 en TEAM25 aanpassen en TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 uitzetten (Shopify admin, door een mens)
+- [x] P2 · Na het besluit: kortingscodes TEAM10, TEAM15 en TEAM25 aanpassen en TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 uitzetten (Shopify admin, door een mens)
 - [ ] P2 · Controleren hoe de december-actie 2+1 en de teamstaffel samengaan in de winkelwagen (2+1 is €11,97 per paar 2.0)
 - [ ] P3 · B2B-prijs van de 1.0 opzoeken en vastleggen; de 1.0-bodem (€8,95, €7,40 excl. btw) moet erboven blijven
 
@@ -109,6 +109,12 @@ Vergelijk alleen met de eigen losse prijs €17,95 (2.0) en €14,95 (1.0). De a
 - **Teamorder-extra:** het besluit over bidons of deken "vanaf hoeveel paar" staat open in [[2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten]]. Kies je 20 paar, zet het extra dan als cadeau-icoon op de staffelbalk; het hoeft geen prijsstap te zijn. Bij 25 valt het samen met een prijsstap, dat geeft één sterk moment.
 - **Testads van 3-12:** gebruiken "Los €17,95 · als team vanaf €13,95 per paar". Blijft kloppen, want 5+ verandert niet.
 - **December 2+1:** 2+1 gratis op losse 2.0 komt uit op €11,97 per paar, lager dan de teamstaffel tot 45 paar. Teamorders zijn pas in januari het thema, maar de pagina staat nu live. Nog onbekend of 2+1 en de TEAM-codes samengaan in de winkelwagen.
+
+### 7. Live gezet op 4-12-2026 (besluit Timo)
+- **Thema:** in het live thema "Live Website 1-12-26" (`205814956359`) heeft `templates/page.teamorder.json` nu 5 staffelblokken (5, 10, 15, 25, 50 paar; korting €4,00 / €4,50 / €5,00 / €5,50 / €6,00 per paar). De FAQ "Hoe werkt de staffelprijs?" noemt nu "Bij 10, 15, 25 en 50 paar zakt de prijs per paar telkens met 50 cent." Opgeslagen via de code-editor in de Shopify-admin, omdat de Shopify-koppeling een verouderde kopie van het thema had en publiceren weigerde. Het live bestand is byte voor byte gelijk aan de klaargezette versie (md5 `f507519a…`).
+- **Kortingscodes:** TEAM10 €4,50, TEAM15 €5,00, TEAM25 €5,50 (titels mee aangepast). TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 verlopen (einddatum 4-12-2026 09:37 UTC, niet verwijderd). TEAM5 en TEAM50 ongewijzigd.
+- **Getest op higrip.nl:** de staffelbalk toont Los €17,95 · 5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; de staffeltabel toont 5 regels voor 2.0 en 1.0. 10 paar: €134,50, korting €45,00. 15 paar via Afrekenen: checkout met TEAM15, korting €75,00, totaal €194,25. 25 paar (20 × 2.0 en 5 × 1.0): TEAM25, 2.0 €12,45 en 1.0 €9,45, korting €137,50. Testwinkelwagen daarna geleegd, niets besteld.
+- **Werkthema's:** "Teamlink test 01-12-2026" en "Snelheid 3-pack test 03-12-2026" kregen hetzelfde template, zodat publiceren ervan de oude staffel niet terugzet. Vijf oudere thema's (Live website 04-11 en 23-11, Kopie van 23-11, BLACK FRIDAY werkthema, SEO-audit fixes 30-11) hebben nog de oude staffel met de verlopen codes: niet publiceren zonder het template mee te nemen.
 
 ## Bronnen
 - Live `/pages/teamorder`, samensteller en staffelconfiguratie gelezen op 4-12-2026 (codes TEAM5 tot TEAM50, korting €4,00 tot €6,00 per paar)

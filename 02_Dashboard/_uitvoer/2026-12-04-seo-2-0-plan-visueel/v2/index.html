@@ -125,12 +125,51 @@ svg{display:block;width:100%;height:auto}
 .ja{display:grid;gap:10px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
 .ja div{background:var(--wd);border:1px solid var(--line);color:var(--w);padding:12px 16px;font-size:14px;font-weight:400}
 .ja b{color:var(--y)}
-.voet{margin-top:36px;padding:22px 0 32px;border-top:1px solid var(--line);color:var(--tk);font-size:13px;line-height:1.6}
+.voet{margin-top:28px;padding:16px 0 28px;border-top:1px solid var(--line);color:var(--tk);font-size:13px;line-height:1.6}
 .voet b{color:var(--w)}
-.mini{display:grid;gap:10px;margin-top:12px}
-.mini h3{font-size:15px}
-.mini p{font-size:14px;margin-top:2px}
-.mini>div+div{border-top:1px solid var(--line);padding-top:10px}
+.det{border-top:1px solid var(--line)}
+.det:first-child{border-top:0}
+.det summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;min-height:44px}
+.det summary::-webkit-details-marker{display:none}
+.det summary::after{content:"+";color:var(--y);font-weight:900;font-size:24px;line-height:1}
+.det[open] summary::after{content:"\2212"}
+.det summary h3,.det summary .cap{margin:0}
+.det summary:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.det__b{padding:0 0 14px}
+.det__b p{font-size:14px;margin-top:0}
+.mini{display:grid;gap:0;margin-top:12px;padding:0 16px}
+
+@media(max-width:719px){
+body{line-height:1.45}
+.lead{font-size:16px}
+.kop .lead{margin-top:0}
+.sectie{padding-top:22px}
+.kaart{padding:14px}
+.kaart p[style*="15px"]{font-size:14px!important}
+.stap h3,.stap p{display:inline}
+.stap p{margin-left:4px}
+.stap{padding-bottom:8px}
+.stap__n{width:34px;height:34px;font-size:16px}.stap{grid-template-columns:34px 1fr;gap:10px}.stap::before{left:16px;top:34px}
+.chip{border:0;border-left:3px solid var(--line);background:none;padding:2px 0 2px 10px}.chip--y{border-left-color:var(--y)}
+.groep{margin-top:8px}
+.groep h3{font-size:15px;margin-bottom:2px}
+.rij{gap:6px}
+.vk{gap:12px!important}.vk svg{width:56px!important}
+.sectie{padding-top:28px}
+.bar{margin:10px 0}.bar__l b{font-size:26px}
+.kaart .lead{font-size:16px}
+.pijl{display:none}.rij{gap:4px}.chip{padding:8px 10px;font-size:14px}.groep{margin-top:10px}
+.grid2.cars{grid-template-columns:1fr 1fr;gap:8px}
+.cars>div{padding:10px!important}
+.cars h3{font-size:14px}.cars p{font-size:13.5px!important}
+.kop h1{font-size:36px}
+.stap__n{width:40px;height:40px;font-size:19px}.stap{grid-template-columns:40px 1fr;gap:12px;padding-bottom:10px}.stap::before{left:19px;top:40px}
+.stap--k{grid-template-columns:32px 1fr}
+.besluit{padding:18px 16px}
+.ja{margin-top:14px}
+.waarsch{padding:12px 14px;gap:12px}
+.meter{margin:40px 0 6px}
+}
 </style>
 </head>
 <body>
@@ -183,7 +222,7 @@ svg{display:block;width:100%;height:auto}
 <span class="vergl">Vergelijking 1 · de winkel op een adres</span>
 <p class="lead" style="margin-bottom:14px">Google bouwt vertrouwen op per <b>adres</b>, niet per product.</p>
 <div class="scene"><div class="scene__l scene__l--y"><b>1.0 · al jaren hier</b><span>Google kent dit adres en stuurt bezoekers</span></div><div class="scene__l"><b>2.0 · nieuw, om de hoek</b><span>Niemand kent de zaak nog</span></div></div>
-<svg class="v1m" viewBox="0 0 360 440" role="img" aria-label="Straat met boven een grote oude winkel met veel bezoekers op het adres van 1.0, en daaronder om de hoek een nieuwe zaak 2.0 zonder bezoekers"><rect width="360" height="440" fill="#111111"/><polygon points="10,60 350,60 330,20 30,20" fill="#CCFF00"/><rect x="20" y="60" width="320" height="150" fill="#1A1A1A" stroke="#CCFF00" stroke-width="4"/><rect x="50" y="110" width="80" height="100" fill="#0A0A0A"/><rect x="170" y="95" width="140" height="70" fill="#0A0A0A" stroke="#2E2E2E" stroke-width="3"/><text x="180" y="42" font-family="Poppins,Arial,sans-serif" font-size="18" font-weight="800" fill="#0A0A0A">1.0</text><circle cx="50" cy="232" r="10" fill="#CCFF00"/><rect x="42" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="102" cy="232" r="10" fill="#CCFF00"/><rect x="94" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="154" cy="232" r="10" fill="#CCFF00"/><rect x="146" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="206" cy="232" r="10" fill="#CCFF00"/><rect x="198" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="258" cy="232" r="10" fill="#CCFF00"/><rect x="250" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="310" cy="232" r="10" fill="#CCFF00"/><rect x="302" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><rect x="0" y="276" width="360" height="6" fill="#2E2E2E"/><path d="M180 290 V316" stroke="#909194" stroke-width="3" stroke-dasharray="6 6"/><text x="190" y="308" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="600" fill="#B9BABD">om de hoek</text><polygon points="64,350 296,350 280,328 80,328" fill="#909194"/><rect x="70" y="350" width="220" height="80" fill="#111111" stroke="#909194" stroke-width="4" stroke-dasharray="10 7"/><rect x="90" y="378" width="46" height="52" fill="#0A0A0A"/><text x="220" y="412" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="64" font-weight="800" fill="#B9BABD">?</text><text x="180" y="22" font-size="0"></text></svg>
+<svg class="v1m" viewBox="0 0 360 420" role="img" aria-label="Straat met boven een grote oude winkel met veel bezoekers op het adres van 1.0, en daaronder om de hoek een nieuwe zaak 2.0 zonder bezoekers"><rect width="360" height="420" fill="#111111"/><polygon points="10,60 350,60 330,20 30,20" fill="#CCFF00"/><rect x="20" y="60" width="320" height="150" fill="#1A1A1A" stroke="#CCFF00" stroke-width="4"/><rect x="50" y="110" width="80" height="100" fill="#0A0A0A"/><rect x="170" y="95" width="140" height="70" fill="#0A0A0A" stroke="#2E2E2E" stroke-width="3"/><text x="180" y="42" font-family="Poppins,Arial,sans-serif" font-size="18" font-weight="800" fill="#0A0A0A">1.0</text><circle cx="50" cy="232" r="10" fill="#CCFF00"/><rect x="42" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="102" cy="232" r="10" fill="#CCFF00"/><rect x="94" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="154" cy="232" r="10" fill="#CCFF00"/><rect x="146" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="206" cy="232" r="10" fill="#CCFF00"/><rect x="198" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="258" cy="232" r="10" fill="#CCFF00"/><rect x="250" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><circle cx="310" cy="232" r="10" fill="#CCFF00"/><rect x="302" y="244" width="16" height="22" rx="4" fill="#CCFF00"/><rect x="0" y="266" width="360" height="6" fill="#2E2E2E"/><path d="M180 278 V302" stroke="#909194" stroke-width="3" stroke-dasharray="6 6"/><text x="190" y="296" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="600" fill="#B9BABD">om de hoek</text><polygon points="64,336 296,336 280,314 80,314" fill="#909194"/><rect x="70" y="336" width="220" height="80" fill="#111111" stroke="#909194" stroke-width="4" stroke-dasharray="10 7"/><rect x="90" y="364" width="46" height="52" fill="#0A0A0A"/><text x="220" y="398" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="64" font-weight="800" fill="#B9BABD">?</text><text x="180" y="22" font-size="0"></text></svg>
 <svg class="v1d" viewBox="0 0 640 230" role="img" aria-label="Straat met links een oude winkel met veel bezoekers op het adres van 1.0, en rechts om de hoek een nieuwe zaak 2.0 zonder bezoekers">
 <rect width="640" height="230" fill="#111111"/>
 <rect x="0" y="190" width="640" height="6" fill="#2E2E2E"/>
@@ -211,9 +250,8 @@ svg{display:block;width:100%;height:auto}
 </div>
 </div>
 
-<div class="kaart" style="margin-top:16px">
-<span class="cap" style="margin-bottom:12px">Daar komt bij: Google toont per zoekterm meestal maar één pagina van een site</span>
-<div class="split"><div class="split__l"><div class="blok"><b>2.0 zwart</b><span>eigen adres</span></div><div class="blok blok--stip"><b>2.0 wit</b><span>onbekend bij Google</span></div><div class="blok blok--g"><b>kopie 2.0</b><span><code class="u" style="margin:0">/pages/gripsokken-2-0</code></span></div><div class="blok blok--g"><b>kopie 2.1</b><span><code class="u" style="margin:0">/pages/gripsokken-2-1</code></span></div></div><div class="split__ne">≠</div><div class="blok blok--y"><b>1 sterk adres</b><span>zwart én wit samen</span></div></div>
+<div class="kaart" style="margin-top:12px;padding-top:4px">
+<details class="det" style="border:0"><summary><span class="cap" style="color:#fff">Daar komt bij: Google toont per zoekterm meestal maar één pagina van een site</span></summary><div class="det__b"><div class="split"><div class="split__l"><div class="blok"><b>2.0 zwart</b><span>eigen adres</span></div><div class="blok blok--stip"><b>2.0 wit</b><span>onbekend bij Google</span></div><div class="blok blok--g"><b>kopie 2.0</b><span><code class="u" style="margin:0">/pages/gripsokken-2-0</code></span></div><div class="blok blok--g"><b>kopie 2.1</b><span><code class="u" style="margin:0">/pages/gripsokken-2-1</code></span></div></div><div class="split__ne">≠</div><div class="blok blok--y"><b>1 sterk adres</b><span>zwart én wit samen</span></div></div></div></details>
 <p class="noot" style="color:#d6d6d6;font-size:15px">2.0 is versnipperd: zwart en wit apart, wit is nog onbekend bij Google, en er zijn kopiepagina’s.</p>
 </div>
 </section>
@@ -223,7 +261,7 @@ svg{display:block;width:100%;height:auto}
 <div class="sk"><span class="nr">3</span><h2>De oplossing</h2></div>
 <div class="kaart kaart--y">
 <span class="vergl">Vergelijking 2 · het verhuisbericht</span>
-<div style="display:flex;gap:16px;align-items:center">
+<div class="vk" style="display:flex;gap:16px;align-items:center">
 <svg viewBox="0 0 80 60" style="width:76px;flex:0 0 auto" aria-hidden="true"><rect x="4" y="8" width="72" height="44" fill="#CCFF00"/><path d="M4 8 L40 34 L76 8" fill="none" stroke="#0A0A0A" stroke-width="4"/></svg>
 <p class="lead" style="font-size:17px">Een redirect is een <b>verhuisbericht</b>. De zoekkracht verhuist mee naar het nieuwe adres. Nieuwe tekst of een nieuw design verhuist niets.</p>
 </div>
@@ -239,8 +277,8 @@ svg{display:block;width:100%;height:auto}
 </div>
 
 <div class="kaart mini" style="margin-top:12px">
-<div><h3>Hoe kom je nog bij 1.0?</h3><p>Via de collectie, de shop en een regel <b class="y">“Liever de 1.0?”</b> op de 2.0-pagina.</p></div>
-<div><h3>Is 1.0 op?</h3><p>Dan archiveren we 1.0 en sturen we het <code>-1-0</code>-adres door naar 2.0.</p></div>
+<details class="det"><summary><h3>Hoe kom je nog bij 1.0?</h3></summary><div class="det__b"><p>Via de collectie, de shop en een regel <b class="y">“Liever de 1.0?”</b> op de 2.0-pagina.</p></div></details>
+<details class="det"><summary><h3>Is 1.0 op?</h3></summary><div class="det__b"><p>Dan archiveren we 1.0 en sturen we het <code>-1-0</code>-adres door naar 2.0.</p></div></details>
 </div>
 
 <div class="waarsch"><div class="waarsch__i">!</div><p><b>Belangrijke handeling in Shopify:</b> zet bij 1.0 het vinkje <b>“redirect maken” UIT</b> bij het wijzigen van het adres. Anders wijst het oude adres weer naar 1.0.</p></div>
@@ -252,7 +290,7 @@ svg{display:block;width:100%;height:auto}
 <div class="kaart">
 <span class="vergl">Vergelijking 3 · de rijtest</span>
 <p class="lead">Jij vindt de pagina snel op je telefoon. Google meet iets anders.</p>
-<div class="grid2">
+<div class="grid2 cars">
 <div style="border:1px solid var(--line);padding:14px;background:var(--wd)">
 <svg viewBox="0 0 200 70" role="img" aria-label="Sportauto"><path d="M6 52 L14 38 Q30 28 60 26 L92 20 Q120 18 140 28 L178 34 Q194 38 194 52 Z" fill="#CCFF00"/><path d="M62 28 L92 22 Q112 21 124 29 L102 31 Z" fill="#0A0A0A"/><circle cx="52" cy="54" r="11" fill="#0A0A0A" stroke="#fff" stroke-width="3"/><circle cx="150" cy="54" r="11" fill="#0A0A0A" stroke="#fff" stroke-width="3"/></svg>
 <h3 style="margin-top:8px"><span class="y">Jij</span> = sportauto</h3>
@@ -274,7 +312,7 @@ svg{display:block;width:100%;height:auto}
 <div class="meter__s"><span>0 s</span><span>Google meet <b style="color:#fff">6,4 s</b></span></div>
 </div>
 <div class="grid2">
-<div><h3>Waarom een simulatie?</h3><p style="font-size:15px;margin-top:6px">Google heeft nog geen echte bezoekersdata: er zijn te weinig bezoekers. Daarom gebruikt Google een testmeting op een trage telefoon.</p></div>
+<details class="det" style="border:0"><summary><h3>Waarom een simulatie?</h3></summary><div class="det__b"><p style="font-size:14px">Google heeft nog geen echte bezoekersdata: er zijn te weinig bezoekers. Daarom gebruikt Google een testmeting op een trage telefoon.</p></div></details>
 <div><h3>Oorzaak en oplossing</h3><p style="font-size:15px;margin-top:6px">De foto’s zijn <b class="y">429 KB te zwaar</b>. Timo zet ze in Shopify Bestanden en laadt ze met <code>image_url</code> en <code>srcset</code> (de juiste maat per scherm).</p></div>
 </div>
 </div>
@@ -297,11 +335,7 @@ svg{display:block;width:100%;height:auto}
 <!-- 6 LET OP -->
 <section class="sectie" id="letop">
 <div class="sk"><span class="nr">6</span><h2>Let op</h2></div>
-<div class="grid3" style="margin-top:0;gap:8px">
-<div class="kaart risico" style="padding:12px 14px"><h3>Bundel en Verdubbel-actie</h3><p style="font-size:14px">De Verdubbel-actie zit op het productadres en moet mee. De bundel-app nog nalopen.</p></div>
-<div class="kaart risico" style="padding:12px 14px"><h3>Advertentie-URL’s</h3><p style="font-size:14px">De Ads Agent toetst eerst of live ads na de wissel op 2.0 mogen landen.</p></div>
-<div class="kaart risico" style="padding:12px 14px"><h3>Voorraad 2.0</h3><p style="font-size:14px">De voorraad van 2.0 staat negatief, terwijl het schema “op voorraad” meldt. Dat moet kloppen.</p></div>
-</div>
+<div class="kaart risico mini" style="margin-top:0"><details class="det"><summary><h3>Bundel en Verdubbel-actie</h3></summary><div class="det__b"><p>De Verdubbel-actie zit op het productadres en moet mee. De bundel-app nog nalopen.</p></div></details><details class="det"><summary><h3>Advertentie-URL’s</h3></summary><div class="det__b"><p>De Ads Agent toetst eerst of live ads na de wissel op 2.0 mogen landen.</p></div></details><details class="det"><summary><h3>Voorraad 2.0</h3></summary><div class="det__b"><p>De voorraad van 2.0 staat negatief, terwijl het schema “op voorraad” meldt. Dat moet kloppen.</p></div></details></div>
 </section>
 
 <!-- 7 BESLUIT -->
@@ -318,8 +352,9 @@ svg{display:block;width:100%;height:auto}
 </section>
 
 <footer class="voet">
-<p><b>Bronnen en meetperiode.</b> Search Console, hermeting 4-11 t/m 1-12-2026 (28 dagen, 90 dagen voor de “2.0”-zoekopdrachten); “gripsokken” = exacte zoekterm, Nederland; de 211 vertoningen van 2.0 zwart tellen alle landen. Snelheid: PageSpeed-meting 30-11-2026. Notities: 2026-11-30-seo-url-wissel-1-0-naar-2-0, Stappenplan URL-wissel 2.0 (30-11-2026), 2026-11-30-seo-geo-sitemap-audit, 2026-12-01-seo-blauwdruk-productpaginas.</p>
-<p style="margin-top:8px">Concept. Niets live, Shopify niet aangeraakt. HÏ Grip · Design Agent · 4-12-2026.</p>
+<p><b>Bron:</b> Search Console 4-11 t/m 1-12-2026 · PageSpeed 30-11-2026.</p>
+<details class="det" style="border:0"><summary style="padding:8px 0"><span class="cap">Meetperiode en notities</span></summary><div class="det__b"><p style="font-size:13px;line-height:1.5">Search Console, hermeting 4-11 t/m 1-12-2026 (28 dagen, 90 dagen voor de “2.0”-zoekopdrachten); “gripsokken” = exacte zoekterm, Nederland; de 211 vertoningen van 2.0 zwart tellen alle landen. Snelheid: PageSpeed-meting 30-11-2026. Notities: 2026-11-30-seo-url-wissel-1-0-naar-2-0, Stappenplan URL-wissel 2.0 (30-11-2026), 2026-11-30-seo-geo-sitemap-audit, 2026-12-01-seo-blauwdruk-productpaginas.</p></div></details>
+<p style="margin-top:4px">Concept. Niets live, Shopify niet aangeraakt. HÏ Grip · Design Agent · 4-12-2026.</p>
 </footer>
 </main>
 </body>

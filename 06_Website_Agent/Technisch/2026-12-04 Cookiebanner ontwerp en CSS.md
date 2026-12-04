@@ -11,7 +11,7 @@ Opdracht Timo (4-12): een nieuwe cookiebanner die meer bezoekers op Akkoord laat
 
 ## Instellingen in Shopify (Instellingen, Privacy van klanten, Cookiebanner)
 - Titel: `Voor de aftrap.`
-- Hoofdtekst: `Met cookies zie je ads die bij jouw sport passen en maken wij de site beter. Ze gaan pas aan als jij akkoord geeft.`
+- Hoofdtekst: `Met cookies zie je ads die passen bij wat jij bekijkt en maken wij de site beter. Ze gaan pas aan als jij akkoord geeft.`
 - Label link privacybeleid: `Privacybeleid` (URL blijft)
 - Knoppen: Accepteren `Akkoord`, Weigeren `Weigeren`, Voorkeuren beheren `Zelf kiezen`
 - Kleuren (Aangepast): achtergrond `#0A0A0A`, tekst `#FFFFFF`, knop `#CCFF00`, tekst op knop `#0A0A0A`
@@ -33,7 +33,7 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 #shopify-pc__banner p a{color:#fff;text-underline-offset:3px}
 #shopify-pc__banner .shopify-pc__banner__btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
 #shopify-pc__banner button{margin:0;height:52px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1;padding:0 12px}
-#shopify-pc__banner #shopify-pc__banner__btn-decline{order:1;background:transparent;border:1.5px solid #3A3B3E;color:#fff}
+#shopify-pc__banner #shopify-pc__banner__btn-decline{order:1;background:transparent;border:1.5px solid #909194;color:#fff}
 #shopify-pc__banner #shopify-pc__banner__btn-accept{order:2;background:#CCFF00;border:0;color:#0A0A0A;display:flex;align-items:center;justify-content:center;gap:8px}
 #shopify-pc__banner #shopify-pc__banner__btn-accept::after{content:"";width:8px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 12'%3E%3Cpath d='M1.5 1.5 6 6l-4.5 4.5' stroke='%230A0A0A' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat}
 #shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{position:absolute;top:-10px;right:-8px;height:44px;padding:0 8px;background:transparent;border:0;font-size:13px;font-weight:500;color:#909194;text-underline-offset:3px}
@@ -44,6 +44,18 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 - Donkere laag over de pagina zolang er geen keuze is; de pagina blijft klikbaar. Meer bezoekers maken een keuze, en wie niets kiest wordt ook niet gemeten.
 - Partners (Shopify, Meta, Google) niet meer in de eerste laag; wel in het voorkeurenscherm en het privacybeleid.
 - Schakelaar Veilig in het artifact: beide knoppen volt, zonder donkere laag.
+
+## QA-toets (4-12, website-qa-agent)
+Uitkomst: escaleren, met twee besluiten voor Team HÏ Grip. Verwerkt in deze versie en in het artifact:
+- "ads die bij jouw sport passen" klopte niet aantoonbaar (de pixel weet niet welke sport je doet). Nu: "ads die passen bij wat jij bekijkt".
+- De rand van Weigeren (#3A3B3E, 1,8:1) was te zwak voor een knoprand (minimaal 3:1). Nu Titanium #909194 (6,3:1), ook uit het palet.
+- "Ze gaan pas aan als jij akkoord geeft" is waar. QA ging uit van de oude stand (11 landen), maar de banner staat sinds 4-12 in 53 Europese landen aan. Gecontroleerd in een schone browser zonder keuze: alleen noodzakelijke cookies (`_shopify_essential`, `_shopify_cmp`, `cart_currency`, `localization`, `_shop_app_essential`), geen Meta-pixel en geen GA4-hit. Wel laadt de popup-app Ecomsend zijn instellingen; of die iets in localStorage zet is niet gecontroleerd.
+
+Open voor Team HÏ Grip:
+1. Mag een CTA gevuld zijn met volt? Zo ja, pas de regel aan in [[Design Elementen]] en CLAUDE.md §4. Zo nee, dan wordt Akkoord zwart op wit en daalt het verschil met Weigeren.
+2. Is het ongelijke gewicht (Akkoord gevuld, Weigeren omlijnd) en de eerste laag zonder partnernamen acceptabel? Dit is een juridische afweging; zet Veilig in het artifact als je geen risico wilt.
+
+Niet getoetst: het voorkeurenscherm (Zelf kiezen), toetsenbord en schermlezer, andere taalversies, een echte telefoon met de Instagram-browser.
 
 ## Live zetten (nog niet gedaan)
 1. Akkoord van Team HÏ Grip op het ontwerp.

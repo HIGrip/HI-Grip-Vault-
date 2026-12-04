@@ -115,4 +115,8 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### Visuele Productie/Rugby-checklist-kleedkamer-2026-11-19
 - [[04_Social_Agent/Visuele Productie/Rugby-checklist-kleedkamer-2026-11-19/COPY|Rugby-checklist-kleedkamer-2026-11-19/COPY]]
 
+### Visuele Productie/Teamorder-testads-2026-12-03
+- [[AD4_DOOS_CONCEPT]]
+- [[04_Social_Agent/Visuele Productie/Teamorder-testads-2026-12-03/COPY|Teamorder-testads-2026-12-03/COPY]]
+
 > Map: [[Home]]

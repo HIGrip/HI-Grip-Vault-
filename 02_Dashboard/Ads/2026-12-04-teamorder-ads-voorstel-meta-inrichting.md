@@ -19,7 +19,7 @@ deadline: "2026-12-09"
 > Map: [[Waar staat wat]]
 
 ## In het kort
-Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optimaal presteren. Daarna: "weet je zeker dat dit het beste is, kijk ook naar waar het linkt en alles eromheen, wees super kritisch". Timo bevestigde dat de chat-ad en de prijs worden aangepast (bevinding 1). Besluiten Timo 04-12 op de vragen in v2: vraagtest alleen voetbal; teamlink opgenomen in Feiten (mag in ads en DM's).
+Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optimaal presteren. Daarna: "weet je zeker dat dit het beste is, kijk ook naar waar het linkt en alles eromheen, wees super kritisch". Timo bevestigde dat de chat-ad en de prijs worden aangepast (bevinding 1). Besluiten Timo 04-12 op de vragen in v2: vraagtest alleen voetbal; teamlink opgenomen in Feiten (mag in ads en DM's). Later op 04-12 (Timo): prijs blijft "vanaf €8,95"; rechten voor betaald gebruik van de foto zijn er; de ads zijn de versies in de Drive (3-12, ongewijzigd, dus de chat-ad nog met WhatsApp-elementen); de mobiele teamorderflow is getest; kopers niet uitsluiten. Vinken van de acties laat ik aan Timo of de actiecontrole.
 
 **Klaarzetten doe ik niet.** De Ads Agent voert niets uit in Ads Manager; de klaarzet-koppeling (besluit Lars, 03-11) is niet gebouwd. Dit is de inrichting als klikinstructie; Timo zet het in status uit klaar en zet zelf aan.
 

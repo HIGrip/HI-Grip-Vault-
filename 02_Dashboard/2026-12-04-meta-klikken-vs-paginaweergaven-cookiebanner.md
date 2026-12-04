@@ -108,6 +108,11 @@ Vanaf 03-12 staan alle campagnes op pauze; deze periode dekt alles wat recent li
   - Optimaliseer nooit op paginaweergaven.
   - Verhoog het aandeel dat accepteert op een eerlijke manier: een kortere, duidelijke tekst en een compactere banner (die bedekt nu 410 van 812 px, zie de P3-actie in [[2026-12-01-meta-rugby-voetbal-na-performance-days]]).
   - De Conversions API via Shopify staat al aan. Die levert voor bezoekers zonder toestemming geen extra gegevens op, en dat hoort ook zo.
+- **Update 04-12, 17:00: wat Shopify laat aanpassen** (Instellingen, Privacy van klanten, Cookiebanner):
+  - Instelbaar: titel, hoofdtekst (max. 1000 tekens), labels van de drie knoppen, teksten van het voorkeurenscherm, kleuren (achtergrond, tekst, één knopkleur voor Accepteren en Weigeren samen), positie (Midden, Volledige breedte onderaan, Onderkant midden, Linksonder, Rechtsonder) en de banner in de checkout (staat uit).
+  - Nu: positie Midden, zwart met limoen knoppen, standaardtekst van Shopify. Op een iPhone (390 x 844, schone browser) is de banner 410 px hoog, bijna de helft van het scherm, zonder donkere laag erachter. Accepteren en Weigeren zijn even groot.
+  - Een aparte kleur voor Weigeren kan niet via de instellingen, alleen met CSS in het thema: de banner staat in de gewone pagina (`#shopify-pc__banner`).
+  - De positie Midden dwingt meer bezoekers tot een keuze dan een balk onderaan. Wie niets kiest, wordt ook niet gemeten. Een compacte balk is prettiger, maar verlaagt waarschijnlijk het gemeten aandeel. Daarom: Midden houden en de tekst inkorten.
 - **Correctie 04-12:** de limoen knoppen in de banner zijn geen huisstijlprobleem. Het Canva-document *MERK & STRATEGIE* zegt: primair zwart en wit, maximaal één krachtige accentkleur, en Volt (#CCFF00) is het hoofdaccent. De regel "nooit gevuld met een accentkleur" (CLAUDE.md §4 en [[Design Elementen]]) gaat over de CTA-pill met chevron, niet over de keuzeknoppen van de banner, en staat niet in het Canva-document. Het deel "in zwart/wit in plaats van limoen" van de P2-actie over de bannertekst vervalt. De actietekst blijft staan, zodat het id gelijk blijft. Wat wel telt: Accepteren en Afwijzen even groot en in dezelfde kleur, zoals nu al het geval is.
 
 ## Wat niet lukte

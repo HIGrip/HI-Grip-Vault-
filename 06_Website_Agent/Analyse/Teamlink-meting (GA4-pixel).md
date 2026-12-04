@@ -40,3 +40,5 @@ gtag('config', GA_ID, { send_page_view: false });
 - GA4 → Rapporten → Betrokkenheid → Gebeurtenissen → `teamlink_whatsapp` (aantal keer gedeeld via WhatsApp).
 - Uitsplitsen naar `bron` of `club`: registreer in GA4 (Beheer → Aangepaste definities) de dimensies `bron`, `team` en `club` (bereik: gebeurtenis). Werkt pas vanaf het moment van registreren.
 - Eerste data verschijnt in Realtime direct, in de standaardrapporten na 24 tot 48 uur.
+
+> Map: [[06 Website Agent — Index]]

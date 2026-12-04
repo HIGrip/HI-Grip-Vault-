@@ -20,6 +20,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Analytics & KPI Dashboard]]
 - [[Conversie Optimalisatie Checklist]]
 - [[Stand van Zaken — Werkdossier 2026-09-04]]
+- [[Teamlink-meting (GA4-pixel)]]
 
 ### Analyse/SEO-audit 2026-09-25
 - [[SEO-audit 2026-09-25 — Actieplan]]

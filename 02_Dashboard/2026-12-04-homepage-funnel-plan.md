@@ -20,18 +20,35 @@ deadline: ""
 
 Opzet: [[2026-12-04-homepage-funnel-opzet]]. Volgorde volgens Lars (4-12, 13 secties). Niets gebouwd in fase 1.
 
+## Wijzigingen v2 (correctie 1)
+Punt uit de correctieopdracht -> wat er nu staat (regelnummer in dit bestand).
+
+| # | Punt | Wat er nu staat | Regel |
+|---|------|-----------------|-------|
+| 1 | Sectie 2 kleur, maat, pack, variant-ID | Kleurkeuze zwart/wit via `product_b`; variant-ID uit maatchip i van het product van de gekozen kleur, plus pack en bundel | @R1 |
+| 2 | Sectie 6 verkoopt 2.0, kleur, maat, pack | 2.0, zwart/wit, maat, pack 1/3/5; witte reeks blijft bij zwart met "Getoond in wit" (PDP doet dat al: zelfde frames in beide kleursets); zwarte reeks als P3 | @R2 |
+| 3 | hp-koop.js zelfstandig | Eigen root `[data-hp-koop]`, dataset, FR/frameSrc/loadFrames en fillForm beschreven | @R3 |
+| 4 | Na "In winkelwagen" | Cartlade opent (thema `cart_type: drawer`, auto-open), zoals PDP | @R4 |
+| 5 | Sectie 4-CTA | Naar sectie 6 `#koop-3d` | @R5 |
+| 6 | Reviews bron | Zes reviews hardcoded in `hi-pdp-reviews.liquid`, platform onbekend: apart blok en bronregel, "4,6 op Trustpilot" zonder aantal | @R6 |
+| 7 | Carrousel | Posters onder toestemmingscheck, P1 edits aanleveren, criterium 6 pas na aanlevering, slide 1 9:16 na snijden, nieuwe kop | @R7 |
+| 8 | Mobiel meetbaar | Tikdoel 44 px, scrollWidth 390, `touch-action: pan-y`, 360 px hoog, sticky koopbalk, Lighthouse max 5 punten onder live | @R8 |
+| 9 | Meting | Geen dataLayer/gtag: geen events bouwen, melden, P3 | @R9 |
+| 10 | Fase 2 en commits | `shopify theme list` vóór elke push als stap 0; 3 commits | @R10 |
+| 11 | Open vragen | Alle acht gesloten (ja/nee of keuze) met standaard | @R11 |
+
 ## Stand fase 1
 - Werkthema `206120517959` "Homepage funnel 04-12-2026", unpublished, kopie van live `205814956359` "Live Website 1-12-26". Preview: `https://hi-grip.myshopify.com?preview_theme_id=206120517959`. Live niet aangeraakt (theme list 4-12: live nog `205814956359`).
-- Lokale kopie met git: `C:\Users\lars\Werk\theme-homepage-funnel` (2 commits). De eerdere run had de map maar zonder sections en templates; die zijn nu volledig gepulld uit het werkthema.
+- Lokale kopie met git: `C:\Users\lars\Werk\theme-homepage-funnel` (3 commits). De eerdere run had de map maar zonder sections en templates; die zijn nu volledig gepulld uit het werkthema.
 - Nu in `templates/index.json` (volgorde): hp_01, 02, 03, 04, 06, 07, 08, 14, 09, 10, 11, 12. `hp-05-features` staat niet in de template.
 
 ## Toets aannames
 - **(a) Social media-sectie:** `hp-04-fotoraster` is het niet. Het zijn vier sportfoto's die doorlinken, zonder Instagram. Er bestaat geen social-sectie (alleen links in de footer). Besluit: sectie 11 wordt nieuw (`hp-17-social-carrousel`); hp-04 gaat uit.
-- **(b) 3D:** de live 360-reeks uit `hi-pdp-zones` (69 frames `hi-pdp-360-s*.webp`, canvas, zeven kenmerken), niet het GLB uit 205342998855. De reeks toont de witte sok; de kleurkeuze in de koopknop blijft zwart of wit (open punt: zwart-reeks bestaat niet).
+- **(b) 3D:** de live 360-reeks uit `hi-pdp-zones` (69 frames `hi-pdp-360-s*.webp`, canvas, zeven kenmerken), niet het GLB uit 205342998855. De reeks toont de witte sok; de kleurkeuze in de koopknop blijft zwart of wit. Een zwarte reeks bestaat niet (open vraag P3).
 - **(c) hp-06-brandvideo:** staat nu aan in de template. Besluit: `"disabled": true`, uit de volgorde naar achteren, bestand en instellingen blijven. Het videopatroon (bestandskiezer of mp4-url, poster, laadt pas dichtbij) is de basis voor de videovelden in 1 en 7. Hp-04 krijgt dezelfde behandeling.
 
 ## Nieuwe en aangepaste bestanden
-`hp-15-social-proof`, `hp-16-koop-3d`, `hp-17-social-carrousel`, `hp-18-slot` (nieuw); `hp-01-hero`, `hp-02-kies-je-paar`, `hp-08-over-ons` (aangepast: video of koop). Rest ongewijzigd. Stijl: bestaande `hp-base`, `hp-home.css`, `hp-pill`; geen nieuw design. Uiterlijk-vragen gaan naar de Design Agent.
+`hp-15-social-proof`, `hp-16-koop-3d`, `hp-17-social-carrousel`, `hp-18-slot`, `assets/hp-koop.js` (nieuw); `hp-01-hero`, `hp-02-kies-je-paar`, `hp-08-over-ons` (aangepast: video of koop). `hi-pdp.js` blijft ongewijzigd. Rest ongewijzigd. Stijl: bestaande `hp-base`, `hp-home.css`, `hp-pill`; geen nieuw design. Uiterlijk-vragen gaan naar de Design Agent.
 
 ## Per sectie
 **1 Hero video** (aandacht). Bron `hp-01-hero`. Nieuw: velden `video_d`, `video_m` (Shopify-bestand of mp4-url) en `poster`; zonder video blijft de foto staan (huidige IMG_3844). Video start na load, gedempt, loop, uit bij `prefers-reduced-motion` en data-besparing. Copy blijft "Performance gripsokken voor sporters". CTA "Shop gripsokken" wordt anker naar sectie 2 (`#kies-je-paar`, één scroll naar kopen) in plaats van `/pages/collection`. Mobiel: video staand, poster 540 px. Meting: `hp_cta_click` (sectie 1).
@@ -69,40 +86,68 @@ Opzet: [[2026-12-04-homepage-funnel-opzet]]. Volgorde volgens Lars (4-12, 13 sec
 
 **9 Tussensectie zakelijk social proof** (vertrouwen). Bron `hp-09-logoband` ("Clubs, winkels en studio's gingen je voor"), ongewijzigd. Alleen logo's die al live staan.
 
-**10 Zakelijk** (keuze, B2B). Bron `hp-10-zakelijk`, ongewijzigd, gratis sample als CTA. Let op: de tekst noemt "vanaf 6 paar", Feiten noemt voor teamorder 5 paar; mogelijk twee verschillende aanbiedingen, in fase 2 nagaan en melden, niet zelf aanpassen. Meting: `hp_cta_click` (sectie 10).
+**10 Zakelijk** (keuze, B2B). Bron `hp-10-zakelijk`, ongewijzigd, gratis sample als CTA. Let op: de tekst noemt "vanaf 6 paar" (index.json r903 en r918, kaart Sportwinkels); Feiten noemt voor teamorder 5 paar. Dat zijn verschillende aanbiedingen (winkels versus teams): in fase 2 alleen controleren dat de context klopt en melden, niet aanpassen. Meting: `hp_cta_click` (sectie 10).
 
 **11 Social media** (vertrouwen, sfeer). Nieuw `hp-17-social-carrousel`, na sectie 10, voor FAQ.
 - Kop (nieuw, past bij gedempte video; "klinkt" vervalt): "Zo ziet HÏ Grip er op het veld uit." Regel: "Volg ons op Instagram." Concept voor Copy; Lars bevestigt (open vraag P2).
 - Bron: [[2026-12-04-homepage-insta-carrousel-selectie]] (Social Agent, kaart t_857eb166): max 5 slides, volgorde 1 Wie doorzet (38 s), 3 en 4 HÏ LIGHTS, 5 Malta pitchdag, 6 This was Malta; 7 en 2 vallen af tot toestemming. Elke slide: poster, overlay max 6 woorden (uit de selectie), link "Bekijk op Instagram" naar de postlink.
 - Techniek: lokale mp4 via Shopify Files (zelfde patroon als hp-06); geen Instagram-embedscript, geen externe app. Scroll-snap carrousel, `preload="none"`, poster in webp (max 30 KB, lazy), video laadt pas bij tik of bij beeld, één video tegelijk, gedempt, `playsinline`. Gewicht: eerste lading max 150 KB (alleen posters), per fragment max 4 MB (20 s, 720x1280, ca. 1,5 Mbps), totaal max 20 MB, nooit samen geladen.
-- Geblokkeerd voor plaatsing met echte video: fragmenten snijden (Design), muziekrechten, wie in beeld is, Mike Hansen. Fase 2 bouwt de sectie met posters en lege videoslots; zonder video blijft de slide een poster met link naar de post.
-- Mobiel: 1,3 slide zichtbaar, 9:16, swipe. Meting: `hp_carousel_play` (slide), `hp_social_click` (post).
+- Bronbestanden: de gepubliceerde edits staan niet in HiGripMedia. Lars levert de edits (Drive) aan, Design snijdt (open vraag P1). Fase 2 bouwt posters, lege videoslots en links naar de post. Eerlijk: opzet-criterium 6 (echte video's op de homepage) wordt pas gehaald na aanlevering en snijden, niet in fase 2.
+- Toestemmingscheck geldt voor video's én posters: alleen frames zonder herkenbare derden of minderjarigen (en zonder Mike Hansen zonder toestemming); anders een neutrale merkposter zonder personen. Design legt per poster het besluit vast.
+- Slide 1 (Wie doorzet, 38 s, 4:3): uitsnede 9:16 na snijden door Design; tot dan alleen poster met link naar de post.
+- Ook geblokkeerd voor echte video: muziekrechten, wie in beeld is.
+- Mobiel: 1,3 slide zichtbaar, 9:16, swipe, tikdoel play min 44 px. Meting: `hp_carousel_play` (slide), `hp_social_click` (post), alleen als er een meetlaag is (zie Meting).
 
 **12 FAQ** (keuze, drempel weg). Bron `hp-11-faq`, ongewijzigd, FAQ-schema blijft.
 
 **13 Ga door waar anderen stoppen** (koop). Nieuw `hp-18-slot`: reuzenregels en bewegingen uit `hp-12-slogan` ("Ga door waar anderen stoppen."), met de kaart uit `hi-pdp-end` (pack-foto, "3 paar, gratis verzonden, 30 dagen retour"). CTA "Kies je maat" scrolt naar sectie 6 (`#koop-3d`): geen tweede koopformulier, dus geen dubbele CTA. Mobiel: kaart onder de kop, knop volle breedte. Meting: `hp_cta_click` (sectie 13).
 
+## hp-koop.js: opbouw
+`assets/hp-koop.js` is een eigen script; `hi-pdp.js` blijft ongewijzigd (het stopt zonder `#hiPdp`, r4-5). Het kopieert alleen de benodigde delen en bouwt alles zelf op:
+- **Root:** geen `getElementById('hiPdp')`. Het zoekt `document.querySelectorAll('[data-hp-koop]')` (elke koopkaart in sectie 2 en het koopblok in sectie 6) en stopt als er geen is. Per root eigen state `S = { kleur: root.dataset.start, pack: 3, maat: '' }`.
+- **Dataset (door Liquid gezet, zoals `hi-pdp-buy` r47-54):** `data-start`, `data-bundle-zwart` en `data-bundle-wit` (bundel-ID, deel 0 van `hi-pack-data` per product-ID), `data-frame="{{ 'hi-pdp-360-s000.webp' | asset_url }}"`. Op elke pack-radio `data-opt-zwart`, `data-opt-wit` (deel 1 van `hi-pack-data`, index 0, 1, 2 voor pack 1, 3, 5) en `data-price`; op elke maatradio `data-zwart` en `data-wit` (variant-ID's) plus `data-zwart-av` en `data-wit-av`. De formulieren staan per kleur in `.bx__form[data-color]`.
+- **360 (alleen sectie 6):** `FR` = frames 0 t/m 408 in stappen van 6 (zoals r67-69); `frameSrc(f)` = `root.dataset.frame.replace('s000', 's' + String(f).padStart(3,'0'))`; `loadFrames()` maakt eenmalig `Image`-objecten (module-breed, `FIMG ||= ...`) en wordt gestart door een IntersectionObserver met marge 600 px op de reeks (r337). Het ana-deel (r309-359: `drawP`, `spinTo`, `pick`, chips, lijst, prev/next) wordt gekopieerd, met als stage `[data-ana-stage]` binnen de root van sectie 6 (niet document-breed).
+- **Formulier vullen:** kopie van `field()` en `fillForm()` (r123-141): maakt zo nodig hidden inputs aan en zet `id` = `size.dataset[S.kleur]`, `quantity` = `pack.value`, en `properties[__section_store_bundle]` = `JSON.stringify({ bundle_id: root.dataset[bundleWit of bundleZwart], bundle_option_id: pack.dataset[optWit of optZwart] })`. Wordt aangeroepen bij elke change en vlak vóór de klik op `.bb` (capture-listener zoals r227-237: zonder maat `preventDefault`, `stopPropagation` en "Kies eerst je maat").
+- **Niet meegenomen:** galerij, dealteller, maatlade, sticky balk en verzenddag van de PDP.
+- Test in fase 2: pack 1, 3 en 5 per kleur in de winkelwagen, juiste variant, bundel-eigenschap aanwezig, korting door de app zichtbaar, cartlade opent.
+
+## Mobiel meetbaar (390 px)
+Voor secties 2, 4, 6, 11 en 13, gemeten in fase 2 met Playwright op 390 en 1280 px:
+- Tikdoelen (knoppen, chips, staaltjes, links, play): min 44 x 44 px; gemeten met `getBoundingClientRect()` op alle `button, a, input[type=radio]+label` in de secties; elke afwijking is een fout.
+- Geen horizontale overloop van de pagina: `document.documentElement.scrollWidth === 390` (alleen rijen met `overflow-x` mogen intern scrollen).
+- 360-sleep alleen horizontaal: `touch-action: pan-y` op het 360-vak, zodat verticaal swipen de pagina scrolt en horizontaal de sok draait. Wordt in beide richtingen getest.
+- Hoogte van de 360-reeks op mobiel: vast 360 px (frames 1200 px, `object-fit: contain`).
+- "Koopknop vast onderin de sectie": de koopbalk met "In winkelwagen" is `position: sticky; bottom: 0` binnen sectie 6 (niet `fixed` op het scherm). Hij is zichtbaar zolang sectie 6 in beeld is en verdwijnt met de sectie; zonder gekozen maat staat er "Kies je maat". Hij overlapt geen andere knop en bedekt de cartlade niet (test op 390 px).
+- Lighthouse mobiel (performance): werkthema niet meer dan 5 punten onder live. Nulmeting van live in fase 2 vóór de eerste push; zelfde pagina, zelfde profiel, mediaan van drie runs.
+
 ## Template en volgorde
 `index.json` order: hp_01, hp_02, hp_03, social_proof (hp-15), hp_14, koop_3d (hp-16), hp_08, hp_07, hp_09, hp_10, social_carrousel (hp-17), hp_11, slot (hp-18), daarna hp_04 en hp_06 met `"disabled": true`. `hp-12-slogan` blijft als bestand bestaan maar valt uit de volgorde (zelfde aanpak: disabled, niet verwijderd).
 
 ## Meting
-Er staat geen `gtag` of `dataLayer` in `layout/theme.liquid`; GA4 loopt vermoedelijk via het Shopify-kanaal. Fase 2 controleert eerst op de preview of `window.dataLayer` of `gtag` bestaat; zo niet, dan meldt ik dat en push ik de events niet blind. Add-to-cart zelf meet Shopify al.
+Er staat geen `gtag` of `dataLayer` in `layout/theme.liquid`; GA4 loopt vermoedelijk via het Shopify-kanaal. Fase 2 controleert eerst op de preview of `window.dataLayer` of `gtag` bestaat. Ontbreekt het: geen events bouwen, dat melden aan Lars (open vraag P3, standaard niet bouwen) en niets blind pushen. Add-to-cart meet Shopify zelf al. De `hp_*`-events in dit plan zijn dan voorbereid, niet gebouwd.
 
 ## Bouwvolgorde fase 2
-1. Template: volgorde, hp-04 en hp-06 uit. 2. `hp-15-social-proof` (lage kans op fouten). 3. `hp-16-koop-3d` met `hp-koop.js` en CTA-test (pack 1, 3, 5 in winkelwagen, korting door app zichtbaar). 4. Koop in `hp-02`. 5. `hp-18-slot`. 6. Videovelden in hp-01 en hp-08. 7. `hp-17-social-carrousel` met posters. 8. Meting. 9. Screenshots 390 en 1280 px, naast de PDP-bron voor secties 4, 6 en 13; Theme Check; push alleen naar `206120517959` (nooit `--live`).
+0. Vóór elke push opnieuw `shopify theme list` (thema-ID en rol `live` controleren, W1); geen ID uit dit plan of uit geheugen overnemen.
+1. Template: volgorde, hp-04 en hp-06 uit. 2. `hp-15-social-proof` (lage kans op fouten). 3. `hp-16-koop-3d` met `hp-koop.js` en CTA-test (pack 1, 3, 5 in winkelwagen, korting door app zichtbaar). 4. Koop in `hp-02`. 5. `hp-18-slot`. 6. Videovelden in hp-01 en hp-08. 7. `hp-17-social-carrousel` met posters. 8. Meting (alleen als er een meetlaag is). 9. Screenshots 390 en 1280 px, naast de PDP-bron voor secties 4, 6 en 13; metingen uit "Mobiel meetbaar"; Theme Check; push alleen naar `206120517959` (nooit `--live`).
 
 ## Risico's
-- **Snelheid:** 360-frames, video's en carrousel; lazy-load en poster-first houden de eerste lading klein. Meten met Lighthouse mobiel vóór en na (live als nulmeting).
-- **Dubbele CTA's:** koop staat in 2 en 6; 13 verwijst door. Hero verwijst naar 2.
+- **Snelheid:** 360-frames, video's en carrousel; lazy-load en poster-first houden de eerste lading klein. Lighthouse mobiel: werkthema max 5 punten onder live, nulmeting live in fase 2.
+- **Dubbele CTA's:** koop staat in 2 en 6; 4 en 13 verwijzen naar 6, hero naar 2.
 - **Packkorting:** komt van Section Store in de winkelwagen; `hi-bundle` is alleen weergave. Prijzen niet dupliceren in de sectie.
-- **PDP-script op home:** `hi-pdp.js` hangt aan `#hiPdp`; daarom een eigen `hp-koop.js`.
-- **Persoonsbeelden:** reviews met naam komen van de PDP; atleten en teamvideo's alleen na toestemming.
+- **PDP-script op home:** `hi-pdp.js` hangt aan `#hiPdp` en stopt daarna; daarom een eigen `hp-koop.js`.
+- **Persoonsbeelden:** reviews met naam komen van de PDP; atleten en teamvideo's alleen na toestemming; posters vallen onder dezelfde check.
+- **Maatvolgorde zwart/wit:** variant-koppeling per index veronderstelt gelijke maatvolgorde in beide producten (zoals de PDP); fase 2 test per maat.
 
 ## Niet te testen in fase 2
 Echte videoweergave (video's niet af), Instagram-weergaven (Buffer-token verlopen), live betaling (geen checkout), GA4-ontvangst zonder GA4-toegang, Gmail- of in-app-browser gedrag.
 
 ## Open vragen voor Lars
-- [ ] P1 · Mag het atletenblok (Mike Hansen, Vikas Meijer) mee op de homepage? Standaard uit.
-- [ ] P2 · Hero-CTA naar het productblok in plaats van `/pages/collection`: akkoord?
-- [ ] P2 · Sectie 7: knop "Volg ons op Instagram", "Ons verhaal" als tweede link: akkoord?
-- [ ] P2 · Carrousel: bevestig of vervang de selectie, Design snijdt de fragmenten.
+Alle besluiten zijn gesloten (ja/nee of keuze); de standaard is het Denzel-besluit en omkeerbaar.
+- [ ] P1 · Levert Lars de gepubliceerde edits (Drive) aan, zodat Design ze snijdt voor de carrousel? Ja/nee. Standaard: ja; tot aanlevering posters + link, opzet-criterium 6 niet gehaald.
+- [ ] P1 · Mag het atletenblok (Mike Hansen, Vikas Meijer) mee op de homepage? Ja/nee. Standaard: nee (uit).
+- [ ] P2 · Hero-CTA naar sectie 2 in plaats van `/pages/collection`: akkoord? Ja/nee. Standaard: ja.
+- [ ] P2 · Sectie 7: knop "Volg ons op Instagram", "Ons verhaal" als tweede link: akkoord? Ja/nee. Standaard: ja.
+- [ ] P2 · Carrouselselectie en kop "Zo ziet HÏ Grip er op het veld uit.": akkoord of vervangen? Standaard: akkoord, Design snijdt.
+- [ ] P2 · Zijn de zes PDP-reviews Trustpilot-reviews? Ja/nee/weet niet. Standaard: niet als Trustpilot labelen.
+- [ ] P3 · Zwarte 360-reeks laten maken? Ja/nee. Standaard: nee, witte reeks met "Getoond in wit".
+- [ ] P3 · Ontbreekt dataLayer/gtag op de preview: geen events bouwen en melden? Ja/nee. Standaard: ja.

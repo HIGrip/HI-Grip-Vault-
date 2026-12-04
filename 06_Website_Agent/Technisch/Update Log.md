@@ -203,3 +203,4 @@ Secties van vóór 2026-10-26 staan in [[Update Log — archief tot 2026-10-26]]
 - [[Goedkeuringsworkflow]] — Hoe dit richting live gaat
 
 > Map: [[06 Website Agent — Index]]
+- 2026-12-04 Homepage funnel fase 2 tussenstand in werkthema 206120517959: secties 15-18 en koopblokken gebouwd, test en screenshots nog open (zie plan, Stand fase 2).

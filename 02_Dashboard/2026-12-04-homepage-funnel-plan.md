@@ -151,3 +151,7 @@ Alle besluiten zijn gesloten (ja/nee of keuze); de standaard is het Denzel-beslu
 - [ ] P2 · Zijn de zes PDP-reviews Trustpilot-reviews? Ja/nee/weet niet. Standaard: niet als Trustpilot labelen.
 - [ ] P3 · Zwarte 360-reeks laten maken? Ja/nee. Standaard: nee, witte reeks met "Getoond in wit".
 - [ ] P3 · Ontbreekt dataLayer/gtag op de preview: geen events bouwen en melden? Ja/nee. Standaard: ja.
+
+## Stand fase 2 (4-12-2026, tussenstand, niet af)
+Gebouwd en gepusht naar werkthema 206120517959 (live 205814956359 ongewijzigd, `theme list` voor elke push gecontroleerd): snippet hp-koop-panel, assets hp-koop.js/css, hp-02 met koopblokken (#kies-je-paar), nieuwe secties hp-15 social proof (zes PDP-reviews, niet als Trustpilot gelabeld), hp-16 product 3D + koop (#koop-3d), hp-17 social carrousel (neutrale posters uit thema-assets + postlinks, lege videoslots), hp-18 slot; videovelden in hp-01 en hp-08; sectie 7 "Volg ons op Instagram" + "Ons verhaal"; hero-CTA naar #kies-je-paar; atletenblok niet gebouwd; geen meet-events. Theme Check: 0 errors op eigen bestanden (alleen ExcessiveSettingsCount-warnings op hp-01/02/08).
+NIET AF: koop-test per kleur/pack (eerste run gaf lege cart na ATC, oorzaak niet vastgesteld; daarna 429 "Even geduld" door mijn eigen cart-calls en browserverbinding weggevallen), screenshots 390 px en alle secties, Lighthouse, mobiele meetpunten, linktest. hp-02 1280 px: kaarten tonen koopblok, vision-check meldde mogelijk afgesneden packkeuze (nog niet bevestigd).

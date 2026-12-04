@@ -14,6 +14,10 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-04 — Homepage funnel in 13 secties (WERKTHEMA)
+
+Werkthema `206120517959` "Homepage funnel 04-12-2026", lokaal `Werk	heme-homepage-funnel` commit `f1913fa`. Nieuw: `snippets/hp-buy.liquid`, `assets/hp-funnel.css/js` en de secties `hp-15-social-proof`, `hp-16-koop-360`, `hp-17-instagram` en `hp-18-slot`. Aangepast: `hp-01` (videoveld), `hp-02` (koopsheet), `hp-08` (videoveld en Instagram-link) en `templates/index.json`. hp-04, hp-06 en hp-12 staan op disabled. De koop-test (4 add-to-carts, wit en zwart, pack 1/3/5) en de cartlade werken. Live is niet aangeraakt. Details: [[2026-12-04-homepage-funnel-plan]] (Stand bouw).
+
 ## 2026-12-04 — Teamorder-weergave: korting in % en losse prijs als anker (WERKTHEMA)
 
 Opdracht Timo, onderbouwing in [[2026-12-04-teamorder-staffel-kortingsgevoel]] (bevinding 4 en 8).

@@ -1,7 +1,7 @@
 ---
 id: 2026-12-04-homepage-funnel-plan
 titel: "Detailplan homepage funnel (13 secties, bouwen in werkthema 206120517959)"
-kerntitel: "Per sectie funnelrol, bron, nieuw of hergebruikt, copy, CTA, mobiel en meting; bouwvolgorde voor fase 2"
+kerntitel: "Homepage in 13 secties gebouwd in het werkthema; koop-test geslaagd, live ongewijzigd"
 datum: 2026-12-04
 bron: los
 routine: ""
@@ -155,3 +155,30 @@ Alle besluiten zijn gesloten (ja/nee of keuze); de standaard is het Denzel-beslu
 ## Stand fase 2 (4-12-2026, tussenstand, niet af)
 Gebouwd en gepusht naar werkthema 206120517959 (live 205814956359 ongewijzigd, `theme list` voor elke push gecontroleerd): snippet hp-koop-panel, assets hp-koop.js/css, hp-02 met koopblokken (#kies-je-paar), nieuwe secties hp-15 social proof (zes PDP-reviews, niet als Trustpilot gelabeld), hp-16 product 3D + koop (#koop-3d), hp-17 social carrousel (neutrale posters uit thema-assets + postlinks, lege videoslots), hp-18 slot; videovelden in hp-01 en hp-08; sectie 7 "Volg ons op Instagram" + "Ons verhaal"; hero-CTA naar #kies-je-paar; atletenblok niet gebouwd; geen meet-events. Theme Check: 0 errors op eigen bestanden (alleen ExcessiveSettingsCount-warnings op hp-01/02/08).
 NIET AF: koop-test per kleur/pack (eerste run gaf lege cart na ATC, oorzaak niet vastgesteld; daarna 429 "Even geduld" door mijn eigen cart-calls en browserverbinding weggevallen), screenshots 390 px en alle secties, Lighthouse, mobiele meetpunten, linktest. hp-02 1280 px: kaarten tonen koopblok, vision-check meldde mogelijk afgesneden packkeuze (nog niet bevestigd).
+
+## Stand bouw (Claude Code)
+4-12-2026, tweede bouwronde. De tussenstand van fase 2 hierboven is afgekeurd en vervangen. Werkthema `206120517959` "Homepage funnel 04-12-2026". Preview: https://hi-grip.myshopify.com/?preview_theme_id=206120517959. Live `205814956359` is niet aangeraakt: `shopify theme list` vóór elke push toonde 205814956359 [live] en 206120517959 unpublished. Lokale repo `Werk\theme-homepage-funnel`, commit `f1913fa`.
+
+Aanpak: de nieuwe secties hergebruiken de markup en klassen van de productpagina binnen een `.hi-pdp`-wrapper. `hi-pdp.css` tekent ze dus precies zoals op de PDP. Kop, lead en knoppen in homepage-secties gebruiken `hp-home.css`. Eigen script `assets/hp-funnel.js`; `hi-pdp.js` en de PDP-secties zijn ongewijzigd. Het koopblok (`snippets/hp-buy.liquid`) zet de bundel via `properties[__section_store_bundle]` zoals hi-pdp-buy, met de pack-data uit `hi-pack-data`. Er is niets hardgecodeerd.
+
+Volgorde: hp-01 hero (videoveld telefoon/laptop, foto tot de video er is) → hp-02 kies je paar (kaarten ongewijzigd; de knop opent een koopsheet met kleur, pack 1/3/5, maat en In winkelwagen; onderaan op telefoon, rechts op laptop) → hp-03 bewijsbalk → hp-15 social proof (bewijs "95% meer grip" compact in drie momenten, met bronregel; reviews met score 4,6 en "21 reviews op Trustpilot", live nageteld; de zes reviewkaarten zonder bronlabel, zonder atleten) → hp-14 teamorders → hp-16 360° (69 frames, sleep om te draaien, 7 zones, koopblok zwart/wit, anker #koop) → hp-08 over ons (videoveld + "Volg ons op Instagram") → hp-07 kies je sport → hp-09 logoband → hp-10 zakelijk → hp-17 Instagram (6 eigen posts met link, neutrale posters zonder gezichten, videoslot per kaart, geen embedscript) → hp-11 FAQ → hp-18 slot ("Ga door waar anderen stoppen.", 3-pack-kaart, "Kies je maat" naar #koop, "Alle gripsokken bekijken"). hp-04, hp-06 en hp-12 staan op disabled.
+
+Getest:
+- Koop-test op de preview met 4 add-to-carts, alle prijzen correct en met de juiste bundel. Daarna is de winkelwagen leeggemaakt.
+  - Wit 3-pack via de sheet: €44,95.
+  - Zwart 1-pack: €17,95.
+  - Zwart 5-pack via het 360-blok: €69,95.
+  - 1.0 3-pack: €35,95.
+- De cartlade opent na het toevoegen en toont "3-pack korting".
+- Zonder maat blokkeert de knop met "Kies eerst je maat".
+- Screenshots van alle secties op 390 en 1280 px. Secties 4, 6 en 13 zijn naast de PDP gelegd.
+- Geen horizontale overflow (scrollWidth = viewport).
+- Tikdoelen in de nieuwe delen zijn minimaal 44 px.
+- Geen Liquid-fouten.
+- Theme Check: 0 errors in de eigen bestanden. De 226 errors elders in het thema bestonden al.
+
+Niet getest: echte video's (nog niet aangeleverd), betalen en checkout, Lighthouse/PageSpeed, GA4-events, in-app-browsers.
+
+- [ ] P1 · hp-02 toont nog de x2-dealprijzen (€7,48 / €8,98, doorgestreept €14,95 / €17,95), terwijl de deal op 30-11 is afgelopen. Dit is een prijsinstelling en is daarom niet aangepast; Lars beslist.
+- [ ] P2 · Video's aanleveren voor de hero (telefoon/laptop), over ons en de zes Instagram-kaarten. De velden staan klaar in de editor.
+- [ ] P3 · De alt-tekst van de Trustpilot-sterren in het thema zegt "4.5"; het feitenbestand zegt 4,6.

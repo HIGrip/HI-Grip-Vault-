@@ -9,7 +9,7 @@ categorie: B2B
 status: nieuw
 prioriteit: P1
 samenvatting: "Lars legt het budget op €10 tot €15 per team en kiest tussen bidon en fleecedeken, met een groot logo. Bij Hidalgo kosten 4 Classic-bidons met 360°-print (23 x 12 cm) €12,60 excl. btw bij 100 stuks; een fleecedeken 120 x 150 cm met full colour print over het hele vlak kost €17,95 bij 50, €15,95 bij 100 en €13,95 bij 250. Goedkopere dekens (€6,77 tot €8,95) krijgen alleen een klein logo van 8 tot 15 cm. Krat en drager vallen af op prijs; de marge moet nog tegen de interne kostprijs worden gecontroleerd."
-gerelateerd: []
+gerelateerd: [2026-12-04-teamorder-staffel-kortingsgevoel]
 vervangt: []
 bronbestand: ""
 deadline: ""

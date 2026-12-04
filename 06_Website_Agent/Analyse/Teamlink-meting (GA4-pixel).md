@@ -28,12 +28,17 @@ function gtag() { dataLayer.push(arguments); }
 gtag('js', new Date());
 gtag('config', GA_ID, { send_page_view: false });
 
-['teamlink_gemaakt', 'teamlink_whatsapp', 'teamlink_gekopieerd', 'teamorder_club'].forEach(function (name) {
-  analytics.subscribe(name, function (event) {
-    gtag('event', name, Object.assign({}, event.customData));
-  });
-});
+function stuur(event) {
+  gtag('event', event.name, Object.assign({}, event.customData));
+}
+
+analytics.subscribe('teamlink_gemaakt', stuur);
+analytics.subscribe('teamlink_whatsapp', stuur);
+analytics.subscribe('teamlink_gekopieerd', stuur);
+analytics.subscribe('teamorder_club', stuur);
 ```
+
+Schrijf elke `analytics.subscribe` uit met de eventnaam als vaste tekst. Shopify herkent een abonnement alleen zo; met een lus geeft de editor de melding "De pixel volgt geen klantgedrag".
 
 ## Uitlezen
 

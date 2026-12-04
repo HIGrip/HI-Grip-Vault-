@@ -1,7 +1,7 @@
 ---
 type: kennis
 gebied: agent-infrastructuur
-bijgewerkt: 2026-11-17
+bijgewerkt: 2026-12-04
 beheer: Stafchef (03_Denzel)
 ---
 
@@ -40,6 +40,7 @@ beheer: Stafchef (03_Denzel)
 - **Een wijziging in de skill higrip-vault moet op vier plekken (content, design, ads, website) plus de eigen kopie van elk ander profiel, en daarna controleer je op identieke checksum.** Voorstel: één centrale bron of een checksumcontrole na elke wijziging. Laatste stand: 4 bestanden identiek, checksum fded5b89. (2026-11-05, Denzel)
 - **Bij een grenswijziging van een agent alle kopieën van de regel zoeken (Agents-bestanden, user.md, Structuurschema, Toetsregels, Routeringsgids, 09_Ads_Agent, hermes-profielen, skills) en gelijktijdig aanpassen.** Reden: anders blijft een oude kopie de agent blokkeren. (2026-11-16, Lars/Denzel, via kaart t_fea3fc38)
 - **Werkafspraak lokaal versus online.** (1) Belangrijke bronbestanden (voorbeelden, foto's, video's, referenties) zet Team HÏ Grip zelf op de gedeelde Drive 'HÏ GRIP WORKSPACE'; agents lezen ze via de lokale kopie (uurlijks gesynchroniseerd, alleen-lezen) en verwijzen in de vault alleen naar 'gedeelde Drive > map', nooit naar een lokaal pad. (2) Tijdens het bouwen mag lokaal (scratch, `_Output\<agent>\`, tijdelijke frames, renders). (3) Eindproducten staan online voor het hele team: scripts, notities en werkwijzen in de vault (vault-relatieve paden, geen computerpaden, geen tokens), grote bestanden (beeld, video, eindcreatives) op de gedeelde Drive; een eindproduct dat alleen op de computer van Lars staat is niet af. (4) Agents kunnen niet naar de Drive schrijven: meld bij oplevering 'staat lokaal in <map-naam>; Lars zet het op de Drive in <doelmap>' en noteer dit als open actie in het weekoverzicht. Lokale paden alleen in Hermes-eigen configuratie, kanbankaarten en logs; uitzondering: alleen Hermes zelf waar het niet anders kan. Reden: eindwerk dat alleen lokaal staat is voor collega's onbereikbaar. (2026-11-20, Lars, via kaart t_96d6bef0)
+- **Rond een quitte-punt (break-even) altijd naar boven af op een heel aantal (6,05 is vanaf 7) en controleer de weekdag van elke datum in een planning.** Reden: plan teamorder-campagne v1 had rekenfouten in quitte en datums. (2026-12-04, QA Denzel, bron: kaarten t_f843c67b, t_19e7154d; QA Denzel 2x CORRIGEER)
 
 ## Denzel en zijn vroegere team
 
@@ -78,6 +79,8 @@ beheer: Stafchef (03_Denzel)
 - **Een actie die CLAUDE.md, Brand Core, het feitenbestand of het splitsen/archiveren van het kwaliteitslog raakt, staat altijd als 'Besluit:' (akkoord Lars); logrijen nooit wissen, alleen verplaatsen.** Reden: dit hoort bij Team HÏ Grip, niet bij een opruimactie. (2026-11-30, bron: Operations-QA t_6ebbe5c4 op 02_Dashboard/2026-11-30-vault-review-opruimronde.md)
 - **Meld een tegenspraak pas nadat je beide regels zelf hebt gelezen.** Reden: de subagent-claim 'zes vs vijf hoofdagents' bleek bij nalezen geen tegenspraak maar een verouderde telling. (2026-11-30, bron: Operations-QA t_6ebbe5c4 op 02_Dashboard/2026-11-30-vault-review-opruimronde.md)
 - **Video editen (montage, editstijl, sound, cover, overlay) routeert naar de Design Agent, voor social én ads; Social levert idee, hoek, ruw script en benodigdheden.** Reden: video's kunnen ook ads worden (Lars, 2-12-2026, correctie op Denzels routering naar Social). (2026-12-02, bepaald door Denzel; kaart t_c1a3495e)
+- **Presenteer aannames over de agenda van de founders (bv. tentamens) niet als risico zonder ze als aanname te labelen.** Reden: Lars: het was niet relevant. (2026-12-04, correctie Lars, sparronde teamorder-campagne)
+- **Zet in elke sparkaart: "geen terminal of Python nodig".** Reden: een kanban-worker op een Codex-model (Design) blokkeerde op een Python-commando dat goedkeuring nodig had. (2026-12-04, sparronde teamorder-campagne t_7563e6ce, t_f74bc4e8, t_5072db2e, t_ceb3e282, t_0f880171)
 
 ### Stafchef
 - **Afvinken alleen in het dashboard, en alleen met bewijs.** Een link naar bestand, commit of pagina. Nooit rechtstreeks in de actiebacklog. (2026-10-12, Lars)
@@ -190,6 +193,7 @@ beheer: Stafchef (03_Denzel)
 ### Caption & Copy Agent
 - **Hashtags eerst uit de Hashtag Bibliotheek.** Nederlands, je/jij; hype-adviezen uit generieke skills overrulen nooit de merkstem. (2026-09-17)
 - **Geen gedachtestreepjes of andere typische AI-leestekens.** Gewone punten en komma's. (2026-10-12, Lars)
+- **Copy claimt geen sociaal bewijs dat er niet is ("veel teams bestellen samen" bij nul teamorders) en geen leverbelofte buiten [[Feiten & Actuele Staat]] ("vrijdag binnen").** Reden: QA Denzel op plan v1 teamorder-campagne. (2026-12-04, bron: kaarten t_f843c67b, t_19e7154d; QA Denzel 2x CORRIGEER)
 
 ### Video & Visuele Productie Agent
 Video-editing is verhuisd naar de Design Agent (besluit Lars 2-12-2026); regels staan daar.
@@ -225,5 +229,6 @@ Video-editing is verhuisd naar de Design Agent (besluit Lars 2-12-2026); regels 
 - **Gebruik als voorbeeld alleen een ad die het team zelf heeft genoemd.** De eerste ontleding gebruikte rugby 6 als bewijs, terwijl het team dat bord niet noemde; een afgeleid oordeel is geen bewijs. (2026-11-16, controle hoofdsessie)
 - **Een analyseperiode loopt standaard tot en met vandaag.** De lopende dag staat apart gelabeld als 'onvolledige dag, peil <tijd>' en telt niet mee in de kopcijfers; nooit stil afkappen op gisteren (zelfde regel als bij Denzel). Reden: Lars: 'waarom lees je het niet tot en met 25'. (2026-11-25, correctie Lars)
 - **Een ads-analyse bevat altijd de GA4-herkomst als tweede bron.** GA4 levert Website (Denzel haalt de export op); de Ads Agent neemt die sectie ongewijzigd op en noemt waar Meta en GA4 elkaar tegenspreken. Reden: Lars: 'doe het samen met website'. (2026-11-25, correctie Lars)
+- **Een succesgrens per bestelling ligt nooit boven de marge per bestelling; geldt ook voor elk ander plan met een succesgrens.** Reden: v1 teamorder-campagne had €100 per teamorder bij €91 marge (adsbudget max €450, besluit Lars 04-12-2026). (2026-12-04, QA Denzel, bron: kaarten t_f843c67b, t_19e7154d; QA Denzel 2x CORRIGEER)
 
 > Map: [[08 Operations Agent — Index]]

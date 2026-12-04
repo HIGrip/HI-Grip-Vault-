@@ -81,6 +81,7 @@ beheer: Stafchef (03_Denzel)
 - **Video editen (montage, editstijl, sound, cover, overlay) routeert naar de Design Agent, voor social én ads; Social levert idee, hoek, ruw script en benodigdheden.** Reden: video's kunnen ook ads worden (Lars, 2-12-2026, correctie op Denzels routering naar Social). (2026-12-02, bepaald door Denzel; kaart t_c1a3495e)
 - **Presenteer aannames over de agenda van de founders (bv. tentamens) niet als risico zonder ze als aanname te labelen.** Reden: Lars: het was niet relevant. (2026-12-04, correctie Lars, sparronde teamorder-campagne)
 - **Zet in elke sparkaart: "geen terminal of Python nodig".** Reden: een kanban-worker op een Codex-model (Design) blokkeerde op een Python-commando dat goedkeuring nodig had. (2026-12-04, sparronde teamorder-campagne t_7563e6ce, t_f74bc4e8, t_5072db2e, t_ceb3e282, t_0f880171)
+- **Een Word-oplevering zet Lars zelf op de Drive; zeg bij elke oplevering welke oude Drive-versie het vervangt.** Reden: Lars las nog de oude versie van 25 pagina's. (2026-12-04, correctie Lars, teamorder-campagne v2)
 
 ### Stafchef
 - **Afvinken alleen in het dashboard, en alleen met bewijs.** Een link naar bestand, commit of pagina. Nooit rechtstreeks in de actiebacklog. (2026-10-12, Lars)
@@ -189,6 +190,7 @@ beheer: Stafchef (03_Denzel)
 - **Gebruik de pillar-namen letterlijk uit Content Pillars.** Verzin geen eigen pillar. Begin Buffer-acties met `get_account`. (2026-09-17)
 - **Houd de verdeling over sporten in de gaten.** Buffer-ideeën waren 74% persoonlijk en 0 noemden tennis/rugby/voetbal. (2026-09-17)
 - **Skisokken alleen als "binnenkort" noemen, zonder datum of productclaims; plan er geen eigen contentreeks voor.** (2026-09-17, bijgewerkt 2026-10-01 volgens [[Feiten & Actuele Staat]])
+- **Plan genoeg contentvolume voor de frequentie die je met ads wilt halen (doelgroep ziet het 5-7x); een te kleine startset is fout.** Reden: Lars corrigeerde een start met twee video's: te weinig. Besluit Lars 04-12-2026: minimaal 1 video per week over de actie, zolang de actie loopt en in december ervoor. (2026-12-04, correctie Lars, teamorder-campagne v2)
 
 ### Caption & Copy Agent
 - **Hashtags eerst uit de Hashtag Bibliotheek.** Nederlands, je/jij; hype-adviezen uit generieke skills overrulen nooit de merkstem. (2026-09-17)

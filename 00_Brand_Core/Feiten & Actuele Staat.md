@@ -76,6 +76,7 @@ Na 30-11 deze sectie leegmaken of naar de volgende actie omzetten.
 | Minimum | Vanaf **5 paar**; alle paren in de order tellen samen voor de staffelprijs; goedkoper bij 10, 15, 25 en 50 paar | 2026-12-04 (live site) |
 | Staffel (prijs per paar) | 5 stappen, elke stap €0,50 per paar goedkoper. 2.0: 5+ **€13,95** · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ **€11,95**. 1.0: 5+ **€10,95** · 10+ €10,45 · 15+ €9,95 · 25+ €9,45 · 50+ **€8,95**. Los paar 2.0: €17,95. Kortingscodes (vast bedrag per paar, 1.0 en 2.0): TEAM5 €4,00 · TEAM10 €4,50 · TEAM15 €5,00 · TEAM25 €5,50 · TEAM50 €6,00; TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 verlopen op 4-12-2026. De samensteller zet de code bij het afrekenen op de bestelling. Besluit Timo 4-12-2026, zie [[2026-12-04-teamorder-staffel-kortingsgevoel]] | 2026-12-04 (live site, winkelwagen en checkout getest bij 10, 15 en 25 paar) |
 | Combineren | 2.0 zwart, 2.0 wit en 1.0 wit in elke maat in één bestelling | 2026-11-30 (live site) |
+| Teamlink | Op /pages/teamorder maak je een teamlink en deel je die in de team-app (WhatsApp of kopiëren). Iedereen kiest zelf sok en maat en zet zich op de teamlijst; één iemand rekent af met de teamprijs. Mag in ads en DM's (akkoord Timo 04-12-2026) | 2026-12-04 (live site) |
 | Verzending | Teamorder altijd gratis verzonden, binnen 1 werkdag; 30 dagen retour | 2026-11-30 (live site) |
 | Meer dan 50 paar of eigen logo | Via HÏ Grip Zakelijk. Eigen logo vanaf 150 stuks, €8,70 tot €6,30 per stuk | 2026-11-30 (live site) |
 | Campagne | Teamorders zijn het thema van social van januari tot begin februari 2027. Planning: [[2026-11-30 Campagneplan december tot maart]] | 2026-11-30 |
@@ -141,6 +142,7 @@ Bron: besluit van Lars van 25 sep 2026, vastgelegd in [[Performance Grip Socks 2
 
 ## Wijzigingslog
 
+- 2026-12-04 — Teamlink toegevoegd aan sectie Teamorder (nieuw, live op /pages/teamorder; mag in ads en DM's). Akkoord Timo.
 - 2026-12-04 — Teamorder-staffel van 10 naar 5 stappen (5, 10, 15, 25, 50 paar, elke stap €0,50), begin €13,95 en bodem €11,95 gelijk. Kortingscodes TEAM10/15/25 aangepast, TEAM20/30/35/40/45 verlopen. Besluit Timo, live gezet en getest.
 - 2026-11-30 — Nieuwe export *MERK & STRATEGIE* (35 pagina's) in `00_Brand_Core/` gezet en Brand Core gelijkgetrokken: rugby 100+ clubs, trigger en entry point weer open, nieuwe distinctive brand assets, social-accounts per sport als doel 2031, designprincipes. Sportersaantal blijft 3500+ (Canva noemt nog 3000+); teamrollen blijven zoals hierboven.
 - 2026-11-30 — December sale (2+1 gratis, besluit, nog niet live) en sectie Teamorder (live gecontroleerd op /pages/teamorder) toegevoegd.

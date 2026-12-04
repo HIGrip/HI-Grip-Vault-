@@ -19,7 +19,7 @@ deadline: "2026-12-09"
 > Map: [[Waar staat wat]]
 
 ## In het kort
-Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optimaal presteren. Daarna: "weet je zeker dat dit het beste is, kijk ook naar waar het linkt en alles eromheen, wees super kritisch". Timo bevestigde dat de chat-ad en de prijs worden aangepast (bevinding 1).
+Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optimaal presteren. Daarna: "weet je zeker dat dit het beste is, kijk ook naar waar het linkt en alles eromheen, wees super kritisch". Timo bevestigde dat de chat-ad en de prijs worden aangepast (bevinding 1). Besluiten Timo 04-12 op de vragen in v2: vraagtest alleen voetbal; teamlink opgenomen in Feiten (mag in ads en DM's).
 
 **Klaarzetten doe ik niet.** De Ads Agent voert niets uit in Ads Manager; de klaarzet-koppeling (besluit Lars, 03-11) is niet gebouwd. Dit is de inrichting als klikinstructie; Timo zet het in status uit klaar en zet zelf aan.
 
@@ -178,6 +178,17 @@ De chatteksten openen met de groepsapp en niet met een meetbare claim: dat wijkt
 - **Doel Bereik**, met een frequentielimiet van ±2 keer per 7 dagen: ±7 keer in 26 dagen, zoals Lars wil (5 tot 7). Bij Verkeer of Verkoop kun je de frequentie niet begrenzen.
 - **De €200 voor bezoekers van /pages/teamorder uit de v2 kan niet:** dat publiek is nu 9 mensen, en na de vraagtest hooguit enkele honderden. Advies: maak het warme publiek breder en verdeel pas daarna. Denk aan Instagram- en Facebook-betrokkenen van 365 dagen, kijkers van de videoreeks, sitebezoekers van 180 dagen en bezoekers van /pages/teamorder.
 - **Het besluit valt op 21-12**, op basis van bevinding 5.
+
+### 8. Advies op de open vragen (04-12, na reactie Timo)
+- **Fase 1 van het ROAS 3-plan naast de vraagtest.** Ze kunnen naast elkaar draaien. Het zijn aparte campagnes met een eigen landingspagina (3-pack tegen teamorder), een eigen UTM en een andere doelgroep (breed 18 tot 54 tegen voetbal 18 tot 44). Daarmee zijn ze apart te meten; "vertroebelt de meting" in v2 was te zwaar. Advies volgens het plan zelf: 14 dagen, €35 per dag (€490). Start alleen als de poorten van fase 0 groen zijn, vooral de AddToCart-controle van 05-12. Stop uiterlijk 20-12. Start je later, dan wordt de periode korter en gaat het dagbudget niet omhoog. Het plafond moet dan naar ≥ €2.150. Zijn de poorten niet groen, dan draait alleen de vraagtest.
+- **Tijden.** Geen advertentieschema. Dat kan bij Meta alleen met een looptijdbudget, en de data per uur is te dun: 5 van de 6 aankopen tussen 12 en 16 uur is ruis. Vraagtest van 10-12 00:00 tot en met 18-12 23:59, €15 per dag.
+- **Budget van de vraagtest: bovenop de €450.** Lars legde €450 vast voor de herhaling in januari, en de test bepaalt of die €450 überhaupt wordt uitgegeven. Laat de test geen vraag zien, dan bespaar je €450 voor €135. Uit de €450 betaald blijft er voor januari €315 over, ±€12 per dag: te weinig voor 5 tot 7 keer zien. Kosten van de campagne worden dan €685 in plaats van €550. In scenario A ligt quitte dan op ±9 teamorders in plaats van 7. Besluit: Timo of Lars.
+- **Wat Meta optimaliseert en waarop wij beoordelen** zijn twee verschillende dingen:
+  - Meta zoekt mensen die de pagina echt laden (landingspaginaweergave).
+  - Wij beoordelen de vraag in deze volgorde:
+    1. teamlinks gemaakt (GA4);
+    2. betrokken sessies (GA4, 10 seconden of langer, of een actie);
+    3. link-CTR (Meta).
 
 ## Wat niet lukte
 - **Drive:** de Google Drive-koppeling gaf een authenticatiefout. De beelden zijn gelezen via de lokale Drive-synchronisatie.

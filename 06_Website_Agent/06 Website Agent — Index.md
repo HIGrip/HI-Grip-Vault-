@@ -201,6 +201,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Website Structuur & Sitemap]]
 
 ### Technisch
+- [[Sectieformat — standaard instellingen]]
 - [[Shopify App Stack]]
 - [[Sportlanding-systeem (21-9-2026)]]
 - [[Stappenplan — Shopify Apps & Analytics Toegang]]

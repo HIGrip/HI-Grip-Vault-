@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "De twee teamorder-ads horen bij de klik-vraagtest die Lars op 04-12 voor december besloot, niet bij een verkoopcampagne: advies is één verkeerscampagne op landingspaginaweergaven, alleen voetbal (besluit Timo), NL 18 tot 44, alleen Instagram- en Facebook-feed, -stories en Instagram-reels, €12 per dag van uiterlijk 10-12 tot en met 20-12, bovenop de €450, beoordeeld op klikratio en kosten per bezoek met de betrokken sessies in GA4 als echtheidscheck tegen lege klikken. Eerst moet de mobiele teamorderflow één keer volledig getest zijn (9 bezoekers in 90 dagen, nooit een advertentiebezoeker). Een tweede opzet uit de sessie van Lars (zelfde dag) is naast deze gelegd in bevinding 9; Timo en Lars kiezen samen."
-gerelateerd: [2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-11-29-meta-roas-3-plan, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-12-04-teamorder-staffel-kortingsgevoel, 2026-12-04-ads-teamorder-klikvraagtest-opzet]
+gerelateerd: [2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-11-29-meta-roas-3-plan, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-11-16-ads-reverse-engineering-bewezen-elementen, 2026-12-04-teamorder-staffel-kortingsgevoel, 2026-12-04-ads-teamorder-klikvraagtest-opzet, 2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner]
 vervangt: []
 bronbestand: "Drive: HÏ GRIP WORKSPACE/Content - HÏ Grip/Ads/teamorder test (916) vanaf 895.png en teamorder_ad6_team_4x5/9x16 vanaf 895.png"
 deadline: "2026-12-09"

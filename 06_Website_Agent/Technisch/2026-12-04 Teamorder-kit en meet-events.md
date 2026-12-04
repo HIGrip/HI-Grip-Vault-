@@ -7,8 +7,6 @@ status: preview, niet live
 
 # Teamorder-kit en meet-events (4-12-2026)
 
-> Map: [[Home]]
-
 Kaart t_2505673d. Werkthema `206109671751` "Teamorder weergave 04-12-2026" (rol unpublished, gezien met `shopify theme list` op 4-12). Live (`205814956359`) niet aangeraakt. Bestanden in dit thema: `sections/to-04b-kit.liquid`, `assets/to-kit.js`, `assets/to-kit.css`, `assets/to-teamorder.js` (alleen `toTrack`, de event-aanroep in `render` en `track` die doorverwijst), `templates/page.teamorder.json` (sectie `kit` na `samensteller`).
 
 ## Kit
@@ -55,3 +53,5 @@ Object.keys(MAP).forEach(function (ev) {
 - Of de aangepaste pixel de events echt in Meta ziet, is niet getest (hij staat niet geplaatst).
 - Gmail, Outlook en WhatsApp-weergave van de tekst niet getest; echte klembordtest alleen met een gestubde `clipboard.writeText`.
 - Checkout, prijzen en kortingscodes niet aangeraakt. Twee lege testwinkelwagens (teamlink 'Test FC meting') zijn via de Storefront API gemaakt; geen order.
+
+> Map: [[06 Website Agent — Index]]

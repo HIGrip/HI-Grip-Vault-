@@ -9,7 +9,7 @@ categorie: CRO
 status: nieuw
 prioriteit: P1
 samenvatting: "Zonder Paid Social converteert higrip.nl rond 2%, boven het Shopify-gemiddelde van 1,4%; het grote lek is betaald verkeer: van 1.569 advertentieklikken laden er maar 864 de pagina en Meta kost nu €203 per aankoop bij €40 orderwaarde. Daarnaast meet GA4 maar 56% van de Shopify-orders en is circa 20% van het verkeer bot- of buitenlandruis, dus de cijfers in GA4 zelf zijn te negatief."
-gerelateerd: [2026-11-30-funnel-ga4-week-23-29-nov, 2026-11-29-roas-benchmarks-gripsokken, 2026-11-23-funnel-ga4-verkeersbronnen, 2026-11-04-ads-resultaten-verbeteringen, 2026-11-30-weekoverzicht]
+gerelateerd: [2026-11-30-funnel-ga4-week-23-29-nov, 2026-11-29-roas-benchmarks-gripsokken, 2026-11-23-funnel-ga4-verkeersbronnen, 2026-11-04-ads-resultaten-verbeteringen, 2026-11-30-weekoverzicht, 2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner]
 vervangt: []
 bronbestand: ""
 deadline: ""

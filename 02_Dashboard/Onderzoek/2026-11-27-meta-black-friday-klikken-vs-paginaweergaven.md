@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "Van de 27 klikken zijn er 23 linkklikken; dat 20 daarvan geen landing page view geven, is vooral meetverlies: de Instagram-adset gaf 5 linkklikken, Shopify zag 4 sessies uit deze campagne, en Meta telde 0 paginaweergaven. Omdat de campagne optimaliseert op landing page views, stuurt Meta nu op een signaal dat bijna niet binnenkomt; eerst de pixel en toestemming oplossen en UTM's op de Facebook-advertenties zetten."
-gerelateerd: [2026-11-27-meta-campagne-diagnose-rugby-voetbal-product, 2026-11-27-meta-ads-verblijftijd-productpagina, 2026-12-01-meta-rugby-voetbal-na-performance-days]
+gerelateerd: [2026-11-27-meta-campagne-diagnose-rugby-voetbal-product, 2026-11-27-meta-ads-verblijftijd-productpagina, 2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner]
 vervangt: []
 bronbestand: ""
 deadline: ""

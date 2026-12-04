@@ -40,7 +40,7 @@ Nevenvondst: de banner staat maar in 11 landen aan. In Spanje, Ierland, Scandina
 - [ ] P1 · Besluit: landingspaginaweergaven niet meer gebruiken als maat voor aangekomen bezoekers en geen campagne meer laten optimaliseren op landingspaginaweergaven; in Nederland ziet Meta alleen wie Accepteren tikt (circa 55%) en bij optimalisatie op dat signaal schuift het budget naar mensen buiten de toestemmingslanden
 - [ ] P1 · Besluit: de actie "advertenties met de laagste aankomst stoppen" uit 2026-12-02-funnel-90-dagen-tegen-benchmark niet uitvoeren op basis van landingspaginaweergaven; een lage verhouding betekent vooral Nederlandse bezoekers die geen cookies accepteren, en een hoge verhouding vaak bezoekers in het buitenland
 - [ ] P1 · Besluit: de teamorder-campagne (doel Verkeer) laten optimaliseren op linkklikken in plaats van landingspaginaweergaven, en na dag 1 in Shopify de sessies per land naast de linkklikken zetten; GA4 en Shopify met UTM zijn geen onafhankelijke terugvaloptie, ze hangen aan dezelfde cookiekeuze
-- [ ] P1 · Besluit: in Shopify (Instellingen, Klantprivacy, Cookiebanner) de regio's uitbreiden naar de hele EER plus het VK en Zwitserland; nu staat de banner alleen aan in NL, BE, DE, FR, AT, IT, LU, PL, PT, RO en GB, en vuren pixel en GA4 elders in de EU zonder toestemming (AVG-risico)
+- [x] P1 · Besluit: in Shopify (Instellingen, Klantprivacy, Cookiebanner) de regio's uitbreiden naar de hele EER plus het VK en Zwitserland; nu staat de banner alleen aan in NL, BE, DE, FR, AT, IT, LU, PL, PT, RO en GB, en vuren pixel en GA4 elders in de EU zonder toestemming (AVG-risico)
 - [ ] P2 · Audience Network uitzetten in alle advertentiesets: 79 linkklikken gaven 12 landingspaginaweergaven, vooral in de BE-campagne (75 klikken, 11 weergaven)
 - [ ] P2 · Website Agent: een kortere bannertekst in de HÏ Grip-stem voorstellen, met Accepteren en Afwijzen even groot en in zwart/wit in plaats van limoen (huisstijl: geen knop gevuld met accentkleur); effect meten als GA4-aankopen gedeeld door Shopify-orders (nu 57%)
 
@@ -98,6 +98,7 @@ Vanaf 03-12 staan alle campagnes op pauze; deze periode dekt alles wat recent li
 - Niet vereist in onder meer ES, IE, DK, SE, FI, GR, CZ, HU, BG, HR, SI, SK, EE, LV, LT, CY, MT, NO, IS, LI en CH.
 - De AVG en de cookieregels gelden in de hele EER. Bezoekers uit die landen krijgen nu geen banner, en de pixel en GA4 vuren meteen.
 - Uitbreiden verlaagt de meetbare paginaweergaven uit die landen ook. Dat is juist, want dan meet de winkel daar niet meer zonder toestemming.
+- **Update 04-12, 16:40:** Timo heeft de banner voor heel Europa aangezet. `consentPolicy` geeft nu 53 landen met toestemming vereist: de hele EER, het VK, Zwitserland, Noorwegen, IJsland en Liechtenstein, plus onder meer de Balkanlanden, Oekraïne en de microstaten. Gevolg: ook bezoekers uit bijvoorbeeld Spanje en Ierland tellen nu pas na Accepteren. De verhouding tussen paginaweergaven en linkklikken wordt dus nog lager. Dat is geen nieuwe fout.
 
 ### 7. Wat helpt en wat niet
 - **Niet doen:** de banner verbergen, later tonen of standaard op Accepteren zetten. Dat is in strijd met de AVG en de cookieregels. Afwijzen moet even makkelijk blijven als Accepteren.
@@ -107,9 +108,12 @@ Vanaf 03-12 staan alle campagnes op pauze; deze periode dekt alles wat recent li
   - Optimaliseer nooit op paginaweergaven.
   - Verhoog het aandeel dat accepteert op een eerlijke manier: een kortere, duidelijke tekst en een compactere banner (die bedekt nu 410 van 812 px, zie de P3-actie in [[2026-12-01-meta-rugby-voetbal-na-performance-days]]).
   - De Conversions API via Shopify staat al aan. Die levert voor bezoekers zonder toestemming geen extra gegevens op, en dat hoort ook zo.
+- **Correctie 04-12:** de limoen knoppen in de banner zijn geen huisstijlprobleem. Het Canva-document *MERK & STRATEGIE* zegt: primair zwart en wit, maximaal één krachtige accentkleur, en Volt (#CCFF00) is het hoofdaccent. De regel "nooit gevuld met een accentkleur" (CLAUDE.md §4 en [[Design Elementen]]) gaat over de CTA-pill met chevron, niet over de keuzeknoppen van de banner, en staat niet in het Canva-document. Het deel "in zwart/wit in plaats van limoen" van de P2-actie over de bannertekst vervalt. De actietekst blijft staan, zodat het id gelijk blijft. Wat wel telt: Accepteren en Afwijzen even groot en in dezelfde kleur, zoals nu al het geval is.
 
 ## Wat niet lukte
 Een direct bewijs dat Shopify bezoekers zonder keuze niet telt, is er nog niet. Het testbezoek met utm_campaign "cookietest-claude-0412-geen-keuze" (04-12, 16:08, zonder keuze) stond na 30 minuten nog niet in ShopifyQL: de sessiedata was in die tijd niet bijgewerkt (84 sessies vandaag, steeds hetzelfde). Verschijnt het later wel, dan telt Shopify ook bezoekers zonder keuze en klopt bevinding 3 niet helemaal. Er zijn drie testbezoeken gedaan vanuit headless Chrome (16:07 en 16:08); die kunnen in de statistieken van 04-12 staan. Een test op een echte telefoon in de app is niet gedaan. De Meta-koppeling geeft geen paginaweergaven per regio en geen websitelink per advertentie. De Shopify-koppeling van de small-business-plugin vroeg om opnieuw inloggen; de andere Shopify-koppeling werkte wel. Stap B (dashboard-sync) en publicatie van het dashboard zijn overgeslagen: dit account heeft op het dashboard alleen reageerrechten (andere organisatie).
+
+**Update 04-12, 16:40:** de sessiedata is inmiddels bijgewerkt (92 sessies vandaag), en het testbezoek staat er nog steeds niet in. Dat past bij bevinding 3, maar het is geen hard bewijs: Shopify kan headless Chrome ook als bot wegfilteren.
 
 ## Bronnen
 - **Meta, alleen-lezen koppeling** (act_581294088143656): meta_insights per account, campagne en dag 20-11 t/m 03-12, met uitsplitsingen naar apparaat, plaatsing, land en regio, plus unieke linkklikken; meta_activities 27-11 en 28-11; meta_campaigns (status op 04-12).

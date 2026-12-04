@@ -42,7 +42,7 @@ Vraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optim
 - [ ] P1 · Timo: rechten voor betaald gebruik van de avondfoto (Delft) bevestigen of vastleggen: toestemming van club en herkenbare personen (poort Ads Bouwboek) [CHECK]
 - [ ] P1 · Besluit (Timo en Lars samen): welke opzet is leidend voor de vraagtest, deze notitie of [[2026-12-04-ads-teamorder-klikvraagtest-opzet]] (sessie Lars, zelfde dag); advies: samengevoegd volgens bevinding 9
 - [ ] P1 · Website Agent: vóór 9 december de mobiele teamorderflow één keer volledig testen met de advertentie-URL incl. UTM (teamlink maken, delen, lijst, afrekenen met TEAM-code tot de betaalpagina) en in GA4 Realtime controleren dat teamlink_gemaakt de bron meta / paid_social meekrijgt; ook bevestigen dat de cookiebanner in de Instagram- en Facebook-app verschijnt en de Meta-pixel na toestemming PageView stuurt
-- [ ] P2 · Website Agent: teamlink_gemaakt en teamlink_whatsapp ook als Meta-event doorsturen (zelfde klantevents-pixel), zodat Ads Manager per advertentie teamlinks toont
+- [ ] P1 · Website Agent: vóór de start teamlink_gemaakt, teamlink_whatsapp en teamlink_gekopieerd ook als Meta-event doorsturen (zelfde klantevents-pixel, zonder dubbele PageView), en een event voor "naam op de teamlijst gezet" toevoegen; dan toont Ads Manager deelklikken per ad en kan later een retargetingdoelgroep en een optimalisatie op de deelklik
 - [ ] P1 · Besluit: vraagtest 10 t/m 18 december, alleen voetbal (beide ads zijn voetbalbeeld), ±€135, uit de €450 of erbij (open besluit 9 in de v2); rugby alleen mee als Design vóór 9 december een rugbyversie van de foto-ad maakt (dan nog ±€135); zonder rugbyset komt de sportkeuze alleen uit de DM-test
 - [x] P1 · Besluit: fase 1 van het ROAS 3-plan draait niet in december; het plan was een verkenning of ROAS 3 mogelijk is, en kersttijd is geen representatieve testperiode (Timo 04-12)
 - [ ] P2 · Besluit: teamlink ("iedereen kiest zelf zijn maat, één iemand rekent af", live op /pages/teamorder) opnemen in [[Feiten & Actuele Staat]] sectie Teamorder, zodat ads en DM's het mogen gebruiken (Brand Core: akkoord Timo of Lars)
@@ -148,14 +148,14 @@ Verwacht €0,70 tot €1,90 per weergave (accountgemiddelde €0,99): €132 to
 **Timing.** De test loopt naast de DM-test (9 t/m 18-12) en stopt op 20-12, zodat je beide op 21-12 samen beoordeelt, zoals de v2 vraagt. Teams trainen dan nog. Na ±20-12 begint de winterstop (aanname, niet per competitie gecontroleerd): dan meet je teams die niet bij elkaar zijn.
 
 ### 5. Drempels (samengevoegd, beslis vóór de start)
-Lars vroeg de vraag te meten **met klikken**. Dat blijft de beslissing. De lat komt uit de opzet van de sessie van Lars ([[2026-12-04-ads-teamorder-klikvraagtest-opzet]]), nu voor één sport. Daarbovenop komt één echtheidscheck tegen botklikken. Teamlinks tellen alleen beschrijvend.
+Lars vroeg de vraag te meten **met klikken**; Timo legde op 04-12 vast dat veel bezoek zonder één deelklik "geen vraag" is. Beide gelden: klikken en bezoek tonen of de boodschap aanslaat, de deelklik of er vraag is. De lat komt uit de opzet van de sessie van Lars ([[2026-12-04-ads-teamorder-klikvraagtest-opzet]]), nu voor één sport. Daarbovenop komt één echtheidscheck tegen botklikken. Teamlinks tellen alleen beschrijvend.
 
 | Wat | Bron | Go | Twijfel | No-go |
 |---|---|---|---|---|
 | Link-CTR (klikken per 100 vertoningen) | Meta | ≥ 1,5% | 1,0 tot 1,5% | < 1,0% |
 | Kosten per bezoek (landingspaginaweergave) | Meta, gecheckt met GA4-sessies op UTM | ≤ €2,00 | €2,00 tot €3,50 | > €3,50 |
 | Echtheidscheck: betrokken sessies | GA4 (UTM teamorder_vraagtest_dec) | ≥ 50% | 30 tot 50% | < 30% (dan zijn de klikken niet te vertrouwen) |
-| Teamlinks gemaakt | GA4 | alleen tellen, geen lat | | |
+| Teamlink gedeeld (WhatsApp of kopiëren) | GA4, en Meta zodra het event daar binnenkomt | ≥ 3 | 1 tot 2 | **0 bij ≥ 100 landingspaginaweergaven: geen vraag** (criterium Timo 04-12) |
 
 - **Go:** CTR en kosten per bezoek allebei Go, en de echtheidscheck niet No-go. Dan gaat de herhaling in januari door (€450, of €306 tot €318 als de test uit de €450 komt).
 - **Twijfel:** in januari eerst alleen warm publiek, en koud pas in week 3 als de cijfers dat dragen.
@@ -202,6 +202,21 @@ Rond 14 uur kwam via de vault [[2026-12-04-ads-teamorder-klikvraagtest-opzet]] b
 | Beslissing | CTR en kosten per bezoek | Teamlinks eerst | Zijn lat, plus de echtheidscheck in GA4 (bevinding 5) |
 | Uitsluiten | Kopers van de laatste 180 dagen | Geen uitsluiting | Niet uitsluiten: wie HÏ Grip al draagt, is de beste regelaar |
 | UTM | utm_medium=paid, campagne teamorder-vraagtest | paid_social, teamorder_vraagtest_dec | Eén kiezen. Advies: paid_social, want GA4 deelt dat in als Paid Social |
+
+### 10. Marge per teamorder en waarop je stuurt (04-12, cijfers Timo)
+Kostprijs €2,50 per paar, verzending €10 per teamorder (Timo 04-12). Omzet excl. btw. Exclusief betaalkosten en een eventuele post-deal.
+
+| Paar | Marge 2.0 | Marge 1.0 |
+|---|---|---|
+| 5 | €35 | €23 |
+| 10 | €76 | €51 |
+| 15 | €113 | €76 |
+| 25 | €185 | €123 |
+| 50 | €359 | €235 |
+
+- **Maximum per teamorder via ads:** voor een team van 15 is dat de marge, €113 (2.0) of €76 (1.0). Lager is winst. Dit vervangt de scenario's A en B uit de v2 (€84 en €32).
+- **Quitte op €550:** 5 teamorders van 15 paar 2.0, of 8 van 1.0. Met de vraagtest erbij (€685) worden dat er 7 en 9.
+- **Sturen op de deelklik.** Dat is mogelijk zodra het event bij Meta binnenkomt: dan doel Verkoop (of Leads) met het deelevent als conversie. Voor deze test is het af te raden. Meta wil ±50 events per week om te leren, en het eerste deelevent is er nog niet. Met €12 per dag stuurt Meta dan op ruis, en vaak lukt het hem niet eens het budget uit te geven. Daarom nu optimaliseren op landingspaginaweergaven en **beoordelen** op de deelklik. In januari of later wisselen als er ±20 tot 50 deelklikken per week zijn.
 
 ## Wat niet lukte
 - **Drive:** de Google Drive-koppeling gaf een authenticatiefout. De beelden zijn gelezen via de lokale Drive-synchronisatie.

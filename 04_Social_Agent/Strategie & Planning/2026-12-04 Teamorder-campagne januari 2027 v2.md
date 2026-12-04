@@ -33,8 +33,8 @@ Concept v2, verwerkt na de besluiten van Lars en de sparronde (vervangt v1 van 0
 ### Planning
 | Wanneer | Wat | Wie |
 |---|---|---|
-| t/m 11 dec | Open besluiten nemen; 2 of 3 volwassen teams zoeken; DM-tekst en teamlijst klaar | Team HÏ Grip, Social |
-| 7 tot 18 dec | DM-test: ongeveer 100 DM's, rustig opgebouwd | Mens verstuurt |
+| 5 tot 8 dec | Besluiten 2 en 3 nemen (post-deal, wie stuurt DM's); DM-tekst en teamlijst klaar op 8 dec; 2 of 3 volwassen teams zoeken. Kostprijs (besluit 1) volgt van Timo uiterlijk 11 dec, dat raakt de marge en niet de DM-start | Team HÏ Grip, Social |
+| 9 tot 18 dec | DM-test: ongeveer 100 DM's met de bestaande teamlink (live), rustig opgebouwd | Mens verstuurt |
 | 14 tot 20 dec | Filmdag volwassen team; kit als preview op /pages/teamorder (vóór ~20 dec) | Team HÏ Grip, Website |
 | 21 dec | Beoordeling DM-test na 2 weken: antwoord en klik | Social |
 | 21 tot 31 dec | Startset monteren; pixel-events en Conversions API getest (vóór ~28 dec); ads-opzet klaar | Design, Website, Ads |
@@ -61,7 +61,7 @@ Aannames: 15 paar per teamorder à €13,50 (live staffel 15+), post-deal bij de
 
 ### Hoofdlijn en focus
 
-Elke teamorder begint met één bericht in de groepsapp: "Wie doet er mee?". De campagne maakt dat bericht makkelijk om te sturen en "ik!" makkelijk om te zeggen. De motor is de DM aan de regelaar; content maakt HÏ Grip bekend en geloofwaardig; ads herhalen dat bij mensen die al dichtbij staan. Focus voetbal en rugby; tennis en padel kunnen bestellen, maar krijgen geen eigen versie.
+Elke teamorder begint met één bericht in de groepsapp: "Wie doet er mee?". De campagne maakt dat bericht makkelijk om te sturen en "ik!" makkelijk om te zeggen. De motor is de DM aan de regelaar; content maakt HÏ Grip bekend en geloofwaardig; ads herhalen dat bij mensen die al dichtbij staan. Focus voetbal en rugby (keuze uit v1; Feiten noemt ook tennis/padel als kernsport). Tennis en padel kunnen bestellen, maar krijgen geen eigen versie.
 
 Aanbod (Feiten): teamorder vanaf 5 paar op /pages/teamorder, alle paren tellen samen, elke 5 paar extra goedkoper tot 50 paar (2.0: €13,95 bij 5+, €13,50 bij 15+), gratis verzonden binnen 1 werkdag, 30 dagen retour. Dubbel doel: teamorders verkopen én testen of er vraag is.
 
@@ -71,10 +71,10 @@ Aanbod (Feiten): teamorder vanaf 5 paar op /pages/teamorder, alle paren tellen s
 
 ### Stap 1: DM aan teamaccounts (de motor)
 
-- Volume: 400 tot 900 DM's in 6 weken. Het maximum is 2 mensen, elk 15 per werkdag. Per account een dagplafond en rustig opbouwen: veel gelijke berichten achter elkaar ziet Instagram als spam. Een mens verstuurt elke DM zelf.
+- Volume: 400 tot 900 DM's in 6 weken. Het maximum is 2 mensen, elk 15 per werkdag. Per account een dagplafond en rustig opbouwen: veel gelijke berichten achter elkaar ziet Instagram als spam.
 - Teams vinden via tags van clubaccounts, teamnaam en plaats, locatietags en teams die al volgen. In de lijst alleen team- en accountnamen.
-- Altijd persoonlijk maken met iets uit hun eigen post. Maximaal één herinnering na 5 dagen, daarna loslaten. Eigen UTM-link per DM-ronde.
-- Test in december (week 50 en 51): ongeveer 100 DM's. Na 2 weken beoordelen op voorindicatoren: antwoordpercentage en klik op de link. Bij 100 DM's is dat een signaal, geen bewijs.
+- Persoonlijk maken met iets uit hun eigen post; max één herinnering na 5 dagen; eigen UTM-link per DM-ronde. Een mens verstuurt elke DM.
+- Test in december (9 tot 18 dec, week 50 en 51): ongeveer 100 DM's met de teamlink die nu live staat; de kit volgt als preview vóór ~20 dec. Na 2 weken beoordelen op voorindicatoren: antwoordpercentage en klik op de link. Bij 100 DM's is dat een signaal, geen bewijs.
 
 **Voorbeeld-DM voetbal:** "Hé [teamnaam]! Sterke post van jullie laatste wedstrijd. Wij zijn HÏ Grip, drie founders met een gripsokkenmerk dat 3500+ sporters dragen. Na de winterstop starten we met teamorders: vanaf 5 paar, hoe meer paar hoe goedkoper, en gratis verzonden. Zal ik jullie de teamlink sturen? Dan kiest iedereen zelf zijn maat en rekent één iemand af."
 
@@ -85,7 +85,7 @@ Aanbod (Feiten): teamorder vanaf 5 paar op /pages/teamorder, alle paren tellen s
 ### Stap 2: meer content online
 
 - Startset: 1 grappige video ("Iedereen heeft er één in het team"), 1 chatvideo ("Wie doet er mee?"), 2 statics (kleedkamerbord en checklist). Daarna max 1 nieuwe montage per week: Team van de week, een uitpak- of bezorgvideo als een team bestelde, een nieuwe aflevering.
-- Alles wat echt beeld nodig heeft, filmen we in december met een volwassen team, niet op 21 januari. Jeugd alleen met schriftelijke toestemming van de ouders, inclusief gebruik in ads.
+- Alles wat echt beeld nodig heeft, filmen we in december met een volwassen team, niet op 21 januari. Elke herkenbare speler geeft vooraf schriftelijke toestemming (vastgelegd in de vault), ook voor gebruik in ads; bij jeugd de ouders.
 - Pillars (Buffer-tags): video en Team van de week PERFORMANCE / LIFESTYLE / INFLUENCER CONTENT; chatvideo en kit ANNOUNCEMENT CONTENT.
 - Geluid rechtenvrij of gelicenseerd, per post gecheckt. Montage en editstijl: Design Agent.
 
@@ -115,7 +115,7 @@ Doel is frequentie: de warme doelgroep ziet HÏ Grip 5 tot 7 keer, zodat de DM, 
 | Ads | - | - | - | Niet apart geteld: ze moeten antwoord en klik op de DM verhogen |
 | Totaal | 2 | 5 tot 6 | 14 | Bandbreedte 2 tot 14 |
 
-De 8 / 19 / 39 uit v1 vervalt: de sparronde zat er ruim onder en er is geen eigen basis (nul teamorders sinds september, Shopify-telling uit v1). Het DM-rendement is de grootste onzekerheid, daarom de test in december.
+De 8 / 19 / 39 uit v1 vervalt: de sparronde zat er ruim onder en er is geen eigen basis (nul teamorders sinds september, Shopify-telling uit v1). Het DM-rendement is de grootste onzekerheid.
 
 | Teamorders | Omzet excl. btw | Resultaat A | Resultaat B |
 |---|---|---|---|
@@ -123,7 +123,7 @@ De 8 / 19 / 39 uit v1 vervalt: de sparronde zat er ruim onder en er is geen eige
 | 6 | €1.004 | -€5 | -€317 |
 | 14 | €2.343 | +€722 | -€6 |
 
-Sommen: 15 paar à €13,50 = €202,50 incl. btw = €167,36 excl. btw. Scenario A: 167,36 - 60 (kostprijs 15 × €4) - 8 (verzending) - 8,50 (post-deal) = €90,86; quitte 550 / 90,86 = 6,05. Scenario B: 167,36 - 120 (15 × €8) - 8,50 = €38,86; quitte 550 / 38,86 = 14,2. Budget €550: ads €450, QR-kaartjes €50, film €50 (schattingen uit v1). Het teamorder-extra (bidons) valt buiten het budget. Bij het midden (5 tot 6) verdient scenario A zichzelf ongeveer terug en scenario B niet. De campagne is dus ook een vraagtest.
+Sommen: 15 paar à €13,50 = €202,50 incl. btw = €167,36 excl. btw. Scenario A: 167,36 - 60 (kostprijs 15 × €4) - 8 (verzending) - 8,50 (post-deal) = €90,86; quitte 550 / 90,86 = 6,05. Scenario B: 167,36 - 120 (15 × €8) - 8,50 = €38,86; quitte 550 / 38,86 = 14,2. Budget €550: ads €450, QR-kaartjes €50, film €50 (schattingen uit v1). Bij het midden (5 tot 6) verdient scenario A zichzelf ongeveer terug en scenario B niet. De campagne is dus ook een vraagtest.
 
 ### Randvoorwaarden en eigenaren
 
@@ -134,11 +134,11 @@ Sommen: 15 paar à €13,50 = €202,50 incl. btw = €167,36 excl. btw. Scenari
 | Timo | Kostprijs en verzending (scenario A of B); of de teamteller kan met de huidige teamlink | 11 dec |
 | Design Agent | Montage startset (grappig, chat, 2 statics); max 1 nieuwe montage per week daarna | 31 dec; wekelijks |
 | Ads Agent | Opzet in Meta en advertentietekst; start pas als de DM's lopen | Opzet klaar 31 dec |
-| Social Agent | Hoek, script, captions, DM-tekst, beoordeling DM-test | 21 dec |
+| Social Agent | DM-tekst en teamlijst; hoek, script en captions; beoordeling DM-test | 8 dec; 21 dec |
 
 ### Risico's en wat niet gecontroleerd is
 
-- Nog geen bewijs van andere teams: de eerste teamorders persoonlijk bezorgen en (met toestemming) filmen.
+- Nog geen bewijs van andere teams: de eerste teamorders persoonlijk bezorgen en filmen (met schriftelijke toestemming).
 - Niet gecontroleerd: Meta-cijfers van november en de tellingen (nul teamorders, kosten van kaartjes en film) komen uit v1 en staan niet in Feiten. De grootte van de warme doelgroep, de dagplafonds van Instagram en de interlandwedstrijden zijn niet nagezocht.
 - Niets is verstuurd, geplaatst of ingepland.
 

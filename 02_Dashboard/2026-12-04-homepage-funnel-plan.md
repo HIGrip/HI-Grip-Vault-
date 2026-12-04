@@ -182,3 +182,15 @@ Niet getest: echte video's (nog niet aangeleverd), betalen en checkout, Lighthou
 - [ ] P1 · hp-02 toont nog de x2-dealprijzen (€7,48 / €8,98, doorgestreept €14,95 / €17,95), terwijl de deal op 30-11 is afgelopen. Dit is een prijsinstelling en is daarom niet aangepast; Lars beslist.
 - [ ] P2 · Video's aanleveren voor de hero (telefoon/laptop), over ons en de zes Instagram-kaarten. De velden staan klaar in de editor.
 - [ ] P3 · De alt-tekst van de Trustpilot-sterren in het thema zegt "4.5"; het feitenbestand zegt 4,6.
+
+Ronde 3 (4-12, feedback Lars: "niet mooi genoeg", sectie 3 klopt niet, atleten en sportersfoto's ontbreken):
+- Sectie 4 is opnieuw opgebouwd als fotomuur in homepagestijl (hp-04). Daarin staan:
+  - de atleten Mike Hansen en Vikas Meijer met portret en hun PDP-quote;
+  - vier actiefoto's uit Shopify (tennis, padel, rugby, voetbal) met een link naar de sportpagina;
+  - de zes reviews als losse kaarten.
+- Op laptop is de muur een bento van vier kolommen, op telefoon een veegmuur van twee rijen.
+- Daaronder staat de bewijsband "95% meer grip dan met een gewone sok", met bronnen.
+- Lars koos de atleten nu zelf. Dat vervangt het eerdere besluit "geen atletenblok"; beide staan al live op de PDP.
+- Sectie 3 (bewijsbalk): de code is gelijk aan live, alleen groter en met meer ruimte (item 22/34 px).
+- Theme commit `fff087b`.
+- Geen actiefoto staat naast een review, zodat een foto nooit als de reviewer leest.

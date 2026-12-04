@@ -31,13 +31,14 @@ Het probleem zit niet in de hoogte van de korting (bij 16 paar 2.0 is dat al €
 
 ## Acties
 - [x] P1 · Besluit: teamstaffel naar 5 stappen van €0,50 (5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; 1.0 €10,95 tot €8,95)
-- [ ] P1 · Samensteller in het werkthema: per staffelstap de korting in % tonen, €17,95 doorgestreept per winkelwagenregel en "Teamkorting" met % en bedrag groot bij het totaal
+- [x] P1 · Samensteller in het werkthema: per staffelstap de korting in % tonen, €17,95 doorgestreept per winkelwagenregel en "Teamkorting" met % en bedrag groot bij het totaal
 - [ ] P1 · Hero-tekst /pages/teamorder: "Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden."
 - [ ] P2 · Nudge in de winkelwagen naar % op de hele order: "+5 paar en je krijgt 27% korting op alle 15 paar"
 - [ ] P2 · Deeltekst van de teamlink: prijs per paar met "normaal €17,95" erbij
 - [x] P2 · Na het besluit: kortingscodes TEAM10, TEAM15 en TEAM25 aanpassen en TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 uitzetten (Shopify admin, door een mens)
 - [ ] P2 · Controleren hoe de december-actie 2+1 en de teamstaffel samengaan in de winkelwagen (2+1 is €11,97 per paar 2.0)
 - [ ] P3 · B2B-prijs van de 1.0 opzoeken en vastleggen; de 1.0-bodem (€8,95, €7,40 excl. btw) moet erboven blijven
+- [ ] P1 · Werkthema "Teamorder weergave 04-12-2026" (`206109671751`) live zetten na akkoord; daarmee gaan ook hero, nudge en deeltekst live
 
 ## Bevindingen
 
@@ -115,6 +116,17 @@ Vergelijk alleen met de eigen losse prijs €17,95 (2.0) en €14,95 (1.0). De a
 - **Kortingscodes:** TEAM10 €4,50, TEAM15 €5,00, TEAM25 €5,50 (titels mee aangepast). TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 verlopen (einddatum 4-12-2026 09:37 UTC, niet verwijderd). TEAM5 en TEAM50 ongewijzigd.
 - **Getest op higrip.nl:** de staffelbalk toont Los €17,95 · 5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; de staffeltabel toont 5 regels voor 2.0 en 1.0. 10 paar: €134,50, korting €45,00. 15 paar via Afrekenen: checkout met TEAM15, korting €75,00, totaal €194,25. 25 paar (20 × 2.0 en 5 × 1.0): TEAM25, 2.0 €12,45 en 1.0 €9,45, korting €137,50. Testwinkelwagen daarna geleegd, niets besteld.
 - **Werkthema's:** "Teamlink test 01-12-2026" en "Snelheid 3-pack test 03-12-2026" kregen hetzelfde template, zodat publiceren ervan de oude staffel niet terugzet. Vijf oudere thema's (Live website 04-11 en 23-11, Kopie van 23-11, BLACK FRIDAY werkthema, SEO-audit fixes 30-11) hebben nog de oude staffel met de verlopen codes: niet publiceren zonder het template mee te nemen.
+
+### 8. Weergave gebouwd in werkthema `206109671751` (4-12-2026, niet live)
+Kopie van het live thema van 4-12 09:45 UTC, dus met de nieuwe staffel. Punt 1 tot en met 7 uit bevinding 4 zijn gebouwd; alle percentages zijn naar beneden afgerond en rekenen tegen de eigen losse prijs (€17,95 en €14,95), nooit tegen €19,95.
+- **Staffelbalk:** onder elke stap de korting van de 2.0: −22% · −25% · −27% · −30% · −33%. De huidige stap kleurt volt (op de donkere balk).
+- **Winkelwagenregel:** "10 × ~~€17,95~~ €13,45"; onder 5 paar geen doorgestreepte prijs.
+- **Totaal:** "Normaal ~~€179,50~~", daaronder "Teamkorting" met een zwarte pill met volt "−25%" en "−€45,00", dan het totaal. De regel Normaal verschijnt pas vanaf 5 paar. Label "Normaal" is een nieuwe instelling in de sectie.
+- **Nudge:** "Nog 5 paar tot 22% teamkorting." en "+5 paar en je krijgt 27% korting op alle 15 paar." Het % rekent over de eigen mix, dus met alleen 1.0 staat er 26%.
+- **Hero:** "Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden." Het getal staat vast in de tekst; past de staffel, pas dan de hero aan.
+- **Teamlink-deeltekst:** "Hoe meer paar hoe goedkoper, tot 33% korting (2.0 voor €11,95 per paar, normaal €17,95)". Deze bedragen rekent de code uit de staffel uit (tokens [max], [laag], [los]), dus ze lopen mee met prijswijzigingen.
+- **Staffeltabel:** per prijs het % erachter, voor 2.0 en 1.0 apart (1.0 −26% tot −40%).
+- **Getest in de preview, desktop en mobiel:** 10 × 2.0 → €134,50, −25%, −€45,00. 12 × 2.0 + 3 × 1.0 → €185,25, −28%, −€75,00; nudge "+10 paar en je krijgt 31% korting op alle 25 paar". 10 × 2.0 + 40 × 1.0 → €477,50, −38%, −€300,00, nudge "Meer dan 50 paar?". 3 × 1.0 → geen korting, nudge 26%. Geen fouten in de console. De deeltekst is uitgerekend, niet via een echte teamlink verstuurd. Afrekenen en kortingscodes zijn niet aangeraakt.
 
 ## Bronnen
 - Live `/pages/teamorder`, samensteller en staffelconfiguratie gelezen op 4-12-2026 (codes TEAM5 tot TEAM50, korting €4,00 tot €6,00 per paar)

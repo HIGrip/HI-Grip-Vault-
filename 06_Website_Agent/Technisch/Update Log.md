@@ -14,6 +14,19 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-04 — Teamorder-weergave: korting in % en losse prijs als anker (WERKTHEMA)
+
+Opdracht Timo, onderbouwing in [[2026-12-04-teamorder-staffel-kortingsgevoel]] (bevinding 4 en 8).
+
+Werkthema `206109671751` "Teamorder weergave 04-12-2026" (kopie van live van 4-12 09:45 UTC), via Shopify MCP `theme_bash` + `theme_commit`, commit `e90dd5ca`:
+- `assets/to-teamorder.js`: hulpfuncties `toPct`, `toTop`, `toPctAt`, `toWa` na `unit()`. Staffelbalk krijgt een rij `.to-tlx__p` met het % van de duurste sok; winkelwagenregel toont de losse prijs in `<s>`; totaal vult `tnorm` (Normaal) en zet in `save` een pill `.to-pct` met het %; nudge-teksten krijgen `[k]` (%) en `[a]` (aantal paar van de volgende stap); staffeltabel krijgt `.to-pc` met het % per sok; deeltekst vervangt `[max]`, `[laag]` en `[los]`.
+- `sections/to-03-samensteller.liquid`: in `.to-tot` een verborgen regel `tnorml`/`tnorm` vóór de korting, `dt.to-sv` voor het kortingslabel; nieuwe instelling `l_list` ("Normaal"); standaard `l_save` nu "Teamkorting"; standaard WhatsApp-tekst met `[max]`, `[laag]`, `[los]`.
+- `assets/to-teamorder.css`: blok "teamorder weergave 04-12-2026" achteraan (5 rijen in de balk, pill zwart met volt via `--to-nd-bg`/`--to-nd-ac`).
+- `templates/page.teamorder.json`: hero `sub` "Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.", `l_save` "Teamkorting", `n_start` "Nog [n] paar tot [k] teamkorting.", `n_next` "+[n] paar en je krijgt [k] korting op alle [a] paar."
+- Getest in de preview (desktop en mobiel) bij 3, 10, 15 en 50 paar, 2.0 en 1.0 gemengd; geen consolefouten. Afrekenen en kortingscodes ongewijzigd.
+
+Nog niet live. Live zetten kan door dit werkthema te publiceren (het bevat alles van live op 4-12 09:45 UTC) of door de vier bestanden in het live thema te zetten.
+
 ## 2026-12-04 — Teamorder-staffel naar 5 stappen van €0,50 (LIVE)
 
 Besluit Timo, onderbouwing in [[2026-12-04-teamorder-staffel-kortingsgevoel]].

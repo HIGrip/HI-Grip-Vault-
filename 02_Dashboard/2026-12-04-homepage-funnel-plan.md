@@ -206,3 +206,4 @@ Ronde 4 (4-12, feedback Lars: social proof "veel te onoverzichtelijk", atleten e
 - Fout gevonden en hersteld: het koopblok in het slot werd niet gestart. Daardoor ging het 3-pack voor €53,85 in de winkelwagen, zonder bundel. Na de fix klopt het: 2.0 zwart 39-42, 3 stuks, €44,95, bundel QUUW/nSrL, en de cart-drawer opent. De winkelwagen is weer leeg.
 - Controle: theme check zonder nieuwe fouten, geen horizontale overloop op 375 en 1280, en live (205814956359) ongewijzigd.
 - Theme commit `a76e29a`.
+- Bijwerking: er komen nog 2 atleten bij (besluit Lars). Bij 3 of 4 atleten staan de kaarten op laptop staand naast elkaar (portret 4:5, daaronder quote, naam en positie). Een quote is optioneel. De quotetegels zijn op laptop 4:3 met grotere tekst. Theme commit `f41e108`.

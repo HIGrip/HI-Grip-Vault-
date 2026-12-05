@@ -1,5 +1,5 @@
 {
- "laatste_run": "2026-12-04T04:03:11+01:00",
+ "laatste_run": "2026-12-05T04:03:05+01:00",
  "resultaten": {
   "2026-09-03-analytics-kpi-meetgat#872bb605": {
    "bewijs": "kpi.json-weken bevatten nog alleen GA4/GSC-velden (gsc_* en de GA4-gebaseerde velden), geen apart Shopify-omzetveld; shopify.json blijft het losse bestand, ongewijzigd",
@@ -3027,9 +3027,9 @@
    "uitkomst": "handmatig"
   },
   "2026-10-30-e-mailpopup-wat-converteert-het-best#337d9d57": {
-   "bewijs": "niet te controleren zonder JavaScript-rendering van de popup; app-eigen instelling niet via de connector te lezen",
-   "controle": "Popupknop EcomSend merkconform (pill/chevron, wit op zwart) gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren zonder JavaScript-rendering; app-eigen instelling niet via de connector te lezen",
+   "controle": "EcomSend-popupknop merkconform",
+   "gecontroleerd": "2026-12-05",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -3091,10 +3091,10 @@
    "uitkomst": "gedaan"
   },
   "2026-10-30-snelheid-code-audit-homepage#0d3f9d8c": {
-   "bewijs": "sections/footer-group.json gebruikt in dit blok nog 'mailto:info@higrip.nl', niet 'tel:'",
-   "controle": "Footer-telefoonlink (text_TxDeYL) gecontroleerd op mailto: vs tel:",
-   "gecontroleerd": "2026-12-04",
-   "methode": "shopify",
+   "bewijs": "homepage-footer toont nog 2x href=\"mailto:info@higrip.nl\", geen tel:-link",
+   "controle": "telefoonlink footer mailto: naar tel:",
+   "gecontroleerd": "2026-12-05",
+   "methode": "site",
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#1d514f7d": {
@@ -3121,30 +3121,30 @@
    "uitkomst": "handmatig"
   },
   "2026-10-30-snelheid-code-audit-homepage#32cf7103": {
-   "bewijs": "niet opnieuw gemeten deze run; geen bewijs van verkleining aangetroffen",
-   "controle": "Mobiele merkvideo-bestandsgrootte gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: video-bestandsgrootte niet opnieuw gemeten deze run (tijdsbudget)",
+   "controle": "bestandsgrootte mobiele merkvideo",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#5000cc68": {
-   "bewijs": "assets/build.py bestaat niet (NOT_FOUND); hp-home.css is nog één monolithisch bestand, geen aparte sectie-CSS",
-   "controle": "Live thema gecontroleerd op build.py en gesplitste hp-home.css",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "build.py bestaat nog niet (NOT_FOUND) in het live-thema",
+   "controle": "build.py voor hp-home.css splitsen",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#64c67434": {
-   "bewijs": "hp-02 nog op 50vw/50vw (niet 38vw), hp-10 nog op 30vw/92vw (niet 46vw); hp-09 is herbouwd zonder <img>/sizes-attribuut (CSS-logoblokken), dus niet meer op de oorspronkelijke manier te corrigeren",
-   "controle": "hp-02/hp-09/hp-10 gecontroleerd op gecorrigeerde sizes-waarden",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "hp-02 nog 50vw (niet 38vw), hp-10 nog 30vw/92vw (niet 46vw), hp-09 is herbouwd zonder sizes-attribuut (CSS-logoblokken)",
+   "controle": "sizes-attribuut hp-09/hp-10/hp-02",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-10-30-snelheid-code-audit-homepage#66ac6df4": {
-   "bewijs": "hpLightbox komt nog 4x voor in hp-home.js; hp-urltest.webp staat nog als los asset-bestand in het live thema (0x gebruikt in hp-home.js zelf, dus dood bestand); chat-drawer-render 0x (al weg)",
-   "controle": "hp-home.js gecontroleerd op dode code (hpLightbox, hp-urltest.webp, chat-drawer-render)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "hpLightbox nog 4x, hp-urltest.webp bestaat nog als asset; chat-drawer-render 0x (al verwijderd)",
+   "controle": "dode code (chat-drawer-render/hpLightbox/hp-urltest) in hp-home.js",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3195,9 +3195,9 @@
    "uitkomst": "gedaan"
   },
   "2026-10-30-snelheid-code-audit-homepage#9955ab84": {
-   "bewijs": "geen dedicated PSI-vergelijking met de nulmeting (76/60) aangetroffen; alleen lopende web_performance-veldcijfers beschikbaar",
-   "controle": "PSI mobiel/desktop na livegang opnieuw gedraaid en vergeleken met nulmeting",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: PSI/run-analytics-query-tool niet beschikbaar in deze sessie",
+   "controle": "PSI mobiel/desktop na livegang vs. nulmeting",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3367,16 +3367,16 @@
    "uitkomst": "handmatig"
   },
   "2026-11-02-video-edit-en-stijl-onderzoek#dc4aa633": {
-   "bewijs": "geen 'hook-eerst' aangetroffen in de Social Agent-documentatie",
-   "controle": "Stijlgids gecontroleerd op regel 'hook-eerst'",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "'hook-eerst' niet aangetroffen in 04_Social_Agent/",
+   "controle": "regel 'hook-eerst' in stijlgids",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-11-02-video-edit-en-stijl-onderzoek#e04d3741": {
-   "bewijs": "geen 'match-cut' aangetroffen in de Social Agent-documentatie",
-   "controle": "Stijlgids gecontroleerd op match-cut-uitzondering",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "'match-cut' niet aangetroffen in 04_Social_Agent/",
+   "controle": "'match-cut' als uitzondering in stijlgids",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -3432,16 +3432,16 @@
    "uitkomst": "gedaan"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#6b972637": {
-   "bewijs": "assets/hi-site.css bestaat nog niet (NOT_FOUND); de 3 losse CSS-bestanden staan nog naast elkaar",
-   "controle": "Live thema gecontroleerd op hi-site.css (samenvoeging van hi-sale-price/hi-headings/hi-app-fixes.css)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "assets/hi-site.css bestaat nog niet (NOT_FOUND), de 3 losse bestanden staan er nog los naast elkaar",
+   "controle": "hi-sale-price.css/hi-headings.css/hi-app-fixes.css samenvoegen tot hi-site.css",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-11-03-snelheid-nulmeting-alle-paginas#9ceb0075": {
-   "bewijs": "veld-FCP/LCP opgehaald (928/1156ms, 28d p75) maar geen dedicated doorlichting als apart document aangetroffen",
-   "controle": "Productpagina 2.0 apart doorgelicht op FCP/LCP",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: PSI/web_performance-tool niet beschikbaar in deze sessie",
+   "controle": "FCP/LCP productpagina 2.0 (lab)",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3521,9 +3521,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-03-snelheid-werkthema-02#aacd5803": {
-   "bewijs": "huidige 28d-cijfers opgehaald (product LCP 1156ms/INP 128ms), maar geen dedicated voor/na-vergelijking als deliverable aangetroffen",
-   "controle": "Velddata (LCP/INP) 30 dagen voor/na livegang vergeleken",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: run-analytics-query-tool niet beschikbaar in deze sessie",
+   "controle": "velddata voor/na livegang (web_performance)",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -3620,16 +3620,16 @@
    "uitkomst": "gedaan"
   },
   "2026-11-04-snelheid-vergelijking-andere-webshops#8ba73351": {
-   "bewijs": "geen vastgelegde doelstelling in deze vorm aangetroffen in de Website Agent-documentatie",
-   "controle": "Werkthema-notitie gecontroleerd op vastgelegde snelheidsdoelen (PSI 80+, TBT<300ms, LCP<2,5s)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "geen vastgelegde doelstelling in deze vorm aangetroffen in 06_Website_Agent/",
+   "controle": "PageSpeed-doelstelling (80+, TBT<300ms, LCP<2,5s) vastgelegd",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-11-04-snelheid-vergelijking-andere-webshops#8eb09d9b": {
-   "bewijs": "geen verwijzing naar upfront.nl aangetroffen in de Website Agent-documentatie",
-   "controle": "Werkthema-notitie gecontroleerd op Upfront (upfront.nl) als referentie",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "geen verwijzing naar upfront.nl aangetroffen in 06_Website_Agent/",
+   "controle": "upfront.nl als referentie in Website Agent-documentatie",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -3697,9 +3697,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-05-meta-opbouw-getoetst-start-6-november#fa630e90": {
-   "bewijs": "geen formeel claimregister-oordeel over deze specifieke claim aangetroffen in Brand Core; niet als getoetst te bevestigen",
-   "controle": "'Geen blaren'-claim op productpagina 2.0 getoetst aan claimregels",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "Brand Core noemt 'geen blaren' alleen als algemene voordeel-taal, geen formeel claimregister-oordeel over deze specifieke claim vóór betaald verkeer",
+   "controle": "'Geen blaren'-claim formeel getoetst aan claimregels",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -3925,9 +3925,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-05-winkelwagen-section-store-weer-actief#7deeb4bb": {
-   "bewijs": "niet te controleren zonder JavaScript-rendering (bekende beperking); geen aparte theme-instelling hiervoor aangetroffen",
-   "controle": "Cookiebanner-knoppen (Accepteren/Afwijzen) op kleurvulling",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren zonder JavaScript-rendering (bekende beperking); geen theme-instelling hiervoor aangetroffen",
+   "controle": "kleurvulling cookiebanner-knoppen",
+   "gecontroleerd": "2026-12-05",
    "methode": "geen",
    "uitkomst": "open"
   },
@@ -4159,16 +4159,16 @@
    "uitkomst": "gedaan"
   },
   "2026-11-09-ads-live-check-website#ec609e8b": {
-   "bewijs": "2.0-zwart: -7/-30/-37, 2.0-wit: -10/-20/-33 (nog negatief); 1.0 positief (95/61). Oorzaak van de negatieve voorraad niet verklaard",
-   "controle": "Voorraad 2.0 en 1.0 gecontroleerd via Shopify Admin (GraphQL)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "voorraad nog negatief en verder gezakt: zwart -7/-30/-37, wit -10/-20/-33 (was -6/-27/-37 en -10/-18/-35 op 4-12); geen verklaring vastgelegd",
+   "controle": "negatieve 2.0-voorraad live nakijken en verklaren",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-11-09-ads-plan-voetbal-rugby-psychologie#03f1fb1e": {
-   "bewijs": "/pages/gripsokken-voor-rugby bevat deze claims nog ongewijzigd ('Geen doorglijden' 1x, 'Je voet staat vast' 1x, 'Minder schuiven' 2x), niet omgezet naar vergelijkende/onderzoeksformulering",
-   "controle": "Rugbylanding gecontroleerd op absolute claims 'Geen doorglijden'/'Je voet staat vast'",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "/pages/gripsokken-voor-rugby bevat nog 'Geen doorglijden', 'Je voet staat vast', 'zet scherper af', 'Minder schuiven' en '19,95'",
+   "controle": "absolute claims en doorgestreepte prijs op rugbylanding",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -4664,9 +4664,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-09-search-console-handmatig#c24ec193": {
-   "bewijs": "niet te controleren: Search Console-script geweigerd",
-   "controle": "Homepage-positieval blijven volgen",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+   "controle": "homepage-positie blijven volgen",
+   "gecontroleerd": "2026-12-05",
    "methode": "gsc",
    "uitkomst": "open"
   },
@@ -5235,9 +5235,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-16-horizon-4-5-update-check#417115ae": {
-   "bewijs": "huidige 28-daagse collectie-LCP p75 is 753 ms; geen dedicated 5-voudige meting na livegang aangetroffen, dus niet als afgerond te bevestigen",
-   "controle": "Snelheid collectiepagina na livegang opnieuw gemeten (web_performance)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: run-analytics-query/PSI-tool niet beschikbaar in deze sessie",
+   "controle": "collectiepagina-snelheid na livegang (5 PSI-runs)",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -5618,9 +5618,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-24-lessen-uit-claude-code-export#6e7b934b": {
-   "bewijs": "skill-bestand niet gevonden onder deze naam in de repo-structuur die via Bash/Grep doorzocht is; geen bewijs van inkorting",
-   "controle": "higrip-vault-skill gecontroleerd op inkorting",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "skill-bestand niet gevonden onder deze naam in de repo-structuur",
+   "controle": "higrip-vault-skill inkorten",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6027,9 +6027,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-funnel-ga4-week-23-29-nov#54d7182e": {
-   "bewijs": "geen vermelding van 'sourceName'/'shopify_draft_order'-uitsluiting in de routineprompts aangetroffen",
-   "controle": "Routinedocumentatie gecontroleerd op omzet/kanaal-uitsluiting via Shopify i.p.v. GA4",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "geen vermelding van 'sourceName'/'shopify_draft_order'-uitsluiting aangetroffen in 02_Dashboard/Routines/",
+   "controle": "sourceName shopify_draft_order uitsluiten in routineprompts",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6048,9 +6048,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-funnel-ga4-week-23-29-nov#b48f9d84": {
-   "bewijs": "hi-pdp-buy.liquid toont pack-selector met per-paar-prijs en koopknop in de eerste sectie (bestaand), maar geen nieuwe toetsing/wijziging deze periode aangetroffen",
-   "controle": "Productpagina 2.0 gecontroleerd op x2-aanbod, prijs per paar en knop boven de vouw",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "hi-pdp.js toont pack-selector met per-paar-prijs en koopknop in de eerste sectie (bestaand), geen nieuwe toetsing/wijziging deze periode aangetroffen",
+   "controle": "x2-aanbod/prijs-per-paar/knop boven de vouw op productpagina en ad-landingspagina's",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -6127,9 +6127,9 @@
    "uitkomst": "dubbel"
   },
   "2026-11-30-seo-geo-sitemap-audit#0d67c6e6": {
-   "bewijs": "geen wijziging aangetroffen t.o.v. eerdere metingen; niet apart bevestigd deze run",
-   "controle": "Hero-secties gecontroleerd op vaste minimale hoogte (.pdh__copy CLS-fix)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": ".pdh__copy niet aangetroffen in hp-home.css; geen wijziging t.o.v. eerdere metingen",
+   "controle": "vaste minimale hoogte voor .pdh__copy (CLS-fix)",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -6141,16 +6141,16 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-seo-geo-sitemap-audit#52c6de73": {
-   "bewijs": "llms.txt bevat alleen generieke Shopify Shop-skill/UCP-tekst, geen eigen feitelijke merkpagina",
-   "controle": "/llms.txt gecontroleerd op een eigen citeerbare merkpagina",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: llms.txt gaf vandaag Cloudflare-403 (Verifying your connection)",
+   "controle": "feitelijke AI-citeerbare merkpagina en llms.txt",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-11-30-seo-geo-sitemap-audit#87e915f6": {
-   "bewijs": "/en/blogs/hi-grip/welke-maat-gripsokken en /en/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen tonen nog volledig Nederlandse titel/meta/inhoud; /en/pages/early-access-bedankt geeft nu HTTP 404",
-   "controle": "EN-blogpagina's en /en/early-access-bedankt gecontroleerd op Engelse vertaling",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "/en/blogs/hi-grip/welke-maat-gripsokken heeft lang=\"en\" maar titel is nog Nederlands ('Welke maat gripsokken heb ik nodig?...')",
+   "controle": "EN-vertaling van NL-titels op /en/blogs/hi-grip/*",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -6162,9 +6162,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-seo-geo-sitemap-audit#e0037be5": {
-   "bewijs": "hi-pdp-buy.liquid laadt de 2.0-foto's nog via 'asset_url' (statische thema-assets), niet via image_url/srcset vanuit Shopify Bestanden",
-   "controle": "Productfoto's 2.0-productpagina gecontroleerd op image_url/srcset i.p.v. theme-assets",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "hi-pdp-*.webp/jpg staan nog als theme-assets (assets/), niet verplaatst naar Bestanden",
+   "controle": "2.0-productfoto's van thema-assets naar Shopify Bestanden",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -6199,9 +6199,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-seo-url-wissel-1-0-naar-2-0#4fdcfe64": {
-   "bewijs": "het bestand bestaat nog in het live thema met de fallback aggregateRating (ratingValue 4.5/reviewCount 7), niet verwijderd",
-   "controle": "snippets/product-schema.liquid gecontroleerd op verwijdering van de standaard-aggregateRating",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "bestand bestaat nog in het live-thema met aggregateRating 4,5/7-fallback",
+   "controle": "ongebruikt snippets/product-schema.liquid met aggregateRating-fallback verwijderen",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -6243,9 +6243,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-30-vault-review-opruimronde#0cfacbe7": {
-   "bewijs": "bestand heeft nog een losse 'Toegevoegd 2026-12-02'-regel boven op de stapel in plaats van één schone tabel met historie naar _archief (ongewijzigd t.o.v. de conclusie van 3-12)",
-   "controle": "Technische Procedures.md gecontroleerd op opschoning naar tabel + archief",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "bestand heeft nog meerdere losse 'Toegevoegd 2026-12-0X'-regels boven op de stapel in plaats van één schone tabel met historie naar _archief",
+   "controle": "Technische Procedures opschonen naar één tabel + archief",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6264,9 +6264,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-vault-review-opruimronde#1e125605": {
-   "bewijs": "PROCEDURE.md verwijst nog naar '01_Agent_Infrastructuur\\Routines\\' terwijl de routines feitelijk in 02_Dashboard/Routines/ staan — nog niet gelijkgetrokken",
-   "controle": "PROCEDURE.md gecontroleerd op het routinepad",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "PROCEDURE.md verwijst nog op meerdere plekken naar '01_Agent_Infrastructuur\\Routines\\' terwijl de routines feitelijk in 02_Dashboard/Routines/ staan",
+   "controle": "routinepaden gelijktrekken in PROCEDURE.md/README/Actiecontrole.md",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6299,9 +6299,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-vault-review-opruimronde#403b72c3": {
-   "bewijs": "niet opnieuw volledig doorzocht; geen bewijs van herstel aangetroffen",
-   "controle": "Kapotte wikilinks gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "[[Agents Partnership Agent]] en vergelijkbare verwijzingen nog aangetroffen in meerdere notities, niet herstreld",
+   "controle": "kapotte wikilinks herstellen",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6320,9 +6320,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-vault-review-opruimronde#4ce96e31": {
-   "bewijs": "beide notities bevatten nog tientallen organisatie- en persoonsgebonden e-mailadressen (o.a. a.salomon@rcb.nl), niet teruggebracht tot alleen organisatienamen en totalen",
-   "controle": "Contactgegevens van derden gecontroleerd in de twee 'Voorbeelden Gevonden Organisaties'-notities",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "beide 'Voorbeelden Gevonden Organisaties'-notities bevatten nog persoonsgebonden adressen zoals a.salomon@rcb.nl, penningmeester@, president@ naast organisatie-adressen",
+   "controle": "persoonsgebonden e-mailadressen uit B2B/Events-notities en Kwaliteit Overzicht halen",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6348,9 +6348,9 @@
    "uitkomst": "open"
   },
   "2026-11-30-vault-review-opruimronde#b019e729": {
-   "bewijs": "'2.000+'/'3000+' komen nog letterlijk voor in Testimonials & Social Proof.md, Copy Bank.md, Caption Gids per Platform.md e.a., nog niet vervangen door een verwijzing naar Feiten",
-   "controle": "Klantenaantal-literals gecontroleerd in Social Agent-copybestanden",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "'2.000+'/'3000+' komen nog letterlijk voor in Testimonials & Social Proof.md, Copy Bank.md, Caption Gids per Platform.md e.a.",
+   "controle": "klantenaantal 2.000+/3000+ vervangen door verwijzing naar Feiten",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6384,9 +6384,9 @@
    "uitkomst": "gedaan"
   },
   "2026-11-30-vault-review-opruimronde#cd93bd09": {
-   "bewijs": "de orphan-check sluit alleen notities uit die starten met '02_Dashboard/2' (root-inbox), niet de themamappen (Weekoverzichten/, SEO/, enz.); er wordt alleen het aantal wezen geprint, geen lijst met namen",
-   "controle": "vault_nav.py gecontroleerd op wezen-uitsluiting voor themamappen en wezenlijst",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "orphan-check in vault_nav.py sluit alleen notities uit die starten met '02_Dashboard/2' (root-inbox), niet de themamappen",
+   "controle": "vault_nav.py orphan-check sluit themamappen uit",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6398,9 +6398,9 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-vault-review-opruimronde#d8f5db50": {
-   "bewijs": "geen 'opschonen'-functie voor deze twee bestanden aangetroffen in acties.py",
-   "controle": "acties.py gecontroleerd op een opschoon-commando voor CONTROLE.json/UITVOERBAAR.json",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "acties.py heeft alleen opruimen_backlog (backlogpunten), geen opschoonfunctie voor deze twee bestanden",
+   "controle": "opschoonfunctie voor CONTROLE.json/UITVOERBAAR.json in acties.py",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6412,16 +6412,16 @@
    "uitkomst": "handmatig"
   },
   "2026-11-30-vault-review-opruimronde#f9cd1966": {
-   "bewijs": "niet opnieuw volledig doorzocht deze run; geen bewijs van opschoning aangetroffen, blijft open",
-   "controle": "Computerpaden in 38 notities gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "nog meerdere notities met C:\\Users-paden aangetroffen in 02_Dashboard (o.a. 2026-12-02-vault-review-onderhoudsbeurt.md, 2026-12-04-homepage-funnel-plan.md)",
+   "controle": "computerpaden weghalen uit de 38 notities",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-11-30-vault-review-opruimronde#fa0bbef8": {
-   "bewijs": "het actieve bestand 07_Design_Agent/Ads-Workflow/Leerregels-Ads-Design.md (bijgewerkt 16-11) heeft geen vervangen-markering, naast een apart gearchiveerd exemplaar",
-   "controle": "Leerregels-Ads-Design.md gecontroleerd op markering 'vervangen door Design DNA'",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "geen 'vervangen door'/'Design DNA'-verwijzing aangetroffen in Leerregels-Ads-Design.md",
+   "controle": "Leerregels-Ads-Design markeren als vervangen door Design DNA",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6517,9 +6517,9 @@
    "uitkomst": "handmatig"
   },
   "2026-12-01-meta-rugby-voetbal-na-performance-days#112ebcdd": {
-   "bewijs": "niet te controleren: GA4-campagnedata alleen via het geblokkeerde google_data.py",
-   "controle": "Nagaan waarom NL-advertentiebezoekers op EN-pagina's landen",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+   "controle": "bezoekers NL-ads op EN-pagina's",
+   "gecontroleerd": "2026-12-05",
    "methode": "ga4",
    "uitkomst": "open"
   },
@@ -6594,16 +6594,16 @@
    "uitkomst": "handmatig"
   },
   "2026-12-01-seo-blauwdruk-productpaginas#03ebb6d2": {
-   "bewijs": "beide URL's staan nog in sitemap_pages_1.xml, niet verwijderd of doorgestuurd",
-   "controle": "/pages/gripsokken-2-0 en -2-1 gecontroleerd op aanwezigheid in sitemap_pages_1.xml",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "beide pagina's geven nog direct HTTP 200 zonder redirect; sitemap zelf niet te verifiëren (Cloudflare-403)",
+   "controle": "/pages/gripsokken-2-0 en -2-1 uit sitemap of doorgestuurd",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-12-01-seo-blauwdruk-productpaginas#056b85e8": {
-   "bewijs": "kleurwissel is alleen een client-side radiostatus (S.kleur), geen URLSearchParams/history.pushState of ?variant=-logica aangetroffen in hi-pdp.js",
-   "controle": "hi-pdp-buy.liquid en hi-pdp.js gecontroleerd op modelkiezer/kleurwissel met ?variant= in de URL",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "assets/hi-pdp.js gebruikt nog een losse radio-state (S.kleur) zonder URL-sync",
+   "controle": "?variant=-URL-sync bij modelkiezer/kleurwissel in hi-pdp.js",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -6622,9 +6622,9 @@
    "uitkomst": "handmatig"
   },
   "2026-12-01-seo-blauwdruk-productpaginas#70f1becb": {
-   "bewijs": "variesBy bevat alleen 'https://schema.org/size' (als hi_has_size), geen color; color komt uit een metafield, niet 'uit de opties' zoals gevraagd",
-   "controle": "snippets/hi-product-schema.liquid gecontroleerd op variesBy color+size",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "hi-product-schema.liquid zet variesBy alleen op size (hi_has_size), geen color-logica",
+   "controle": "variesBy color+size in snippets/hi-product-schema.liquid",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -6707,8 +6707,8 @@
   },
   "2026-12-02-automatiseringsplan-handwerk#0bb9ffa3": {
    "bewijs": "alleen vermeld in de voorstel-notitie, niet geïmplementeerd",
-   "controle": "Ads-wachter-script gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "controle": "Ads-wachter geïmplementeerd",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6756,8 +6756,8 @@
   },
   "2026-12-02-automatiseringsplan-handwerk#4727c3e9": {
    "bewijs": "geen routinebestand of vermelding van een Inbox-routine gevonden in 02_Dashboard/Routines/",
-   "controle": "Inbox-routine op info@ gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "controle": "Inbox-routine op info@",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6777,8 +6777,8 @@
   },
   "2026-12-02-automatiseringsplan-handwerk#8713f4cf": {
    "bewijs": "Actiecontrole.md bevat geen stap voor dagen-voorraad/negatieve voorraad/verzendvertraging-alarm",
-   "controle": "Voorraad- en verzendwacht in Actiecontrole.md gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "controle": "voorraad-/verzendwacht-stap in Actiecontrole.md",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6791,22 +6791,22 @@
   },
   "2026-12-02-automatiseringsplan-handwerk#a8fdf0cf": {
    "bewijs": "02_Dashboard/Routines/README.md regel 48: Uitvoerder staat nog op 'Nog aanmaken op info@'",
-   "controle": "Routine Uitvoerder aanmaken op info@ gecontroleerd via README-statustabel",
-   "gecontroleerd": "2026-12-04",
+   "controle": "routine Uitvoerder aanmaken op info@",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-12-02-automatiseringsplan-handwerk#c1c74558": {
-   "bewijs": "alleen vermeld in de voorstel-notitie, geen geïmplementeerd meetlogica gevonden",
-   "controle": "Effectmeting-automatisering (14/28 dagen) gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "alleen vermeld in de voorstel-notitie, geen geïmplementeerde meetlogica gevonden",
+   "controle": "Effectmeting 14/28 dagen geïmplementeerd",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-12-02-automatiseringsplan-handwerk#e5b668e7": {
    "bewijs": "alleen vermeld in de voorstel-notitie zelf, geen geïmplementeerd script/alarm gevonden",
-   "controle": "Routinewachter-script gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "controle": "Routinewachter geïmplementeerd",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
@@ -6818,37 +6818,37 @@
    "uitkomst": "handmatig"
   },
   "2026-12-02-automatiseringsplan-handwerk#f2da43dd": {
-   "bewijs": "geen testorder-lijst (#1062 etc.) aangetroffen in instellingen.json",
-   "controle": "Testorders als lijst in _data/instellingen.json gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "geen testorder-nummers (#1062 etc.) aangetroffen in _data/instellingen.json",
+   "controle": "testorderlijst in instellingen.json",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-12-02-funnel-90-dagen-tegen-benchmark#187bdb24": {
-   "bewijs": "huidige 28-daagse INP p75 voor product is 128 ms (ruim onder de gemelde piek van 430 ms), maar dit is doorlopend volgen, geen eenmalig af te ronden actie",
-   "controle": "INP productpagina mobiel gevolgd via Shopify web_performance",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: de ShopifyQL/run-analytics-query-tool is in deze sessie's Shopify-connector niet beschikbaar",
+   "controle": "INP productpagina mobiel (web_performance)",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
   "2026-12-02-funnel-90-dagen-tegen-benchmark#4feaea79": {
-   "bewijs": "niet te controleren: GA4-config alleen via het geblokkeerde google_data.py/GA4-admin, geen wijziging aangetoond",
-   "controle": "GA4 intern/botverkeer uitsluiten (datafilter)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+   "controle": "GA4-datafilter intern verkeer/botverkeer",
+   "gecontroleerd": "2026-12-05",
    "methode": "ga4",
    "uitkomst": "open"
   },
   "2026-12-02-funnel-90-dagen-tegen-benchmark#5b89b73c": {
-   "bewijs": "geen vaste benchmarkvergelijking aangetroffen in de routineprompts (alleen losse notitie)",
-   "controle": "Wekelijkse funnelmeting tegen vaste benchmarks vastgelegd in routinedocumentatie",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "geen vaste benchmarkvergelijking (conversie 1,4%/3,2%, add-to-cart 4,6-7%, checkout 45%) aangetroffen in 02_Dashboard/Routines/, alleen in de losse notitie",
+   "controle": "benchmarks vastgelegd in routineprompts",
+   "gecontroleerd": "2026-12-05",
    "methode": "vault",
    "uitkomst": "open"
   },
   "2026-12-02-funnel-90-dagen-tegen-benchmark#661f0d3f": {
-   "bewijs": "beide bestanden zijn al .webp (108828/89728 bytes, dus ~106/88 KB, niet de gevraagde 40-80KB) maar nog statische theme-assets zonder image_url/srcset, in het testthema identiek aan het live thema (geen wijziging aangebracht); PageSpeed niet opnieuw gemeten",
-   "controle": "Testthema 'Snelheid 3-pack test 03-12-2026' gecontroleerd op hi-pdp-pack3-wit/zwart als geoptimaliseerde WebP via image_url+srcset",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "hi-pdp-pack3-zwart/wit.webp bestaan al als .webp maar blijven statische theme-assets zonder image_url/srcset, niet de dynamische CDN-aanpak",
+   "controle": "3-pack-afbeeldingen als geoptimaliseerde webp 40-80KB met image_url/srcset",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -7077,23 +7077,23 @@
    "uitkomst": "handmatig"
   },
   "2026-12-03-seo-striking-distance#2607c450": {
-   "bewijs": "blog redirect/inhoud niet gewijzigd sinds eerdere check; geen linktekstwijziging aangetroffen",
-   "controle": "Blog 'waarom HÏ Grip gripsokken' op inkorting en link naar 'wat zijn gripsokken'",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "blog redirect/inhoud niet gewijzigd sinds eerdere check, geen linktekstwijziging aangetroffen",
+   "controle": "redirect/linktekst 'waarom HÏ Grip gripsokken' naar 'wat zijn gripsokken'",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "2026-12-03-seo-striking-distance#2be92724": {
-   "bewijs": "geen aanvulling gevonden; actie is vandaag pas aangemaakt (2026-12-03)",
-   "controle": "Blauwdruk productpagina op aanvulling met sectie voor 'lange gripsokken'/'sportsokken met grip'/maten",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "SEO-blauwdruk productpagina's noemt 'sportsokken met grip' alleen als los keyword in de termenlijst, 'lange gripsokken' niet gevonden, geen eigen sectie toegevoegd",
+   "controle": "eigen sectie 'lange gripsokken'/'sportsokken met grip'/maten in blauwdruk productpagina",
+   "gecontroleerd": "2026-12-05",
    "methode": "geen",
    "uitkomst": "open"
   },
   "2026-12-03-seo-striking-distance#390d8330": {
-   "bewijs": "templates/index.json van het live thema 205814956359 bevat geen \"performance-gripsokken\"-link met linktekst \"gripsokken\"; gevonden ankerteksten zijn \"Shop 1.0\"/\"Shop 2.0\"/productnamen",
-   "controle": "Homepage-template (live thema) gecontroleerd op een link met linktekst \"gripsokken\" naar /products/performance-gripsokken",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: het bedoelde werkthema niet eenduidig te identificeren onder de 20 thema's in de lijst",
+   "controle": "link met linktekst 'gripsokken' naar productpagina in het werkthema",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -7105,23 +7105,214 @@
    "uitkomst": "handmatig"
   },
   "2026-12-03-seo-striking-distance#4b68fb83": {
-   "bewijs": "nog niet aangepast, actie vandaag aangemaakt",
-   "controle": "Blog 'waarom glijdt je voet in je schoen' op nieuwe tussenkoppen",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "nog niet aangepast",
+   "controle": "tussenkoppen in blog 'waarom glijdt je voet in je schoen'",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
+  "2026-12-04-enquete-rugbyers-deelplekken-online#a9d18d13": {
+   "bewijs": "geen DM-tekst aangetroffen in de notitie of elders in de vault",
+   "controle": "korte DM-tekst voor clubbesturen/captains",
+   "gecontroleerd": "2026-12-05",
+   "methode": "vault",
+   "uitkomst": "open"
+  },
+  "2026-12-04-enquete-rugbyers-deelplekken-online#b6be0117": {
+   "bewijs": "outreach, mensenwerk",
+   "controle": "15 studentenclubs benaderen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-enquete-rugbyers-deelplekken-online#bbed0782": {
+   "bewijs": "outreach, mensenwerk",
+   "controle": "clubs ZH/NH/Brabant benaderen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-enquete-rugbyers-deelplekken-online#dd80a0a2": {
+   "bewijs": "notitie zelf vraagt expliciet om handmatig afstrepen door een mens",
+   "controle": "lijst afstrepen per plek",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-enquete-rugbyers-deelplekken-online#f1c02906": {
+   "bewijs": "outreach, mensenwerk",
+   "controle": "Rugby Inside-podcast en Rugbymagazijn vragen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#18174a06": {
+   "bewijs": "besluit en uitvoering in Meta Ads Manager, mensenwerk",
+   "controle": "Besluit teamorder-campagne optimaliseren op linkklikken",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#66ada08a": {
+   "bewijs": "besluit, mensenwerk",
+   "controle": "Besluit actie niet uitvoeren op basis van landingspaginaweergaven",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#7c01e311": {
+   "bewijs": "besluit, uitvoering in Meta Ads Manager is mensenwerk",
+   "controle": "Besluit landingspaginaweergaven niet meer gebruiken",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#c80fbf3f": {
+   "bewijs": "wijziging in Meta Ads Manager, buiten het alleen-lezen bereik van de Ads Agent",
+   "controle": "Audience Network uitzetten in advertentiesets",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#ef2425cf": {
+   "bewijs": "niet te controleren zonder JavaScript-rendering van de cookiebanner",
+   "controle": "kortere bannertekst cookiebanner voorstellen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#10081cb5": {
+   "bewijs": "niet te controleren: vereist GA4 Realtime-check, google_data.py geweigerd door cc-plugin-privacy",
+   "controle": "teamlink-events als Meta-event doorsturen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#2f3ec52f": {
+   "bewijs": "mensenwerk: Timo moet rechten bevestigen/vastleggen",
+   "controle": "rechten avondfoto bevestigen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#5460d41b": {
+   "bewijs": "niet te controleren: advertentiecreative niet in de vault/op de site te zien",
+   "controle": "chat-ad zonder nagemaakte WhatsApp-functies",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#59e1b58b": {
+   "bewijs": "nog niet van toepassing/uitgevoerd, deadline 9 december nog niet bereikt",
+   "controle": "mobiele teamorderflow testen vóór 9 december",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#965d4e06": {
+   "bewijs": "besluit van Timo/Lars over advertentiebudget",
+   "controle": "Besluit vraagtest 10-18 december",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#99a592cb": {
+   "bewijs": "niet te controleren: advertentiecreative niet in de vault/op de site te zien",
+   "controle": "prijstekst in beide ads vervangen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#b9ae1e7d": {
+   "bewijs": "Feiten & Actuele Staat.md regel 145: '2026-12-04 — Teamlink toegevoegd aan sectie Teamorder (nieuw, live op /pages/teamorder; mag in ads en DM's). Akkoord Timo.'",
+   "controle": "teamlink opnemen in Feiten sectie Teamorder",
+   "gecontroleerd": "2026-12-05",
+   "methode": "vault",
+   "sinds": "2026-12-05",
+   "uitkomst": "gedaan"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#c0769ff2": {
+   "bewijs": "geen leerregel over het lezen van de campagneplanversie/leerregels vóór elk ads-advies aangetroffen in 08_Operations_Agent/",
+   "controle": "leerregel Ads-voorstellen in Operations-documentatie",
+   "gecontroleerd": "2026-12-05",
+   "methode": "vault",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#c741a56b": {
+   "bewijs": "besluit van Timo en Lars samen",
+   "controle": "Besluit welke opzet leidend is",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#ffb52cec": {
+   "bewijs": "nog niet van toepassing, datum 21 december nog niet bereikt",
+   "controle": "vraagtest beoordelen op 21 december",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-staffel-kortingsgevoel#46b5d7e8": {
+   "bewijs": "Feiten & Actuele Staat.md regel 77: 1.0-staffel 5+ €10,95 t/m 50+ €8,95 nu vastgelegd met Besluit Timo 4-12-2026",
+   "controle": "B2B-prijs 1.0 opgezocht en vastgelegd, bodem boven €8,95/€7,40 excl. btw",
+   "gecontroleerd": "2026-12-05",
+   "methode": "vault",
+   "sinds": "2026-12-05",
+   "uitkomst": "gedaan"
+  },
+  "2026-12-04-teamorder-staffel-kortingsgevoel#60241c42": {
+   "bewijs": "H1 is nog 'Gripsokken voor jouw team', geen '33%' of de voorgestelde herotekst gevonden",
+   "controle": "Hero-tekst /pages/teamorder",
+   "gecontroleerd": "2026-12-05",
+   "methode": "site",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-staffel-kortingsgevoel#700c5c60": {
+   "bewijs": "niet te controleren zonder JavaScript-rendering van de winkelwagen",
+   "controle": "nudge-tekst in winkelwagen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-staffel-kortingsgevoel#70750405": {
+   "bewijs": "niet te controleren: analysetaak zonder vast eindresultaat in vault/site",
+   "controle": "samengaan december-actie 2+1 en teamstaffel in winkelwagen",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-staffel-kortingsgevoel#9a77b468": {
+   "bewijs": "niet te controleren zonder de dynamisch gegenereerde teamlink-pagina",
+   "controle": "deeltekst van de teamlink",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "open"
+  },
+  "2026-12-04-teamorder-staffel-kortingsgevoel#d0a62a27": {
+   "bewijs": "live zetten is mensenwerk, niet door Claude uit te voeren",
+   "controle": "werkthema live zetten na akkoord",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
+  "2026-12-04-top-5-sportblessures-veiligheidnl#0ac74955": {
+   "bewijs": "mensenwerk van Tigo in Buffer, niet door deze routine te verifiëren",
+   "controle": "Tigo verwijdert oude top-5-versies in Buffer",
+   "gecontroleerd": "2026-12-05",
+   "methode": "geen",
+   "uitkomst": "handmatig"
+  },
   "backlog#01dc4258": {
-   "bewijs": "niet te controleren: Search Console alleen via het geblokkeerde google_data.py-script (zie hieronder)",
-   "controle": "Search Console generatieve AI-impressierapport bekijken",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: geen tool voor dit rapport, en google_data.py geweigerd door cc-plugin-privacy",
+   "controle": "Search Console generatieve AI-impressies-rapport",
+   "gecontroleerd": "2026-12-05",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "backlog#072e2482": {
-   "bewijs": "beide pagina's: geen meta description, geen robots-meta aangetroffen in de HTML",
-   "controle": "/pages/gripsokken-2-0 en -2-1 gecontroleerd op meta description en robots-meta",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "beide pagina's: geen meta description, geen robots-meta in de HTML",
+   "controle": "meta description/robots op /pages/gripsokken-2-0 en -2-1",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7147,9 +7338,9 @@
    "uitkomst": "handmatig"
   },
   "backlog#246c61d9": {
-   "bewijs": "/pages/verzendbeleid en /pages/retourbeleid hebben nog zeer korte body (1073/1508 tekens incl. schema) vergeleken met /policies/*, nog niet samengevoegd/consistent",
-   "controle": "Nieuwe verzend-/retour-/betalingspagina's vs. oude policy-pagina's gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "/pages/verzendbeleid en /pages/retourbeleid hebben nu substantiële inhoud (1075/1510 tekens) en eigen meta description, maar /policies/refund-policy bevat nog '25%'/'ongeopend' en /policies/shipping-policy nog '16:00' terwijl de nieuwe pagina's '1 werkdag' zeggen — nog niet samengevoegd/consistent",
+   "controle": "consistentie nieuwe verzend-/retour-/betaalpagina's vs. oude policies",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7161,23 +7352,23 @@
    "uitkomst": "handmatig"
   },
   "backlog#2e5c5044": {
-   "bewijs": "homepage heeft nu 13 content-afbeeldingen met alt=\"\", ongewijzigd t.o.v. de eerder gemelde 13",
-   "controle": "Homepage gecontroleerd op lege alt-teksten",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "homepage heeft nog 13 content-afbeeldingen met alt=\"\", ongewijzigd",
+   "controle": "alt=\"\" op homepage-afbeeldingen",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#32925dba": {
-   "bewijs": "geen noindex-meta aangetroffen; URL staat nog in sitemap_blogs_1.xml",
-   "controle": "/blogs/intern gecontroleerd op robots-meta en aanwezigheid in sitemap_blogs_1.xml",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "/blogs/intern geeft 200 zonder noindex-meta; sitemap.xml gaf Cloudflare-403, niet te verifiëren of hij er nog in staat",
+   "controle": "noindex op /blogs/intern",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#380ede66": {
-   "bewijs": "niet te controleren: geen GraphQL-veld voor Catalog-geschiktheid/Agentic-commerce (bevestigd eerder, alleen catalog/catalogs voor B2B-prijslijsten)",
-   "controle": "Shopify Catalog-geschiktheid gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: geen GraphQL-veld voor Catalog-geschiktheid/Agentic-commerce beschikbaar",
+   "controle": "Shopify Catalog-geschiktheid na Fall '26 Edition",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -7189,10 +7380,10 @@
    "uitkomst": "handmatig"
   },
   "backlog#442c0a41": {
-   "bewijs": "4 lege alt-teksten en 28x dezelfde alt-tekst 'HÏ Grip Gripsokken HÏ Grip' — probleem is groter dan in de actie beschreven (1 leeg/4x), niet verholpen",
-   "controle": "Productafbeeldingen Performance Gripsokken 1.0 gecontroleerd op alt-teksten",
-   "gecontroleerd": "2026-12-04",
-   "methode": "site",
+   "bewijs": "GraphQL media: 1 lege alt + 7x 'HÏ Grip Gripsokken HÏ Grip', nog niet uniek gemaakt",
+   "controle": "alt-teksten media performance-gripsokken (1.0)",
+   "gecontroleerd": "2026-12-05",
+   "methode": "shopify",
    "uitkomst": "open"
   },
   "backlog#456f3072": {
@@ -7203,16 +7394,16 @@
    "uitkomst": "handmatig"
   },
   "backlog#49691d90": {
-   "bewijs": "geen meta description aangetroffen (wel aanwezig: robots noindex,nofollow, los van deze actie)",
-   "controle": "/collections/all gecontroleerd op meta description",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "geen meta description; robots noindex,nofollow staat er wel (ongewijzigd, los van deze actie)",
+   "controle": "meta description op /collections/all",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#4ec33dde": {
-   "bewijs": "early-access: geen meta description; early-access-bedankt geeft nu HTTP 404 (erger dan ontbrekende meta, bevestigt eerdere melding van 1-12)",
-   "controle": "/pages/early-access en -bedankt gecontroleerd op meta description",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "early-access: geen meta description; early-access-bedankt geeft nog HTTP 404",
+   "controle": "meta description /pages/early-access en -bedankt",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7238,9 +7429,9 @@
    "uitkomst": "handmatig"
   },
   "backlog#886d413d": {
-   "bewijs": "https://www.higrip.nl/blogs/trends/de-twee-grootste-problemen-... geeft nog direct HTTP 404 zonder 301",
-   "controle": "oude blog-URL en /blogs/trends gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "https://www.higrip.nl/blogs/trends/de-twee-grootste-problemen-... geeft nog direct HTTP 404 zonder 301; /blogs/trends toont 0 artikelen",
+   "controle": "blogs/trends-404 en lege bloglijst",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7253,9 +7444,9 @@
    "uitkomst": "gedaan"
   },
   "backlog#8f8db388": {
-   "bewijs": "collectie/producten/blogs bestaan nog los naast elkaar zonder canonical-consolidatie; geen wijziging t.o.v. eerdere runs",
-   "controle": "'Grip socks'-consolidatie van vier eigen URL's gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "collectie/producten/blogs bestaan nog los naast elkaar, geen wijziging t.o.v. eerdere runs",
+   "controle": "canonical-consolidatie 'grip socks'-URL's",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7267,23 +7458,23 @@
    "uitkomst": "handmatig"
   },
   "backlog#91b14a85": {
-   "bewijs": "niet te controleren: Search Console-script geweigerd",
-   "controle": "Positieval NL-homepage",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+   "controle": "positieval NL-homepage",
+   "gecontroleerd": "2026-12-05",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "backlog#927dc23c": {
-   "bewijs": "niet te controleren: Search Console-script geweigerd",
-   "controle": "Positieval /pages/gripsokken-voor-voetbal (NL)",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+   "controle": "positieval /pages/gripsokken-voor-voetbal (NL)",
+   "gecontroleerd": "2026-12-05",
    "methode": "gsc",
    "uitkomst": "open"
   },
   "backlog#a2e3406d": {
-   "bewijs": "hi-pdp-buy.liquid toont per-pack wel 'per paar'-bedrag (data-per), maar dit stond al eerder gemeld als aanwezig per 24-9; geen nieuwe wijziging te zien, status ongewijzigd — niet als nieuw afgevinkt zonder expliciete eerdere bevestiging",
-   "controle": "Prijs-per-paar naast pack-selector op productpagina 2.0 gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "2.0-productpagina's tonen 'per paar' (hi-pdp.js), 1.0-productpagina (performance-gripsokken) toont 'per paar' 0x — niet overal aanwezig",
+   "controle": "prijs per paar bij pack-selector, 1.0 en 2.0",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7302,16 +7493,16 @@
    "uitkomst": "handmatig"
   },
   "backlog#b1876b36": {
-   "bewijs": "1.0: padel/tennis wel genoemd, rugby niet genoemd, geen <code>-tag; 2.0-zwart: rugby nu wél 13x genoemd (verbeterd), geen <code>-tag — actie dus deels gedaan (2.0 heeft rugby, 1.0 nog niet), niet volledig",
-   "controle": "Productbeschrijvingen 1.0 en 2.0-zwart gecontroleerd op padel/tennis/rugby en <code>-tag",
-   "gecontroleerd": "2026-12-04",
-   "methode": "site",
+   "bewijs": "1.0 (performance-gripsokken): padel/tennis wel, rugby niet genoemd; 2.0 zwart/wit: rugby 13x genoemd, geen <code>-tag — 1.0 nog niet aangevuld",
+   "controle": "padel/tennis/rugby en <code>-tag in 1.0/2.0-productbeschrijving",
+   "gecontroleerd": "2026-12-05",
+   "methode": "shopify",
    "uitkomst": "open"
   },
   "backlog#b34063f3": {
-   "bewijs": "niet te controleren: scriptTags-veld geeft 'Access denied' (bevestigd eerder); Bundler-app staat niet meer in de 19 geïnstalleerde apps. Deadline (1 maart 2027) ook nog niet verstreken",
-   "controle": "Script-tag-apps/Bundler-restanten gecontroleerd via appInstallations",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "19 apps geïnstalleerd (Bundler blijft weg), scriptTags-veld blijft 'Access denied' — niet volledig te verifiëren",
+   "controle": "script-tag-apps/Bundler-restanten",
+   "gecontroleerd": "2026-12-05",
    "methode": "shopify",
    "uitkomst": "open"
   },
@@ -7323,23 +7514,23 @@
    "uitkomst": "handmatig"
   },
   "backlog#bf53be16": {
-   "bewijs": "titel is nog merk-eerst 'HÏ Grip | Ontdek Jouw Sport', niet herschreven zoekwoord-eerst",
-   "controle": "/pages/ontdek-jouw-sport titel/meta gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "titel nog merk-eerst 'HÏ Grip | Ontdek Jouw Sport'; meta description is nu wél aanwezig ('Ontdek welke HÏ Grip gripsokken...') maar titel niet herschreven — deels gedaan, niet volledig",
+   "controle": "titel/meta /pages/ontdek-jouw-sport",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#c49417a5": {
-   "bewijs": "pagina bevat nog '3000+' (2x) naast '3500+' (1x) en 0 interne links naar gripsokken-voor-voetbal/rugby/tennis/padel",
-   "controle": "/collections/gripsokken body gecontroleerd op interne links en sportersaantal",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "nog '3000+' 2x naast '3500+' 1x, 0 interne links naar gripsokken-voor-* collecties, geen meta description",
+   "controle": "3000+/3500+ en interne links naar sportcollecties op /collections/gripsokken",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
   "backlog#c51a9579": {
-   "bewijs": "titel is inmiddels gecorrigeerd naar 'Betalingsbeleid | HÏ Grip' (niet meer 'American Express'), maar meta description ontbreekt nog — actie dus deels gedaan, niet volledig",
-   "controle": "/pages/terugbetalingsbeleid titel en meta description gecontroleerd",
-   "gecontroleerd": "2026-12-04",
+   "bewijs": "titel is gecorrigeerd naar 'Betalingsbeleid | HÏ Grip', maar meta description ontbreekt nog",
+   "controle": "titel/meta /pages/terugbetalingsbeleid",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7366,8 +7557,8 @@
   },
   "backlog#d6d843f3": {
    "bewijs": "geen meta description aangetroffen",
-   "controle": "/pages/teamorder gecontroleerd op meta description",
-   "gecontroleerd": "2026-12-04",
+   "controle": "meta description op /pages/teamorder",
+   "gecontroleerd": "2026-12-05",
    "methode": "site",
    "uitkomst": "open"
   },
@@ -7422,7 +7613,6 @@
   }
  },
  "runs": [
-  "2026-11-21",
   "2026-11-22",
   "2026-11-23",
   "2026-11-24",
@@ -7435,7 +7625,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "volgende_run": "dagelijks 05:00"
 }

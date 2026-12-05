@@ -89,9 +89,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** De collectiebeschrijving staat op 30 nov wél weer op `/collections/gripsokken` (circa 190 woorden, bevestigd via `descriptionHtml` én op de live pagina) — dat corrigeert de eerdere melding dat ze \"verdwenen\" was. Het is echter niet de aangeleverde versie: de tekst mist nog steeds elke interne link naar de sportpagina's (padel, tennis, voetbal, rugby) of de vergelijkingspagina, en bevat het verouderde \"3000+ sporters\" terwijl de bevestigde waarde sinds 11 okt 3500+ is (de homepage gebruikt zelf al correct 3500+). SEO-titel, meta description en alt-teksten van RUN 2 staan nog overeind; de titel is nog steeds 61 tekens (1 te lang).\n**Waar:** `/collections/gripsokken` — Shopify admin, `descriptionHtml` + SEO-titel\n**Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links en 3500+) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept blijft open: een mens kiest en plakt de definitieve tekst in `descriptionHtml`.\n**Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verduidelijkt 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]",
    "controle": {
-    "bewijs": "pagina bevat nog '3000+' (2x) naast '3500+' (1x) en 0 interne links naar gripsokken-voor-voetbal/rugby/tennis/padel",
-    "controle": "/collections/gripsokken body gecontroleerd op interne links en sportersaantal",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "nog '3000+' 2x naast '3500+' 1x, 0 interne links naar gripsokken-voor-* collecties, geen meta description",
+    "controle": "3000+/3500+ en interne links naar sportcollecties op /collections/gripsokken",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -147,9 +147,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Deze week voor het eerst in de sitemap, zonder `-a`/`-b`-suffix (anders dan de al bekende noindex,nofollow-varianten `/pages/gripsokken-2-0-a` en `-b` uit de audit van 27 okt). Beide nieuwe pagina's hebben hetzelfde H1 (\"Performance Gripsokken 2.0 Wit\"), dezelfde Product/Brand/Offer/ProductGroup-schema, geen `<meta name=\"description\">` en geen `robots`-meta (dus standaard indexeerbaar) — een duplicate-content-risico tegenover elkaar en tegenover de echte productpagina's. De prijsweergave is correct (€19,95 als doorgestreepte \"Normale prijs\", €17,95 als echte \"Prijs met korting\" — besluit 29-10), dat is geen fout. Paid Social ging deze week van 0 naar 139 sessies, deels landend op deze pagina's (`?view=ab-b`, `?eaPreview=true&pb=0`) — vermoedelijk een actieve campagne.\n**Waar:** `/pages/gripsokken-2-0`, `/pages/gripsokken-2-1` — Shopify admin\n**Wat:** Bevestigen of dit tijdelijke campagnepagina's zijn (dan `noindex,nofollow` zoals de `-a`/`-b`-varianten) of permanent bedoeld (dan unieke meta description per pagina en nagaan of duplicate content t.o.v. elkaar gewenst is). Gerelateerd, niet gewijzigd: `2026-10-27-seo-audit-higrip-nl` (Besluit: doel van de `-a`/`-b`-testpagina's bevestigen).\n**Gevonden op:** 2 november 2026 (regressiecheck + SEO-conversietest, onafhankelijk bevestigd)\n**Update 9 november 2026:** meta description en robots-meta ontbreken nog steeds (ongewijzigd open). Vooruitgang: beide pagina's hebben inmiddels wél volledig Product/ProductGroup/Offer/Brand-schema (was er bij de vorige check nog niet).",
    "controle": {
-    "bewijs": "beide pagina's: geen meta description, geen robots-meta aangetroffen in de HTML",
-    "controle": "/pages/gripsokken-2-0 en -2-1 gecontroleerd op meta description en robots-meta",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "beide pagina's: geen meta description, geen robots-meta in de HTML",
+    "controle": "meta description/robots op /pages/gripsokken-2-0 en -2-1",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -177,8 +177,8 @@ window.HI_RESEARCH = {
    "body_md": "**Waarom:** Nieuw in de sitemap deze week. Titel (\"Teamorder – HÏ Grip\") is aanwezig en correct, maar er is geen `<meta name=\"description\">`.\n**Waar:** `/pages/teamorder` — Shopify admin\n**Wat:** Meta description toevoegen die aansluit op het doel van de pagina (teambestellingen).\n**Gevonden op:** 2 november 2026 (regressiecheck)",
    "controle": {
     "bewijs": "geen meta description aangetroffen",
-    "controle": "/pages/teamorder gecontroleerd op meta description",
-    "gecontroleerd": "2026-12-04",
+    "controle": "meta description op /pages/teamorder",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -205,9 +205,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Deze URL stond minimaal sinds 28 september elke week in de verplichte regressiecheck-lijst als \"nieuwste artikel\" en was dus geïndexeerd (sitemap). Hij is nu uit `sitemap_articles_1.xml` verwijderd en geeft 404 in plaats van een 301. De blog `/blogs/trends` zelf bestaat nog maar toont \"geen artikelen in deze blog. Kom snel terug.\" Tegelijk zijn er 4 nieuwe/andere artikelen onder `/blogs/hi-grip` verschenen (lastmod ~5 nov).\n**Waar:** `/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters`, `/blogs/trends`\n**Wat:** Of het artikel herstellen/verplaatsen met een 301 vanaf de oude URL naar een vervangend artikel of naar `/blogs/hi-grip`, zodat eventuele backlinks en resterende ranking niet verloren gaan; of, als bewust verwijderd, alsnog een 301 zetten.\n**Gevonden op:** 9 november 2026 (regressiecheck)",
    "controle": {
-    "bewijs": "https://www.higrip.nl/blogs/trends/de-twee-grootste-problemen-... geeft nog direct HTTP 404 zonder 301",
-    "controle": "oude blog-URL en /blogs/trends gecontroleerd",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "https://www.higrip.nl/blogs/trends/de-twee-grootste-problemen-... geeft nog direct HTTP 404 zonder 301; /blogs/trends toont 0 artikelen",
+    "controle": "blogs/trends-404 en lege bloglijst",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -234,9 +234,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Grens is 12; het gaat om echte product-/sfeerfoto's (o.a. `hp-sh-sok-10`, `hp-sh-sok-20-zwart`, `IMG_0269`, `IMG_0231`, `IMG_0252`, `IMG_0258`, elk 2×), waarschijnlijk door een dubbele `<img>/<source>`-render — niet om decoratieve iconen.\n**Waar:** Homepage, de 6 betrokken afbeeldingen\n**Wat:** Beschrijvende alt-tekst toevoegen (bv. \"HÏ Grip gripsokken 2.0 zwart in actie\").\n**Update 30 nov 2026 (regressiecheck):** telling nu 12× `alt=\"\"` op de homepage — weer binnen de grens. Niet zelf afgevinkt (dat doet de actiecontrole); mogelijk door de Black Friday-campagnewisseling verdwenen in plaats van bewust opgelost.\n**Gevonden op:** 9 november 2026 (regressiecheck)",
    "controle": {
-    "bewijs": "homepage heeft nu 13 content-afbeeldingen met alt=\"\", ongewijzigd t.o.v. de eerder gemelde 13",
-    "controle": "Homepage gecontroleerd op lege alt-teksten",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "homepage heeft nog 13 content-afbeeldingen met alt=\"\", ongewijzigd",
+    "controle": "alt=\"\" op homepage-afbeeldingen",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -292,10 +292,10 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Geen van de drie productbeschrijvingen noemt alle kernsporten. De 1.0-beschrijving noemt \"padel, voetbal, hockey, fitness en meer\" (tennis en rugby ontbreken uit de opsomming); de 2.0-beschrijving (zwart én wit) noemt alleen \"tennis, basketbal, fitness en pilates\" — padel (de grootste beachhead) en rugby (sinds deze week een eigen sportpagina) ontbreken volledig. Daarnaast staat er, al sinds de nulmeting van 23 sep gesignaleerd maar nooit als apart punt vastgelegd, nog steeds een `<code>`-tag in de 2.0-beschrijving rond \"Voetbalsokken met grip, ook perfect voor tennis, basketbal, fitness en pilates\" — dat tag rendert doorgaans in een monospace-fallbackfont, in strijd met de harde merkregel \"alleen Poppins\" (CLAUDE.md §4).\n**Waar:** Shopify admin → productbeschrijving van Performance Gripsokken (1.0), Performance Gripsokken 2.0 Zwart en 2.0 Wit\n**Wat:** 1.0: \"Geschikt voor padel, voetbal, hockey, fitness en meer\" → \"Geschikt voor padel, voetbal, tennis, rugby, hockey, fitness en meer\". 2.0 (zwart én wit): `<code>`-tag verwijderen en de zin aanvullen tot \"Gripsok met grip, ook perfect voor padel, tennis, rugby, basketbal, fitness en pilates\". Volledige voor/na-HTML in het Shopify-logboek `seo-routine-logboek`, RUN 5.\n**Gevonden op:** 19 oktober 2026 (SEO- en conversietest, auditblok B)",
    "controle": {
-    "bewijs": "1.0: padel/tennis wel genoemd, rugby niet genoemd, geen <code>-tag; 2.0-zwart: rugby nu wél 13x genoemd (verbeterd), geen <code>-tag — actie dus deels gedaan (2.0 heeft rugby, 1.0 nog niet), niet volledig",
-    "controle": "Productbeschrijvingen 1.0 en 2.0-zwart gecontroleerd op padel/tennis/rugby en <code>-tag",
-    "gecontroleerd": "2026-12-04",
-    "methode": "site",
+    "bewijs": "1.0 (performance-gripsokken): padel/tennis wel, rugby niet genoemd; 2.0 zwart/wit: rugby 13x genoemd, geen <code>-tag — 1.0 nog niet aangevuld",
+    "controle": "padel/tennis/rugby en <code>-tag in 1.0/2.0-productbeschrijving",
+    "gecontroleerd": "2026-12-05",
+    "methode": "shopify",
     "uitkomst": "open"
    },
    "id": "backlog#b1876b36",
@@ -321,10 +321,10 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Via de Shopify Admin API (`media.alt`) heeft het 1.0-product één lege alt-tekst en vier afbeeldingen met exact dezelfde tekst \"HÏ Grip Gripsokken HÏ Grip\" (geen beschrijving van de foto, herhaling van de merknaam). Dat steekt schril af tegen de 2.0-varianten (zwart en wit), die wél unieke, beschrijvende alt-teksten per foto hebben (bijv. \"Sporter draagt zwarte HÏ Grip gripsokken tijdens het voetballen\") — vermoedelijk is de alt-tekstverbetering uit RUN 2 (28 sep) destijds alleen op de 2.0-producten toegepast, niet op het 1.0-product.\n**Waar:** Shopify admin → media van het product Performance Gripsokken (1.0, handle `performance-gripsokken`)\n**Wat:** Per foto een unieke, beschrijvende alt-tekst schrijven (bv. \"HÏ Grip Performance Gripsokken, vooraanzicht\", \"Sporter draagt HÏ Grip gripsokken tijdens het padellen\"), naar het voorbeeld van de 2.0-producten; de lege alt-tekst invullen.\n**Gevonden op:** 30 november 2026 (SEO- en conversietest, auditblok B)",
    "controle": {
-    "bewijs": "4 lege alt-teksten en 28x dezelfde alt-tekst 'HÏ Grip Gripsokken HÏ Grip' — probleem is groter dan in de actie beschreven (1 leeg/4x), niet verholpen",
-    "controle": "Productafbeeldingen Performance Gripsokken 1.0 gecontroleerd op alt-teksten",
-    "gecontroleerd": "2026-12-04",
-    "methode": "site",
+    "bewijs": "GraphQL media: 1 lege alt + 7x 'HÏ Grip Gripsokken HÏ Grip', nog niet uniek gemaakt",
+    "controle": "alt-teksten media performance-gripsokken (1.0)",
+    "gecontroleerd": "2026-12-05",
+    "methode": "shopify",
     "uitkomst": "open"
    },
    "id": "backlog#442c0a41",
@@ -379,9 +379,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Sinds deze week staat `/blogs/intern` (titel \"INTERN\") in `sitemap_blogs_1.xml` en is hij publiek bereikbaar (HTTP 200, geen `noindex`-meta). De blog bevat nog geen artikelen, maar een blogindex met die naam lijkt bedoeld als intern werkblad en hoort niet voor Google en bezoekers open te staan.\n**Waar:** `/blogs/intern` — Shopify admin, blog-instellingen\n**Wat:** Nagaan of deze blog bedoeld is als publiek kanaal. Zo niet: op niet-gepubliceerd zetten of een `noindex`-meta toevoegen, zodat hij uit de sitemap en index verdwijnt.\n**Gevonden op:** 19 oktober 2026 (regressiecheck)",
    "controle": {
-    "bewijs": "geen noindex-meta aangetroffen; URL staat nog in sitemap_blogs_1.xml",
-    "controle": "/blogs/intern gecontroleerd op robots-meta en aanwezigheid in sitemap_blogs_1.xml",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "/blogs/intern geeft 200 zonder noindex-meta; sitemap.xml gaf Cloudflare-403, niet te verifiëren of hij er nog in staat",
+    "controle": "noindex op /blogs/intern",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -408,9 +408,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Lege `<meta name=\"description\">` — al genoteerd in de audit van 15 september, nog niet opgelost.\n**Waar:** `/collections/all`\n**Wat:** Beschrijving toevoegen via Shopify admin → SEO-instellingen van de collectiepagina.\n**Update 11 okt 2026 (weekonderhoud):** stond sinds 15 sep (26 dagen) zonder beweging op P1 — verlaagd naar P2. Blijft een simpele, niet-geblokkeerde taak; duidelijk geen \"deze week\"-prioriteit gebleken.\n**Gevonden op:** 15 september 2026 (regressiecheck)",
    "controle": {
-    "bewijs": "geen meta description aangetroffen (wel aanwezig: robots noindex,nofollow, los van deze actie)",
-    "controle": "/collections/all gecontroleerd op meta description",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "geen meta description; robots noindex,nofollow staat er wel (ongewijzigd, los van deze actie)",
+    "controle": "meta description op /collections/all",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -520,9 +520,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Update 2 okt 2026 (vault-review):** sinds 28-9 weer €14,95 / €41,95 / €64,95 = €14,95 / €13,98 / €12,99 per paar (zie [[Feiten & Actuele Staat]]). Het 3-pack scheelt nu €0,97 per paar (−6%), het 5-pack €1,96 (−13%): een per-paar-prijs tegen het 1-pack werkt weer. De update van 24 sep hieronder is achterhaald.\n**Update 24 sep 2026:** Live prijzen zijn nu 1-pack €13,49 (doorgestreept €14,95) / 3-pack €39,95 / 5-pack €61,95 = €13,49 / €13,32 / €12,39 per paar. Het 3-pack scheelt maar €0,17 per paar (−1%): een per-paar-prijs tegen het 1-pack overtuigt dan niet. Twee opties: (a) per-paar-prijs afzetten tegen het ankerbedrag €14,95 (\"€13,32/paar — 11% onder normaal\"), of (b) eerst de pack-prijsladder zelf herzien (commerciële keuze). De bedragen hieronder zijn achterhaald.\n**Waarom:** 2026-onderzoek naar prijsweergave laat zien dat het tonen van de prijs per stuk bij multipacks 5–15% meer conversie oplevert dan alleen de totaalprijs — ankering maakt de korting tastbaar. Jouw pack-structuur (1/3/5) is exact deze bundelvorm, maar de korting per paar staat nergens.\n**Waar:** `snippets/product-information-content.liquid`, bij de variant-selector\n**Wat:** \"€X,XX/paar\" tonen onder elke pack-optie, herberekend per gekozen variant — ~~1-pack €14,99/paar, 3-pack €13,99/paar, 5-pack €13,00/paar~~ (achterhaald door prijswijziging, zie update).\n**Effect:** Versterkt samen met de gratis-verzendbalk (punt 1) de duw richting het 3-pack.\n**Update 12 okt 2026 (werkthema, [[2026-10-12-werkthema-vs-live]]):** prijs per paar staat in het werkthema alleen in de tabel van de nieuwe vergelijkpagina (`vg-2-tabel`), nog niet bij de pack-selector.\n**Update 12 okt 2026 (verouderd-check):** beide prijsupdates hierboven zijn achterhaald. Live per paar: €14,95 / €11,98 / €10,99 (1-, 3- en 5-pack via het Section Store bundle-block op de 1.0-pagina). De pack-keuze bestaat alleen op de 1.0; de 2.0 heeft geen packs. De actiecontrole keek op de 2.0-pagina, dus haar bewijs zegt hier niets over.\n**Inspanning:** 1-2 uur",
    "controle": {
-    "bewijs": "hi-pdp-buy.liquid toont per-pack wel 'per paar'-bedrag (data-per), maar dit stond al eerder gemeld als aanwezig per 24-9; geen nieuwe wijziging te zien, status ongewijzigd — niet als nieuw afgevinkt zonder expliciete eerdere bevestiging",
-    "controle": "Prijs-per-paar naast pack-selector op productpagina 2.0 gecontroleerd",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "2.0-productpagina's tonen 'per paar' (hi-pdp.js), 1.0-productpagina (performance-gripsokken) toont 'per paar' 0x — niet overal aanwezig",
+    "controle": "prijs per paar bij pack-selector, 1.0 en 2.0",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -548,9 +548,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Google heeft het \"Prestaties in generatieve AI-functies\"-rapport in Search Console op 3 juni 2026 gefaseerd uitgerold en dit is sinds 31 augustus 2026 wereldwijd beschikbaar. Het toont impressies uit AI Overviews, AI Mode en generatieve Discover per pagina, land en datum (nog geen kliks/CTR/zoekterm). Search Console staat al ingericht voor higrip.nl — dit is dus een gratis, direct beschikbare check.\n**Waar:** Google Search Console → higrip.nl-property → nieuw AI-rapport\n**Wat:** Eenmalig bekijken welke pagina's nu al impressies krijgen in AI-functies. Bepaalt of de vraagpagina's uit punt 6 vanaf nul beginnen of al ergens zichtbaar zijn.\n**Effect:** Meetbaarheid — voorkomt dat je blind content bouwt zonder te weten wat al werkt in AI-zoekresultaten.\n**Inspanning:** 15 minuten\n**Update 23 nov 2026 (Growth Radar, [[2026-11-23-growth-radar-seo-technisch]]):** Google heeft een datalogbug in dit rapport bevestigd voor 9-11 november 2026, die impressies in die dagen kunstmatig liet dalen. Lees een eventuele dip rond die data niet als een echte terugval.",
    "controle": {
-    "bewijs": "niet te controleren: Search Console alleen via het geblokkeerde google_data.py-script (zie hieronder)",
-    "controle": "Search Console generatieve AI-impressierapport bekijken",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "niet te controleren: geen tool voor dit rapport, en google_data.py geweigerd door cc-plugin-privacy",
+    "controle": "Search Console generatieve AI-impressies-rapport",
+    "gecontroleerd": "2026-12-05",
     "methode": "gsc",
     "uitkomst": "open"
    },
@@ -576,9 +576,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Search Console-meting: de zoekterm \"grip socks\" (112 vertoningen/7 dagen, 613/28 dagen) rankt afwisselend via `/en/collections/gripsokken`, `/collections/gripsokken`, `/collections/all` en `/`, zonder dat één pagina domineert. De gemiddelde positie voor de hele term (10,3) is zwakker dan wat de sterkste pagina alleen zou moeten kunnen halen — kannibalisatie.\n**Waar:** Canonical tags en interne links tussen de vier genoemde URL's\n**Wat:** Bepalen welke pagina primair moet ranken voor \"grip socks\" (waarschijnlijk `/en/collections/gripsokken` of `/collections/gripsokken`) en de overige pagina's daarnaartoe laten doorverwijzen in interne links/canonical.\n**Gevonden op:** 25 september 2026 (Search Console & rankings)\n**Update 14 okt 2026 (Search Console & rankings):** hetzelfde patroon geldt nu ook voor de Nederlandse variant \"grip sokken\" — verdeeld over `/collections/all` (14 vert./7d, positie 19,4), de oude productURL (6 vert.) en `/` (3 vert.). \"Grip socks\" (EN) zelf is inmiddels over negen eigen URL's verdeeld (28 dagen) in plaats van vier. Zelfde actie, nu voor beide taalvarianten.\n**Update 10 nov 2026 (Growth Radar, [[2026-11-10-growth-radar-seo-content]]):** externe context als extra afweging bij de keuze van de primaire URL: een meting van 4.000+ zoekwoorden/40.000 Google-productgrids (Kevin Indig/Growth Memo, maart 2026, nog actueel via Search Engine Roundtable 30 sep 2026) laat categoriepagina's 97% van de grid-plekken innemen tegenover 3% voor productpagina's. Niet NL-bevestigd voor \"gripsokken\"-achtige termen, maar wijst wel richting `/en/collections/gripsokken` als primaire URL in plaats van de productpagina.\n**Update 3 dec 2026 (striking distance, [[2026-12-03-seo-striking-distance]]):** over 90 dagen (2 sep t/m 30 nov) is \"grip socks\" de grootste kans van de site: 2.414 vertoningen, 4 klikken, positie 10,3, verdeeld over /en (1.247), /en/products/performance-gripsokken (525), /en/collections/gripsokken (390) en / (143). De Engelse homepage is nu de sterkste ranker, niet een collectie. \"grip sokken\" (667 vert., 1 klik) rankt vooral via de NL-homepage (432). Check vóór de keuze de herkomst per land.",
    "controle": {
-    "bewijs": "collectie/producten/blogs bestaan nog los naast elkaar zonder canonical-consolidatie; geen wijziging t.o.v. eerdere runs",
-    "controle": "'Grip socks'-consolidatie van vier eigen URL's gecontroleerd",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "collectie/producten/blogs bestaan nog los naast elkaar, geen wijziging t.o.v. eerdere runs",
+    "controle": "canonical-consolidatie 'grip socks'-URL's",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -605,9 +605,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Shopify stopt script tags in de Online Store op 1 maart 2027 (developer-changelog, 24 aug 2026). Op higrip.nl laden via script tags nu nog de Bundler-app (`cdn-bundler.nice-team.net`) en drie Trustpilot-scripts. Het projectgeheugen noemt de Bundler-app verwijderd na de WK-actie, maar live staan nog het script plus negen `bundler`-verwijzingen in de HTML — onnodig JavaScript dat ook punt 14 (INP) raakt. Trustpilot is je zichtbare review-proof; die mag niet stilletjes wegvallen.\n**Waar:** Shopify admin → Apps (Bundler: nog geïnstalleerd?) en Online Store → Thema aanpassen → App embeds; Trustpilot-app-instellingen.\n**Wat:** 1) Bundler-app verwijderen als hij niet meer gebruikt wordt, en eventuele achtergebleven app-blocks uit het thema halen. 2) Bij Trustpilot controleren of er een app-embed-versie is en overstappen. 3) Na afloop: `var urls = [...]` in de paginabron mag leeg zijn.\n**Effect:** Voorkomt dat trust-widgets straks zonder foutmelding verdwijnen; minder JS op de productpagina.\n**Update 11 okt 2026 (SEO Health Score, [[2026-10-11-seo-audit-weekdelta]]):** nog steeds open. Op mobiel formaat laden de homepage en de 2.0-productpagina nog `bundler.nice-team.net` en `cdn-bundler.nice-team.net`, naast drie Trustpilot-domeinen en Ecomsend; in totaal 273–302 requests per pagina.\n**Update 12 okt 2026 (verouderd-check):** de packs op de 1.0-pagina komen van Section Store (bundle-block), niet van Bundler; het Bundler-blok op de pagina is leeg, maar `bundler.js` laadt nog. Test vóór het verwijderen van Bundler of de 3- en 5-pack-korting (€9 en €20) in de winkelwagen blijft werken. Er laden nu 4 Trustpilot-scripts, niet 3.\n**Inspanning:** 1 uur",
    "controle": {
-    "bewijs": "niet te controleren: scriptTags-veld geeft 'Access denied' (bevestigd eerder); Bundler-app staat niet meer in de 19 geïnstalleerde apps. Deadline (1 maart 2027) ook nog niet verstreken",
-    "controle": "Script-tag-apps/Bundler-restanten gecontroleerd via appInstallations",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "19 apps geïnstalleerd (Bundler blijft weg), scriptTags-veld blijft 'Access denied' — niet volledig te verifiëren",
+    "controle": "script-tag-apps/Bundler-restanten",
+    "gecontroleerd": "2026-12-05",
     "methode": "shopify",
     "uitkomst": "open"
    },
@@ -633,9 +633,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Search Console-meting (routine \"Search Console & rankings\", tweede run): de pagina rankt sterk — gemiddelde positie 3,9 over 28 dagen (4,2 over 7 dagen) — maar trok in 28 dagen geen enkele klik op 120 vertoningen (0% CTR). Bij zo'n goede positie wijst 0% CTR op een titel/omschrijving die niet aansluit bij wat de zoeker verwacht, niet op een rankingprobleem.\n**Waar:** `/pages/ontdek-jouw-sport` — titel en meta description via Shopify admin\n**Wat:** SERP-titel en meta description herschrijven zodat ze de zoekintentie dekken (waarschijnlijk een sportkeuze-/overzichtspagina); nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft.\n**Gevonden op:** 30 september 2026 (Search Console & rankings)",
    "controle": {
-    "bewijs": "titel is nog merk-eerst 'HÏ Grip | Ontdek Jouw Sport', niet herschreven zoekwoord-eerst",
-    "controle": "/pages/ontdek-jouw-sport titel/meta gecontroleerd",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "titel nog merk-eerst 'HÏ Grip | Ontdek Jouw Sport'; meta description is nu wél aanwezig ('Ontdek welke HÏ Grip gripsokken...') maar titel niet herschreven — deels gedaan, niet volledig",
+    "controle": "titel/meta /pages/ontdek-jouw-sport",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -692,9 +692,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Search Console-meting (routine \"Search Console & rankings\", vijfde run): de gemiddelde positie van deze pagina daalt al drie metingen op rij — 6,4 (7 okt) → 12,2 (14 okt) → 15,7 (21 okt), over steeds vergelijkbaar volume (64-80 vertoningen/7 dagen). Geen kannibalisatie: de zoekterm \"gripsokken voetbal\" zelf rankt wél nog op de juiste pagina (positie 27,4, maar slechts 14 vertoningen — te weinig voor een zoekterm-conclusie). De daling zit dus in de bredere mix van zoektermen die op deze URL binnenkomen, niet in één specifieke term.\n**Waar:** `/pages/gripsokken-voor-voetbal` — paginabron, interne links, en of er onlangs iets veranderd is (de rugbypagina ging 16 okt live; mogelijk is de sportkiezer/navigatie gewijzigd)\n**Wat:** Nagaan of er een technische of content-wijziging op of rond deze pagina is geweest die de positie kan verklaren (gewijzigde interne links, ontbrekende sportkeuzetegel, title/H1-wijziging); zo niet, blijven volgen.\n**Gevonden op:** 21 oktober 2026 (Search Console & rankings)\n**Update 2 november 2026:** positie herstelde naar 11,6 (was 15,7), op vergelijkbaar volume (41 vertoningen/7 dagen). Eerste verbetering na drie weken van verval — nog geen duidelijke oorzaak gevonden, blijft open ter bevestiging volgende week.\n**Update 9 november 2026:** positie verbetert een derde meting op rij, naar 9,7 (was 11,6), op afnemend volume (18 vertoningen/7 dagen). Herstel lijkt bevestigd; oorzaak nog niet gevonden. Blijft open, geen nieuwe actie nodig.\n**Update 16 nov 2026 (Growth Radar, SEO-technisch):** Google startte 10 nov 2026 een brede kernupdate, naar schatting tot ~24 nov in rollout — de volgende meting van dit herstel valt middenin die periode en is dus extra onzeker (zie [[2026-11-16-growth-radar-seo-technisch]]).\n**Update 30 nov 2026 (Growth Radar, SEO-technisch):** de novemberkernupdate is afgerond (10–24 nov 2026, Search Status Dashboard), maar direct erna startte op 24 nov 2026 een nieuwe decemberkernupdate, nog in rollout. Schrijf metingen van de komende weken dus nog steeds niet toe aan een technische oorzaak op deze pagina (zie [[2026-11-30-growth-radar-seo-technisch]]).",
    "controle": {
-    "bewijs": "niet te controleren: Search Console-script geweigerd",
-    "controle": "Positieval /pages/gripsokken-voor-voetbal (NL)",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+    "controle": "positieval /pages/gripsokken-voor-voetbal (NL)",
+    "gecontroleerd": "2026-12-05",
     "methode": "gsc",
     "uitkomst": "open"
    },
@@ -721,9 +721,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Search Console-meting (routine \"Search Console & rankings\", zevende run): de gemiddelde positie van de NL-homepage verslechtert in beide vensters — 7 dagen van 9,1 naar 14,0 (−4,9), 28 dagen van 8,4 naar 11,5 (−3,1) — terwijl de CTR nog steeds hoog is (7,41% resp. 11,38%) en het aantal vertoningen vergelijkbaar blijft (243 resp. 659). Dat wijst op een reëel positieverlies, niet op een meetartefact.\n**Waar:** `/` (homepage) — Search Console, positie per zoekterm en pagina\n**Wat:** Nagaan of er rond deze periode een technische of content-wijziging op de homepage is geweest (het live thema wisselde begin november van ID, zie de regressiecheck van vandaag) die de positie kan verklaren; zo niet, blijven volgen op de volgende meting.\n**Gevonden op:** 9 november 2026 (Search Console & rankings)\n**Update 16 nov 2026 (Growth Radar, SEO-technisch):** Google startte 10 nov 2026 een brede kernupdate, naar schatting tot ~24 nov in rollout — overlapt met de volgende meting van deze positieval. Schrijf schommelingen in deze periode niet toe aan een technische oorzaak; wacht met een conclusie tot na de rollout (+1 week, zie [[2026-11-16-growth-radar-seo-technisch]]).\n**Update 30 nov 2026 (Growth Radar, SEO-technisch):** de novemberkernupdate is afgerond (10–24 nov 2026, Search Status Dashboard), maar op 24 nov 2026 begon direct een nieuwe decemberkernupdate, nog in rollout. De \"wacht tot na de rollout\"-conclusie blijft dus nog even uitstaan (zie [[2026-11-30-growth-radar-seo-technisch]]).",
    "controle": {
-    "bewijs": "niet te controleren: Search Console-script geweigerd",
-    "controle": "Positieval NL-homepage",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+    "controle": "positieval NL-homepage",
+    "gecontroleerd": "2026-12-05",
     "methode": "gsc",
     "uitkomst": "open"
    },
@@ -807,9 +807,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Update 18 nov 2026 (Growth Radar, AI-search):** Google's eigen checkout-ervaring (native \"direct checkout\" binnen Search AI Mode/Gemini, onderdeel van Universal Cart/UCP) is op 4 november 2026 pas uitgebreid naar de tweede markt, Canada, na de VS — Nederland/EU staat er nog niet bij (blog.google, Google Canada). Dat is los van het Shopify-agentkennisbestand hieronder, dat zelf geen VS-beperking kent: alleen de Google-checkout-UI blijft dus voorlopig marktgebonden. Alleen volgen, geen aparte actie.\n**Update 11 nov 2026 (Growth Radar, AI-search):** het agent-kennisbestand is bevestigd op Shopify's eigen changelog (26 okt 2026, \"Knowledge base is now built into your admin\"): het staat nu onder Sales channels → Agentic → Knowledge base, vervangt de losse Knowledge Base-app (die stopt na 15 januari 2027) en heeft een goedkeuringsstap — Shopify zegt zelf \"nothing Shopify drafted reaches AI agents until you publish it.\" Dat bevestigt dat de controle uit dit punt (feiten tegen het feitenbestand checken vóór goedkeuring) ook echt werkt zoals aangenomen, en de app-afschaffing per 15 januari 2027 geeft een harde deadline om dit vóór die datum te doen.\n**Waarom:** Shopify's Fall '26 Edition (shopify.com/editions/fall2026, eind oktober 2026) breidt agentic commerce fors uit: een \"shop skill\" waarmee elke AI-agent (ChatGPT, Claude, Grok, Gemini) kan zoeken en afrekenen met Shop Pay, agentic storefronts die producten tonen in Google Search AI Mode en de Gemini-app, en een nieuw agent-kennisbestand (Sales channels → Agentic controls) waarmee een winkel zelf bepaalt welke feiten (beleid, FAQ) agents te zien krijgen. In tegenstelling tot de eerdere Agentic Storefronts (maart 2026, toen nog alleen voor verkoop aan Amerikaanse kopers) noemt de Fall '26-pagina geen VS-beperking voor deze onderdelen.\n**Waar:** Shopify admin `raqds3-tb` → Sales channels → Shopify Catalog (geschiktheidscheck) en Sales channels → Agentic controls (kennisbestand)\n**Wat:** Nagaan of higrip.nl in aanmerking komt voor Shopify Catalog, en zo ja, welke feiten het agent-kennisbestand automatisch aan agents zou geven — controleren tegen het feitenbestand (prijzen, verzending, retour) vóórdat je het goedkeurt.\n**Effect:** Zonder controle kan een AI-agent verouderde of onjuiste informatie over higrip.nl tonen, bijvoorbeeld de verzend-/retourvoorwaarden die op `/policies/shipping-policy` en `/policies/refund-policy` nog achterlopen op de vastgestelde waarde (zie Feiten & Actuele Staat).\n**Inspanning:** 30 minuten, verkennend\n**Gevonden op:** 4 november 2026 (Growth Radar, AI-search)",
    "controle": {
-    "bewijs": "niet te controleren: geen GraphQL-veld voor Catalog-geschiktheid/Agentic-commerce (bevestigd eerder, alleen catalog/catalogs voor B2B-prijslijsten)",
-    "controle": "Shopify Catalog-geschiktheid gecontroleerd",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "niet te controleren: geen GraphQL-veld voor Catalog-geschiktheid/Agentic-commerce beschikbaar",
+    "controle": "Shopify Catalog-geschiktheid na Fall '26 Edition",
+    "gecontroleerd": "2026-12-05",
     "methode": "shopify",
     "uitkomst": "open"
    },
@@ -836,9 +836,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** De pagina `/pages/terugbetalingsbeleid` (sinds deze week in de sitemap) gaat over het betalingsbeleid (H1: \"Betalingsbeleid\", met uitleg over betaalmethodes), maar de `<title>` die Google en browsers tonen is simpelweg \"American Express\" — een betaalmethode, geen paginatitel — en er is helemaal geen meta description. Dat is zowel verwarrend (het lijkt een American Express-pagina) als een gemiste SEO-kans.\n**Waar:** `/pages/terugbetalingsbeleid` — SEO-titel en meta description via Shopify admin\n**Wat:** Titel vervangen door iets herkenbaars zoals \"Betalingsbeleid – HÏ Grip\" en een meta description toevoegen die de beschikbare betaalmethodes samenvat.\n**Gevonden op:** 19 oktober 2026 (regressiecheck)\n**Update 22 nov 2026 (weekonderhoud):** stond sinds 19 okt (34 dagen) zonder beweging op P1 — verlaagd naar P2. Geen blokkade, simpele Shopify-admin-taak die gewoon nog niet gedaan is.",
    "controle": {
-    "bewijs": "titel is inmiddels gecorrigeerd naar 'Betalingsbeleid | HÏ Grip' (niet meer 'American Express'), maar meta description ontbreekt nog — actie dus deels gedaan, niet volledig",
-    "controle": "/pages/terugbetalingsbeleid titel en meta description gecontroleerd",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "titel is gecorrigeerd naar 'Betalingsbeleid | HÏ Grip', maar meta description ontbreekt nog",
+    "controle": "titel/meta /pages/terugbetalingsbeleid",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -865,9 +865,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Deze week verschenen drie nieuwe pagina's (`/pages/verzendbeleid`, `/pages/retourbeleid`, `/pages/terugbetalingsbeleid`) die het besluit van Lars van 25 sep lijken te verwerken, maar dat nog niet volledig doen: `/pages/verzendbeleid` noemt nergens de verzendkosten (€4,50) of de gratis-verzenddrempel (€35); `/pages/retourbeleid` heeft de termijn wel naar 30 dagen gecorrigeerd, maar rekent nog steeds 25% herbevoorradingskosten en eist het product \"ongeopend\" terug — in strijd met de geest van het besluit en met het juridische risico dat al in de Compliance To-Do Lijst §4.2 staat. Tegelijk bestaan `/policies/refund-policy` (14 dagen, 25%), `/policies/shipping-policy` (\"vóór 16:00\") en `/policies/terms-of-service` (€4,25) gewoon door met de oude waarden: er zijn nu twee parallelle bronnen voor dezelfde informatie. De vervallen homepage-belofte \"vóór 22:00 vandaag verzonden\" staat via een gedeelde metafield ook op meerdere van deze pagina's.\n**Waar:** `/pages/verzendbeleid`, `/pages/retourbeleid`, `/pages/terugbetalingsbeleid`, `/policies/refund-policy`, `/policies/shipping-policy`, `/policies/terms-of-service`\n**Wat:** Eén bron van waarheid kiezen (waarschijnlijk de nieuwe `/pages/*`-pagina's), de oude `/policies/*`-pagina's laten doorverwijzen of bijwerken, de 25%-herbevoorradingskosten en de \"ongeopend\"-eis uit het retourbeleid halen, verzendkosten/-drempel op `/pages/verzendbeleid` zetten, en de 22:00-metatekst overal vervangen.\n**Gevonden op:** 28 september 2026 (regressiecheck)\n\n**Update 12 okt 2026 (werkthema, [[2026-10-12-werkthema-vs-live]]):** in het werkthema zijn alle thema-teksten al \"binnen 1 werkdag verzonden\" (sport-hero, sport-proof, shop-intro, padel-onderdelen, rugby-template) en staat `page.json` op 30 dagen retour; live nog niet. Het Shopify-beleid zelf loopt via `_uitvoer/2026-10-11-live-fixes/beleid-plakken.md`.\n**Update 19 okt 2026 (regressiecheck):** grote voortgang, live. `/pages/verzendbeleid` noemt nu €4,50 en de €35-drempel; `/pages/retourbeleid` heeft geen 25%-herbevoorradingskosten en geen \"ongeopend\"-eis meer; `/policies/terms-of-service` toont nu ook €4,50. **Nog open:** `/policies/shipping-policy` zegt nog \"vóór 16:00\" (niet \"binnen 1 werkdag\"); `/policies/refund-policy` zegt nog \"14 dagen\" + 25% herbevoorradingskosten. Alleen deze twee oude `/policies/*`-pagina's resten nog. **Update 19 okt 2026 (Hermes, live gecontroleerd):** de twee `/policies/*`-pagina's zijn ook in de **Engelse** versie fout (`/en/policies/shipping-policy`: \"before 16:00\"; `/en/policies/refund-policy`: 14 dagen + 25% restocking). Beide NL-pagina's gebruiken de u-vorm (\"uw\"), tegen de tone of voice. `/en/pages/verzendbeleid` en `/en/pages/retourbeleid` zijn **niet vertaald** (inhoud is Nederlands). `/pages/verzendbeleid` en `/pages/retourbeleid` (NL) kloppen. **Wat:** Website Copy Agent schrijft concepten voor de vier policy-pagina's (NL en EN) op basis van [[Feiten & Actuele Staat]] (€4,50, gratis vanaf €35, binnen 1 werkdag, 30 dagen retour, geen herbevoorradingskosten, jij/je); Lars plakt ze in Shopify.\n**Update 22 nov 2026 (weekonderhoud):** stond sinds 19 okt (34 dagen) zonder beweging op P1 — verlaagd naar P2. Geen blokkade: het resterende werk (conceptteksten voor de twee oude `/policies/*`-pagina's) kan de Website Copy Agent oppakken, het is alleen nog niet ingepland.",
    "controle": {
-    "bewijs": "/pages/verzendbeleid en /pages/retourbeleid hebben nog zeer korte body (1073/1508 tekens incl. schema) vergeleken met /policies/*, nog niet samengevoegd/consistent",
-    "controle": "Nieuwe verzend-/retour-/betalingspagina's vs. oude policy-pagina's gecontroleerd",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "/pages/verzendbeleid en /pages/retourbeleid hebben nu substantiële inhoud (1075/1510 tekens) en eigen meta description, maar /policies/refund-policy bevat nog '25%'/'ongeopend' en /policies/shipping-policy nog '16:00' terwijl de nieuwe pagina's '1 werkdag' zeggen — nog niet samengevoegd/consistent",
+    "controle": "consistentie nieuwe verzend-/retour-/betaalpagina's vs. oude policies",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -960,9 +960,9 @@ window.HI_RESEARCH = {
    "besluit": false,
    "body_md": "**Waarom:** Beide pagina's staan deze week voor het eerst in `sitemap_pages_1.xml` (campagnepagina's voor \"HÏ Performance Days\", zie de lopende Ads-planning). Titels zijn aanwezig en kloppen (\"Early access HÏ Performance Days – HÏ Grip\" / \"Early access bedankt – HÏ Grip\"), maar er is geen `<meta name=\"description\">` en geen `robots`-meta (dus standaard indexeerbaar).\n**Waar:** `/pages/early-access`, `/pages/early-access-bedankt` — Shopify admin\n**Wat:** Bevestigen of dit tijdelijke campagnepagina's zijn (dan `noindex,nofollow`, zoals de bekende `-a`/`-b`-testpagina's) of dat ze een meta description moeten krijgen voor de duur van de campagne.\n**Gevonden op:** 23 november 2026 (regressiecheck)",
    "controle": {
-    "bewijs": "early-access: geen meta description; early-access-bedankt geeft nu HTTP 404 (erger dan ontbrekende meta, bevestigt eerdere melding van 1-12)",
-    "controle": "/pages/early-access en -bedankt gecontroleerd op meta description",
-    "gecontroleerd": "2026-12-04",
+    "bewijs": "early-access: geen meta description; early-access-bedankt geeft nog HTTP 404",
+    "controle": "meta description /pages/early-access en -bedankt",
+    "gecontroleerd": "2026-12-05",
     "methode": "site",
     "uitkomst": "open"
    },
@@ -1156,9 +1156,8 @@ window.HI_RESEARCH = {
   }
  ],
  "controle": {
-  "laatste_run": "2026-12-04T04:03:11+01:00",
+  "laatste_run": "2026-12-05T04:03:05+01:00",
   "runs": [
-   "2026-11-21",
    "2026-11-22",
    "2026-11-23",
    "2026-11-24",
@@ -1171,17 +1170,19 @@ window.HI_RESEARCH = {
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "telling": {
    "dubbel": 26,
-   "gedaan": 42,
-   "handmatig": 448,
-   "ongecontroleerd": 27,
-   "open": 77
+   "gedaan": 44,
+   "handmatig": 461,
+   "ongecontroleerd": 0,
+   "open": 89
   },
   "vandaag_gedaan": [
-   "2026-11-30-vault-review-opruimronde#c757b092"
+   "2026-12-04-teamorder-ads-voorstel-meta-inrichting#b9ae1e7d",
+   "2026-12-04-teamorder-staffel-kortingsgevoel#46b5d7e8"
   ],
   "volgende_run": "dagelijks 05:00"
  },
@@ -2322,7 +2323,7 @@ window.HI_RESEARCH = {
    "toegepast": 0
   }
  },
- "gebouwd": "2026-12-04T16:32:07+00:00",
+ "gebouwd": "2026-12-05T03:18:38+00:00",
  "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 46 notities\n- B2B-en-leveranciers: 2 notities\n- Dashboard-en-vault: 2 notities\n- Growth-radar: 21 notities\n- Onderzoek: 12 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 25 notities\n- Routines: 16 notities\n- SEO: 18 notities\n- Social-en-video: 1 notities\n- Website-CRO: 6 notities\n- Website-techniek: 7 notities\n- Weekoverzichten: 5 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
   {
@@ -2331,12 +2332,23 @@ window.HI_RESEARCH = {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "mensenwerk van Tigo in Buffer, niet door deze routine te verifiëren",
+      "controle": "Tigo verwijdert oude top-5-versies in Buffer",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-top-5-sportblessures-veiligheidnl#0ac74955",
      "prioriteit": "P3",
      "prioriteit_effectief": "P3",
      "tekst": "Tigo verwijdert in Buffer de oude top 5-versies (6b113d24f3d5616da0d195a1, 6b113d0e901476e0e3f9f987, 6b1279f7939db710c3a0329c) en het vetergaatje-idee (6b127051c8c802e47473fc50)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Tigo verwijdert de oude top-5-versies zelf in Buffer"
+     }
     }
    ],
    "body_md": "# Meest voorkomende sportblessures: een onderbouwde volgorde voor de top 5-explainer\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nTigo twijfelde of de volgorde in `TOP 5 PROBLEMEN DIE ELKE SPORTER KENT` klopte en of \"je voet schuift in je schoen\" echt nummer 1 is. Dat was niet onderbouwd: de vijf cijfers kwamen uit verschillende studies over verschillende groepen en waren niet te vergelijken. Tigo vroeg om een korte explainer over de meest voorkomende blessures en irritaties op het sportveld. Er bestaat geen grote bron die blessures en irritaties samen telt. Tigo koos daarom deze opbouw: een top 5 blessures met de volgorde van VeiligheidNL, daarna 5 irritaties zonder volgorde, elk met een eigen bron. Daarna vroeg Tigo om meer cijfers en wetenschap zonder langere video. Versie 2 heeft per lichaamsdeel ook de dagen niet sporten en het aandeel dat medisch behandeld wordt, plus twee grote reviews die de volgorde bevestigen. De extra cijfers staan op de kaarten in beeld; de gesproken tekst blijft rond 190 woorden. Buffer: `TOP 5 BLESSURES + 5 IRRITATIES DIE ELKE SPORTER KENT | REEL | 18 FEB` (versie 2, 6b127e383285f68d1536efe9).\n\n## Kerncijfers\n- **5,6 miljoen** · sportblessures in Nederland in 2024 (VeiligheidNL)\n- **18%** · van de sportblessures zit in de knie, de nummer 1\n- **13%** · van de sportblessures zit in de enkel, de nummer 2\n- **22,1** · dagen gemiddeld niet sporten na een knieblessure (2023)\n\n## Acties\n- [ ] P3 · Tigo verwijdert in Buffer de oude top 5-versies (6b113d24f3d5616da0d195a1, 6b113d0e901476e0e3f9f987, 6b1279f7939db710c3a0329c) en het vetergaatje-idee (6b127051c8c802e47473fc50)\n\n## Bevindingen\n\n### Volgorde van de blessures (VeiligheidNL 2024, tabel 1.5)\nSportblessures naar geblesseerd lichaamsdeel, alle sporten samen: knie 990.000 (18%), enkel 720.000 (13%), rug of rugwervels 470.000 (8%), schouder 430.000 (7%), voet 370.000 (7%), heup, bekken of lies 310.000 (6%), hamstring 290.000 (5%), arm of elleboog 270.000 (5%), achillespees 230.000. Overig lichaamsdeel: 510.000 (9%). Bij de achillespees staat in de pdf \"42%\"; dat is een drukfout, want 230.000 van 5,6 miljoen is 4%. Schouder en voet zijn allebei 7%; op aantal staat de schouder hoger.\n\n### Wat VeiligheidNL telt\nDe cijfers komen uit de Gezondheidsenquête/Leefstijlmonitor van CBS, RIVM en VeiligheidNL: 9.667 ondervraagden in 2024, van wie 607 in de drie maanden ervoor een sportblessure meldden. Een sportblessure is daar een blessure waardoor je moest stoppen of de volgende training of wedstrijd miste. De sporter bepaalt dat zelf. Het gaat om alle sporten samen, dus ook fitness en hardlopen. Voetbal is de grootste blessuresport (1,2 miljoen blessures, 22%). In 2022 zat bij voetballers 26% van de blessures in de knie en 21% in de enkel.\n\n### Hoe lang en hoe zwaar (VeiligheidNL, tabellen 1.4, 1.6 en 1.7)\nGemiddeld aantal dagen niet sporten (2023, module Bewegen en Ongevallen): arm of elleboog 25,8, knie 22,1, voet 19,5, enkel 17,9, rug 17,8, achillespees 15,6, hamstring 14,2, heup, bekken of lies 13,0, schouder 12,9; alle blessures 18,4. Medisch behandeld (2024): knie 62%, rug 60%, enkel 46%. Met sportverzuim van minstens een dag (2024): rug 75%, enkel 72%, voet 70%, schouder 64%, knie 63%. Per sport (2024): veldvoetbal 1,2 miljoen blessures (22%), 6 per 1.000 sporturen; tennis 270.000 (5%), 4,6 per 1.000 sporturen; gemiddeld 2,4.\n\n### De volgorde wereldwijd bevestigd (Fong e.a., Sports Med 2007)\nReview van 227 studies over 70 sporten in 38 landen, met 201.600 patiënten. Over alle landen samen is de enkel de op één na vaakst geblesseerde plek, na de knie. Enkelblessures komen veel voor in baan- en teamsporten zoals rugby en voetbal.\n\n### Enkel: zaal- en baansporten het hoogste risico (Doherty e.a., Sports Med 2014)\nMeta-analyse van 181 prospectieve studies uit 144 artikelen. Zaal- en baansporten hebben de hoogste kans op een verzwikte enkel (7 per 1.000 blootstellingen). Vrouwen lopen meer risico dan mannen (13,6 tegen 6,94 per 1.000), en kinderen meer dan volwassenen. Padel is niet apart onderzocht, dus in de video zeggen we \"zaal- en baansporten zoals tennis\".\n\n### Niet gebruikt\nDe meta-analyse naar kruisbandletsel (Montalvo e.a., J Athl Train 2019) laat in contactsporten 3 keer zoveel risico zien voor vrouwen. De volledige tekst (welke sporten als contactsport tellen) vroeg om een CAPTCHA en is dus niet gelezen. Daarom niet gebruikt.\n\n### Irritaties worden niet meegeteld\nBlaren, schimmel, schaafwonden en een blauwe teen vallen meestal buiten de definitie, omdat je er zelden door stopt. De SEH-top 10 van VeiligheidNL (tabel 2.7) gaat alleen over zware letsels zoals breuken en is dus geen goede bron voor \"op het sportveld\". De vijf irritaties in de explainer krijgen daarom geen nummer. Hun cijfers zijn op 3-12-2026 geverifieerd, zie [2026-12-03-blauwe-teen-cijfers-geverifieerd](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-03-blauwe-teen-cijfers-geverifieerd.md).\n\n### Wat dit betekent voor de content\nLeerregel van 4-12-2026: een ranglijst alleen met een volgorde die één bron echt telt, en het eigen product nooit zelf op 1 zetten. De gripsok komt alleen terug bij het schuiven in de schoen, met de eerlijke zin dat niet elk onderzoek dat ziet. Er komt geen belofte dat een gripsok knie-, enkel- of andere blessures voorkomt.\n\n## Wat niet lukte\nDe volledige tekst van Montalvo 2019 (PMC) vroeg om een CAPTCHA en is niet gelezen. De tekst van de pdf's van VeiligheidNL kwam niet via de webfetch binnen. Daarom zijn ze lokaal uitgelezen met pdftotext. In het rapport over 2022 staat geen tabel naar soort blessure (verstuiking, kneuzing, enzovoort), alleen naar lichaamsdeel.\n\n## Bronnen\n- VeiligheidNL, Tabellenboek Sportblessures in Nederland 2024, tabellen 1.1, 1.2, 1.5 en 2.7 en de verantwoording: https://www.veiligheid.nl/sites/default/files/2025-12/tabellenboek_sport_2024.pdf (zelf gelezen 4-12-2026)\n- VeiligheidNL, Cijferrapportage Sportblessures 2022, tabel 3.3 en §3.4.3: https://www.veiligheid.nl/sites/default/files/2023-08/cijferrapportage_sportblessures_2022_0.pdf (zelf gelezen 4-12-2026)\n- Fong e.a., Sports Med 2007, A systematic review on ankle injury and ankle sprain in sports: https://pubmed.ncbi.nlm.nih.gov/17190537/ (samenvatting zelf gelezen 4-12-2026)\n- Doherty e.a., Sports Med 2014, The incidence and prevalence of ankle sprain injury: https://pubmed.ncbi.nlm.nih.gov/24105612/ (samenvatting zelf gelezen 4-12-2026)\n- Bronnen van de irritaties: zie [2026-12-03-blauwe-teen-cijfers-geverifieerd](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-03-blauwe-teen-cijfers-geverifieerd.md)\n\n## Aantekeningen",
@@ -2412,34 +2424,67 @@ window.HI_RESEARCH = {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "H1 is nog 'Gripsokken voor jouw team', geen '33%' of de voorgestelde herotekst gevonden",
+      "controle": "Hero-tekst /pages/teamorder",
+      "gecontroleerd": "2026-12-05",
+      "methode": "site",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-staffel-kortingsgevoel#60241c42",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Hero-tekst /pages/teamorder: \"Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.\"",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptherotekst klaarzetten in het testthema",
+      "wat_jij_doet": "Beoordelen en live zetten"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "niet te controleren zonder JavaScript-rendering van de winkelwagen",
+      "controle": "nudge-tekst in winkelwagen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-staffel-kortingsgevoel#700c5c60",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Nudge in de winkelwagen naar % op de hele order: \"+5 paar en je krijgt 27% korting op alle 15 paar\"",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptnudge-tekst en cart-codevoorstel in het testthema",
+      "wat_jij_doet": "Beoordelen en live zetten"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "niet te controleren zonder de dynamisch gegenereerde teamlink-pagina",
+      "controle": "deeltekst van de teamlink",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-staffel-kortingsgevoel#9a77b468",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Deeltekst van de teamlink: prijs per paar met \"normaal €17,95\" erbij",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptdeeltekst voor de teamlink opstellen",
+      "wat_jij_doet": "Beoordelen en live zetten"
+     }
     },
     {
      "afgevinkt": true,
@@ -2456,37 +2501,71 @@ window.HI_RESEARCH = {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "niet te controleren: analysetaak zonder vast eindresultaat in vault/site",
+      "controle": "samengaan december-actie 2+1 en teamstaffel in winkelwagen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-staffel-kortingsgevoel#70750405",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Controleren hoe de december-actie 2+1 en de teamstaffel samengaan in de winkelwagen (2+1 is €11,97 per paar 2.0)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Analyseert hoe 2+1-actie en teamstaffel in de winkelwagen samengaan en legt dit vast",
+      "wat_jij_doet": "Controleren en eventueel aanpassen"
+     }
     },
     {
-     "afgevinkt": false,
+     "afgevinkt": true,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "Feiten & Actuele Staat.md regel 77: 1.0-staffel 5+ €10,95 t/m 50+ €8,95 nu vastgelegd met Besluit Timo 4-12-2026",
+      "controle": "B2B-prijs 1.0 opgezocht en vastgelegd, bodem boven €8,95/€7,40 excl. btw",
+      "gecontroleerd": "2026-12-05",
+      "methode": "vault",
+      "sinds": "2026-12-05",
+      "uitkomst": "gedaan"
+     },
      "id": "2026-12-04-teamorder-staffel-kortingsgevoel#46b5d7e8",
      "prioriteit": "P3",
      "prioriteit_effectief": "P3",
      "tekst": "B2B-prijs van de 1.0 opzoeken en vastleggen; de 1.0-bodem (€8,95, €7,40 excl. btw) moet erboven blijven",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "B2B-prijs opgezocht en vastgelegd in Feiten (al gedaan)",
+      "wat_jij_doet": "Controleren"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "live zetten is mensenwerk, niet door Claude uit te voeren",
+      "controle": "werkthema live zetten na akkoord",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-teamorder-staffel-kortingsgevoel#d0a62a27",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Werkthema \"Teamorder weergave 04-12-2026\" (`206109671751`) live zetten na akkoord; daarmee gaan ook hero, nudge en deeltekst live",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Werkthema na akkoord live zetten"
+     }
     }
    ],
-   "body_md": "# Teamorder-staffel: meer kortingsgevoel zonder de 5-pack of de B2B-ruimte te raken\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nVraag van Timo (4-12-2026): de teamorderprijzen geven weinig kortingsgevoel. De 5-paarprijs kan niet omhoog (dat is de 5-pack) en de staffel mag niet bij de B2B-prijzen uitkomen, anders is er geen korting meer over als een club via de teamorder binnenkomt. Prijzen mogen iets anders, het moet logisch blijven en korting laten voelen.\n\nHet probleem zit niet in de hoogte van de korting (bij 16 paar 2.0 is dat al €71,20), maar in hoe hij oogt: tien stapjes van 20 tot 25 cent, alleen prijzen per paar, en de besparing klein en grijs naast het totaal. Voorstel: begin- en eindprijs gelijk laten, de staffel terugbrengen naar vijf stappen van precies €0,50, de korting per paar in procenten tonen en de totale besparing in euro's groot bij het totaal.\n\n## Kerncijfers\n- **€0,20 tot €0,25** · Prijsverschil per staffelstap (live, 10 stappen)\n- **€2,40** · Voordeel van 10 paar teamorder (€137,50) op twee 5-packs (€139,90)\n- **€71,20** · Huidige korting bij 16 paar 2.0, nu klein en grijs in de winkelwagen\n- **€9,88** · Bodem 50+ excl. btw, tegen B2B clubwear 6–59 €8,20\n\n## Acties\n- [x] P1 · Besluit: teamstaffel naar 5 stappen van €0,50 (5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; 1.0 €10,95 tot €8,95)\n- [x] P1 · Samensteller in het werkthema: per staffelstap de korting in % tonen, €17,95 doorgestreept per winkelwagenregel en \"Teamkorting\" met % en bedrag groot bij het totaal\n- [ ] P1 · Hero-tekst /pages/teamorder: \"Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.\"\n- [ ] P2 · Nudge in de winkelwagen naar % op de hele order: \"+5 paar en je krijgt 27% korting op alle 15 paar\"\n- [ ] P2 · Deeltekst van de teamlink: prijs per paar met \"normaal €17,95\" erbij\n- [x] P2 · Na het besluit: kortingscodes TEAM10, TEAM15 en TEAM25 aanpassen en TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 uitzetten (Shopify admin, door een mens)\n- [ ] P2 · Controleren hoe de december-actie 2+1 en de teamstaffel samengaan in de winkelwagen (2+1 is €11,97 per paar 2.0)\n- [ ] P3 · B2B-prijs van de 1.0 opzoeken en vastleggen; de 1.0-bodem (€8,95, €7,40 excl. btw) moet erboven blijven\n- [ ] P1 · Werkthema \"Teamorder weergave 04-12-2026\" (`206109671751`) live zetten na akkoord; daarmee gaan ook hero, nudge en deeltekst live\n\n## Bevindingen\n\n### 1. De korting is er wel, maar oogt klein\nLive staffel 2.0 (gelezen op 4-12-2026, zelfde als het feitenbestand): los €17,95, dan 5+ €13,95, 10+ €13,75, 15+ €13,50, 20+ €13,30 en zo verder tot 50+ €11,95. Elke stap is €0,20 tot €0,25 per paar, 1,4 tot 1,9% van de prijs. Zo'n verschil valt niet op: het oog vergelijkt €13,95 met €13,75 en ziet \"hetzelfde\". De enige echte sprong is los naar 5+, en die is gelijk aan de 5-pack (€13,99).\n\nGevolg: een team van 10 tot 15 paar ziet weinig verschil met gewoon 5-packs kopen. 10 paar teamorder kost €137,50, twee 5-packs €139,90: €2,40 voordeel.\n\nTegelijk is de echte korting flink: bij 16 paar 2.0 €71,20 (24%), bij 25 paar €122,50. Dat bedrag staat nu als \"Staffelkorting\" in een kleine grijze regel boven het totaal. Op de staffelbalk staan alleen prijzen per paar, geen procenten en geen besparing.\n\n### 2. Voorstel staffel: begin en bodem gelijk, vijf stappen van €0,50\nDezelfde opbouw als nu (een vast bedrag korting per paar, gelijk voor 1.0 en 2.0, via kortingscodes), maar met minder en grotere stappen:\n\n| Paar | Korting p/paar | 2.0 | % (2.0) | 1.0 | % (1.0) |\n|---|---|---|---|---|---|\n| 1 (los) | – | €17,95 | – | €14,95 | – |\n| 5+ | €4,00 | €13,95 | 22% | €10,95 | 26% |\n| 10+ | €4,50 | €13,45 | 25% | €10,45 | 30% |\n| 15+ | €5,00 | €12,95 | 27% | €9,95 | 33% |\n| 25+ | €5,50 | €12,45 | 30% | €9,45 | 36% |\n| 50+ | €6,00 | €11,95 | 33% | €8,95 | 40% |\n\nWaarom dit logisch is:\n- Eén regel die iedereen snapt: elke stap 50 cent per paar goedkoper, prijzen eindigen altijd op ,95 of ,45.\n- De grenzen volgen echte teams: 10 (zaal, volleybal, basketbal), 15 (voetbal- of hockeyselectie), 25 (twee teams of rugby), 50 (een afdeling).\n- 5+ blijft €13,95, gelijk aan de 5-pack. 50+ blijft €11,95, dus de ruimte naar B2B verandert niet.\n- 15+ wordt de eerste prijs onder de €13: een voetbalselectie van 16 betaalt €12,95 per paar.\n\nProcenten altijd naar beneden afgerond (27,9% wordt 27%), zodat we nooit meer korting claimen dan er is.\n\nEffect op de omzet per order (2.0, voorstel tegen nu):\n\n| Paar | Nu | Voorstel | Verschil |\n|---|---|---|---|\n| 5 | €69,75 | €69,75 | €0 |\n| 10 | €137,50 | €134,50 | −€3,00 |\n| 16 | €216,00 | €207,20 | −€8,80 |\n| 20 | €266,00 | €259,00 | −€7,00 |\n| 25 | €326,25 | €311,25 | −€15,00 |\n| 30 | €385,50 | €373,50 | −€12,00 |\n| 40 | €496,00 | €498,00 | +€2,00 |\n| 45 | €546,75 | €560,25 | +€13,50 |\n| 50 | €597,50 | €597,50 | €0 |\n\nTeams van 10 tot 30 paar (de grootste groep) betalen €3 tot €15 minder; 40 tot 49 paar wordt iets duurder; 5 en 50 blijven gelijk. Grotere stappen van €1 (bijvoorbeeld alleen 5+, 15+ en 50+) voelen nog sterker, maar dan krijgt 10 tot 14 paar niets extra ten opzichte van de 5-pack.\n\n### 3. Ruimte naar de B2B-staffel blijft\nB2B clubwear 2.0 (excl. btw): 6–59 €8,20 (€9,92 incl.), 60–119 €7,70 (€9,32 incl.). Teamorder-bodem 50+ €11,95 incl. is €9,88 excl. btw. Een club die via de teamorder binnenkomt, krijgt in B2B dus nog 17% (6–59) tot 22% (60–119) lagere prijzen. Omdat 50+ gelijk blijft, verandert dat niet. B2B-prijzen gaan bovendien per order, inclusief verpakking en verzending, en zijn voor de club als organisatie, niet voor een team dat bij elkaar bestelt.\n\nDe 1.0 heeft geen standaard B2B-prijs in de vault. De 1.0-bodem (€8,95 incl., €7,40 excl.) ligt onder de 2.0-B2B-prijs; dat is nu ook al zo. Controleren dat hij boven de 1.0-B2B-prijs blijft.\n\n### 4. Weergave: procent per paar, euro's op het totaal\nVuistregel bij prijzen onder de €100: een percentage voelt groter dan het bedrag (22% tegen €4). Boven de €100 werkt het andersom (€80 tegen 27%). Een paar sokken zit onder de €100, een teamorder er meestal boven. Daarom:\n\n1. **Staffelbalk:** onder elke stap de korting in % voor de gekozen sok (\"−27%\"). Met vijf stappen past de hele balk op mobiel; nu valt de helft weg.\n2. **Winkelwagenregel:** \"16 × ~~€17,95~~ €12,95\" in plaats van \"16 × €12,95\".\n3. **Totaal:** \"Normaal ~~€287,20~~\", daaronder \"Teamkorting 27% −€80,00\" groot en in de accentkleur, dan het totaal. \"Staffelkorting\" wordt \"Teamkorting\": dat woord past bij de pagina en voelt als iets wat je als team verdient.\n4. **Nudge:** nu \"+5 paar en elk paar wordt €13,50\". Beter: \"+5 paar en je krijgt 27% korting op alle 15 paar\". De stap gaat over de hele order, niet over 25 cent.\n5. **Hero:** nu \"Teamorder vanaf 5 paar. Hoe meer paar, hoe lager je prijs per paar.\" Voorstel: \"Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.\" 33% is de 2.0 bij 50 paar; de 1.0 haalt 40%, maar de 2.0 is het hoofdproduct, dus \"tot 33%\" is de eerlijke claim.\n6. **Teamlink:** het campagneconcept zegt dat de regelaar de prijs per persoon in de groep zet. Geef die met anker: \"€12,95 per paar (normaal €17,95)\".\n7. **\"Bekijk de staffel\":** kolom % toevoegen.\n\nPunt 1 tot en met 7 werken ook met de huidige prijzen. Met de huidige staffel tonen ze bij 16 paar al \"Teamkorting 24% −€71,20\".\n\n### 5. Anker: altijd €17,95, nooit €19,95\nVergelijk alleen met de eigen losse prijs €17,95 (2.0) en €14,95 (1.0). De adviesprijs €19,95 mag volgens het feitenbestand niet als korting gebruikt worden. Een staffelkorting tegenover de eigen losse prijs is een gewone hoeveelheidskorting.\n\n### 6. Raakvlakken\n- **Teamorder-extra:** het besluit over bidons of deken \"vanaf hoeveel paar\" staat open in [2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten.md). Kies je 20 paar, zet het extra dan als cadeau-icoon op de staffelbalk; het hoeft geen prijsstap te zijn. Bij 25 valt het samen met een prijsstap, dat geeft één sterk moment.\n- **Testads van 3-12:** gebruiken \"Los €17,95 · als team vanaf €13,95 per paar\". Blijft kloppen, want 5+ verandert niet.\n- **December 2+1:** 2+1 gratis op losse 2.0 komt uit op €11,97 per paar, lager dan de teamstaffel tot 45 paar. Teamorders zijn pas in januari het thema, maar de pagina staat nu live. Nog onbekend of 2+1 en de TEAM-codes samengaan in de winkelwagen.\n\n### 7. Live gezet op 4-12-2026 (besluit Timo)\n- **Thema:** in het live thema \"Live Website 1-12-26\" (`205814956359`) heeft `templates/page.teamorder.json` nu 5 staffelblokken (5, 10, 15, 25, 50 paar; korting €4,00 / €4,50 / €5,00 / €5,50 / €6,00 per paar). De FAQ \"Hoe werkt de staffelprijs?\" noemt nu \"Bij 10, 15, 25 en 50 paar zakt de prijs per paar telkens met 50 cent.\" Opgeslagen via de code-editor in de Shopify-admin, omdat de Shopify-koppeling een verouderde kopie van het thema had en publiceren weigerde. Het live bestand is byte voor byte gelijk aan de klaargezette versie (md5 `f507519a…`).\n- **Kortingscodes:** TEAM10 €4,50, TEAM15 €5,00, TEAM25 €5,50 (titels mee aangepast). TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 verlopen (einddatum 4-12-2026 09:37 UTC, niet verwijderd). TEAM5 en TEAM50 ongewijzigd.\n- **Getest op higrip.nl:** de staffelbalk toont Los €17,95 · 5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; de staffeltabel toont 5 regels voor 2.0 en 1.0. 10 paar: €134,50, korting €45,00. 15 paar via Afrekenen: checkout met TEAM15, korting €75,00, totaal €194,25. 25 paar (20 × 2.0 en 5 × 1.0): TEAM25, 2.0 €12,45 en 1.0 €9,45, korting €137,50. Testwinkelwagen daarna geleegd, niets besteld.\n- **Werkthema's:** \"Teamlink test 01-12-2026\" en \"Snelheid 3-pack test 03-12-2026\" kregen hetzelfde template, zodat publiceren ervan de oude staffel niet terugzet. Vijf oudere thema's (Live website 04-11 en 23-11, Kopie van 23-11, BLACK FRIDAY werkthema, SEO-audit fixes 30-11) hebben nog de oude staffel met de verlopen codes: niet publiceren zonder het template mee te nemen.\n\n### 8. Weergave gebouwd in werkthema `206109671751` (4-12-2026, niet live)\nKopie van het live thema van 4-12 09:45 UTC, dus met de nieuwe staffel. Punt 1 tot en met 7 uit bevinding 4 zijn gebouwd; alle percentages zijn naar beneden afgerond en rekenen tegen de eigen losse prijs (€17,95 en €14,95), nooit tegen €19,95.\n- **Staffelbalk:** onder elke stap de korting van de 2.0: −22% · −25% · −27% · −30% · −33%. De huidige stap kleurt volt (op de donkere balk).\n- **Winkelwagenregel:** \"10 × ~~€17,95~~ €13,45\"; onder 5 paar geen doorgestreepte prijs.\n- **Totaal:** \"Normaal ~~€179,50~~\", daaronder \"Teamkorting\" met een zwarte pill met volt \"−25%\" en \"−€45,00\", dan het totaal. De regel Normaal verschijnt pas vanaf 5 paar. Label \"Normaal\" is een nieuwe instelling in de sectie.\n- **Nudge:** \"Nog 5 paar tot 22% teamkorting.\" en \"+5 paar en je krijgt 27% korting op alle 15 paar.\" Het % rekent over de eigen mix, dus met alleen 1.0 staat er 26%.\n- **Hero:** \"Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.\" Het getal staat vast in de tekst; past de staffel, pas dan de hero aan.\n- **Teamlink-deeltekst:** \"Hoe meer paar hoe goedkoper, tot 33% korting (2.0 voor €11,95 per paar, normaal €17,95)\". Deze bedragen rekent de code uit de staffel uit (tokens [max], [laag], [los]), dus ze lopen mee met prijswijzigingen.\n- **Staffeltabel:** per prijs het % erachter, voor 2.0 en 1.0 apart (1.0 −26% tot −40%).\n- **Getest in de preview, desktop en mobiel:** 10 × 2.0 → €134,50, −25%, −€45,00. 12 × 2.0 + 3 × 1.0 → €185,25, −28%, −€75,00; nudge \"+10 paar en je krijgt 31% korting op alle 25 paar\". 10 × 2.0 + 40 × 1.0 → €477,50, −38%, −€300,00, nudge \"Meer dan 50 paar?\". 3 × 1.0 → geen korting, nudge 26%. Geen fouten in de console. De deeltekst is uitgerekend, niet via een echte teamlink verstuurd. Afrekenen en kortingscodes zijn niet aangeraakt.\n\n## Bronnen\n- Live `/pages/teamorder`, samensteller en staffelconfiguratie gelezen op 4-12-2026 (codes TEAM5 tot TEAM50, korting €4,00 tot €6,00 per paar)\n- [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md), secties Producten en Teamorder\n- [Performance Grip Socks 2.0](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Performance%20Grip%20Socks%202.0.md), B2B-prijzen 2.0\n- [2026-12-02 Campagneconcept Teamorder - Wie doet er mee](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/04_Social_Agent/Strategie%20%26%20Planning/2026-12-02%20Campagneconcept%20Teamorder%20-%20Wie%20doet%20er%20mee.md)\n- `06_Website_Agent/Teamorder-prototype/shopify/theme/` (opbouw staffel via kortingscodes)\n\n## Aantekeningen",
+   "body_md": "# Teamorder-staffel: meer kortingsgevoel zonder de 5-pack of de B2B-ruimte te raken\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nVraag van Timo (4-12-2026): de teamorderprijzen geven weinig kortingsgevoel. De 5-paarprijs kan niet omhoog (dat is de 5-pack) en de staffel mag niet bij de B2B-prijzen uitkomen, anders is er geen korting meer over als een club via de teamorder binnenkomt. Prijzen mogen iets anders, het moet logisch blijven en korting laten voelen.\n\nHet probleem zit niet in de hoogte van de korting (bij 16 paar 2.0 is dat al €71,20), maar in hoe hij oogt: tien stapjes van 20 tot 25 cent, alleen prijzen per paar, en de besparing klein en grijs naast het totaal. Voorstel: begin- en eindprijs gelijk laten, de staffel terugbrengen naar vijf stappen van precies €0,50, de korting per paar in procenten tonen en de totale besparing in euro's groot bij het totaal.\n\n## Kerncijfers\n- **€0,20 tot €0,25** · Prijsverschil per staffelstap (live, 10 stappen)\n- **€2,40** · Voordeel van 10 paar teamorder (€137,50) op twee 5-packs (€139,90)\n- **€71,20** · Huidige korting bij 16 paar 2.0, nu klein en grijs in de winkelwagen\n- **€9,88** · Bodem 50+ excl. btw, tegen B2B clubwear 6–59 €8,20\n\n## Acties\n- [x] P1 · Besluit: teamstaffel naar 5 stappen van €0,50 (5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; 1.0 €10,95 tot €8,95)\n- [x] P1 · Samensteller in het werkthema: per staffelstap de korting in % tonen, €17,95 doorgestreept per winkelwagenregel en \"Teamkorting\" met % en bedrag groot bij het totaal\n- [ ] P1 · Hero-tekst /pages/teamorder: \"Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.\"\n- [ ] P2 · Nudge in de winkelwagen naar % op de hele order: \"+5 paar en je krijgt 27% korting op alle 15 paar\"\n- [ ] P2 · Deeltekst van de teamlink: prijs per paar met \"normaal €17,95\" erbij\n- [x] P2 · Na het besluit: kortingscodes TEAM10, TEAM15 en TEAM25 aanpassen en TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 uitzetten (Shopify admin, door een mens)\n- [ ] P2 · Controleren hoe de december-actie 2+1 en de teamstaffel samengaan in de winkelwagen (2+1 is €11,97 per paar 2.0)\n- [x] P3 · B2B-prijs van de 1.0 opzoeken en vastleggen; de 1.0-bodem (€8,95, €7,40 excl. btw) moet erboven blijven\n- [ ] P1 · Werkthema \"Teamorder weergave 04-12-2026\" (`206109671751`) live zetten na akkoord; daarmee gaan ook hero, nudge en deeltekst live\n\n## Bevindingen\n\n### 1. De korting is er wel, maar oogt klein\nLive staffel 2.0 (gelezen op 4-12-2026, zelfde als het feitenbestand): los €17,95, dan 5+ €13,95, 10+ €13,75, 15+ €13,50, 20+ €13,30 en zo verder tot 50+ €11,95. Elke stap is €0,20 tot €0,25 per paar, 1,4 tot 1,9% van de prijs. Zo'n verschil valt niet op: het oog vergelijkt €13,95 met €13,75 en ziet \"hetzelfde\". De enige echte sprong is los naar 5+, en die is gelijk aan de 5-pack (€13,99).\n\nGevolg: een team van 10 tot 15 paar ziet weinig verschil met gewoon 5-packs kopen. 10 paar teamorder kost €137,50, twee 5-packs €139,90: €2,40 voordeel.\n\nTegelijk is de echte korting flink: bij 16 paar 2.0 €71,20 (24%), bij 25 paar €122,50. Dat bedrag staat nu als \"Staffelkorting\" in een kleine grijze regel boven het totaal. Op de staffelbalk staan alleen prijzen per paar, geen procenten en geen besparing.\n\n### 2. Voorstel staffel: begin en bodem gelijk, vijf stappen van €0,50\nDezelfde opbouw als nu (een vast bedrag korting per paar, gelijk voor 1.0 en 2.0, via kortingscodes), maar met minder en grotere stappen:\n\n| Paar | Korting p/paar | 2.0 | % (2.0) | 1.0 | % (1.0) |\n|---|---|---|---|---|---|\n| 1 (los) | – | €17,95 | – | €14,95 | – |\n| 5+ | €4,00 | €13,95 | 22% | €10,95 | 26% |\n| 10+ | €4,50 | €13,45 | 25% | €10,45 | 30% |\n| 15+ | €5,00 | €12,95 | 27% | €9,95 | 33% |\n| 25+ | €5,50 | €12,45 | 30% | €9,45 | 36% |\n| 50+ | €6,00 | €11,95 | 33% | €8,95 | 40% |\n\nWaarom dit logisch is:\n- Eén regel die iedereen snapt: elke stap 50 cent per paar goedkoper, prijzen eindigen altijd op ,95 of ,45.\n- De grenzen volgen echte teams: 10 (zaal, volleybal, basketbal), 15 (voetbal- of hockeyselectie), 25 (twee teams of rugby), 50 (een afdeling).\n- 5+ blijft €13,95, gelijk aan de 5-pack. 50+ blijft €11,95, dus de ruimte naar B2B verandert niet.\n- 15+ wordt de eerste prijs onder de €13: een voetbalselectie van 16 betaalt €12,95 per paar.\n\nProcenten altijd naar beneden afgerond (27,9% wordt 27%), zodat we nooit meer korting claimen dan er is.\n\nEffect op de omzet per order (2.0, voorstel tegen nu):\n\n| Paar | Nu | Voorstel | Verschil |\n|---|---|---|---|\n| 5 | €69,75 | €69,75 | €0 |\n| 10 | €137,50 | €134,50 | −€3,00 |\n| 16 | €216,00 | €207,20 | −€8,80 |\n| 20 | €266,00 | €259,00 | −€7,00 |\n| 25 | €326,25 | €311,25 | −€15,00 |\n| 30 | €385,50 | €373,50 | −€12,00 |\n| 40 | €496,00 | €498,00 | +€2,00 |\n| 45 | €546,75 | €560,25 | +€13,50 |\n| 50 | €597,50 | €597,50 | €0 |\n\nTeams van 10 tot 30 paar (de grootste groep) betalen €3 tot €15 minder; 40 tot 49 paar wordt iets duurder; 5 en 50 blijven gelijk. Grotere stappen van €1 (bijvoorbeeld alleen 5+, 15+ en 50+) voelen nog sterker, maar dan krijgt 10 tot 14 paar niets extra ten opzichte van de 5-pack.\n\n### 3. Ruimte naar de B2B-staffel blijft\nB2B clubwear 2.0 (excl. btw): 6–59 €8,20 (€9,92 incl.), 60–119 €7,70 (€9,32 incl.). Teamorder-bodem 50+ €11,95 incl. is €9,88 excl. btw. Een club die via de teamorder binnenkomt, krijgt in B2B dus nog 17% (6–59) tot 22% (60–119) lagere prijzen. Omdat 50+ gelijk blijft, verandert dat niet. B2B-prijzen gaan bovendien per order, inclusief verpakking en verzending, en zijn voor de club als organisatie, niet voor een team dat bij elkaar bestelt.\n\nDe 1.0 heeft geen standaard B2B-prijs in de vault. De 1.0-bodem (€8,95 incl., €7,40 excl.) ligt onder de 2.0-B2B-prijs; dat is nu ook al zo. Controleren dat hij boven de 1.0-B2B-prijs blijft.\n\n### 4. Weergave: procent per paar, euro's op het totaal\nVuistregel bij prijzen onder de €100: een percentage voelt groter dan het bedrag (22% tegen €4). Boven de €100 werkt het andersom (€80 tegen 27%). Een paar sokken zit onder de €100, een teamorder er meestal boven. Daarom:\n\n1. **Staffelbalk:** onder elke stap de korting in % voor de gekozen sok (\"−27%\"). Met vijf stappen past de hele balk op mobiel; nu valt de helft weg.\n2. **Winkelwagenregel:** \"16 × ~~€17,95~~ €12,95\" in plaats van \"16 × €12,95\".\n3. **Totaal:** \"Normaal ~~€287,20~~\", daaronder \"Teamkorting 27% −€80,00\" groot en in de accentkleur, dan het totaal. \"Staffelkorting\" wordt \"Teamkorting\": dat woord past bij de pagina en voelt als iets wat je als team verdient.\n4. **Nudge:** nu \"+5 paar en elk paar wordt €13,50\". Beter: \"+5 paar en je krijgt 27% korting op alle 15 paar\". De stap gaat over de hele order, niet over 25 cent.\n5. **Hero:** nu \"Teamorder vanaf 5 paar. Hoe meer paar, hoe lager je prijs per paar.\" Voorstel: \"Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.\" 33% is de 2.0 bij 50 paar; de 1.0 haalt 40%, maar de 2.0 is het hoofdproduct, dus \"tot 33%\" is de eerlijke claim.\n6. **Teamlink:** het campagneconcept zegt dat de regelaar de prijs per persoon in de groep zet. Geef die met anker: \"€12,95 per paar (normaal €17,95)\".\n7. **\"Bekijk de staffel\":** kolom % toevoegen.\n\nPunt 1 tot en met 7 werken ook met de huidige prijzen. Met de huidige staffel tonen ze bij 16 paar al \"Teamkorting 24% −€71,20\".\n\n### 5. Anker: altijd €17,95, nooit €19,95\nVergelijk alleen met de eigen losse prijs €17,95 (2.0) en €14,95 (1.0). De adviesprijs €19,95 mag volgens het feitenbestand niet als korting gebruikt worden. Een staffelkorting tegenover de eigen losse prijs is een gewone hoeveelheidskorting.\n\n### 6. Raakvlakken\n- **Teamorder-extra:** het besluit over bidons of deken \"vanaf hoeveel paar\" staat open in [2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-teamorder-extra-bedrukte-bidons-met-krat-leveranciers-en-kosten.md). Kies je 20 paar, zet het extra dan als cadeau-icoon op de staffelbalk; het hoeft geen prijsstap te zijn. Bij 25 valt het samen met een prijsstap, dat geeft één sterk moment.\n- **Testads van 3-12:** gebruiken \"Los €17,95 · als team vanaf €13,95 per paar\". Blijft kloppen, want 5+ verandert niet.\n- **December 2+1:** 2+1 gratis op losse 2.0 komt uit op €11,97 per paar, lager dan de teamstaffel tot 45 paar. Teamorders zijn pas in januari het thema, maar de pagina staat nu live. Nog onbekend of 2+1 en de TEAM-codes samengaan in de winkelwagen.\n\n### 7. Live gezet op 4-12-2026 (besluit Timo)\n- **Thema:** in het live thema \"Live Website 1-12-26\" (`205814956359`) heeft `templates/page.teamorder.json` nu 5 staffelblokken (5, 10, 15, 25, 50 paar; korting €4,00 / €4,50 / €5,00 / €5,50 / €6,00 per paar). De FAQ \"Hoe werkt de staffelprijs?\" noemt nu \"Bij 10, 15, 25 en 50 paar zakt de prijs per paar telkens met 50 cent.\" Opgeslagen via de code-editor in de Shopify-admin, omdat de Shopify-koppeling een verouderde kopie van het thema had en publiceren weigerde. Het live bestand is byte voor byte gelijk aan de klaargezette versie (md5 `f507519a…`).\n- **Kortingscodes:** TEAM10 €4,50, TEAM15 €5,00, TEAM25 €5,50 (titels mee aangepast). TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 verlopen (einddatum 4-12-2026 09:37 UTC, niet verwijderd). TEAM5 en TEAM50 ongewijzigd.\n- **Getest op higrip.nl:** de staffelbalk toont Los €17,95 · 5+ €13,95 · 10+ €13,45 · 15+ €12,95 · 25+ €12,45 · 50+ €11,95; de staffeltabel toont 5 regels voor 2.0 en 1.0. 10 paar: €134,50, korting €45,00. 15 paar via Afrekenen: checkout met TEAM15, korting €75,00, totaal €194,25. 25 paar (20 × 2.0 en 5 × 1.0): TEAM25, 2.0 €12,45 en 1.0 €9,45, korting €137,50. Testwinkelwagen daarna geleegd, niets besteld.\n- **Werkthema's:** \"Teamlink test 01-12-2026\" en \"Snelheid 3-pack test 03-12-2026\" kregen hetzelfde template, zodat publiceren ervan de oude staffel niet terugzet. Vijf oudere thema's (Live website 04-11 en 23-11, Kopie van 23-11, BLACK FRIDAY werkthema, SEO-audit fixes 30-11) hebben nog de oude staffel met de verlopen codes: niet publiceren zonder het template mee te nemen.\n\n### 8. Weergave gebouwd in werkthema `206109671751` (4-12-2026, niet live)\nKopie van het live thema van 4-12 09:45 UTC, dus met de nieuwe staffel. Punt 1 tot en met 7 uit bevinding 4 zijn gebouwd; alle percentages zijn naar beneden afgerond en rekenen tegen de eigen losse prijs (€17,95 en €14,95), nooit tegen €19,95.\n- **Staffelbalk:** onder elke stap de korting van de 2.0: −22% · −25% · −27% · −30% · −33%. De huidige stap kleurt volt (op de donkere balk).\n- **Winkelwagenregel:** \"10 × ~~€17,95~~ €13,45\"; onder 5 paar geen doorgestreepte prijs.\n- **Totaal:** \"Normaal ~~€179,50~~\", daaronder \"Teamkorting\" met een zwarte pill met volt \"−25%\" en \"−€45,00\", dan het totaal. De regel Normaal verschijnt pas vanaf 5 paar. Label \"Normaal\" is een nieuwe instelling in de sectie.\n- **Nudge:** \"Nog 5 paar tot 22% teamkorting.\" en \"+5 paar en je krijgt 27% korting op alle 15 paar.\" Het % rekent over de eigen mix, dus met alleen 1.0 staat er 26%.\n- **Hero:** \"Tot 33% teamkorting. Vanaf 5 paar, altijd gratis verzonden.\" Het getal staat vast in de tekst; past de staffel, pas dan de hero aan.\n- **Teamlink-deeltekst:** \"Hoe meer paar hoe goedkoper, tot 33% korting (2.0 voor €11,95 per paar, normaal €17,95)\". Deze bedragen rekent de code uit de staffel uit (tokens [max], [laag], [los]), dus ze lopen mee met prijswijzigingen.\n- **Staffeltabel:** per prijs het % erachter, voor 2.0 en 1.0 apart (1.0 −26% tot −40%).\n- **Getest in de preview, desktop en mobiel:** 10 × 2.0 → €134,50, −25%, −€45,00. 12 × 2.0 + 3 × 1.0 → €185,25, −28%, −€75,00; nudge \"+10 paar en je krijgt 31% korting op alle 25 paar\". 10 × 2.0 + 40 × 1.0 → €477,50, −38%, −€300,00, nudge \"Meer dan 50 paar?\". 3 × 1.0 → geen korting, nudge 26%. Geen fouten in de console. De deeltekst is uitgerekend, niet via een echte teamlink verstuurd. Afrekenen en kortingscodes zijn niet aangeraakt.\n\n## Bronnen\n- Live `/pages/teamorder`, samensteller en staffelconfiguratie gelezen op 4-12-2026 (codes TEAM5 tot TEAM50, korting €4,00 tot €6,00 per paar)\n- [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md), secties Producten en Teamorder\n- [Performance Grip Socks 2.0](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Performance%20Grip%20Socks%202.0.md), B2B-prijzen 2.0\n- [2026-12-02 Campagneconcept Teamorder - Wie doet er mee](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/04_Social_Agent/Strategie%20%26%20Planning/2026-12-02%20Campagneconcept%20Teamorder%20-%20Wie%20doet%20er%20mee.md)\n- `06_Website_Agent/Teamorder-prototype/shopify/theme/` (opbouw staffel via kortingscodes)\n\n## Aantekeningen",
    "bron": "los",
    "bronbestand": "https://higrip.nl/pages/teamorder",
    "bronbestand_url": "https://higrip.nl/pages/teamorder",
@@ -2537,78 +2616,155 @@ window.HI_RESEARCH = {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "niet te controleren: advertentiecreative niet in de vault/op de site te zien",
+      "controle": "chat-ad zonder nagemaakte WhatsApp-functies",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#5460d41b",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Design Agent: chat-ad (Heren 1, 4:5 en 9:16) zonder nagemaakte WhatsApp-functies (geen groen, leesvinkjes, tijdstippen, \"Vandaag\", avatar of terugpijl), in HÏ Grip zwart/grijs, met klein \"nagespeeld\" zoals de chatvideo in de v2 (bevestigd door Timo 04-12)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptbrief/tekstvoorstel voor de chat-ad",
+      "wat_jij_doet": "Creative laten maken (Canva/Design) en goedkeuren"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "niet te controleren: advertentiecreative niet in de vault/op de site te zien",
+      "controle": "prijstekst in beide ads vervangen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#99a592cb",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Design Agent: \"vanaf €8,95\" in beide ads vervangen door \"Teamprijs vanaf 5 paar\", of \"vanaf €8,95 (1.0, bij 50 paar)\" met in de chat alleen witte sokken (bevestigd door Timo 04-12; Timo kiest de variant)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptprijstekst voor beide ads",
+      "wat_jij_doet": "Ad-creative aanpassen in Ads Manager"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "mensenwerk: Timo moet rechten bevestigen/vastleggen",
+      "controle": "rechten avondfoto bevestigen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#2f3ec52f",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Timo: rechten voor betaald gebruik van de avondfoto (Delft) bevestigen of vastleggen: toestemming van club en herkenbare personen (poort Ads Bouwboek) [CHECK]",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Timo bevestigt/vastlegt de fotorechten"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "besluit van Timo en Lars samen",
+      "controle": "Besluit welke opzet leidend is",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#c741a56b",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Besluit (Timo en Lars samen): welke opzet is leidend voor de vraagtest, deze notitie of [[2026-12-04-ads-teamorder-klikvraagtest-opzet]] (sessie Lars, zelfde dag); advies: samengevoegd volgens bevinding 9",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Besluit van Timo en Lars samen"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "nog niet van toepassing/uitgevoerd, deadline 9 december nog niet bereikt",
+      "controle": "mobiele teamorderflow testen vóór 9 december",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#59e1b58b",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Website Agent: vóór 9 december de mobiele teamorderflow één keer volledig testen met de advertentie-URL incl. UTM (teamlink maken, delen, lijst, afrekenen met TEAM-code tot de betaalpagina) en in GA4 Realtime controleren dat teamlink_gemaakt de bron meta / paid_social meekrijgt; ook bevestigen dat de cookiebanner in de Instagram- en Facebook-app verschijnt en de Meta-pixel na toestemming PageView stuurt",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Test de teamorderflow zo ver als zonder echte advertentie-UTM/Meta-app mogelijk is en rapporteert bevindingen",
+      "wat_jij_doet": "Echte advertentie-click-test en GA4 Realtime-check"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "niet te controleren: vereist GA4 Realtime-check, google_data.py geweigerd door cc-plugin-privacy",
+      "controle": "teamlink-events als Meta-event doorsturen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#10081cb5",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Website Agent: vóór de start teamlink_gemaakt, teamlink_whatsapp en teamlink_gekopieerd ook als Meta-event doorsturen (zelfde klantevents-pixel, zonder dubbele PageView), en een event voor \"naam op de teamlijst gezet\" toevoegen; dan toont Ads Manager deelklikken per ad en kan later een retargetingdoelgroep en een optimalisatie op de deelklik",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Codevoorstel voor Meta-events in het testthema",
+      "wat_jij_doet": "Verifiëren in GA4 Realtime/Ads Manager en live zetten"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": true,
-     "controle": null,
+     "controle": {
+      "bewijs": "besluit van Timo/Lars over advertentiebudget",
+      "controle": "Besluit vraagtest 10-18 december",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#965d4e06",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Besluit: vraagtest 10 t/m 18 december, alleen voetbal (beide ads zijn voetbalbeeld), ±€135, uit de €450 of erbij (open besluit 9 in de v2); rugby alleen mee als Design vóór 9 december een rugbyversie van de foto-ad maakt (dan nog ±€135); zonder rugbyset komt de sportkeuze alleen uit de DM-test",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Besluit van Timo/Lars over advertentiebudget"
+     }
     },
     {
      "afgevinkt": true,
@@ -2622,40 +2778,74 @@ window.HI_RESEARCH = {
      "uitvoerbaar": null
     },
     {
-     "afgevinkt": false,
+     "afgevinkt": true,
      "beheer": null,
      "besluit": true,
-     "controle": null,
+     "controle": {
+      "bewijs": "Feiten & Actuele Staat.md regel 145: '2026-12-04 — Teamlink toegevoegd aan sectie Teamorder (nieuw, live op /pages/teamorder; mag in ads en DM's). Akkoord Timo.'",
+      "controle": "teamlink opnemen in Feiten sectie Teamorder",
+      "gecontroleerd": "2026-12-05",
+      "methode": "vault",
+      "sinds": "2026-12-05",
+      "uitkomst": "gedaan"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#b9ae1e7d",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Besluit: teamlink (\"iedereen kiest zelf zijn maat, één iemand rekent af\", live op /pages/teamorder) opnemen in [[Feiten & Actuele Staat]] sectie Teamorder, zodat ads en DM's het mogen gebruiken (Brand Core: akkoord Timo of Lars)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Teamlink opgenomen in Feiten (al gedaan)",
+      "wat_jij_doet": "Controleren"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "nog niet van toepassing, datum 21 december nog niet bereikt",
+      "controle": "vraagtest beoordelen op 21 december",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#ffb52cec",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Ads Agent: op 21 december de vraagtest beoordelen met de drempels uit bevinding 5, samen met de DM-test, en daarna de opzet voor de herhaling in januari schrijven (aparte notitie)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Beoordeelt de vraagtest op 21 december met de vastgelegde drempels en schrijft de opzet voor januari",
+      "wat_jij_doet": "Goedkeuren"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "geen leerregel over het lezen van de campagneplanversie/leerregels vóór elk ads-advies aangetroffen in 08_Operations_Agent/",
+      "controle": "leerregel Ads-voorstellen in Operations-documentatie",
+      "gecontroleerd": "2026-12-05",
+      "methode": "vault",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-teamorder-ads-voorstel-meta-inrichting#c0769ff2",
      "prioriteit": "P3",
      "prioriteit_effectief": "P3",
      "tekst": "Operations: leerregel Ads voorstellen: lees vóór elk ads-advies de nieuwste campagneplanversie in 04_Social_Agent/Strategie & Planning en de leerregels van dezelfde dag (oorzaak van de fouten in v1 van deze notitie)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Voegt de leerregel toe aan de Operations-documentatie",
+      "wat_jij_doet": "Controleren"
+     }
     }
    ],
-   "body_md": "# Teamorder-ads als klik-vraagtest in december (v2)\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nVraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optimaal presteren. Daarna: \"weet je zeker dat dit het beste is, kijk ook naar waar het linkt en alles eromheen, wees super kritisch\". Timo bevestigde dat de chat-ad en de prijs worden aangepast (bevinding 1). Besluiten Timo 04-12 op de vragen in v2: vraagtest alleen voetbal; teamlink opgenomen in Feiten (mag in ads en DM's). Later op 04-12 (Timo): prijs blijft \"vanaf €8,95\"; rechten voor betaald gebruik van de foto zijn er; de ads zijn de versies in de Drive (3-12, ongewijzigd, dus de chat-ad nog met WhatsApp-elementen); de mobiele teamorderflow is getest; kopers niet uitsluiten. Vinken van de acties laat ik aan Timo of de actiecontrole.\n\n**Klaarzetten doe ik niet.** De Ads Agent voert niets uit in Ads Manager; de klaarzet-koppeling (besluit Lars, 03-11) is niet gebouwd. Dit is de inrichting als klikinstructie; Timo zet het in status uit klaar en zet zelf aan.\n\n**v1 van deze notitie (eerder vandaag) was op de kern fout.** Ik ontwierp een koude verkoopcampagne van zes weken op winkelwagens, met een retargetingset en een succesgrens van €100 per teamorder. Bij nader onderzoek:\n1. Lars besloot op 04-12 in [2026-12-04 Teamorder-campagne januari 2027 v2](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/04_Social_Agent/Strategie%20%26%20Planning/2026-12-04%20Teamorder-campagne%20januari%202027%20v2.md): ads zijn in december eerst een **klik-vraagtest** (opzet Ads Agent) en in januari **herhaling** bij een warme doelgroep (5 tot 7 keer zien, €250 + €200, ±11 januari tot 5 februari), beoordeeld op frequentie en bereik. De bestanden heten ook \"teamorder test\". v1 negeerde dat plan.\n2. €100 per teamorder ligt boven de marge (±€84 of ±€32): in strijd met de leerregel van vandaag.\n3. De retargetingset kon niet bestaan: /pages/teamorder had in 90 dagen 9 bezoekers (GA4).\n4. Optimaliseren op winkelwagen past niet bij een groepsbesluit dat dagen duurt en via de teamlink loopt.\n5. GA4 ontbrak als tweede bron (leerregel 25-11), en \"spelers van Oranje\" stond in de tekst terwijl de v2 Oranje uit dit plan haalt.\n\n## Kerncijfers\n- **9** · bezoekers van /pages/teamorder in 90 dagen, 0 uit advertenties (GA4) · peildatum 04-12\n- **€0,67** · per landingspaginaweergave bij Black Friday (paginaweergave-doel), 0 winkelwagens op 392 weergaven · 27-11 t/m 01-12\n- **€425,66** · ruimte onder het Meta-uitgavenplafond · peildatum 04-12\n- **0** · aantoonbare checkouts vanuit de teamorderflow (GA4: 6 winkelwagen-events van 1 gebruiker) · 90 dagen\n\n## Acties\n- [ ] P1 · Design Agent: chat-ad (Heren 1, 4:5 en 9:16) zonder nagemaakte WhatsApp-functies (geen groen, leesvinkjes, tijdstippen, \"Vandaag\", avatar of terugpijl), in HÏ Grip zwart/grijs, met klein \"nagespeeld\" zoals de chatvideo in de v2 (bevestigd door Timo 04-12)\n- [ ] P1 · Design Agent: \"vanaf €8,95\" in beide ads vervangen door \"Teamprijs vanaf 5 paar\", of \"vanaf €8,95 (1.0, bij 50 paar)\" met in de chat alleen witte sokken (bevestigd door Timo 04-12; Timo kiest de variant)\n- [ ] P1 · Timo: rechten voor betaald gebruik van de avondfoto (Delft) bevestigen of vastleggen: toestemming van club en herkenbare personen (poort Ads Bouwboek) [CHECK]\n- [ ] P1 · Besluit (Timo en Lars samen): welke opzet is leidend voor de vraagtest, deze notitie of [2026-12-04-ads-teamorder-klikvraagtest-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-04-ads-teamorder-klikvraagtest-opzet.md) (sessie Lars, zelfde dag); advies: samengevoegd volgens bevinding 9\n- [ ] P1 · Website Agent: vóór 9 december de mobiele teamorderflow één keer volledig testen met de advertentie-URL incl. UTM (teamlink maken, delen, lijst, afrekenen met TEAM-code tot de betaalpagina) en in GA4 Realtime controleren dat teamlink_gemaakt de bron meta / paid_social meekrijgt; ook bevestigen dat de cookiebanner in de Instagram- en Facebook-app verschijnt en de Meta-pixel na toestemming PageView stuurt\n- [ ] P1 · Website Agent: vóór de start teamlink_gemaakt, teamlink_whatsapp en teamlink_gekopieerd ook als Meta-event doorsturen (zelfde klantevents-pixel, zonder dubbele PageView), en een event voor \"naam op de teamlijst gezet\" toevoegen; dan toont Ads Manager deelklikken per ad en kan later een retargetingdoelgroep en een optimalisatie op de deelklik\n- [ ] P1 · Besluit: vraagtest 10 t/m 18 december, alleen voetbal (beide ads zijn voetbalbeeld), ±€135, uit de €450 of erbij (open besluit 9 in de v2); rugby alleen mee als Design vóór 9 december een rugbyversie van de foto-ad maakt (dan nog ±€135); zonder rugbyset komt de sportkeuze alleen uit de DM-test\n- [x] P1 · Besluit: fase 1 van het ROAS 3-plan draait niet in december; het plan was een verkenning of ROAS 3 mogelijk is, en kersttijd is geen representatieve testperiode (Timo 04-12)\n- [ ] P2 · Besluit: teamlink (\"iedereen kiest zelf zijn maat, één iemand rekent af\", live op /pages/teamorder) opnemen in [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) sectie Teamorder, zodat ads en DM's het mogen gebruiken (Brand Core: akkoord Timo of Lars)\n- [ ] P2 · Ads Agent: op 21 december de vraagtest beoordelen met de drempels uit bevinding 5, samen met de DM-test, en daarna de opzet voor de herhaling in januari schrijven (aparte notitie)\n- [ ] P3 · Operations: leerregel Ads voorstellen: lees vóór elk ads-advies de nieuwste campagneplanversie in 04_Social_Agent/Strategie & Planning en de leerregels van dezelfde dag (oorzaak van de fouten in v1 van deze notitie)\n\n## Bevindingen\n\n### 1. De creatives: twee reparaties, verder sterk\n- **Chat-ad.** WhatsApp-groen, leesvinkjes, tijdstippen, avatar, terugpijl en in 9:16 \"Vandaag\": Meta keurt nagemaakte functies af, en ons eigen campagneplan en het Ads Bouwboek (F5) verbieden ze. Het format zelf is een van de vijf psychologiewinnaars uit het Bouwboek: herkenning in plaats van een advertentie, en de verhaallijn (één stuurt de link, de rest zegt \"ik\" met maat en kleur) is precies \"Wie doet er mee?\". In 9:16 vallen de laatste twee berichten in de onderste ±35% die Reels en Stories bedekken; dat is niet erg, het zijn herhalingen.\n- **Prijs.** €8,95 is alleen 1.0 wit bij 50+ paar ([Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md)). In de chat bestellen spelers zwart, en dat is altijd 2.0: minimaal €11,95, bij 15 paar €12,95. Een vanaf-prijs moet haalbaar zijn voor wat je laat zien. De landingspagina toont bovenaan ook geen €8,95: wie op de prijs klikt, ziet een andere prijs dan beloofd.\n- **Foto-ad.** Een echte avondfoto op kunstgras (Bouwboek D1, alle visuele winnaars bij voetbal) met een heldere call-out \"voor je team\". Het format \"prijs per paar\" scoorde zwak in de teambeoordeling (bord 5). Mijn verwachting: de chat wint op klikratio, de foto trekt prijsklikkers. Dat is een hypothese; de test meet het.\n- **Waar het naartoe linkt.** higrip.nl/pages/teamorder; dat wordt www.higrip.nl, met één redirect. De pagina belooft hetzelfde als de ads: \"Gripsokken voor jouw team\", \"vanaf 5 paar\", de teamlink (\"iedereen kiest zelf sok en maat, één iemand rekent af\"), gratis verzonden binnen 1 werkdag en 30 dagen retour. Maar de pagina is nog nooit door advertentieverkeer gebruikt:\n  - 9 bezoekers in 90 dagen, waarvan 3 mobiel.\n  - De flow bereikte de checkout niet aantoonbaar (GA4).\n  - Paid social is 98,8% mobiele app.\n\n  **Daarom eerst één volledige mobiele test** (actie).\n\n**Beoordelingskaart (Ads Bouwboek, sectie 8). Dit is een oordeel van de Ads Agent, geen team-oordeel en geen Meta-data.** Chat-ad na de reparatie / foto-ad:\n\n| # | Punt | Chat | Foto |\n|---|---|---|---|\n| 1 | Eén focuspunt | 1 (prijsblok en chat concurreren) | 2 (kop) |\n| 2 | Native format | 2 | 0 (ziet eruit als een ad) |\n| 3 | Herkenning | 2 (\"ik glij steeds weg\", groepsapp) | 1 (avondtraining) |\n| 4 | Eén idee | 2 | 2 |\n| 5 | Beeld en kop zeggen hetzelfde | 2 | 2 |\n| 6 | Echt beeld | 1 (foto klein in de preview) | 2 |\n| 7 | Accent op wat betekenis draagt | 2 (alleen de prijs) | 1 (geen accent) |\n| 8 | Merk in de pointe | 1 | 1 |\n| 9 | Past bij de laag (klikken) | 2 | 2 |\n| 10 | Leesbaar op een telefoon | 2 | 2 |\n| | **Totaal** | **17** (lijkt op de winnaars) | **15** (bruikbaar na aanpassing) |\n\nPoort, los van de score: de chat-ad pas na de reparatie, de foto pas als de rechten zijn bevestigd, en de prijs volgens het besluit. Er staat geen knop in beeld, dus de pill-regel speelt niet.\n\n### 2. Waarom geen verkoop- of winkelwagencampagne\n- Over de hele looptijd van het account (90 dagen t/m 04-12, alle uitgaven vanaf 26-10): 80 winkelwagens en 6 Meta-aankopen op €1.450,52. Die 6 aankopen vallen allemaal in 20-11 t/m 01-12, en volgens [2026-12-01-meta-rugby-voetbal-na-performance-days](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-meta-rugby-voetbal-na-performance-days.md) zijn er 5 e-mailorders. GA4 zag op 25-11 18 betaalde winkelwagens, tegen 48 bij Meta.\n- Een teamorder is een groepsbesluit: link maken, delen, wachten tot iedereen op de lijst staat, dan rekent één iemand af. Dat duurt dagen en gebeurt vaak via een andere bezoeker. Winkelwagen en aankoop komen dus laat en zelden. Meta kan daar bij €13 per dag niets van leren.\n- Lars wil in december de vraag meten met klikken. Het juiste doel daarvoor is Verkeer.\n- **Het signaal paginaweergave werkt, maar is afhankelijk van toestemming.** Op 27-11 telde Meta in de eerste uren 3 paginaweergaven op 23 linkklikken (iPhone in de app: 0 events). Over de hele Black Friday-campagne werd het 391 op 629 (62%), en Shopify zag 402 sessies ([2026-11-27-meta-black-friday-klikken-vs-paginaweergaven](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Onderzoek/2026-11-27-meta-black-friday-klikken-vs-paginaweergaven.md), [2026-12-01-meta-rugby-voetbal-na-performance-days](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-meta-rugby-voetbal-na-performance-days.md)). Controleer daarom na dag 2 de verhouding paginaweergaven per linkklik. Ligt die onder 50%, beoordeel dan alleen op GA4 en Shopify met UTM. Een wissel naar het doel linkklikken is een besluit van een mens.\n\n### 3. Het risico van een klikdoel, en hoe je het afdekt\nKlikdoelen leverden in dit account vooral lege klikken op:\n- Product VS Gevoel: 750 klikken en 0 winkelwagens. Paginaweergave-ads gaven bijna 0 seconden op de pagina, vermoedelijk botverkeer ([2026-11-27-meta-ads-verblijftijd-productpagina](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-27-meta-ads-verblijftijd-productpagina.md)).\n- Black Friday: 392 paginaweergaven en 0 winkelwagens. 65+ kreeg 26% van alle uitgaven in het account.\n- Audience Network: maar 16% van de klikken landde.\n\nEen vraagtest op klikken meet dan \"Meta vond goedkope klikkers\", niet \"teams willen dit\". Zo dek je dat af:\n- **Optimaliseer op landingspaginaweergaven**, niet op linkklikken (die tellen ook misklikken).\n- **Harde leeftijd 18 tot 44, Advantage+ doelgroep uit.** Regelaars zijn aanvoerders en teammanagers van volwassen teams. Ouders vallen buiten de ads (v2, open besluit 10).\n- **Kies de plaatsingen zelf:** alleen Instagram-feed, -stories en -reels en Facebook-feed en -stories. Geen Audience Network, Messenger, rechterkolom, Marketplace, zoeken, in-stream of Threads.\n- **Beoordeel op wat een bot niet doet:** teamlinks gemaakt en gedeeld, en betrokken sessies in GA4. Klikken zijn alleen de eerste stap.\n\n### 4. Inrichting vraagtest (voetbal) en klikvolgorde\n**Campagne** `HG_TEAMORDER-VRAAGTEST_NL_2026-12-10`\n- Doel Verkeer, speciale categorie geen, Advantage-campagnebudget uit.\n\n**Advertentieset** `NL_voetbal_18-44`\n- **Optimalisatie:** conversielocatie website, landingspaginaweergaven, laagste kosten.\n- **Budget en looptijd:** €12 per dag, start zodra de controlelijst groen is (8-12, uiterlijk 10-12) tot en met 20-12 23:59: 11 tot 13 dagen, €132 tot €156 (samengevoegd met de opzet uit de sessie van Lars, bevinding 9).\n- **Doelgroep:** Nederland (wonen of recent), 18 tot 44, alle geslachten. Gebruik de oorspronkelijke doelgroepopties (Advantage+ doelgroep uit).\n- **Interesses:** kies wat Ads Manager voor voetbalspelers aanbiedt, bijvoorbeeld amateurvoetbal, zaalvoetbal, voetbalschoenen of KNVB; anders \"Voetbal (sport)\". Advantage detailtargeting uit als Meta dat toestaat, anders noteren.\n- **Plaatsingen:** zelf kiezen, zoals in bevinding 3. Apparaten: alle.\n\n**Ads**\n- Ad 1 (chat) en Ad 2 (foto): 4:5 voor de feed en 9:16 voor stories en reels, via *plaatsingen aanpassen*.\n- Knop \"Meer informatie\".\n- Zet alle Advantage+ creative-verbeteringen uit, in elk geval visueel, tekst en muziek.\n\n**URL**\n`https://www.higrip.nl/pages/teamorder?utm_source=meta&utm_medium=paid_social&utm_campaign=teamorder_vraagtest_dec&utm_term={{adset.name}}&utm_content={{ad.name}}`\n\nPaid social is in GA4 nu verdeeld over fb, facebook en ig. Met één vaste bron telt de test schoon.\n\n**Klikvolgorde**\n1. Ads Manager > Aanmaken > Verkeer > handmatig.\n2. Campagne: naam en instellingen zoals hierboven.\n3. Advertentieset: zoals hierboven.\n4. Advertenties: zoals hierboven.\n5. Alles op uit laten staan en de controlelijst doorlopen:\n   - de twee Design-reparaties zijn gedaan;\n   - de rechten voor betaald gebruik van de foto zijn geregeld;\n   - de mobiele flowtest is geslaagd en de Website Agent heeft pixel en toestemming in de app bevestigd;\n   - de UTM verschijnt in GA4 Realtime;\n   - het besluit over fase 1 van het ROAS 3-plan is genomen en het plafond is voldoende;\n   - er draait geen andere campagne die de meting vertroebelt;\n   - het akkoord staat schriftelijk in de vault: wie, wanneer, wat en plafond;\n   - terugdraaien kan: campagne uitzetten, en de kosten tot dan zijn maximaal het budget.\n6. Dan pas zelf aanzetten.\n\n**Waarom ±€135 tot €156.** Afgeleid uit wat de test moet zien (leerregel 06-11): minimaal 100 en liefst 150 landingspaginaweergaven, genoeg om te zien of er een paar teamlinks uit komen.\n- Black Friday kostte €0,67 per weergave, maar zonder leeftijdsgrens en met 57% van het budget naar 65+.\n- Een verkoopcampagne met een CPM van ±€17, 1,5% CTR en 60% landing komt uit op ±€1,90 per weergave.\n\nVerwacht €0,70 tot €1,90 per weergave (accountgemiddelde €0,99): €132 tot €156 geeft dan 70 tot 220 weergaven, en bij een CPM van ±€9 ruim 4.000 vertoningen voor de klikratio. Kost een weergave na dag 3 meer dan €1,35, dan haal je de 100 niet. Langer of hoger is een besluit van een mens.\n\n**Geen vergelijking per ad.** Twee ads in één set krijgen van Meta geen gelijke verdeling. De cijfers per ad zijn dus alleen een indicatie, en de test meet vraag, niet de beste creative. Wil Timo een eerlijke creativetest, dan is dat de A/B-testfunctie van Meta met twee gelijke sets, tegen het dubbele budget.\n\n**Rugby** alleen met een eigen rugbybeeld. Anders meet je of rugbyers op een voetbalfoto klikken. Met een rugbyversie: een tweede set `NL_rugby_18-44`, zelfde budget, met de interesses uit de Kick-off (rugby (sport), Rugbycompetitie).\n\n**Timing.** De test loopt naast de DM-test (9 t/m 18-12) en stopt op 20-12, zodat je beide op 21-12 samen beoordeelt, zoals de v2 vraagt. Teams trainen dan nog. Na ±20-12 begint de winterstop (aanname, niet per competitie gecontroleerd): dan meet je teams die niet bij elkaar zijn.\n\n### 5. Drempels (samengevoegd, beslis vóór de start)\nLars vroeg de vraag te meten **met klikken**; Timo legde op 04-12 vast dat veel bezoek zonder één deelklik \"geen vraag\" is. Beide gelden: klikken en bezoek tonen of de boodschap aanslaat, de deelklik of er vraag is. De lat komt uit de opzet van de sessie van Lars ([2026-12-04-ads-teamorder-klikvraagtest-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-04-ads-teamorder-klikvraagtest-opzet.md)), nu voor één sport. Daarbovenop komt één echtheidscheck tegen botklikken. Teamlinks tellen alleen beschrijvend.\n\n| Wat | Bron | Go | Twijfel | No-go |\n|---|---|---|---|---|\n| Link-CTR (klikken per 100 vertoningen) | Meta | ≥ 1,5% | 1,0 tot 1,5% | < 1,0% |\n| Kosten per bezoek (landingspaginaweergave) | Meta, gecheckt met GA4-sessies op UTM | ≤ €2,00 | €2,00 tot €3,50 | > €3,50 |\n| Echtheidscheck: betrokken sessies | GA4 (UTM teamorder_vraagtest_dec) | ≥ 50% | 30 tot 50% | < 30% (dan zijn de klikken niet te vertrouwen) |\n| Teamlink gedeeld (WhatsApp of kopiëren) | GA4, en Meta zodra het event daar binnenkomt | ≥ 3 | 1 tot 2 | **0 bij ≥ 100 landingspaginaweergaven: geen vraag** (criterium Timo 04-12) |\n\n- **Go:** CTR en kosten per bezoek allebei Go, en de echtheidscheck niet No-go. Dan gaat de herhaling in januari door (€450, of €306 tot €318 als de test uit de €450 komt).\n- **Twijfel:** in januari eerst alleen warm publiek, en koud pas in week 3 als de cijfers dat dragen.\n- **No-go:** geen koude teamorder-ads in januari. De DM blijft de motor; Team HÏ Grip beslist over het budget.\n- **Onbeslist:** onder 4.000 vertoningen of 30 bezoeken. Niet bijkopen zonder besluit.\n\nReferentie uit het account: link-CTR 1,63% over de hele looptijd, en 3,1 tot 3,3% bij de sporter-ads uit de Kick-off ([2026-12-02-meta-ads-winnaars-en-video-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-meta-ads-winnaars-en-video-opzet.md)). De lat is \"niet slechter dan wat we kennen\" en meet ook of de creative werkt. Een uitkomst is een signaal, geen bewijs.\n\n### 6. Advertentietekst\nRegels: jij/je, geen gedachtestreepjes, alleen feiten van de live pagina en uit Feiten. Geen Oranje (v2) en geen \"veel teams bestellen al\" (v2). De teamlink pas na het besluit om hem in Feiten op te nemen (actie); tot dan de variant zonder teamlink.\n\n**Ad 1, chat.**\n- A, met teamlink: \"Eén bericht in de groepsapp en je hele team staat op grip. Maak een teamlink, iedereen kiest zelf zijn maat en één iemand rekent af. Vanaf 5 paar, hoe meer paar hoe lager de prijs. Gratis verzonden, 30 dagen retour.\"\n- B, zonder teamlink: \"Wie doet er mee? Bestel je gripsokken als team, vanaf 5 paar. Mix wit en zwart, iedereen zijn eigen maat, en hoe meer paar hoe lager de prijs per paar. Gratis verzonden, 30 dagen retour.\"\n- Kop \"Wie doet er mee?\", beschrijving \"Teamorder vanaf 5 paar\".\n\n**Ad 2, foto.**\n- \"Meer grip in je schoen, nu voor je hele team: vanaf 5 paar, en hoe meer paar hoe lager je prijs per paar. De keuze van 3500+ sporters. Gratis verzonden binnen 1 werkdag.\"\n- Kop \"Gripsokken voor je hele team\", beschrijving \"Gratis verzonden binnen 1 werkdag\".\n\nDe chatteksten openen met de groepsapp en niet met een meetbare claim: dat wijkt bewust af van \"performance eerst\", omdat de ad over het bestellen als team gaat. \"Binnen 1 werkdag\" klopt voor 10 t/m 18-12, vóór de feestdagen. Het voorbehoud over de winterstop uit v1 vervalt door deze looptijd.\n\n### 7. Januari: herhaling (alleen de richting, aparte notitie na 21-12)\n- **Doel Bereik**, met een frequentielimiet van ±2 keer per 7 dagen: ±7 keer in 26 dagen, zoals Lars wil (5 tot 7). Bij Verkeer of Verkoop kun je de frequentie niet begrenzen.\n- **De €200 voor bezoekers van /pages/teamorder uit de v2 kan niet:** dat publiek is nu 9 mensen, en na de vraagtest hooguit enkele honderden. Advies: maak het warme publiek breder en verdeel pas daarna. Denk aan Instagram- en Facebook-betrokkenen van 365 dagen, kijkers van de videoreeks, sitebezoekers van 180 dagen en bezoekers van /pages/teamorder.\n- **Het besluit valt op 21-12**, op basis van bevinding 5.\n\n### 8. Advies op de open vragen (04-12, na reactie Timo)\n- **Fase 1 van het ROAS 3-plan.** Vervalt in december (Timo 04-12). Het plan was een verkenning, en rond kerst zijn advertenties duurder en kopen mensen cadeaus, dus een test zegt dan weinig. Het plafond van €425,66 is genoeg voor alleen de vraagtest.\n- **Tijden.** Geen advertentieschema. Dat kan bij Meta alleen met een looptijdbudget, en de data per uur is te dun: 5 van de 6 aankopen tussen 12 en 16 uur is ruis. Vraagtest van 10-12 00:00 tot en met 18-12 23:59, €15 per dag.\n- **Budget van de vraagtest: bovenop de €450.** Lars legde €450 vast voor de herhaling in januari, en de test bepaalt of die €450 überhaupt wordt uitgegeven. Laat de test geen vraag zien, dan bespaar je €450 voor €135. Uit de €450 betaald blijft er voor januari €315 over, ±€12 per dag: te weinig voor 5 tot 7 keer zien. Kosten van de campagne worden dan €685 in plaats van €550. In scenario A ligt quitte dan op ±9 teamorders in plaats van 7. Besluit: Timo of Lars.\n- **Wat Meta optimaliseert en waarop wij beoordelen** zijn twee verschillende dingen. Meta zoekt mensen die de pagina echt laden (landingspaginaweergave). Wij beoordelen op klikratio en kosten per bezoek (Lars: \"met klikken\"), met de betrokken sessies in GA4 als echtheidscheck; teamlinks tellen we alleen.\n\n### 9. Twee opzetten op dezelfde dag: verschil en advies\nRond 14 uur kwam via de vault [2026-12-04-ads-teamorder-klikvraagtest-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-04-ads-teamorder-klikvraagtest-opzet.md) binnen: een opzet voor dezelfde vraagtest uit de sessie van Lars. Volgens de werkwijze los ik dat niet zelf op. Hieronder het verschil en mijn advies om ze samen te voegen. Timo en Lars beslissen.\n\n| Punt | Sessie Lars | Deze notitie | Advies |\n|---|---|---|---|\n| Sport | Voetbal en rugby, 2 sets | Alleen voetbal | Alleen voetbal (besluit Timo 04-12) |\n| Beeld | Bestaande beelden uit eerdere ads | De twee nieuwe teamorder-ads van Timo | De nieuwe ads: gemaakt voor deze vraag, chat-ad scoort 17 op de kaart |\n| Tekst | Gemak tegen prijs; \"iedereen kiest zijn eigen maat\" geschrapt omdat de teamlink niet live zou zijn | Met of zonder teamlink | De teamlink staat live (pagina gelezen op 04-12, GA4-meting live sinds 04-12, nu in Feiten). Zijn tekst \"Hoe meer paar, hoe goedkoper\" is een goede kop voor de foto-ad |\n| Looptijd | 8 t/m 20-12 | 10 t/m 18-12 | Start zodra de controlelijst groen is (8-12, uiterlijk 10-12), stop 20-12 |\n| Budget | €156, uit de €450 | €135, erbovenop | €12 per dag (€132 tot €156), erbovenop (bevinding 8) |\n| Beslissing | CTR en kosten per bezoek | Teamlinks eerst | Zijn lat, plus de echtheidscheck in GA4 (bevinding 5) |\n| Uitsluiten | Kopers van de laatste 180 dagen | Geen uitsluiting | Niet uitsluiten: wie HÏ Grip al draagt, is de beste regelaar |\n| UTM | utm_medium=paid, campagne teamorder-vraagtest | paid_social, teamorder_vraagtest_dec | Eén kiezen. Advies: paid_social, want GA4 deelt dat in als Paid Social |\n\n### 10. Marge per teamorder en waarop je stuurt (04-12, cijfers Timo)\nKostprijs €2,50 per paar, verzending €10 per teamorder (Timo 04-12). Omzet excl. btw. Exclusief betaalkosten en een eventuele post-deal.\n\n| Paar | Marge 2.0 | Marge 1.0 |\n|---|---|---|\n| 5 | €35 | €23 |\n| 10 | €76 | €51 |\n| 15 | €113 | €76 |\n| 25 | €185 | €123 |\n| 50 | €359 | €235 |\n\n- **Maximum per teamorder via ads:** voor een team van 15 is dat de marge, €113 (2.0) of €76 (1.0). Lager is winst. Dit vervangt de scenario's A en B uit de v2 (€84 en €32).\n- **Quitte op €550:** 5 teamorders van 15 paar 2.0, of 8 van 1.0. Met de vraagtest erbij (€685) worden dat er 7 en 9.\n- **Sturen op de deelklik.** Dat is mogelijk zodra het event bij Meta binnenkomt: dan doel Verkoop (of Leads) met het deelevent als conversie. Voor deze test is het af te raden. Meta wil ±50 events per week om te leren, en het eerste deelevent is er nog niet. Met €12 per dag stuurt Meta dan op ruis, en vaak lukt het hem niet eens het budget uit te geven. Daarom nu optimaliseren op landingspaginaweergaven en **beoordelen** op de deelklik. In januari of later wisselen als er ±20 tot 50 deelklikken per week zijn.\n\n## Wat niet lukte\n- **Drive:** de Google Drive-koppeling gaf een authenticatiefout. De beelden zijn gelezen via de lokale Drive-synchronisatie.\n- **Meta:** de koppeling geeft geen leerfase, geen CAPI- of deduplicatiestatus, geen doelgroepgroottes en geen lijst met interesses. Welke voetbalinteresses Meta aanbiedt, is dus niet gecontroleerd.\n- **GA4:** kan teamorderweergave en checkout niet in één sessie koppelen. Intern verkeer is mogelijk niet uitgefilterd.\n- **Mobiele flow:** niet door mij getest. Dat vraagt een bestelling op de live site, en dat doet een mens.\n\n## Bronnen\n- **Meta Ads**, alleen-lezen koppeling (act_581294088143656), 90 dagen t/m 04-12: account, pixel, campagnes, adsets, insights met uitsplitsingen en attributievensters, activiteiten.\n- **GA4** property 476032345 (Conversie & Analyse Agent), 90 dagen t/m 04-12: /pages/teamorder per week, bron, apparaat en land; teamlink-events sinds 04-12; paid-social-sessies over 30 dagen.\n- **Live pagina** higrip.nl/pages/teamorder, gelezen op 04-12: tekst, redirect, consent via Shopify Customer Privacy.\n- **Plannen en meting:** [2026-12-04 Teamorder-campagne januari 2027 v2](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/04_Social_Agent/Strategie%20%26%20Planning/2026-12-04%20Teamorder-campagne%20januari%202027%20v2.md) (besluiten Lars 04-12), Teamlink-meting (GA4-pixel) in 06_Website_Agent/Analyse, Leerregels per Agent (Ads: 25-11, 04-12, 06-11).\n- **Feiten en ads-kennis:** [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md), Ads Bouwboek, [2026-11-29-meta-roas-3-plan](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-29-meta-roas-3-plan.md), [2026-12-01-meta-rugby-voetbal-na-performance-days](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-meta-rugby-voetbal-na-performance-days.md), [2026-12-02-meta-ads-winnaars-en-video-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-meta-ads-winnaars-en-video-opzet.md), [2026-11-27-meta-ads-verblijftijd-productpagina](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-27-meta-ads-verblijftijd-productpagina.md).\n\n## Aantekeningen",
+   "body_md": "# Teamorder-ads als klik-vraagtest in december (v2)\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nVraag van Timo (04-12): zorg dat de twee nieuwe teamorder-ads uit de Drive optimaal presteren. Daarna: \"weet je zeker dat dit het beste is, kijk ook naar waar het linkt en alles eromheen, wees super kritisch\". Timo bevestigde dat de chat-ad en de prijs worden aangepast (bevinding 1). Besluiten Timo 04-12 op de vragen in v2: vraagtest alleen voetbal; teamlink opgenomen in Feiten (mag in ads en DM's). Later op 04-12 (Timo): prijs blijft \"vanaf €8,95\"; rechten voor betaald gebruik van de foto zijn er; de ads zijn de versies in de Drive (3-12, ongewijzigd, dus de chat-ad nog met WhatsApp-elementen); de mobiele teamorderflow is getest; kopers niet uitsluiten. Vinken van de acties laat ik aan Timo of de actiecontrole.\n\n**Klaarzetten doe ik niet.** De Ads Agent voert niets uit in Ads Manager; de klaarzet-koppeling (besluit Lars, 03-11) is niet gebouwd. Dit is de inrichting als klikinstructie; Timo zet het in status uit klaar en zet zelf aan.\n\n**v1 van deze notitie (eerder vandaag) was op de kern fout.** Ik ontwierp een koude verkoopcampagne van zes weken op winkelwagens, met een retargetingset en een succesgrens van €100 per teamorder. Bij nader onderzoek:\n1. Lars besloot op 04-12 in [2026-12-04 Teamorder-campagne januari 2027 v2](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/04_Social_Agent/Strategie%20%26%20Planning/2026-12-04%20Teamorder-campagne%20januari%202027%20v2.md): ads zijn in december eerst een **klik-vraagtest** (opzet Ads Agent) en in januari **herhaling** bij een warme doelgroep (5 tot 7 keer zien, €250 + €200, ±11 januari tot 5 februari), beoordeeld op frequentie en bereik. De bestanden heten ook \"teamorder test\". v1 negeerde dat plan.\n2. €100 per teamorder ligt boven de marge (±€84 of ±€32): in strijd met de leerregel van vandaag.\n3. De retargetingset kon niet bestaan: /pages/teamorder had in 90 dagen 9 bezoekers (GA4).\n4. Optimaliseren op winkelwagen past niet bij een groepsbesluit dat dagen duurt en via de teamlink loopt.\n5. GA4 ontbrak als tweede bron (leerregel 25-11), en \"spelers van Oranje\" stond in de tekst terwijl de v2 Oranje uit dit plan haalt.\n\n## Kerncijfers\n- **9** · bezoekers van /pages/teamorder in 90 dagen, 0 uit advertenties (GA4) · peildatum 04-12\n- **€0,67** · per landingspaginaweergave bij Black Friday (paginaweergave-doel), 0 winkelwagens op 392 weergaven · 27-11 t/m 01-12\n- **€425,66** · ruimte onder het Meta-uitgavenplafond · peildatum 04-12\n- **0** · aantoonbare checkouts vanuit de teamorderflow (GA4: 6 winkelwagen-events van 1 gebruiker) · 90 dagen\n\n## Acties\n- [ ] P1 · Design Agent: chat-ad (Heren 1, 4:5 en 9:16) zonder nagemaakte WhatsApp-functies (geen groen, leesvinkjes, tijdstippen, \"Vandaag\", avatar of terugpijl), in HÏ Grip zwart/grijs, met klein \"nagespeeld\" zoals de chatvideo in de v2 (bevestigd door Timo 04-12)\n- [ ] P1 · Design Agent: \"vanaf €8,95\" in beide ads vervangen door \"Teamprijs vanaf 5 paar\", of \"vanaf €8,95 (1.0, bij 50 paar)\" met in de chat alleen witte sokken (bevestigd door Timo 04-12; Timo kiest de variant)\n- [ ] P1 · Timo: rechten voor betaald gebruik van de avondfoto (Delft) bevestigen of vastleggen: toestemming van club en herkenbare personen (poort Ads Bouwboek) [CHECK]\n- [ ] P1 · Besluit (Timo en Lars samen): welke opzet is leidend voor de vraagtest, deze notitie of [2026-12-04-ads-teamorder-klikvraagtest-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-04-ads-teamorder-klikvraagtest-opzet.md) (sessie Lars, zelfde dag); advies: samengevoegd volgens bevinding 9\n- [ ] P1 · Website Agent: vóór 9 december de mobiele teamorderflow één keer volledig testen met de advertentie-URL incl. UTM (teamlink maken, delen, lijst, afrekenen met TEAM-code tot de betaalpagina) en in GA4 Realtime controleren dat teamlink_gemaakt de bron meta / paid_social meekrijgt; ook bevestigen dat de cookiebanner in de Instagram- en Facebook-app verschijnt en de Meta-pixel na toestemming PageView stuurt\n- [ ] P1 · Website Agent: vóór de start teamlink_gemaakt, teamlink_whatsapp en teamlink_gekopieerd ook als Meta-event doorsturen (zelfde klantevents-pixel, zonder dubbele PageView), en een event voor \"naam op de teamlijst gezet\" toevoegen; dan toont Ads Manager deelklikken per ad en kan later een retargetingdoelgroep en een optimalisatie op de deelklik\n- [ ] P1 · Besluit: vraagtest 10 t/m 18 december, alleen voetbal (beide ads zijn voetbalbeeld), ±€135, uit de €450 of erbij (open besluit 9 in de v2); rugby alleen mee als Design vóór 9 december een rugbyversie van de foto-ad maakt (dan nog ±€135); zonder rugbyset komt de sportkeuze alleen uit de DM-test\n- [x] P1 · Besluit: fase 1 van het ROAS 3-plan draait niet in december; het plan was een verkenning of ROAS 3 mogelijk is, en kersttijd is geen representatieve testperiode (Timo 04-12)\n- [x] P2 · Besluit: teamlink (\"iedereen kiest zelf zijn maat, één iemand rekent af\", live op /pages/teamorder) opnemen in [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) sectie Teamorder, zodat ads en DM's het mogen gebruiken (Brand Core: akkoord Timo of Lars)\n- [ ] P2 · Ads Agent: op 21 december de vraagtest beoordelen met de drempels uit bevinding 5, samen met de DM-test, en daarna de opzet voor de herhaling in januari schrijven (aparte notitie)\n- [ ] P3 · Operations: leerregel Ads voorstellen: lees vóór elk ads-advies de nieuwste campagneplanversie in 04_Social_Agent/Strategie & Planning en de leerregels van dezelfde dag (oorzaak van de fouten in v1 van deze notitie)\n\n## Bevindingen\n\n### 1. De creatives: twee reparaties, verder sterk\n- **Chat-ad.** WhatsApp-groen, leesvinkjes, tijdstippen, avatar, terugpijl en in 9:16 \"Vandaag\": Meta keurt nagemaakte functies af, en ons eigen campagneplan en het Ads Bouwboek (F5) verbieden ze. Het format zelf is een van de vijf psychologiewinnaars uit het Bouwboek: herkenning in plaats van een advertentie, en de verhaallijn (één stuurt de link, de rest zegt \"ik\" met maat en kleur) is precies \"Wie doet er mee?\". In 9:16 vallen de laatste twee berichten in de onderste ±35% die Reels en Stories bedekken; dat is niet erg, het zijn herhalingen.\n- **Prijs.** €8,95 is alleen 1.0 wit bij 50+ paar ([Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md)). In de chat bestellen spelers zwart, en dat is altijd 2.0: minimaal €11,95, bij 15 paar €12,95. Een vanaf-prijs moet haalbaar zijn voor wat je laat zien. De landingspagina toont bovenaan ook geen €8,95: wie op de prijs klikt, ziet een andere prijs dan beloofd.\n- **Foto-ad.** Een echte avondfoto op kunstgras (Bouwboek D1, alle visuele winnaars bij voetbal) met een heldere call-out \"voor je team\". Het format \"prijs per paar\" scoorde zwak in de teambeoordeling (bord 5). Mijn verwachting: de chat wint op klikratio, de foto trekt prijsklikkers. Dat is een hypothese; de test meet het.\n- **Waar het naartoe linkt.** higrip.nl/pages/teamorder; dat wordt www.higrip.nl, met één redirect. De pagina belooft hetzelfde als de ads: \"Gripsokken voor jouw team\", \"vanaf 5 paar\", de teamlink (\"iedereen kiest zelf sok en maat, één iemand rekent af\"), gratis verzonden binnen 1 werkdag en 30 dagen retour. Maar de pagina is nog nooit door advertentieverkeer gebruikt:\n  - 9 bezoekers in 90 dagen, waarvan 3 mobiel.\n  - De flow bereikte de checkout niet aantoonbaar (GA4).\n  - Paid social is 98,8% mobiele app.\n\n  **Daarom eerst één volledige mobiele test** (actie).\n\n**Beoordelingskaart (Ads Bouwboek, sectie 8). Dit is een oordeel van de Ads Agent, geen team-oordeel en geen Meta-data.** Chat-ad na de reparatie / foto-ad:\n\n| # | Punt | Chat | Foto |\n|---|---|---|---|\n| 1 | Eén focuspunt | 1 (prijsblok en chat concurreren) | 2 (kop) |\n| 2 | Native format | 2 | 0 (ziet eruit als een ad) |\n| 3 | Herkenning | 2 (\"ik glij steeds weg\", groepsapp) | 1 (avondtraining) |\n| 4 | Eén idee | 2 | 2 |\n| 5 | Beeld en kop zeggen hetzelfde | 2 | 2 |\n| 6 | Echt beeld | 1 (foto klein in de preview) | 2 |\n| 7 | Accent op wat betekenis draagt | 2 (alleen de prijs) | 1 (geen accent) |\n| 8 | Merk in de pointe | 1 | 1 |\n| 9 | Past bij de laag (klikken) | 2 | 2 |\n| 10 | Leesbaar op een telefoon | 2 | 2 |\n| | **Totaal** | **17** (lijkt op de winnaars) | **15** (bruikbaar na aanpassing) |\n\nPoort, los van de score: de chat-ad pas na de reparatie, de foto pas als de rechten zijn bevestigd, en de prijs volgens het besluit. Er staat geen knop in beeld, dus de pill-regel speelt niet.\n\n### 2. Waarom geen verkoop- of winkelwagencampagne\n- Over de hele looptijd van het account (90 dagen t/m 04-12, alle uitgaven vanaf 26-10): 80 winkelwagens en 6 Meta-aankopen op €1.450,52. Die 6 aankopen vallen allemaal in 20-11 t/m 01-12, en volgens [2026-12-01-meta-rugby-voetbal-na-performance-days](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-meta-rugby-voetbal-na-performance-days.md) zijn er 5 e-mailorders. GA4 zag op 25-11 18 betaalde winkelwagens, tegen 48 bij Meta.\n- Een teamorder is een groepsbesluit: link maken, delen, wachten tot iedereen op de lijst staat, dan rekent één iemand af. Dat duurt dagen en gebeurt vaak via een andere bezoeker. Winkelwagen en aankoop komen dus laat en zelden. Meta kan daar bij €13 per dag niets van leren.\n- Lars wil in december de vraag meten met klikken. Het juiste doel daarvoor is Verkeer.\n- **Het signaal paginaweergave werkt, maar is afhankelijk van toestemming.** Op 27-11 telde Meta in de eerste uren 3 paginaweergaven op 23 linkklikken (iPhone in de app: 0 events). Over de hele Black Friday-campagne werd het 391 op 629 (62%), en Shopify zag 402 sessies ([2026-11-27-meta-black-friday-klikken-vs-paginaweergaven](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Onderzoek/2026-11-27-meta-black-friday-klikken-vs-paginaweergaven.md), [2026-12-01-meta-rugby-voetbal-na-performance-days](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-meta-rugby-voetbal-na-performance-days.md)). Controleer daarom na dag 2 de verhouding paginaweergaven per linkklik. Ligt die onder 50%, beoordeel dan alleen op GA4 en Shopify met UTM. Een wissel naar het doel linkklikken is een besluit van een mens.\n\n### 3. Het risico van een klikdoel, en hoe je het afdekt\nKlikdoelen leverden in dit account vooral lege klikken op:\n- Product VS Gevoel: 750 klikken en 0 winkelwagens. Paginaweergave-ads gaven bijna 0 seconden op de pagina, vermoedelijk botverkeer ([2026-11-27-meta-ads-verblijftijd-productpagina](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-27-meta-ads-verblijftijd-productpagina.md)).\n- Black Friday: 392 paginaweergaven en 0 winkelwagens. 65+ kreeg 26% van alle uitgaven in het account.\n- Audience Network: maar 16% van de klikken landde.\n\nEen vraagtest op klikken meet dan \"Meta vond goedkope klikkers\", niet \"teams willen dit\". Zo dek je dat af:\n- **Optimaliseer op landingspaginaweergaven**, niet op linkklikken (die tellen ook misklikken).\n- **Harde leeftijd 18 tot 44, Advantage+ doelgroep uit.** Regelaars zijn aanvoerders en teammanagers van volwassen teams. Ouders vallen buiten de ads (v2, open besluit 10).\n- **Kies de plaatsingen zelf:** alleen Instagram-feed, -stories en -reels en Facebook-feed en -stories. Geen Audience Network, Messenger, rechterkolom, Marketplace, zoeken, in-stream of Threads.\n- **Beoordeel op wat een bot niet doet:** teamlinks gemaakt en gedeeld, en betrokken sessies in GA4. Klikken zijn alleen de eerste stap.\n\n### 4. Inrichting vraagtest (voetbal) en klikvolgorde\n**Campagne** `HG_TEAMORDER-VRAAGTEST_NL_2026-12-10`\n- Doel Verkeer, speciale categorie geen, Advantage-campagnebudget uit.\n\n**Advertentieset** `NL_voetbal_18-44`\n- **Optimalisatie:** conversielocatie website, landingspaginaweergaven, laagste kosten.\n- **Budget en looptijd:** €12 per dag, start zodra de controlelijst groen is (8-12, uiterlijk 10-12) tot en met 20-12 23:59: 11 tot 13 dagen, €132 tot €156 (samengevoegd met de opzet uit de sessie van Lars, bevinding 9).\n- **Doelgroep:** Nederland (wonen of recent), 18 tot 44, alle geslachten. Gebruik de oorspronkelijke doelgroepopties (Advantage+ doelgroep uit).\n- **Interesses:** kies wat Ads Manager voor voetbalspelers aanbiedt, bijvoorbeeld amateurvoetbal, zaalvoetbal, voetbalschoenen of KNVB; anders \"Voetbal (sport)\". Advantage detailtargeting uit als Meta dat toestaat, anders noteren.\n- **Plaatsingen:** zelf kiezen, zoals in bevinding 3. Apparaten: alle.\n\n**Ads**\n- Ad 1 (chat) en Ad 2 (foto): 4:5 voor de feed en 9:16 voor stories en reels, via *plaatsingen aanpassen*.\n- Knop \"Meer informatie\".\n- Zet alle Advantage+ creative-verbeteringen uit, in elk geval visueel, tekst en muziek.\n\n**URL**\n`https://www.higrip.nl/pages/teamorder?utm_source=meta&utm_medium=paid_social&utm_campaign=teamorder_vraagtest_dec&utm_term={{adset.name}}&utm_content={{ad.name}}`\n\nPaid social is in GA4 nu verdeeld over fb, facebook en ig. Met één vaste bron telt de test schoon.\n\n**Klikvolgorde**\n1. Ads Manager > Aanmaken > Verkeer > handmatig.\n2. Campagne: naam en instellingen zoals hierboven.\n3. Advertentieset: zoals hierboven.\n4. Advertenties: zoals hierboven.\n5. Alles op uit laten staan en de controlelijst doorlopen:\n   - de twee Design-reparaties zijn gedaan;\n   - de rechten voor betaald gebruik van de foto zijn geregeld;\n   - de mobiele flowtest is geslaagd en de Website Agent heeft pixel en toestemming in de app bevestigd;\n   - de UTM verschijnt in GA4 Realtime;\n   - het besluit over fase 1 van het ROAS 3-plan is genomen en het plafond is voldoende;\n   - er draait geen andere campagne die de meting vertroebelt;\n   - het akkoord staat schriftelijk in de vault: wie, wanneer, wat en plafond;\n   - terugdraaien kan: campagne uitzetten, en de kosten tot dan zijn maximaal het budget.\n6. Dan pas zelf aanzetten.\n\n**Waarom ±€135 tot €156.** Afgeleid uit wat de test moet zien (leerregel 06-11): minimaal 100 en liefst 150 landingspaginaweergaven, genoeg om te zien of er een paar teamlinks uit komen.\n- Black Friday kostte €0,67 per weergave, maar zonder leeftijdsgrens en met 57% van het budget naar 65+.\n- Een verkoopcampagne met een CPM van ±€17, 1,5% CTR en 60% landing komt uit op ±€1,90 per weergave.\n\nVerwacht €0,70 tot €1,90 per weergave (accountgemiddelde €0,99): €132 tot €156 geeft dan 70 tot 220 weergaven, en bij een CPM van ±€9 ruim 4.000 vertoningen voor de klikratio. Kost een weergave na dag 3 meer dan €1,35, dan haal je de 100 niet. Langer of hoger is een besluit van een mens.\n\n**Geen vergelijking per ad.** Twee ads in één set krijgen van Meta geen gelijke verdeling. De cijfers per ad zijn dus alleen een indicatie, en de test meet vraag, niet de beste creative. Wil Timo een eerlijke creativetest, dan is dat de A/B-testfunctie van Meta met twee gelijke sets, tegen het dubbele budget.\n\n**Rugby** alleen met een eigen rugbybeeld. Anders meet je of rugbyers op een voetbalfoto klikken. Met een rugbyversie: een tweede set `NL_rugby_18-44`, zelfde budget, met de interesses uit de Kick-off (rugby (sport), Rugbycompetitie).\n\n**Timing.** De test loopt naast de DM-test (9 t/m 18-12) en stopt op 20-12, zodat je beide op 21-12 samen beoordeelt, zoals de v2 vraagt. Teams trainen dan nog. Na ±20-12 begint de winterstop (aanname, niet per competitie gecontroleerd): dan meet je teams die niet bij elkaar zijn.\n\n### 5. Drempels (samengevoegd, beslis vóór de start)\nLars vroeg de vraag te meten **met klikken**; Timo legde op 04-12 vast dat veel bezoek zonder één deelklik \"geen vraag\" is. Beide gelden: klikken en bezoek tonen of de boodschap aanslaat, de deelklik of er vraag is. De lat komt uit de opzet van de sessie van Lars ([2026-12-04-ads-teamorder-klikvraagtest-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-04-ads-teamorder-klikvraagtest-opzet.md)), nu voor één sport. Daarbovenop komt één echtheidscheck tegen botklikken. Teamlinks tellen alleen beschrijvend.\n\n| Wat | Bron | Go | Twijfel | No-go |\n|---|---|---|---|---|\n| Link-CTR (klikken per 100 vertoningen) | Meta | ≥ 1,5% | 1,0 tot 1,5% | < 1,0% |\n| Kosten per bezoek (landingspaginaweergave) | Meta, gecheckt met GA4-sessies op UTM | ≤ €2,00 | €2,00 tot €3,50 | > €3,50 |\n| Echtheidscheck: betrokken sessies | GA4 (UTM teamorder_vraagtest_dec) | ≥ 50% | 30 tot 50% | < 30% (dan zijn de klikken niet te vertrouwen) |\n| Teamlink gedeeld (WhatsApp of kopiëren) | GA4, en Meta zodra het event daar binnenkomt | ≥ 3 | 1 tot 2 | **0 bij ≥ 100 landingspaginaweergaven: geen vraag** (criterium Timo 04-12) |\n\n- **Go:** CTR en kosten per bezoek allebei Go, en de echtheidscheck niet No-go. Dan gaat de herhaling in januari door (€450, of €306 tot €318 als de test uit de €450 komt).\n- **Twijfel:** in januari eerst alleen warm publiek, en koud pas in week 3 als de cijfers dat dragen.\n- **No-go:** geen koude teamorder-ads in januari. De DM blijft de motor; Team HÏ Grip beslist over het budget.\n- **Onbeslist:** onder 4.000 vertoningen of 30 bezoeken. Niet bijkopen zonder besluit.\n\nReferentie uit het account: link-CTR 1,63% over de hele looptijd, en 3,1 tot 3,3% bij de sporter-ads uit de Kick-off ([2026-12-02-meta-ads-winnaars-en-video-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-meta-ads-winnaars-en-video-opzet.md)). De lat is \"niet slechter dan wat we kennen\" en meet ook of de creative werkt. Een uitkomst is een signaal, geen bewijs.\n\n### 6. Advertentietekst\nRegels: jij/je, geen gedachtestreepjes, alleen feiten van de live pagina en uit Feiten. Geen Oranje (v2) en geen \"veel teams bestellen al\" (v2). De teamlink pas na het besluit om hem in Feiten op te nemen (actie); tot dan de variant zonder teamlink.\n\n**Ad 1, chat.**\n- A, met teamlink: \"Eén bericht in de groepsapp en je hele team staat op grip. Maak een teamlink, iedereen kiest zelf zijn maat en één iemand rekent af. Vanaf 5 paar, hoe meer paar hoe lager de prijs. Gratis verzonden, 30 dagen retour.\"\n- B, zonder teamlink: \"Wie doet er mee? Bestel je gripsokken als team, vanaf 5 paar. Mix wit en zwart, iedereen zijn eigen maat, en hoe meer paar hoe lager de prijs per paar. Gratis verzonden, 30 dagen retour.\"\n- Kop \"Wie doet er mee?\", beschrijving \"Teamorder vanaf 5 paar\".\n\n**Ad 2, foto.**\n- \"Meer grip in je schoen, nu voor je hele team: vanaf 5 paar, en hoe meer paar hoe lager je prijs per paar. De keuze van 3500+ sporters. Gratis verzonden binnen 1 werkdag.\"\n- Kop \"Gripsokken voor je hele team\", beschrijving \"Gratis verzonden binnen 1 werkdag\".\n\nDe chatteksten openen met de groepsapp en niet met een meetbare claim: dat wijkt bewust af van \"performance eerst\", omdat de ad over het bestellen als team gaat. \"Binnen 1 werkdag\" klopt voor 10 t/m 18-12, vóór de feestdagen. Het voorbehoud over de winterstop uit v1 vervalt door deze looptijd.\n\n### 7. Januari: herhaling (alleen de richting, aparte notitie na 21-12)\n- **Doel Bereik**, met een frequentielimiet van ±2 keer per 7 dagen: ±7 keer in 26 dagen, zoals Lars wil (5 tot 7). Bij Verkeer of Verkoop kun je de frequentie niet begrenzen.\n- **De €200 voor bezoekers van /pages/teamorder uit de v2 kan niet:** dat publiek is nu 9 mensen, en na de vraagtest hooguit enkele honderden. Advies: maak het warme publiek breder en verdeel pas daarna. Denk aan Instagram- en Facebook-betrokkenen van 365 dagen, kijkers van de videoreeks, sitebezoekers van 180 dagen en bezoekers van /pages/teamorder.\n- **Het besluit valt op 21-12**, op basis van bevinding 5.\n\n### 8. Advies op de open vragen (04-12, na reactie Timo)\n- **Fase 1 van het ROAS 3-plan.** Vervalt in december (Timo 04-12). Het plan was een verkenning, en rond kerst zijn advertenties duurder en kopen mensen cadeaus, dus een test zegt dan weinig. Het plafond van €425,66 is genoeg voor alleen de vraagtest.\n- **Tijden.** Geen advertentieschema. Dat kan bij Meta alleen met een looptijdbudget, en de data per uur is te dun: 5 van de 6 aankopen tussen 12 en 16 uur is ruis. Vraagtest van 10-12 00:00 tot en met 18-12 23:59, €15 per dag.\n- **Budget van de vraagtest: bovenop de €450.** Lars legde €450 vast voor de herhaling in januari, en de test bepaalt of die €450 überhaupt wordt uitgegeven. Laat de test geen vraag zien, dan bespaar je €450 voor €135. Uit de €450 betaald blijft er voor januari €315 over, ±€12 per dag: te weinig voor 5 tot 7 keer zien. Kosten van de campagne worden dan €685 in plaats van €550. In scenario A ligt quitte dan op ±9 teamorders in plaats van 7. Besluit: Timo of Lars.\n- **Wat Meta optimaliseert en waarop wij beoordelen** zijn twee verschillende dingen. Meta zoekt mensen die de pagina echt laden (landingspaginaweergave). Wij beoordelen op klikratio en kosten per bezoek (Lars: \"met klikken\"), met de betrokken sessies in GA4 als echtheidscheck; teamlinks tellen we alleen.\n\n### 9. Twee opzetten op dezelfde dag: verschil en advies\nRond 14 uur kwam via de vault [2026-12-04-ads-teamorder-klikvraagtest-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-04-ads-teamorder-klikvraagtest-opzet.md) binnen: een opzet voor dezelfde vraagtest uit de sessie van Lars. Volgens de werkwijze los ik dat niet zelf op. Hieronder het verschil en mijn advies om ze samen te voegen. Timo en Lars beslissen.\n\n| Punt | Sessie Lars | Deze notitie | Advies |\n|---|---|---|---|\n| Sport | Voetbal en rugby, 2 sets | Alleen voetbal | Alleen voetbal (besluit Timo 04-12) |\n| Beeld | Bestaande beelden uit eerdere ads | De twee nieuwe teamorder-ads van Timo | De nieuwe ads: gemaakt voor deze vraag, chat-ad scoort 17 op de kaart |\n| Tekst | Gemak tegen prijs; \"iedereen kiest zijn eigen maat\" geschrapt omdat de teamlink niet live zou zijn | Met of zonder teamlink | De teamlink staat live (pagina gelezen op 04-12, GA4-meting live sinds 04-12, nu in Feiten). Zijn tekst \"Hoe meer paar, hoe goedkoper\" is een goede kop voor de foto-ad |\n| Looptijd | 8 t/m 20-12 | 10 t/m 18-12 | Start zodra de controlelijst groen is (8-12, uiterlijk 10-12), stop 20-12 |\n| Budget | €156, uit de €450 | €135, erbovenop | €12 per dag (€132 tot €156), erbovenop (bevinding 8) |\n| Beslissing | CTR en kosten per bezoek | Teamlinks eerst | Zijn lat, plus de echtheidscheck in GA4 (bevinding 5) |\n| Uitsluiten | Kopers van de laatste 180 dagen | Geen uitsluiting | Niet uitsluiten: wie HÏ Grip al draagt, is de beste regelaar |\n| UTM | utm_medium=paid, campagne teamorder-vraagtest | paid_social, teamorder_vraagtest_dec | Eén kiezen. Advies: paid_social, want GA4 deelt dat in als Paid Social |\n\n### 10. Marge per teamorder en waarop je stuurt (04-12, cijfers Timo)\nKostprijs €2,50 per paar, verzending €10 per teamorder (Timo 04-12). Omzet excl. btw. Exclusief betaalkosten en een eventuele post-deal.\n\n| Paar | Marge 2.0 | Marge 1.0 |\n|---|---|---|\n| 5 | €35 | €23 |\n| 10 | €76 | €51 |\n| 15 | €113 | €76 |\n| 25 | €185 | €123 |\n| 50 | €359 | €235 |\n\n- **Maximum per teamorder via ads:** voor een team van 15 is dat de marge, €113 (2.0) of €76 (1.0). Lager is winst. Dit vervangt de scenario's A en B uit de v2 (€84 en €32).\n- **Quitte op €550:** 5 teamorders van 15 paar 2.0, of 8 van 1.0. Met de vraagtest erbij (€685) worden dat er 7 en 9.\n- **Sturen op de deelklik.** Dat is mogelijk zodra het event bij Meta binnenkomt: dan doel Verkoop (of Leads) met het deelevent als conversie. Voor deze test is het af te raden. Meta wil ±50 events per week om te leren, en het eerste deelevent is er nog niet. Met €12 per dag stuurt Meta dan op ruis, en vaak lukt het hem niet eens het budget uit te geven. Daarom nu optimaliseren op landingspaginaweergaven en **beoordelen** op de deelklik. In januari of later wisselen als er ±20 tot 50 deelklikken per week zijn.\n\n## Wat niet lukte\n- **Drive:** de Google Drive-koppeling gaf een authenticatiefout. De beelden zijn gelezen via de lokale Drive-synchronisatie.\n- **Meta:** de koppeling geeft geen leerfase, geen CAPI- of deduplicatiestatus, geen doelgroepgroottes en geen lijst met interesses. Welke voetbalinteresses Meta aanbiedt, is dus niet gecontroleerd.\n- **GA4:** kan teamorderweergave en checkout niet in één sessie koppelen. Intern verkeer is mogelijk niet uitgefilterd.\n- **Mobiele flow:** niet door mij getest. Dat vraagt een bestelling op de live site, en dat doet een mens.\n\n## Bronnen\n- **Meta Ads**, alleen-lezen koppeling (act_581294088143656), 90 dagen t/m 04-12: account, pixel, campagnes, adsets, insights met uitsplitsingen en attributievensters, activiteiten.\n- **GA4** property 476032345 (Conversie & Analyse Agent), 90 dagen t/m 04-12: /pages/teamorder per week, bron, apparaat en land; teamlink-events sinds 04-12; paid-social-sessies over 30 dagen.\n- **Live pagina** higrip.nl/pages/teamorder, gelezen op 04-12: tekst, redirect, consent via Shopify Customer Privacy.\n- **Plannen en meting:** [2026-12-04 Teamorder-campagne januari 2027 v2](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/04_Social_Agent/Strategie%20%26%20Planning/2026-12-04%20Teamorder-campagne%20januari%202027%20v2.md) (besluiten Lars 04-12), Teamlink-meting (GA4-pixel) in 06_Website_Agent/Analyse, Leerregels per Agent (Ads: 25-11, 04-12, 06-11).\n- **Feiten en ads-kennis:** [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md), Ads Bouwboek, [2026-11-29-meta-roas-3-plan](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-29-meta-roas-3-plan.md), [2026-12-01-meta-rugby-voetbal-na-performance-days](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-meta-rugby-voetbal-na-performance-days.md), [2026-12-02-meta-ads-winnaars-en-video-opzet](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-02-meta-ads-winnaars-en-video-opzet.md), [2026-11-27-meta-ads-verblijftijd-productpagina](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-27-meta-ads-verblijftijd-productpagina.md).\n\n## Aantekeningen",
    "bron": "los",
    "bronbestand": "Drive: HÏ GRIP WORKSPACE/Content - HÏ Grip/Ads/teamorder test (916) vanaf 895.png en teamorder_ad6_team_4x5/9x16 vanaf 895.png",
    "bronbestand_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Drive%3A%20H%C3%8F%20GRIP%20WORKSPACE/Content%20-%20H%C3%8F%20Grip/Ads/teamorder%20test%20%28916%29%20vanaf%20895.png%20en%20teamorder_ad6_team_4x5/9x16%20vanaf%20895.png",
@@ -2711,34 +2901,67 @@ window.HI_RESEARCH = {
      "afgevinkt": false,
      "beheer": null,
      "besluit": true,
-     "controle": null,
+     "controle": {
+      "bewijs": "besluit, uitvoering in Meta Ads Manager is mensenwerk",
+      "controle": "Besluit landingspaginaweergaven niet meer gebruiken",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#7c01e311",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Besluit: landingspaginaweergaven niet meer gebruiken als maat voor aangekomen bezoekers en geen campagne meer laten optimaliseren op landingspaginaweergaven; in Nederland ziet Meta alleen wie Accepteren tikt (circa 55%) en bij optimalisatie op dat signaal schuift het budget naar mensen buiten de toestemmingslanden",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Besluit en uitvoering in Meta Ads Manager"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": true,
-     "controle": null,
+     "controle": {
+      "bewijs": "besluit, mensenwerk",
+      "controle": "Besluit actie niet uitvoeren op basis van landingspaginaweergaven",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#66ada08a",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Besluit: de actie \"advertenties met de laagste aankomst stoppen\" uit 2026-12-02-funnel-90-dagen-tegen-benchmark niet uitvoeren op basis van landingspaginaweergaven; een lage verhouding betekent vooral Nederlandse bezoekers die geen cookies accepteren, en een hoge verhouding vaak bezoekers in het buitenland",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Besluit nemen"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": true,
-     "controle": null,
+     "controle": {
+      "bewijs": "besluit en uitvoering in Meta Ads Manager, mensenwerk",
+      "controle": "Besluit teamorder-campagne optimaliseren op linkklikken",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#18174a06",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Besluit: de teamorder-campagne (doel Verkeer) laten optimaliseren op linkklikken in plaats van landingspaginaweergaven, en na dag 1 in Shopify de sessies per land naast de linkklikken zetten; GA4 en Shopify met UTM zijn geen onafhankelijke terugvaloptie, ze hangen aan dezelfde cookiekeuze",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Besluit en campagne-instelling in Meta Ads Manager aanpassen"
+     }
     },
     {
      "afgevinkt": true,
@@ -2755,23 +2978,45 @@ window.HI_RESEARCH = {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "wijziging in Meta Ads Manager, buiten het alleen-lezen bereik van de Ads Agent",
+      "controle": "Audience Network uitzetten in advertentiesets",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#c80fbf3f",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Audience Network uitzetten in alle advertentiesets: 79 linkklikken gaven 12 landingspaginaweergaven, vooral in de BE-campagne (75 klikken, 11 weergaven)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Audience Network uitzetten in Meta Ads Manager"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "niet te controleren zonder JavaScript-rendering van de cookiebanner",
+      "controle": "kortere bannertekst cookiebanner voorstellen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#ef2425cf",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Website Agent: een kortere bannertekst in de HÏ Grip-stem voorstellen, met Accepteren en Afwijzen even groot en in zwart/wit in plaats van limoen (huisstijl: geen knop gevuld met accentkleur); effect meten als GA4-aankopen gedeeld door Shopify-orders (nu 57%)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptbannertekst in de HÏ Grip-stem voorstellen",
+      "wat_jij_doet": "Instellen in de cookiebanner-app en live zetten"
+     }
     }
    ],
    "body_md": "# Te weinig landingspaginaweergaven per klik: ligt het aan de cookiebanner?\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nVraag van Timo (04-12): we krijgen te weinig landingspaginaweergaven ten opzichte van linkklikken; komt dat doordat de cookiebanner niet goed verschijnt? Antwoord in twee delen.\n\n1. **De banner verschijnt goed.** In een schoon profiel (zonder eerdere keuze) met de user-agent van de Facebook-app (Android) en van de Instagram-app (iPhone) staat \"COOKIETOESTEMMING\" direct in beeld, met Accepteren en Afwijzen. Ook de cijfers bewijzen het: Rugby/Voetbal kreeg 219 gemeten sessies uit Nederland, bijna allemaal uit de in-app browser, en meten kan pas na Accepteren. Zonder banner in de app was dat 0 geweest.\n2. **De banner is wel de grootste oorzaak van het gat, juist omdat hij werkt.** In Nederland telt Meta een landingspaginaweergave pas als de bezoeker Accepteren tikt. Wie niets kiest of afwijst, komt wel op de site maar is onzichtbaar voor Meta. GA4 en de bronrapporten van Shopify hangen aan dezelfde keuze, en daarom geven ze bijna precies hetzelfde getal als Meta. Ongeveer 55% van de klikken wordt zichtbaar. Dat past bij het deel van de kopers dat GA4 ziet (8 van 14 orders, 57%).\n\nKleinere oorzaken: Audience Network (79 klikken, 12 paginaweergaven) en tikken op Reels-plaatsingen. Laadtijd is het niet (zie [2026-12-02-funnel-90-dagen-tegen-benchmark](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-funnel-90-dagen-tegen-benchmark.md)).\n\nHet belangrijkste gevolg zit in de sturing. De Black Friday-campagne optimaliseerde op landingspaginaweergaven. Meta zocht daarna mensen bij wie dat signaal wel binnenkomt: mensen met Nederland als woonplaats die in Suriname, Curaçao, Thailand of Spanje zitten, waar de banner niet verschijnt. De verhouding klik naar paginaweergave sprong van 15% op dag 1 naar 67 tot 77%, maar van de ruim 380 gemeten sessies kwamen er 18 uit Nederland en er was geen enkele winkelwagen. De \"verbetering naar 68%\" uit [2026-12-02-funnel-90-dagen-tegen-benchmark](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-funnel-90-dagen-tegen-benchmark.md) is dus geen verbetering.\n\nNevenvondst: de banner staat maar in 11 landen aan. In Spanje, Ierland, Scandinavië en de rest van de EU vuren de Meta-pixel en GA4 zonder toestemming.\n\n## Kerncijfers\n- **1.500 / 827 / 866** · Linkklikken / landingspaginaweergaven (55%) / Shopify-sessies met betaalde UTM, 20-11 t/m 02-12\n- **8 / 14** · Aankopen in GA4 / orders in Shopify, 20-11 t/m 03-12 (57% van de kopers accepteert analytics)\n- **18 van ruim 380** · Gemeten Black Friday-sessies uit Nederland (Shopify); Meta zet alle 630 klikken in Nederlandse provincies\n- **11** · Landen waar de cookiebanner aan staat (geen Spanje, Ierland, Denemarken, Zweden, Finland, Griekenland en andere)\n\n## Acties\n- [ ] P1 · Besluit: landingspaginaweergaven niet meer gebruiken als maat voor aangekomen bezoekers en geen campagne meer laten optimaliseren op landingspaginaweergaven; in Nederland ziet Meta alleen wie Accepteren tikt (circa 55%) en bij optimalisatie op dat signaal schuift het budget naar mensen buiten de toestemmingslanden\n- [ ] P1 · Besluit: de actie \"advertenties met de laagste aankomst stoppen\" uit 2026-12-02-funnel-90-dagen-tegen-benchmark niet uitvoeren op basis van landingspaginaweergaven; een lage verhouding betekent vooral Nederlandse bezoekers die geen cookies accepteren, en een hoge verhouding vaak bezoekers in het buitenland\n- [ ] P1 · Besluit: de teamorder-campagne (doel Verkeer) laten optimaliseren op linkklikken in plaats van landingspaginaweergaven, en na dag 1 in Shopify de sessies per land naast de linkklikken zetten; GA4 en Shopify met UTM zijn geen onafhankelijke terugvaloptie, ze hangen aan dezelfde cookiekeuze\n- [x] P1 · Besluit: in Shopify (Instellingen, Klantprivacy, Cookiebanner) de regio's uitbreiden naar de hele EER plus het VK en Zwitserland; nu staat de banner alleen aan in NL, BE, DE, FR, AT, IT, LU, PL, PT, RO en GB, en vuren pixel en GA4 elders in de EU zonder toestemming (AVG-risico)\n- [ ] P2 · Audience Network uitzetten in alle advertentiesets: 79 linkklikken gaven 12 landingspaginaweergaven, vooral in de BE-campagne (75 klikken, 11 weergaven)\n- [ ] P2 · Website Agent: een kortere bannertekst in de HÏ Grip-stem voorstellen, met Accepteren en Afwijzen even groot en in zwart/wit in plaats van limoen (huisstijl: geen knop gevuld met accentkleur); effect meten als GA4-aankopen gedeeld door Shopify-orders (nu 57%)\n\n## Bevindingen\n\n### 1. Het gat in cijfers (Meta, 20-11 t/m 02-12)\nVanaf 03-12 staan alle campagnes op pauze; deze periode dekt alles wat recent liep.\n\n| Campagne | Linkklikken | Paginaweergaven | Verhouding | Shopify-sessies (UTM) | GA4-sessies |\n|---|---|---|---|---|---|\n| Rugby/Voetbal | 489 | 289 | 59% | 291 | 280 |\n| 3-pack (Kopie) | 211 | 111 | 53% | 112 | 109 |\n| Black Friday | 630 | 392 | 62% | 404 | 248 |\n| BE Gripsok vs Sportsok | 148 | 31 | 21% | 30 | 26 |\n| Early Access | 22 | 4 | 18% | 5 | 4 |\n| **Totaal** | **1.500** | **827** | **55%** | **866** (per dag opgeteld) | |\n\n- Per dag volgen Meta-paginaweergaven en Shopify-sessies elkaar op een paar na (bijvoorbeeld 28-11: 113 en 114; 30-11: 139 en 148).\n- Unieke linkklikken: 1.394. Herhaalde klikken verklaren dus maar een klein deel.\n- iPhone en Android verschillen nauwelijks: 58% en 56%. Een iOS-probleem is het dus niet.\n- Per plaatsing: Facebook Stories 67%, Instagram-feed 64%, Facebook Reels 58%, Facebook-feed 55%, Instagram Reels 46%, overlay Facebook Reels 46%, Audience Network 15%.\n- GA4 telt bij Black Friday minder dan Shopify (248 tegen 404). Vermoedelijk laadt GA4 later dan Shopify en waren deze bezoekers snel weg. Niet verder uitgezocht.\n\n### 2. Test cookiebanner (04-12, rond 16:07)\n- **Opzet:** Chrome headless met een nieuw, leeg profiel per run, zodat er geen bewaarde keuze is. De productpagina zwart geopend met de user-agent van de Facebook-app (Android) en van de Instagram-app (iPhone). Alle netwerkverzoeken gelogd. Er is niets aangeklikt en niets geaccepteerd.\n- **Uitkomst:**\n  - Er kwam geen Cloudflare-controlepagina; de pagina laadde gewoon.\n  - De banner \"COOKIETOESTEMMING\" stond direct in beeld (`#shopify-pc__banner`, `display: block`), met Voorkeuren beheren, Accepteren en Afwijzen.\n  - Zonder keuze ging er geen enkel verzoek naar Facebook en geen GA4-hit uit. Alleen de eigen basisverzoeken van Shopify gingen uit (`monorail/produce_batch`, `/api/collect`).\n- **In de app zelf werkt de banner ook.** Rugby/Voetbal kreeg 219 gemeten sessies uit Nederland. Bijna al dat advertentieverkeer opent in de in-app browser, en gemeten wordt pas na Accepteren. Zonder banner in de app hadden die sessies er niet kunnen zijn. Dat is bewijs voor de open acties over de banner in de app in [2026-11-27-meta-black-friday-klikken-vs-paginaweergaven](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Onderzoek/2026-11-27-meta-black-friday-klikken-vs-paginaweergaven.md) en [2026-12-04-teamorder-ads-voorstel-meta-inrichting](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-12-04-teamorder-ads-voorstel-meta-inrichting.md); afvinken laat ik aan de actiecontrole.\n\n### 3. Waarom Shopify en GA4 geen onafhankelijke controle zijn\n- Shopify schrijft dat het niet-essentiële gegevens pas na toestemming verzamelt, en dat je dat ziet aan lagere sessieaantallen.\n- In Nederland telt Shopify 651 sessies en GA4 630 (20-11 t/m 03-12). GA4 meet aantoonbaar pas na Accepteren (test hierboven). Telde Shopify ook bezoekers zonder keuze, dan lag dat getal duidelijk hoger.\n- Gevolg: Meta-paginaweergaven, GA4-sessies en Shopify-sessies met UTM missen dezelfde mensen. Dat ze gelijk zijn, bewijst niet dat de rest niet aankwam.\n- De omvang past bij toestemming. GA4 ziet 8 van de 14 orders (57%). Als ongeveer 55 tot 60% van de advertentiebezoekers accepteert en bijna iedereen de pagina laadt, kom je uit op de 53 tot 59% van de Nederlandse campagnes.\n\n### 4. Black Friday: Meta zocht het signaal buiten Nederland\n- **Instelling:** doel leads, optimalisatie op landingspaginaweergaven, locatie Nederland. Volgens Meta kwamen alle 630 linkklikken uit Nederlandse provincies: Zuid-Holland 176, Noord-Holland 110, Noord-Brabant 78 enzovoort.\n- **Gemeten sessies per land:** Shopify telt er ruim 380 met deze campagne. Suriname 63, Curaçao 36, Thailand 34, Spanje 31, Indonesië 27, Egypte 18, Nederland 18, Turkije 17, Filipijnen 15, Marokko 14. GA4 geeft hetzelfde beeld (Suriname 28, Spanje 24, Curaçao 22, Nederland 16).\n- **Verloop per dag (klikken / paginaweergaven):**\n  - 27-11: 105 / 16 (15%). In Shopify waren 5 van de 18 sessies uit Nederland.\n  - 28-11: 123 / 85 (69%). Nog 5 van de 86 uit Nederland.\n  - 29-11 tot en met 01-12: 67 tot 77%.\n- **Verklaring:** Meta kent alleen nog de locatie \"woont in of was onlangs in\" (de andere keuzes verdwenen in 2023). Mensen met Nederland als woonplaats die in het buitenland zitten, horen dus bij de doelgroep. Buiten de 11 toestemmingslanden laadt de pixel zonder banner, dus daar komt het signaal paginaweergave altijd binnen. Een campagne die op dat signaal optimaliseert, schuift daarom naar die mensen.\n- **Resultaat:** €263,82 uitgegeven, 0 sessies met een winkelwagen.\n- **Correctie op [2026-12-02-funnel-90-dagen-tegen-benchmark](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-02-funnel-90-dagen-tegen-benchmark.md):** de stijging naar 68% in de week van 30-11 kwam door deze verschuiving, niet doordat er meer bezoekers aankwamen.\n\n### 5. België en Audience Network\n- De BE-campagne zit op 21%. De helft van de klikken (75) kwam uit Audience Network en gaf 11 paginaweergaven; buiten Audience Network was het 27%.\n- België is een toestemmingsland, dus ook daar ziet Meta alleen wie accepteert. Er waren ook veel herhaalde klikken: 148 klikken van 108 unieke mensen.\n\n### 6. Toestemmingslanden van de winkel\n- Gelezen via de Admin API (`consentPolicy`): toestemming vereist in AT, BE, DE, FR, GB, IT, LU, NL, PL, PT en RO.\n- Niet vereist in onder meer ES, IE, DK, SE, FI, GR, CZ, HU, BG, HR, SI, SK, EE, LV, LT, CY, MT, NO, IS, LI en CH.\n- De AVG en de cookieregels gelden in de hele EER. Bezoekers uit die landen krijgen nu geen banner, en de pixel en GA4 vuren meteen.\n- Uitbreiden verlaagt de meetbare paginaweergaven uit die landen ook. Dat is juist, want dan meet de winkel daar niet meer zonder toestemming.\n- **Update 04-12, 16:40:** Timo heeft de banner voor heel Europa aangezet. `consentPolicy` geeft nu 53 landen met toestemming vereist: de hele EER, het VK, Zwitserland, Noorwegen, IJsland en Liechtenstein, plus onder meer de Balkanlanden, Oekraïne en de microstaten. Gevolg: ook bezoekers uit bijvoorbeeld Spanje en Ierland tellen nu pas na Accepteren. De verhouding tussen paginaweergaven en linkklikken wordt dus nog lager. Dat is geen nieuwe fout.\n\n### 7. Wat helpt en wat niet\n- **Niet doen:** de banner verbergen, later tonen of standaard op Accepteren zetten. Dat is in strijd met de AVG en de cookieregels. Afwijzen moet even makkelijk blijven als Accepteren.\n- **Wel doen:**\n  - Lees linkklikken als het echte aantal bezoekers, met een kleine aftrek voor Audience Network en Reels.\n  - Beoordeel campagnes op Shopify-orders en winkelwagens, niet op paginaweergaven.\n  - Optimaliseer nooit op paginaweergaven.\n  - Verhoog het aandeel dat accepteert op een eerlijke manier: een kortere, duidelijke tekst en een compactere banner (die bedekt nu 410 van 812 px, zie de P3-actie in [2026-12-01-meta-rugby-voetbal-na-performance-days](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-meta-rugby-voetbal-na-performance-days.md)).\n  - De Conversions API via Shopify staat al aan. Die levert voor bezoekers zonder toestemming geen extra gegevens op, en dat hoort ook zo.\n- **Update 04-12, 17:00: wat Shopify laat aanpassen** (Instellingen, Privacy van klanten, Cookiebanner):\n  - Instelbaar: titel, hoofdtekst (max. 1000 tekens), labels van de drie knoppen, teksten van het voorkeurenscherm, kleuren (achtergrond, tekst, één knopkleur voor Accepteren en Weigeren samen), positie (Midden, Volledige breedte onderaan, Onderkant midden, Linksonder, Rechtsonder) en de banner in de checkout (staat uit).\n  - Nu: positie Midden, zwart met limoen knoppen, standaardtekst van Shopify. Op een iPhone (390 x 844, schone browser) is de banner 410 px hoog, bijna de helft van het scherm, zonder donkere laag erachter. Accepteren en Weigeren zijn even groot.\n  - Een aparte kleur voor Weigeren kan niet via de instellingen, alleen met CSS in het thema: de banner staat in de gewone pagina (`#shopify-pc__banner`).\n  - De positie Midden dwingt meer bezoekers tot een keuze dan een balk onderaan. Wie niets kiest, wordt ook niet gemeten. Een compacte balk is prettiger, maar verlaagt waarschijnlijk het gemeten aandeel. Daarom: Midden houden en de tekst inkorten.\n- **Update 04-12, 17:30: nieuw ontwerp.** Op verzoek van Timo een nieuwe banner ontworpen die meer bezoekers op Akkoord laat tikken, tot het randje van de regels: korte tekst (kop later vervangen door \"Mogen we cookies gebruiken?\"), Akkoord in volt naast een even grote omlijnde Weigeren-knop, Zelf kiezen klein bovenin, donkere laag over de pagina zolang er geen keuze is. Met CSS op de echte pagina getest: 236 px hoog op een iPhone in plaats van 410 px (na de nieuwe kop). Ontwerp: https://claude.ai/artifact/VMeBiRrfJKMYc9Y5TXqsFz. Instellingen, CSS en stappen naar live: [2026-12-04 Cookiebanner ontwerp en CSS](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/2026-12-04%20Cookiebanner%20ontwerp%20en%20CSS.md). Nog niet live.\n- **Update 04-12, 17:45: QA en controle zonder keuze.** In een schone browser zonder keuze in de banner zet higrip.nl alleen noodzakelijke cookies; geen Meta-pixel en geen GA4-hit. De zin \"Ze gaan pas aan als jij akkoord geeft\" klopt dus. Na QA is de adstekst preciezer gemaakt en is de rand van Weigeren beter zichtbaar. Twee besluiten liggen bij Team HÏ Grip (volt gevulde CTA, ongelijk knopgewicht); zie de ontwerpnotitie.\n- **Correctie 04-12:** de limoen knoppen in de banner zijn geen huisstijlprobleem. Het Canva-document *MERK & STRATEGIE* zegt: primair zwart en wit, maximaal één krachtige accentkleur, en Volt (#CCFF00) is het hoofdaccent. De regel \"nooit gevuld met een accentkleur\" (CLAUDE.md §4 en [Design Elementen](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/07_Design_Agent/Design%20Elementen.md)) gaat over de CTA-pill met chevron, niet over de keuzeknoppen van de banner, en staat niet in het Canva-document. Het deel \"in zwart/wit in plaats van limoen\" van de P2-actie over de bannertekst vervalt. De actietekst blijft staan, zodat het id gelijk blijft. Wat wel telt: Accepteren en Afwijzen even groot en in dezelfde kleur, zoals nu al het geval is.\n\n## Wat niet lukte\nEen direct bewijs dat Shopify bezoekers zonder keuze niet telt, is er nog niet. Het testbezoek met utm_campaign \"cookietest-claude-0412-geen-keuze\" (04-12, 16:08, zonder keuze) stond na 30 minuten nog niet in ShopifyQL: de sessiedata was in die tijd niet bijgewerkt (84 sessies vandaag, steeds hetzelfde). Verschijnt het later wel, dan telt Shopify ook bezoekers zonder keuze en klopt bevinding 3 niet helemaal. Er zijn drie testbezoeken gedaan vanuit headless Chrome (16:07 en 16:08); die kunnen in de statistieken van 04-12 staan. Een test op een echte telefoon in de app is niet gedaan. De Meta-koppeling geeft geen paginaweergaven per regio en geen websitelink per advertentie. De Shopify-koppeling van de small-business-plugin vroeg om opnieuw inloggen; de andere Shopify-koppeling werkte wel. Stap B (dashboard-sync) en publicatie van het dashboard zijn overgeslagen: dit account heeft op het dashboard alleen reageerrechten (andere organisatie).\n\n**Update 04-12, 16:40:** de sessiedata is inmiddels bijgewerkt (92 sessies vandaag), en het testbezoek staat er nog steeds niet in. Dat past bij bevinding 3, maar het is geen hard bewijs: Shopify kan headless Chrome ook als bot wegfilteren.\n\n## Bronnen\n- **Meta, alleen-lezen koppeling** (act_581294088143656): meta_insights per account, campagne en dag 20-11 t/m 03-12, met uitsplitsingen naar apparaat, plaatsing, land en regio, plus unieke linkklikken; meta_activities 27-11 en 28-11; meta_campaigns (status op 04-12).\n- **Shopify, ShopifyQL:**\n  - sessies per utm_campaign, utm_source/medium, land, apparaat en landingspagina, en per dag, 20-11 t/m 04-12;\n  - `sales` orders;\n  - `web_performance` page_loads.\n- **Shopify Admin API:** `consentPolicy`, gelezen op 04-12.\n- **GA4-property 476032345 (analytics-mcp):** sessies per campagne, kanaal en land; purchase, begin_checkout en add_to_cart, 20-11 t/m 03-12.\n- **Live test** higrip.nl, 04-12 rond 16:07: Chrome headless, leeg profiel, user-agents Facebook-app Android en Instagram-app iPhone, netwerklog en screenshot.\n- **Shopify Help Center** (gelezen 04-12):\n  - [Session cookie rotation](https://help.shopify.com/en/manual/reports-and-analytics/discrepancies/session-cookie-rotation)\n  - [Privacy settings](https://help.shopify.com/en/manual/privacy-and-security/privacy/customer-privacy-settings/privacy-settings)\n- **Locatie-instelling Meta:** [Jon Loomer: big change to Meta ads location targeting](https://www.jonloomer.com/big-change-to-meta-ads-location-targeting/)\n\n## Aantekeningen",
@@ -2929,56 +3174,111 @@ window.HI_RESEARCH = {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "notitie zelf vraagt expliciet om handmatig afstrepen door een mens",
+      "controle": "lijst afstrepen per plek",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-enquete-rugbyers-deelplekken-online#dd80a0a2",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Lijst afstrepen: per plek invullen of de enquête daar al gedeeld is",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Lijst zelf afstrepen"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "geen DM-tekst aangetroffen in de notitie of elders in de vault",
+      "controle": "korte DM-tekst voor clubbesturen/captains",
+      "gecontroleerd": "2026-12-05",
+      "methode": "vault",
+      "uitkomst": "open"
+     },
      "id": "2026-12-04-enquete-rugbyers-deelplekken-online#a9d18d13",
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Korte DM-tekst maken voor clubbesturen en captains met verzoek de link in de team-app te zetten",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Schrijft de DM-tekst voor clubbesturen/captains",
+      "wat_jij_doet": "Versturen"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "outreach, mensenwerk",
+      "controle": "15 studentenclubs benaderen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-enquete-rugbyers-deelplekken-online#b6be0117",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Eerst de 15 studentenclubs benaderen (18–25 jaar, één bestuur per club)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Clubs zelf benaderen"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "outreach, mensenwerk",
+      "controle": "clubs ZH/NH/Brabant benaderen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-enquete-rugbyers-deelplekken-online#bbed0782",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Daarna de clubs in Zuid-Holland, Noord-Holland en Brabant (55 van de 101 clubs)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Clubs zelf benaderen"
+     }
     },
     {
      "afgevinkt": false,
      "beheer": null,
      "besluit": false,
-     "controle": null,
+     "controle": {
+      "bewijs": "outreach, mensenwerk",
+      "controle": "Rugby Inside-podcast en Rugbymagazijn vragen",
+      "gecontroleerd": "2026-12-05",
+      "methode": "geen",
+      "uitkomst": "handmatig"
+     },
      "id": "2026-12-04-enquete-rugbyers-deelplekken-online#f1c02906",
      "prioriteit": "P3",
      "prioriteit_effectief": "P3",
      "tekst": "Rugby Inside-podcast en Rugbymagazijn vragen de enquête te noemen",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Podcast/magazine zelf vragen"
+     }
     }
    ],
    "body_md": "# Enquête rugbyers: 70+ online plekken om respondenten te werven\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nVraag van Tigo (4-12-2026): meer respondenten voor de rugby-enquête, met een grote lijst online plekken waar de enquête nog niet gedeeld is.\n\nIn de vault en de mail van info@higrip.nl staat niet vastgelegd waar de enquête al gedeeld is. De lijst hieronder heeft daarom een lege kolom **Al gedeeld?**: streep zelf af wat al gebeurd is. Versturen doet een mens; deze notitie stelt alleen plekken voor.\n\nBelangrijkste les uit het rugby-beachheadonderzoek: online is rugby in Nederland klein (100 clubs, ruim 19.000 leden, clubaccounts 1–3K volgers). Eén post op een groot account levert weinig op. Het werkt via **mensen die de link doorzetten in hun team-app of clubnieuwsbrief**: secretaris, kledingcommissie, captain, studentenbestuur.\n\n## Acties\n- [ ] P1 · Lijst afstrepen: per plek invullen of de enquête daar al gedeeld is\n- [ ] P1 · Korte DM-tekst maken voor clubbesturen en captains met verzoek de link in de team-app te zetten\n- [ ] P2 · Eerst de 15 studentenclubs benaderen (18–25 jaar, één bestuur per club)\n- [ ] P2 · Daarna de clubs in Zuid-Holland, Noord-Holland en Brabant (55 van de 101 clubs)\n- [ ] P3 · Rugby Inside-podcast en Rugbymagazijn vragen de enquête te noemen\n\n## Bevindingen\n\n### 1. Bond, competities en grote accounts\n| # | Plek | Hoe benaderen | Al gedeeld? |\n|---|---|---|---|\n| 1 | Instagram @rugby.nederland (22K) | DM: vraag om een story-repost | |\n| 2 | Instagram @ereklasserugby (3K) | DM: story-repost | |\n| 3 | Instagram @damesrugbynederland (1,3K) | DM: story-repost, vrouwelijke respondenten | |\n| 4 | Instagram @delta.rugbynederland (2,2K) | DM: story-repost | |\n| 5 | Rugby Nederland, rugby.nl (nieuws, verenigingsondersteuning) | Mail naar de bond: link in de clubnieuwsbrief aan secretarissen | |\n| 6 | NSK Sevens (studentensevens, eigen Instagram) | DM | |\n| 7 | Touch Netherlands (touch-competitie Touch NL) | Contactformulier of Instagram | |\n| 8 | Nederlandse Rugby League Bond (rugbyleague.nl) | Contactformulier | |\n\n### 2. Studentenrugby (NSRB, doelgroep 18–25)\n| # | Club | Stad | Al gedeeld? |\n|---|---|---|---|\n| 9 | LSRG | Leiden | |\n| 10 | Ascrum (vanaf 2026-27 Ereklasse) | Amsterdam | |\n| 11 | Thor | Delft | |\n| 12 | DSR-C | Delft | |\n| 13 | RSRC | Rotterdam | |\n| 14 | USRS | Utrecht | |\n| 15 | RUS | Utrecht | |\n| 16 | VSRC | Utrecht | |\n| 17 | Cadetten | Breda | |\n| 18 | Obelix | Nijmegen | |\n| 19 | E.S.R.C. The Elephants | Eindhoven | |\n| 20 | Tarantula | Tilburg | |\n| 21 | GSRC | Groningen | |\n| 22 | Maraboes | (NSK Sevens-deelnemer) | |\n| 23 | CL Nijenrode | Breukelen | |\n| 24 | Hornets | (NSK Sevens-deelnemer) | |\n\nTip: vraag per club de praeses of de captain van het eerste team; die zet het in de groepsapp.\n\n### 3. Clubs Zuid-Holland\n| # | Club | Al gedeeld? |\n|---|---|---|\n| 25 | Haagsche RC (landskampioen, ook touch) | |\n| 26 | Rotterdamse RC (ook touch) | |\n| 27 | RC Hoek van Holland | |\n| 28 | DIOK Leiden | |\n| 29 | RC Delft | |\n| 30 | Pitbulls Rotterdam | |\n| 31 | Sparta Capelle | |\n| 32 | RC Gouda | |\n| 33 | Dordtsche RC | |\n| 34 | Voorburgse RC | |\n| 35 | Havestate | |\n| 36 | Te Werve | |\n| 37 | Bassets | |\n| 38 | RC Alphen | |\n| 39 | Eilanders | |\n\n### 4. Clubs Noord-Holland\n| # | Club | Al gedeeld? |\n|---|---|---|\n| 40 | AAC (Amsterdam, internationaal, dameskampioen) | |\n| 41 | Amstelveense RC (ARC, internationaal) | |\n| 42 | RC Waterland (landskampioen, sterk in touch) | |\n| 43 | RFC Haarlem | |\n| 44 | 't Gooi | |\n| 45 | Hilversum | |\n| 46 | Cas RC | |\n| 47 | Amsterdam Lowlanders (inclusief/queer rugbyteam) | |\n\n### 5. Clubs Brabant, Utrecht, Gelderland\n| # | Club | Al gedeeld? |\n|---|---|---|\n| 48 | RC The Dukes (Den Bosch) | |\n| 49 | Bredase RC | |\n| 50 | Oisterwijk Oysters | |\n| 51 | RC Tilburg | |\n| 52 | RC Eindhoven | |\n| 53 | RC Eemland (Amersfoort, Ereklasse) | |\n| 54 | URC (Utrecht) | |\n| 55 | RC The Wasps (Nijmegen, ook touch en walking rugby) | |\n| 56 | RC Wageningen (oudste damesrugby, touch op vrijdag) | |\n\nDaarnaast nog ±28 kleine clubs in de overige provincies: te vinden via \"Vind je club\" op rugby.nl.\n\n### 6. Rugby league\n| # | Club | Al gedeeld? |\n|---|---|---|\n| 57 | Amsterdam Cobras | |\n| 58 | Den Haag Knights | |\n| 59 | Brabant Bears | |\n| 60 | Harderwijk Dolphins | |\n\n### 7. Media, podcasts en winkels\n| # | Plek | Hoe benaderen | Al gedeeld? |\n|---|---|---|---|\n| 61 | Rugby Inside Podcast (gesprekken met clubs en spelers) | Mail of DM: oproep in een aflevering of story | |\n| 62 | Ziggo Sport Rugby Round-up (podcast) | Kleine kans, wel proberen via social | |\n| 63 | Rugbymagazijn (nieuwsbrief, webshop) | Vraag om een regel in de nieuwsbrief | |\n| 64 | All About Rugby (Den Bosch, clubkits) | Vraag om repost op hun socials | |\n\n### 8. Fora en groepen\n| # | Plek | Let op | Al gedeeld? |\n|---|---|---|---|\n| 65 | Reddit r/rugbyunion | Internationaal; alleen met duidelijke vraag \"Dutch players\"; check regels voor enquêtes | |\n| 66 | Reddit r/thenetherlands | Enquêtes vaak alleen in de wekelijkse draad | |\n| 67 | Reddit r/Netherlands (Engelstalig, expats) | Idem | |\n| 68 | Facebook: zoek op \"rugby\" + stad, \"oldboys rugby\", \"touch rugby Nederland\", \"rugby ouders\" | Groepen niet via zoekmachine te vinden; zoek in Facebook zelf | |\n| 69 | Expat-groepen (IamExpat, Expats in The Netherlands op Facebook) | Veel internationale spelers bij ARC, AAC, Ascrum | |\n| 70 | Meetup-groepen sport Amsterdam/Utrecht | Klein, alleen als aanvulling | |\n\n### 9. Enquête-ruilplatforms (aanvulling, niet rugby-specifiek)\n| # | Plek | Let op | Al gedeeld? |\n|---|---|---|---|\n| 71 | SurveySwap | Ruilen: zelf invullen levert respons op; filter vooraf \"speel je rugby?\" | |\n| 72 | SurveyCircle | Idem; gratis tot ±100 deelnemers volgens gebruikers | |\n\nDeze leveren vooral studenten op, weinig rugbyers. Alleen inzetten met een filtervraag bovenaan.\n\n### Wat de respons verhoogt\n- **Persoonlijk vragen aan één beslisser** (secretaris, captain, praeses) werkt beter dan een post: die zet het in een groep van 25 tot 60 spelers.\n- **Moment:** de winterstop (december–januari) is rustig; spelers zitten wel in de groepsapps. Vóór de kerstvakantie versturen.\n- **Kort houden en de beloning vooraan:** noem duur (\"2 minuten\") en wat het oplevert. Werkt de enquête met de kortingscode van het flitsinterview, zet dat dan in de eerste zin.\n\n## Wat niet lukte\nNiet gevonden waar de enquête al gedeeld is: geen vastlegging in de vault en geen mail daarover in info@higrip.nl. Instagram-handles van losse clubs en Facebook-groepen zijn niet via de zoekmachine te controleren; die staan daarom zonder handle.\n\n## Bronnen\n- [2026-09-21-beachhead-rugby](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/05_Partnership_Agent/Strategie/2026-09-21-beachhead-rugby.md) (clubs per provincie, studentenclubs, volgersaantallen, kanalen)\n- rugby.nl (Vind je club, NSK Sevens via elephants.nl/seven-rugby)\n- Wikipedia: Rugby league in the Netherlands, Netherlands Rugby League Bond\n- rotterdamserugbyclub.nl (Touch NL), haagscherugbyclub.nl/touch-rugby-news, rcwageningen.nl\n- nhnieuws.nl (Amsterdam Lowlanders), iamexpat.nl (internationale clubs)\n- rephonic.com (Rugby Inside Podcast), podcasts.apple.com (Ziggo Sport Rugby Round-up)\n- surveycircle.com, sourceforge.net (SurveySwap)\n\n## Aantekeningen",
@@ -3036,9 +3336,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "templates/index.json van het live thema 205814956359 bevat geen \"performance-gripsokken\"-link met linktekst \"gripsokken\"; gevonden ankerteksten zijn \"Shop 1.0\"/\"Shop 2.0\"/productnamen",
-      "controle": "Homepage-template (live thema) gecontroleerd op een link met linktekst \"gripsokken\" naar /products/performance-gripsokken",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: het bedoelde werkthema niet eenduidig te identificeren onder de 20 thema's in de lijst",
+      "controle": "link met linktekst 'gripsokken' naar productpagina in het werkthema",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -3058,9 +3358,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen aanvulling gevonden; actie is vandaag pas aangemaakt (2026-12-03)",
-      "controle": "Blauwdruk productpagina op aanvulling met sectie voor 'lange gripsokken'/'sportsokken met grip'/maten",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "SEO-blauwdruk productpagina's noemt 'sportsokken met grip' alleen als los keyword in de termenlijst, 'lange gripsokken' niet gevonden, geen eigen sectie toegevoegd",
+      "controle": "eigen sectie 'lange gripsokken'/'sportsokken met grip'/maten in blauwdruk productpagina",
+      "gecontroleerd": "2026-12-05",
       "methode": "geen",
       "uitkomst": "open"
      },
@@ -3080,9 +3380,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "blog redirect/inhoud niet gewijzigd sinds eerdere check; geen linktekstwijziging aangetroffen",
-      "controle": "Blog 'waarom HÏ Grip gripsokken' op inkorting en link naar 'wat zijn gripsokken'",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "blog redirect/inhoud niet gewijzigd sinds eerdere check, geen linktekstwijziging aangetroffen",
+      "controle": "redirect/linktekst 'waarom HÏ Grip gripsokken' naar 'wat zijn gripsokken'",
+      "gecontroleerd": "2026-12-05",
       "methode": "site",
       "uitkomst": "open"
      },
@@ -3102,9 +3402,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "nog niet aangepast, actie vandaag aangemaakt",
-      "controle": "Blog 'waarom glijdt je voet in je schoen' op nieuwe tussenkoppen",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "nog niet aangepast",
+      "controle": "tussenkoppen in blog 'waarom glijdt je voet in je schoen'",
+      "gecontroleerd": "2026-12-05",
       "methode": "site",
       "uitkomst": "open"
      },
@@ -4266,9 +4566,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "beide bestanden zijn al .webp (108828/89728 bytes, dus ~106/88 KB, niet de gevraagde 40-80KB) maar nog statische theme-assets zonder image_url/srcset, in het testthema identiek aan het live thema (geen wijziging aangebracht); PageSpeed niet opnieuw gemeten",
-      "controle": "Testthema 'Snelheid 3-pack test 03-12-2026' gecontroleerd op hi-pdp-pack3-wit/zwart als geoptimaliseerde WebP via image_url+srcset",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "hi-pdp-pack3-zwart/wit.webp bestaan al als .webp maar blijven statische theme-assets zonder image_url/srcset, niet de dynamische CDN-aanpak",
+      "controle": "3-pack-afbeeldingen als geoptimaliseerde webp 40-80KB met image_url/srcset",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -4288,9 +4588,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "huidige 28-daagse INP p75 voor product is 128 ms (ruim onder de gemelde piek van 430 ms), maar dit is doorlopend volgen, geen eenmalig af te ronden actie",
-      "controle": "INP productpagina mobiel gevolgd via Shopify web_performance",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: de ShopifyQL/run-analytics-query-tool is in deze sessie's Shopify-connector niet beschikbaar",
+      "controle": "INP productpagina mobiel (web_performance)",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -4310,9 +4610,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet te controleren: GA4-config alleen via het geblokkeerde google_data.py/GA4-admin, geen wijziging aangetoond",
-      "controle": "GA4 intern/botverkeer uitsluiten (datafilter)",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+      "controle": "GA4-datafilter intern verkeer/botverkeer",
+      "gecontroleerd": "2026-12-05",
       "methode": "ga4",
       "uitkomst": "open"
      },
@@ -4332,9 +4632,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen vaste benchmarkvergelijking aangetroffen in de routineprompts (alleen losse notitie)",
-      "controle": "Wekelijkse funnelmeting tegen vaste benchmarks vastgelegd in routinedocumentatie",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "geen vaste benchmarkvergelijking (conversie 1,4%/3,2%, add-to-cart 4,6-7%, checkout 45%) aangetroffen in 02_Dashboard/Routines/, alleen in de losse notitie",
+      "controle": "benchmarks vastgelegd in routineprompts",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -4454,8 +4754,8 @@ window.HI_RESEARCH = {
      "besluit": false,
      "controle": {
       "bewijs": "02_Dashboard/Routines/README.md regel 48: Uitvoerder staat nog op 'Nog aanmaken op info@'",
-      "controle": "Routine Uitvoerder aanmaken op info@ gecontroleerd via README-statustabel",
-      "gecontroleerd": "2026-12-04",
+      "controle": "routine Uitvoerder aanmaken op info@",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -4542,8 +4842,8 @@ window.HI_RESEARCH = {
      "besluit": false,
      "controle": {
       "bewijs": "geen routinebestand of vermelding van een Inbox-routine gevonden in 02_Dashboard/Routines/",
-      "controle": "Inbox-routine op info@ gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "controle": "Inbox-routine op info@",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -4586,8 +4886,8 @@ window.HI_RESEARCH = {
      "besluit": false,
      "controle": {
       "bewijs": "Actiecontrole.md bevat geen stap voor dagen-voorraad/negatieve voorraad/verzendvertraging-alarm",
-      "controle": "Voorraad- en verzendwacht in Actiecontrole.md gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "controle": "voorraad-/verzendwacht-stap in Actiecontrole.md",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -4607,9 +4907,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen testorder-lijst (#1062 etc.) aangetroffen in instellingen.json",
-      "controle": "Testorders als lijst in _data/instellingen.json gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "geen testorder-nummers (#1062 etc.) aangetroffen in _data/instellingen.json",
+      "controle": "testorderlijst in instellingen.json",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -4630,8 +4930,8 @@ window.HI_RESEARCH = {
      "besluit": false,
      "controle": {
       "bewijs": "alleen vermeld in de voorstel-notitie zelf, geen geïmplementeerd script/alarm gevonden",
-      "controle": "Routinewachter-script gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "controle": "Routinewachter geïmplementeerd",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -4695,9 +4995,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "alleen vermeld in de voorstel-notitie, geen geïmplementeerd meetlogica gevonden",
-      "controle": "Effectmeting-automatisering (14/28 dagen) gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "alleen vermeld in de voorstel-notitie, geen geïmplementeerde meetlogica gevonden",
+      "controle": "Effectmeting 14/28 dagen geïmplementeerd",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -4718,8 +5018,8 @@ window.HI_RESEARCH = {
      "besluit": false,
      "controle": {
       "bewijs": "alleen vermeld in de voorstel-notitie, niet geïmplementeerd",
-      "controle": "Ads-wachter-script gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "controle": "Ads-wachter geïmplementeerd",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -5196,9 +5496,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "kleurwissel is alleen een client-side radiostatus (S.kleur), geen URLSearchParams/history.pushState of ?variant=-logica aangetroffen in hi-pdp.js",
-      "controle": "hi-pdp-buy.liquid en hi-pdp.js gecontroleerd op modelkiezer/kleurwissel met ?variant= in de URL",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "assets/hi-pdp.js gebruikt nog een losse radio-state (S.kleur) zonder URL-sync",
+      "controle": "?variant=-URL-sync bij modelkiezer/kleurwissel in hi-pdp.js",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -5218,9 +5518,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "variesBy bevat alleen 'https://schema.org/size' (als hi_has_size), geen color; color komt uit een metafield, niet 'uit de opties' zoals gevraagd",
-      "controle": "snippets/hi-product-schema.liquid gecontroleerd op variesBy color+size",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "hi-product-schema.liquid zet variesBy alleen op size (hi_has_size), geen color-logica",
+      "controle": "variesBy color+size in snippets/hi-product-schema.liquid",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -5240,9 +5540,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "beide URL's staan nog in sitemap_pages_1.xml, niet verwijderd of doorgestuurd",
-      "controle": "/pages/gripsokken-2-0 en -2-1 gecontroleerd op aanwezigheid in sitemap_pages_1.xml",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "beide pagina's geven nog direct HTTP 200 zonder redirect; sitemap zelf niet te verifiëren (Cloudflare-403)",
+      "controle": "/pages/gripsokken-2-0 en -2-1 uit sitemap of doorgestuurd",
+      "gecontroleerd": "2026-12-05",
       "methode": "site",
       "uitkomst": "open"
      },
@@ -5444,9 +5744,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet te controleren: GA4-campagnedata alleen via het geblokkeerde google_data.py",
-      "controle": "Nagaan waarom NL-advertentiebezoekers op EN-pagina's landen",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+      "controle": "bezoekers NL-ads op EN-pagina's",
+      "gecontroleerd": "2026-12-05",
       "methode": "ga4",
       "uitkomst": "open"
      },
@@ -6159,9 +6459,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "beide notities bevatten nog tientallen organisatie- en persoonsgebonden e-mailadressen (o.a. a.salomon@rcb.nl), niet teruggebracht tot alleen organisatienamen en totalen",
-      "controle": "Contactgegevens van derden gecontroleerd in de twee 'Voorbeelden Gevonden Organisaties'-notities",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "beide 'Voorbeelden Gevonden Organisaties'-notities bevatten nog persoonsgebonden adressen zoals a.salomon@rcb.nl, penningmeester@, president@ naast organisatie-adressen",
+      "controle": "persoonsgebonden e-mailadressen uit B2B/Events-notities en Kwaliteit Overzicht halen",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6314,9 +6614,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "PROCEDURE.md verwijst nog naar '01_Agent_Infrastructuur\\Routines\\' terwijl de routines feitelijk in 02_Dashboard/Routines/ staan — nog niet gelijkgetrokken",
-      "controle": "PROCEDURE.md gecontroleerd op het routinepad",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "PROCEDURE.md verwijst nog op meerdere plekken naar '01_Agent_Infrastructuur\\Routines\\' terwijl de routines feitelijk in 02_Dashboard/Routines/ staan",
+      "controle": "routinepaden gelijktrekken in PROCEDURE.md/README/Actiecontrole.md",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6358,9 +6658,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "bestand heeft nog een losse 'Toegevoegd 2026-12-02'-regel boven op de stapel in plaats van één schone tabel met historie naar _archief (ongewijzigd t.o.v. de conclusie van 3-12)",
-      "controle": "Technische Procedures.md gecontroleerd op opschoning naar tabel + archief",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "bestand heeft nog meerdere losse 'Toegevoegd 2026-12-0X'-regels boven op de stapel in plaats van één schone tabel met historie naar _archief",
+      "controle": "Technische Procedures opschonen naar één tabel + archief",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6380,9 +6680,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "'2.000+'/'3000+' komen nog letterlijk voor in Testimonials & Social Proof.md, Copy Bank.md, Caption Gids per Platform.md e.a., nog niet vervangen door een verwijzing naar Feiten",
-      "controle": "Klantenaantal-literals gecontroleerd in Social Agent-copybestanden",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "'2.000+'/'3000+' komen nog letterlijk voor in Testimonials & Social Proof.md, Copy Bank.md, Caption Gids per Platform.md e.a.",
+      "controle": "klantenaantal 2.000+/3000+ vervangen door verwijzing naar Feiten",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6424,9 +6724,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "het actieve bestand 07_Design_Agent/Ads-Workflow/Leerregels-Ads-Design.md (bijgewerkt 16-11) heeft geen vervangen-markering, naast een apart gearchiveerd exemplaar",
-      "controle": "Leerregels-Ads-Design.md gecontroleerd op markering 'vervangen door Design DNA'",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "geen 'vervangen door'/'Design DNA'-verwijzing aangetroffen in Leerregels-Ads-Design.md",
+      "controle": "Leerregels-Ads-Design markeren als vervangen door Design DNA",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6512,9 +6812,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet opnieuw volledig doorzocht deze run; geen bewijs van opschoning aangetroffen, blijft open",
-      "controle": "Computerpaden in 38 notities gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "nog meerdere notities met C:\\Users-paden aangetroffen in 02_Dashboard (o.a. 2026-12-02-vault-review-onderhoudsbeurt.md, 2026-12-04-homepage-funnel-plan.md)",
+      "controle": "computerpaden weghalen uit de 38 notities",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6534,9 +6834,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "de orphan-check sluit alleen notities uit die starten met '02_Dashboard/2' (root-inbox), niet de themamappen (Weekoverzichten/, SEO/, enz.); er wordt alleen het aantal wezen geprint, geen lijst met namen",
-      "controle": "vault_nav.py gecontroleerd op wezen-uitsluiting voor themamappen en wezenlijst",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "orphan-check in vault_nav.py sluit alleen notities uit die starten met '02_Dashboard/2' (root-inbox), niet de themamappen",
+      "controle": "vault_nav.py orphan-check sluit themamappen uit",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6556,9 +6856,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet opnieuw volledig doorzocht; geen bewijs van herstel aangetroffen",
-      "controle": "Kapotte wikilinks gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "[[Agents Partnership Agent]] en vergelijkbare verwijzingen nog aangetroffen in meerdere notities, niet herstreld",
+      "controle": "kapotte wikilinks herstellen",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6600,9 +6900,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen 'opschonen'-functie voor deze twee bestanden aangetroffen in acties.py",
-      "controle": "acties.py gecontroleerd op een opschoon-commando voor CONTROLE.json/UITVOERBAAR.json",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "acties.py heeft alleen opruimen_backlog (backlogpunten), geen opschoonfunctie voor deze twee bestanden",
+      "controle": "opschoonfunctie voor CONTROLE.json/UITVOERBAAR.json in acties.py",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -6849,9 +7149,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "het bestand bestaat nog in het live thema met de fallback aggregateRating (ratingValue 4.5/reviewCount 7), niet verwijderd",
-      "controle": "snippets/product-schema.liquid gecontroleerd op verwijdering van de standaard-aggregateRating",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "bestand bestaat nog in het live-thema met aggregateRating 4,5/7-fallback",
+      "controle": "ongebruikt snippets/product-schema.liquid met aggregateRating-fallback verwijderen",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -6967,9 +7267,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "hi-pdp-buy.liquid laadt de 2.0-foto's nog via 'asset_url' (statische thema-assets), niet via image_url/srcset vanuit Shopify Bestanden",
-      "controle": "Productfoto's 2.0-productpagina gecontroleerd op image_url/srcset i.p.v. theme-assets",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "hi-pdp-*.webp/jpg staan nog als theme-assets (assets/), niet verplaatst naar Bestanden",
+      "controle": "2.0-productfoto's van thema-assets naar Shopify Bestanden",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -6989,9 +7289,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen wijziging aangetroffen t.o.v. eerdere metingen; niet apart bevestigd deze run",
-      "controle": "Hero-secties gecontroleerd op vaste minimale hoogte (.pdh__copy CLS-fix)",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": ".pdh__copy niet aangetroffen in hp-home.css; geen wijziging t.o.v. eerdere metingen",
+      "controle": "vaste minimale hoogte voor .pdh__copy (CLS-fix)",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -7011,9 +7311,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "/en/blogs/hi-grip/welke-maat-gripsokken en /en/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen tonen nog volledig Nederlandse titel/meta/inhoud; /en/pages/early-access-bedankt geeft nu HTTP 404",
-      "controle": "EN-blogpagina's en /en/early-access-bedankt gecontroleerd op Engelse vertaling",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "/en/blogs/hi-grip/welke-maat-gripsokken heeft lang=\"en\" maar titel is nog Nederlands ('Welke maat gripsokken heb ik nodig?...')",
+      "controle": "EN-vertaling van NL-titels op /en/blogs/hi-grip/*",
+      "gecontroleerd": "2026-12-05",
       "methode": "site",
       "uitkomst": "open"
      },
@@ -7100,9 +7400,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "llms.txt bevat alleen generieke Shopify Shop-skill/UCP-tekst, geen eigen feitelijke merkpagina",
-      "controle": "/llms.txt gecontroleerd op een eigen citeerbare merkpagina",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: llms.txt gaf vandaag Cloudflare-403 (Verifying your connection)",
+      "controle": "feitelijke AI-citeerbare merkpagina en llms.txt",
+      "gecontroleerd": "2026-12-05",
       "methode": "site",
       "uitkomst": "open"
      },
@@ -7240,7 +7540,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "[conversietest] Alt-teksten 1.0-product herschrijven, net als de 2.0-varianten (zie backlog)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Schrijft unieke alt-teksten en zet ze via de Shopify-connector op de 1.0-productmedia",
+      "wat_jij_doet": "Controleren"
+     }
     }
    ],
    "body_md": "# SEO- en conversietest — RUN 10 (30 november 2026)\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nShopify Analytics breekt het patroon van vier omzetloze weken op zes: deze week 957 sessies (vorige 7 dagen 369, +159%), 17 orders en €456,42 omzet (vorige week 1 order/€22,95). De piek wordt duidelijk gedreven door betaalde social (Black Friday-campagne + rugby/voetbal-productcampagnes, landend vooral op `/products/performance-gripsokken-2-0-zwart` en de homepage), niet door organisch zoekverkeer — Search Console was deze week niet beschikbaar om dat te bevestigen. Auditblok B (producten en collecties, roulatie) leverde twee concrete bevindingen op: de collectiebeschrijving van `/collections/gripsokken` is terug, maar het is de oude versie zonder interne links en met het vervallen \"3000+ sporters\" (bevestigde waarde: 3500+); en het 1.0-product heeft nog steeds thin/herhaalde alt-teksten tegenover de rijke alt-teksten van de 2.0-varianten. De negatieve voorraad op alle zes 2.0-varianten (bekend sinds 16 nov) is verder opgelopen, wat extra risicovol is tijdens een omzetpiek.\n\n## Kerncijfers\n- **€456,42** · Omzet laatste 7 dagen (vorige 7 dagen €22,95, +1.790%)\n- **17** · Orders laatste 7 dagen (vorige 7 dagen 1)\n- **957** · Sessies laatste 7 dagen (vorige 7 dagen 369, +159%)\n\n## Acties\n- [ ] P1 · Besluit: negatieve 2.0-voorraad is verder opgelopen tijdens de Black Friday-piek (zie backlog) — bevestig echte voorraadstatus\n- [ ] P2 · [conversietest] Collectiebeschrijving `/collections/gripsokken`: aangeleverde 161-woorden-versie (met links + 3500+) plakken (zie backlog)\n- [ ] P2 · [conversietest] Alt-teksten 1.0-product herschrijven, net als de 2.0-varianten (zie backlog)\n\n## Bevindingen\n\n### 1. Meten: sterk herstel, gedreven door betaalde campagnes\nShopify Analytics (7 vs 7 dagen): sessies 957 (+159%), conversieratio 1,57% (vorige 0,27%), add-to-cart 47 (vorige 11), bereikte checkout 29 (vorige 4), omzet €456,42 (vorige €22,95), 17 orders (vorige 1), gemiddelde orderwaarde €25,67. Sessies per kanaal: social 511 (0% conversie in dit model — vermoedelijk attributievertraging/last-click op direct), direct 378 (1,32%), search 43 (4,65% — hoogste conversie, kleinste volume). Top-landingspagina's: `/products/performance-gripsokken-2-0-zwart` (324), `/` (303), `/products/performance-gripsokken-2-0-wit` (152). UTM-campagnes bevestigen de bron: \"Black Friday campagne\" (fb, 82), \"HG_NL_Rugby_Voetbal_Product_2026-11-20\" (fb+ig, 140), een sok-vergelijkingsadvertentie (fb+ig, 85). Dit is dus een betaalde-social-piek, geen SEO-effect — niet toeschrijven aan een van de lopende SEO-testplannen. Opvallend, niet verder onderzocht: 32 sessies landden op `/password` (buiten scope van deze routine).\n\n### 2. Audit auditblok B (producten en collecties), diep\n- **Collectiebeschrijving `/collections/gripsokken`:** staat weer op de pagina (bevestigd via `descriptionHtml` én de live HTML, circa 190 woorden) — dat corrigeert de eerdere melding (16/23 nov) dat ze \"verdwenen\" was. Het is echter de oude tekst (vergelijkbaar met RUN 2, 28 sep): geen interne links naar de sportpagina's of de vergelijkingspagina, en het verouderde \"3000+ sporters\" terwijl de homepage zelf al correct 3500+ toont. SEO-titel blijft 61 tekens (1 te lang). Backlogpunt bijgewerkt, zie backlog.\n- **Voorraad 2.0-varianten:** via de Shopify Admin API alle zes varianten negatief (PGSZ201 -7, PGSZ202 -28, PGSZ203 -37, PGSW201 -10, PGSW202 -20, PGSW203 -36) — verder opgelopen t.o.v. 23 nov (-6/-23/-30/-8/-15/-24), wat te verwachten is gezien de omzetpiek deze week. Ook de twee \"Gratis actiepaar\"-producten (verdubbel-app) op de 2.0-kleuren staan licht negatief. Product-schema toont nog steeds `InStock`. Backlogpunt (Besluit) bijgewerkt.\n- **Producttype en structuurdata:** alle drie hoofdproducten hebben `productType: \"Gripsokken\"` (niet \"Sportsokken\", zoals RUN 5's concept voorstelde — dat concept lijkt niet volledig doorgevoerd, verder niet onderzocht), en gestructureerde metafields (`google_product_category`, kleur, doelgroep, activiteit, materiaal) voor Google Shopping/AI-agents. Geen `tags` op de hoofdproducten.\n- **Alt-teksten:** de 2.0-producten (zwart/wit) hebben unieke, beschrijvende alt-teksten per foto (bv. \"Sporter draagt zwarte HÏ Grip gripsokken tijdens het voetballen\") — dit is duidelijk de RUN 2-verbetering. Het 1.0-product heeft dat niet: 1 lege alt-tekst en 4 identieke alt-teksten (\"HÏ Grip Gripsokken HÏ Grip\"), geen van alle beschrijvend. Nieuw backlogpunt, zie backlog.\n- Geen nieuwe bevindingen op SEO-titel/meta description van de productpagina's zelf (al schoon, zie module A).\n\n### 3. Evalueren (bestaande testplannen)\n- **Waardebalk (hi-pack-value-bar):** blijft \"te vroeg\" — staat sinds 23 nov herbouwd in het actuele unpublished thema 204029296967, nog niet gepubliceerd door de eigenaar. Geen wijziging deze run.\n- **RUN 2 (SEO-titels/meta/alt-teksten/collectiebeschrijving, live sinds 11 okt):** het evaluatievenster (4-8 weken) is nu 7 weken oud, maar Search Console is deze week niet beschikbaar (zie Wat niet lukte) — label blijft **te weinig data** in plaats van een definitief \"werkt\"/\"werkt niet\". Op de pagina zelf is intussen wel duidelijk dat de collectiebeschrijving en alt-teksten deels teruggevallen zijn op oudere versies (zie boven), wat een schone CTR-evaluatie toch zou vertroebelen.\n- **RUN 5 (productType/GTIN 2.0-varianten):** blijft \"live, te vroeg\"; `productType` staat overigens nog op de oude waarde \"Gripsokken\" (zie boven).\n- **RUN 8/9 (collectiebeschrijving/links):** zie bevinding 2 hierboven — geen \"werkt\"/\"werkt niet\" van toepassing, de content staat simpelweg nog niet in de aangeleverde vorm live.\n\n### Volgende auditblok\nRotatie B → C → D → B: deze run was blok B; volgende run blok C (content en AI-zichtbaarheid).\n\n## Wat niet lukte\n- Search Console-hergebruik (doorwerking van eerder aangepaste pagina's) kon niet: `google_data.py` blijft volledig geblokkeerd door de Bash-privacyplugin (zie de regressiecheck van deze week). Geen alternatieve bron voor GSC-cijfers beschikbaar in deze sessie.\n- GA4-funnel: zelfde blokkade; alleen Shopify Analytics gebruikt voor de meting.\n- `theme_bash` niet gebruikt deze run (geen themawijziging nodig); geen poging gedaan om de Waardebalk te publiceren (dat besluit ligt bij Team HÏ Grip).\n\n## Bronnen\n- Shopify Analytics (ShopifyQL, `run-analytics-query`), 30 nov 2026\n- Shopify Admin GraphQL (producten, varianten, metafields, media), 30 nov 2026\n- `02_Dashboard/_geheugen/seo.md`\n- `02_Dashboard/_backlog/ACTIEBACKLOG.md`\n\n## Aantekeningen",
@@ -7655,9 +7960,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen vermelding van 'sourceName'/'shopify_draft_order'-uitsluiting in de routineprompts aangetroffen",
-      "controle": "Routinedocumentatie gecontroleerd op omzet/kanaal-uitsluiting via Shopify i.p.v. GA4",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "geen vermelding van 'sourceName'/'shopify_draft_order'-uitsluiting aangetroffen in 02_Dashboard/Routines/",
+      "controle": "sourceName shopify_draft_order uitsluiten in routineprompts",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -7677,9 +7982,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "hi-pdp-buy.liquid toont pack-selector met per-paar-prijs en koopknop in de eerste sectie (bestaand), maar geen nieuwe toetsing/wijziging deze periode aangetroffen",
-      "controle": "Productpagina 2.0 gecontroleerd op x2-aanbod, prijs per paar en knop boven de vouw",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "hi-pdp.js toont pack-selector met per-paar-prijs en koopknop in de eerste sectie (bestaand), geen nieuwe toetsing/wijziging deze periode aangetroffen",
+      "controle": "x2-aanbod/prijs-per-paar/knop boven de vouw op productpagina en ad-landingspagina's",
+      "gecontroleerd": "2026-12-05",
       "methode": "site",
       "uitkomst": "open"
      },
@@ -9312,7 +9617,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P3",
      "prioriteit_effectief": "P3",
      "tekst": "Beleidspagina's verzending en retour bijwerken zodat de productpagina ernaar kan linken",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptteksten voor de beleidspagina's opstellen",
+      "wat_jij_doet": "Teksten plaatsen en live zetten"
+     }
     }
    ],
    "body_md": "# Productpagina Performance Gripsokken 2.0 — onderzoek en prototype v2.0\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nOnderzoek via de Website Agent (copy, CRO, SEO, design) naar de beste productpagina voor de Performance Gripsokken 2.0, met een werkend prototype als artifact. Bron en uitwerking: `06_Website_Agent/Productpagina-prototype/v2.0/` (`_src/COPY.md`, `_src/CRO.md`, `_src/SEO.md`, `_src/ld-product.json`). Website-QA ronde 1 gaf CORRIGEER; alle punten zijn verwerkt, behalve de besluiten hieronder.\n\n## Kerncijfers\n- **47** · Fouten in de huidige productpaginacopy\n- **89%** · Afhakers tussen view_item en add_to_cart (GA4, 28 dagen)\n- **81%** · Productsessies op mobiel\n- **4,9%** · Mobiele sessies die 90% scrolldiepte halen\n\n## Acties\n- [ ] P1 · Besluit: prototype v2.0 goedkeuren als basis voor de productpagina in het werkthema\n- [ ] P1 · Besluit: besparingslabels exact (€8,90 / €19,80) of afgerond, en de doorhaalprijs €19,95 op het 1-pack schrappen\n- [ ] P1 · Besluit: voorwaarden gratis actiepaar Performance Days (kleur en maat, retour, telt mee voor €35)\n- [ ] P2 · Besluit: toestemming atleten en clubs voor quotes en logo's op de productpagina vastleggen\n- [ ] P2 · Beschrijving speciale demping en wasvoorschrift controleren tegen het label\n- [ ] P2 · Advies \"op de grens kies de grotere maat\" toetsen bij klantenservice-ervaring\n- [x] P2 · Schemafouten live thema herstellen (http-context, Organization zonder sameAs, Product zonder GTIN en verzend- en retourgegevens)\n- [ ] P3 · Beleidspagina's verzending en retour bijwerken zodat de productpagina ernaar kan linken\n\n## Bevindingen\n### Huidige pagina\nBelangrijkste fouten: blessureclaim zonder bron, \"u/uw\" in de FAQ, ★★★★½ zonder bron, reviews uit 2025 die waarschijnlijk over de 1.0 gaan, links naar verouderd beleid, hardgecodeerd \"Nu op voorraad\", padel en rugby ontbreken, afgeronde kortingslabels.\n\n### Concurrenten\nFitSockr (€19,95, packs zonder echte korting, \"morgen in huis\", geen bewijscijfers), Proskary (€14,99, \"vóór 23:00 besteld, morgen in huis\"), Stepzz (4,7 uit 2.885 reviews, 3+3 en 5+5 packs met prijs per paar). Optigrip niet bereikbaar (bol.com blokkeert).\n\n### Wat werkt op productpagina's (Baymard e.a.)\nPrijs per stuk tonen (81% van de sites doet het niet), retourbeleid op de productpagina (60% zoekt het daar), een concrete verzenddag, alle kosten vooraf (extra kosten = 40% van de afhakers), een decoy-pack in het midden, reviews dicht bij de koopknop, thumbnails op mobiel. Sticky koopknop: bewijs gemengd, A/B-testen.\n\n### Prototype v2.0\nKoopblok boven de vouw op 1440 en 375: kleur, packs met prijs per paar, maat in de gekozen kaart (mobiel), koopknop, verzenddag, retour. Daarna bewijs (Apps et al. 2022, IJKHE 2023, Friedl 2023 met beperking), echte reviews, sporttabs (padel, voetbal, rugby, tennis), 360-anatomie met 7 zones, eerlijke vergelijkingstabel, maatvinder, FAQ (8), slot. Schakelaar met en zonder actie.\n\n## Wat niet lukte\nhigrip.nl gaf HTTP 429 aan de agents; de copy-audit gebruikte de copy uit het werkthema. De SEO-agent stopte op zijn turnlimiet; meta's en schema zijn daarna zelf samengesteld uit de audit van 25-09. Dashboard publiceren lukt alleen vanaf info@.\n\n## Bronnen\n- Prototype: https://claude.ai/artifact/J45n42xLo4RJbfhnbNDDRo\n- `06_Website_Agent/Productpagina-prototype/v2.0/_src/` (COPY, CRO, SEO, ld-product.json)\n- Apps et al. 2022, Journal of Sports Sciences; Baymard Institute product page research\n\n## Aantekeningen",
@@ -9686,9 +9996,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "skill-bestand niet gevonden onder deze naam in de repo-structuur die via Bash/Grep doorzocht is; geen bewijs van inkorting",
-      "controle": "higrip-vault-skill gecontroleerd op inkorting",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "skill-bestand niet gevonden onder deze naam in de repo-structuur",
+      "controle": "higrip-vault-skill inkorten",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -9805,7 +10115,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Checkout controleren op iDEAL; op de productpagina staat iDEAL niet tussen de betaalmethodes",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Onderzoekt waarom het iDEAL-icoon ontbreekt",
+      "wat_jij_doet": "Betaalinstellingen in Shopify Payments aanpassen (checkout, Claude mag dit niet wijzigen)"
+     }
     }
    ],
    "body_md": "> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nDe 9 live Meta-ads linken nu naar de productpagina. In v1.0 en v1.1 van de landingspagina's toonde de hero bij 6 van de 9 ads exact dezelfde foto als de ad. Onderzoek naar message match en DTC-landingspagina's laat zien dat de \"scent\" (kop, aanbod, kleur, beeldwereld) moet doorlopen, maar dat de eerste schermvulling het product en de koopbeslissing moet tonen. v1.2 doet dat: ad-kop als titel, ander beeld uit dezelfde shoot (bij ads 06–08 het product in gebruik in plaats van de packshot uit de ad), sterren met aantal reviews, pakketkeuze, maat en \"In winkelwagen\" boven de vouw op desktop en een sticky koopbalk op mobiel vanaf het eerste scherm.\n\n## Acties\n- [ ] P1 · Besluit: v1.2 (kop-scent + koopblok in de hero) als basis kiezen voor de Shopify-landingspagina's van de 9 ads\n- [ ] P1 · Na livegang A/B-test landingspagina tegen productpagina op dezelfde adset (aankopen per klik, toevoegingen aan winkelwagen)\n- [ ] P2 · Checkout controleren op iDEAL; op de productpagina staat iDEAL niet tussen de betaalmethodes\n\n## Bevindingen\n### Dezelfde foto herhalen is geen best practice\nUnbounce definieert message match als het doortrekken van de kop en de visuele stijl (kleur, beeldwereld) van de ad, niet het dupliceren van de creative. De hero moet in één oogopslag laten zien wat de pagina is en het product in gebruik tonen. Een herhaalde ad-foto kost de duurste ruimte van de pagina aan iets wat de bezoeker al gezien heeft.\n\n### Wat goed presterende DTC-pagina's boven de vouw zetten\nProductbeeld, één claim of kop, sterren met aantal reviews, prijs/aanbod en één CTA. De meeste bronnen zijn bureau- en toolblogs met ongecontroleerde cijfers (zoals \"3–6% conversie\"); het patroon is consistent, de cijfers niet bruikbaar als benchmark.\n\n### Meta: snelheid, antwoorden en mobiel\nMeta's whitepaper \"Stick the Landing\" (500 landingspagina's) noemt drie prioriteiten: snelheid, antwoorden op veelgestelde vragen en mobielvriendelijkheid; meer dan de helft van de bezoekers haakt af bij laadtijd boven 3 seconden. Gevolg voor v1.2: kleiner hero-beeld, geen schermvullende foto als eerste download, FAQ blijft.\n\n### Wat v1.2 per ad doet\nVoetbal (01–03) en rugby (04, 05, 09): kop van de ad, ander veldbeeld uit dezelfde shoot; checklist-ads houden een kleine post-it als herkenning, de founderbrief wordt een korte aanhef, ad 09 houdt zwart-wit. Product (06–08): kop van de ad, maar het product in gebruik in plaats van de packshot; bij ad 08 worden de vier bezwaren de garanties onder de koopknop. Desktop 1440×900: koopknop bij alle 9 boven de vouw (772–854 px). Mobiel 375: kop, sterren en productbeeld in het eerste scherm, sticky balk met prijs, maat en \"In winkelwagen\" direct zichtbaar.\n\n## Bronnen\n- Unbounce, The 7 Principles of Conversion-Centered Design: https://unbounce.com/conversion-centered-design/\n- Unbounce, Landing Page Best Practices: https://unbounce.com/landing-page-articles/landing-page-best-practices/\n- Unbounce, The Ultimate Guide to PPC Landing Pages (PDF): https://unbounce.com/photos/ppc-landing-pages-guide.pdf\n- Webtonic, Message Match: https://www.webtonic.io/blog/message-match\n- Getintent, Landing Page Message Match: https://getintent.co/blog/landing-page-message-match\n- Your Next Landing Page, Product landing page examples: https://yournextlandingpage.com/blog/product-landing-page-examples-dtc\n- MHI Growth Engine, Best landing page strategies DTC 2026: https://mhigrowthengine.com/blog/best-landing-page-strategies-dtc-brands-2026/\n- Search Engine Journal over Meta \"Stick the Landing\": https://www.searchenginejournal.com/meta-conversion-whitepaper/447416/\n- Social Media Today over Meta's landing page-gids: https://www.socialmediatoday.com/news/meta-publishes-new-guide-on-landing-page-best-practices/622743/\n- Prototype v1.2: https://claude.ai/artifact/HEqx2vynfaRthLzoG5fYFQ (bron `06_Website_Agent/Landingspaginas-ads/v1.2/`)\n\n## Wat niet lukte\nHet volledige PDF van Meta's whitepaper is niet gevonden; de cijfers komen uit secundaire berichtgeving. Dashboard niet gepubliceerd en /research-sync niet gedraaid: dat kan alleen vanaf info@, deze sessie draait op het persoonlijke account.\n\n## Aantekeningen",
@@ -10114,7 +10429,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Besluit: bevestig of `higripsportswear.com` een bewust internationaal domein is (backlog#nieuw, zie Feiten)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Besluit nemen over higripsportswear.com"
+     }
     },
     {
      "afgevinkt": false,
@@ -10132,7 +10452,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "[regressie] `/pages/early-access` en `/pages/early-access-bedankt` missen meta description — bevestigen tijdelijk (noindex) of permanent (meta's toevoegen)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Beoordeelt of de pagina's tijdelijk zijn en stelt meta description of noindex voor",
+      "wat_jij_doet": "Bevestigen en toepassen"
+     }
     }
    ],
    "body_md": "# SEO-regressiecheck — 23 november 2026\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nGrootste vondst van deze run: `higripsportswear.com`, een volledig werkende Shopify-site met dezelfde theme-assets als higrip.nl, staat als hreflang-doel voor 11 EU-landen (AT, BE, DE, FR, IT, LU, PL, PT, RO, CH, GB) op elke higrip.nl-pagina — en dat domein kwam nergens in de vault voor. Voorlopig vastgelegd in Feiten met `[CHECK]`; een mens moet bevestigen of dit bewust is. Verder: alle 16 verplichte URL's geven HTTP 200 binnen 1,5s, geen `aggregateRating` gevonden, geen prijs/verzend-tegenspraak. Twee nieuwe campagnepagina's (`/pages/early-access`, `/pages/early-access-bedankt`) missen een meta description. Alle eerder bekende afwijkingen (gripsokken-2-0/-2-1, teamorder, het 404-blogartikel, 13× lege alt-tekst op de homepage, /blogs/intern, /collections/all, terugbetalingsbeleid, de oude verzend/retour-policies, schema-push) staan ongewijzigd open — geen van die zes weken tot nu opgelost.\n\n## Kerncijfers\n- **16 / 16** · Verplichte URL's met HTTP 200, alle onder 1,5s\n- **0** · Pagina's met `aggregateRating` (moet 0 blijven)\n- **2** · Nieuwe afwijkingen (beide P2); **1** · nieuw Besluit-backlogpunt (higripsportswear.com)\n\n## Acties\n- [ ] P2 · Besluit: bevestig of `higripsportswear.com` een bewust internationaal domein is (backlog#nieuw, zie Feiten)\n- [ ] P2 · [regressie] `/pages/early-access` en `/pages/early-access-bedankt` missen meta description — bevestigen tijdelijk (noindex) of permanent (meta's toevoegen)\n\n## Bevindingen\n\n### 1. Nieuw: higripsportswear.com (niet eerder vastgelegd)\nElke higrip.nl-pagina bevat sinds onbekende datum hreflang-tags naar `higripsportswear.com` voor 11 EU-landen (`en-AT`/`nl-AT`, `en-BE`/`nl-BE`, enz. — zie bijv. de homepage-`<head>`). Het domein is live: HTTP 200, een Engelstalige homepage (\"HÏ Grip | Performance Grip Socks for Athletes\"), canonical naar zichzelf, en theme-assets met exact dezelfde bestandsnamen als het hoofdthema (`hi-sale-price.css`, `hi-headings.css`, `hi-app-fixes.css` — bekend uit eerdere backlogpunten over WERKTHEMA 02). Dit wijst op een Shopify Markets-opzet voor overige EU-landen, maar is in geen enkel vaultbestand of eerdere notitie terug te vinden. Voorlopig in Feiten & Actuele Staat gezet met `[CHECK]`-status; een mens moet bevestigen of dit bewust en actueel is, en of prijzen/voorraad daar synchroon lopen (niet gecontroleerd — buiten de scope van deze check en zou prijswijziging-territorium kunnen raken).\n\n### 2. Nieuw (P2): `/pages/early-access` en `/pages/early-access-bedankt` missen meta description\nBeide pagina's staan voor het eerst in `sitemap_pages_1.xml` (campagnepagina's voor \"HÏ Performance Days\", zie de lopende Ads-planning in de backlog). Titels zijn correct aanwezig, maar geen `<meta name=\"description\">` en geen `robots`-meta (dus standaard indexeerbaar). Zie backlogpunt.\n\n### 3. Bekend, ongewijzigd open\n- `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1`: nog steeds geen meta description, geen robots-meta (schema zelf is wel compleet: Product/ProductGroup/Offer/Brand). Staat open in de backlog.\n- `/pages/teamorder`: nog steeds geen meta description. Staat open in de backlog.\n- `/blogs/trends/de-twee-grootste-problemen-...`: nog steeds directe 404 zonder redirect; `/blogs/trends` zelf nog steeds leeg (\"Nog geen artikelen. Kom snel terug.\"). Nieuwste artikel blijft `/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen` (lastmod 5 nov, ongewijzigd). Staat open in de backlog.\n- Homepage: nog steeds 13× `alt=\"\"` (grens 12, van 79 `<img>`-tags). Staat open in de backlog.\n- `/blogs/intern`: nog steeds publiek, nog steeds geen `robots`-meta. Staat open in de backlog.\n- `/collections/all`: nog steeds geen meta description. Staat open in de backlog.\n- `/pages/terugbetalingsbeleid`: titel is en blijft gecorrigeerd (\"Betalingsbeleid – HÏ Grip\"), maar meta description is nog steeds leeg. Staat open in de backlog.\n- Verzend-/retourbeleid: `/pages/verzendbeleid` en `/pages/retourbeleid` hebben nu wél een eigen meta description, maar die is in de u-vorm geschreven (\"Ontdek hoe uw verzending/retour wordt geregeld\") — dit stond al als tone-of-voice-punt open in het bestaande backlogpunt over deze pagina's (19 okt), geen nieuw punt. Prijs/termijn-inhoud zelf klopt: €4,50, €35-drempel, binnen 1 werkdag, 30 dagen retour, geen 25%-herbevoorrading (het \"14 dagen\"/\"25%\"-treffer in de automatische grep bleek bij controle respectievelijk de terugbetaaltermijn ná een retour en het materiaalpercentage polyester te zijn — geen echte tegenspraak).\n- Schema-push (`/pages/gripsokken-voetbal`-typo-redirect, WebSite/ItemList/FAQPage-gaten): ongewijzigd, staat open in de backlog.\n\n### Ongewijzigd (schoon)\n14 van de 16 verplichte URL's hebben geen afwijking op title/meta/H1/canonical/hreflang/schema-basis (Organization + WebSite overal, BreadcrumbList buiten de homepage, ItemList op collectie en sportpagina's, Product/ProductGroup/Offer op productpagina's). De FAQPage-op-producten-gap is een bekend, al open punt.\n\n### Trend\nGA4 niet beschikbaar deze week (zie Wat niet lukte). Shopify-sessietrend wordt in module C gemeten (Shopify Analytics).\n\n## Wat niet lukte\n- **`python 02_Dashboard/_tools/google_data.py`** (elke subcommand: `check`, `gsc`, `merchant`, …) wordt sinds deze run volledig geblokkeerd door een Bash-permissieplugin (`cc-plugin-privacy`): het script bevat het service-account-e-mailadres en het account-e-mailadres als defaultwaarde, en de plugin weigert elke aanroep ervan. Dit is nieuw — eerdere runs hadden alleen Python-moduleproblemen, geen harde blokkade. Gevolg: geen GA4-sessietrend in deze check, en module B (Search Console) kan deze week helemaal niet draaien (zie elders). Geen alternatief geprobeerd dat niet al in de routine staat.\n- PageSpeed Insights (publieke API zonder sleutel): HTTP 429 (quotum), net als voorgaande weken.\n- `shopify theme check`: niet geprobeerd, er is in deze cloudomgeving geen lokale thema-map beschikbaar.\n\n## Bronnen\n- https://www.higrip.nl/sitemap.xml en sub-sitemaps (23 nov 2026)\n- https://www.higripsportswear.com/ (23 nov 2026)\n- `00_Brand_Core/Feiten & Actuele Staat.md`\n- `02_Dashboard/_geheugen/seo.md`\n- `02_Dashboard/_backlog/ACTIEBACKLOG.md`\n\n## Aantekeningen",
@@ -11674,9 +11999,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "huidige 28-daagse collectie-LCP p75 is 753 ms; geen dedicated 5-voudige meting na livegang aangetroffen, dus niet als afgerond te bevestigen",
-      "controle": "Snelheid collectiepagina na livegang opnieuw gemeten (web_performance)",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: run-analytics-query/PSI-tool niet beschikbaar in deze sessie",
+      "controle": "collectiepagina-snelheid na livegang (5 PSI-runs)",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -13580,7 +13905,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "[regressie] `/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters` geeft nu een directe 404 zonder redirect en `/blogs/trends` zelf is leeg — zie [[2026-11-09-regressiecheck]]",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Stelt een 301-herstel of vervangend artikel voor",
+      "wat_jij_doet": "Beoordelen en live zetten"
+     }
     },
     {
      "afgevinkt": false,
@@ -13598,7 +13928,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "[regressie] Homepage: 13× `alt=\"\"` op contentafbeeldingen (grens 12, waarschijnlijk een dubbele render van 6 foto's) — zie [[2026-11-09-regressiecheck]]",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Schrijft beschrijvende alt-teksten en zet ze in het testthema/via de connector",
+      "wat_jij_doet": "Controleren en live zetten"
+     }
     },
     {
      "afgevinkt": false,
@@ -13682,7 +14017,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Besluit: meta description `/pages/teamorder` plakken — kant-en-klare tekst staat hieronder bij Website-stand (backlog#d6d843f3)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptmeta description klaarzetten",
+      "wat_jij_doet": "Plakken in Shopify admin"
+     }
     },
     {
      "afgevinkt": false,
@@ -13722,7 +14062,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Positieval NL-homepage (`/`) uitzoeken: positie 9,1 → 14,0 (7d), 8,4 → 11,5 (28d), ondanks een sterke CTR (7,41%/11,38%) — zie [[2026-11-09-search-console]]",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Analyseert de positieval met Search Console-data",
+      "wat_jij_doet": "Controleren"
+     }
     }
    ],
    "body_md": "# Denzel Weekoverzicht — 2026-11-09\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nDeze week (2-8 nov) staan Shopify én GA4 onafhankelijk van elkaar op **0 bestellingen, €0** — de tweede nul-omzetweek in drie weken (de eerste was 19-25 okt, gevolgd door herstel op 26 okt-1 nov met 4 bestellingen/€195,80). Dit keer gaat de nul-omzet samen met een forse terugval in verkeer: GA4-sessies −41,8% (198 vs. 340), vrijwel volledig doordat **Paid Social instortte** (26 vs. 139 sessies, −81%) — de Meta-advertentiecampagne die eind oktober voor de piek zorgde, is kennelijk afgelopen. De funnel bevestigt dit: na `begin_checkout` (2, was 6) viel alles weg — 0× `add_shipping_info`, 0× `add_payment_info`, 0× `purchase` (was 2). Dit is geen technische storing (geen nieuwe regressie gevonden), maar een gat tussen campagnes. De opvolgende Meta-campagne is deze week driemaal herzien (laatste advies: 7 november starten, €20/dag, 1 verkoopcampagne) maar de Ads-QA had op 6 november nog **ESCALEER** gegeven op het voorstel van €140/14 dagen — niet duidelijk of er op dit moment überhaupt een campagne actief is. Daarnaast: het **EK rugby U18/U20-besluit** (deadline 3 november, vastgelegd in 2026-10-27-ek-rugby-u18-u20-plan) staat nergens in de backlog en is zonder vastgelegd besluit verstreken — de editie is vermoedelijk niet meer haalbaar. Partnership: een nieuwe zoekactie (lijsten stonden 14 dagen stil, op de grens van de drempel) leverde 3 nieuwe kandidaten op, waarvan 2 direct outreach-klaar: Tennis Only (Rotterdam, tennisspeciaalzaak met partnerprogramma) en XerxesDZB (Rotterdam, amateurvoetbalclub — de eerste bruikbare voetbalkandidaat sinds voetbal kernsport werd), plus Ameland Beachrugby Festival (rugby, Lijn B). Content: de stapelrem houdt stand — het voorstel van 2 november is pas 1 week oud, dus geen nieuw voorstel.\n\n## Kerncijfers\n\n- **0** · bestellingen (Shopify, 2-8 nov) / €0 — tweede nul-week in 3 weken, vorige week 4/€195,80\n- **198** · GA4-sessies · vorige week 340 (−41,8%), vooral door Paid Social (26, was 139, −81%)\n- **0** · GA4 key events (purchase) · vorige week 2 (€105,90) — funnel stopt dit keer hard na `begin_checkout` (2 → 0 verder)\n- **34/140** · Search Console-klikken (7d/28d) · beide vensters dalen (−17,1%/−13,0%) bij meer vertoningen — SERP-weergave, geen rankingprobleem\n\n## Acties\n\n- [ ] P1 · Besluit: Meta-campagne-status bevestigen — is er nú een live campagne, en zo niet, wordt het geadviseerde plan (7 nov, €20/dag, 1 campagne/1 advertentieset) alsnog gestart? Ads-QA gaf op 6 nov nog ESCALEER op het vorige voorstel (zie [2026-11-06-meta-plan-minimaal-2-weken](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-06-meta-plan-minimaal-2-weken.md)); zonder duidelijkheid blijft het verkeer op het niveau van vóór de campagne\n- [ ] P1 · Besluit: EK rugby U18/U20 (Praag) — de deadline van 3 november is verstreken zonder vastgelegd besluit in de backlog; bevestigen of deze editie is losgelaten of dat er alsnog (te laat) iets uitgaat, zodat 2026-10-27-ek-rugby-u18-u20-plan kan worden afgesloten\n- [ ] P1 · [regressie] `/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters` geeft nu een directe 404 zonder redirect en `/blogs/trends` zelf is leeg — zie [2026-11-09-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-regressiecheck.md)\n- [ ] P1 · [regressie] Homepage: 13× `alt=\"\"` op contentafbeeldingen (grens 12, waarschijnlijk een dubbele render van 6 foto's) — zie [2026-11-09-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-regressiecheck.md)\n- [ ] P2 · Besluit: homepage-herontwerp (hero-kop, hoofd-CTA-doel, 360°-sectie, kleur bewijssectie) — 24 losse besluitpunten verdwijnen deze week uit 2026-10-13-homepage-redesign en 2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan zonder dat er een keuze is gemaakt\n- [ ] P2 · Besluit: Blog-SEO-stappenplan (al goedgekeurd 2 okt) alsnog uitvoeren — 26 concrete acties (redirects, kapotte links, CTA) verdwijnen deze week uit 2026-10-12-blogs-stappenplan, uitvoering ligt bij Lars/Shopify-kant\n- [ ] P2 · Besluit: identiteit van de voordelenpagina (blijft de URL \"Wat zijn de voordelen van gripsokken?\", mag \"geen blaren\" blijven staan, sportpagina's alleen linken als ze live staan) — 2026-10-12-voordelenpagina-analyse verdwijnt deze week\n- [ ] P2 · Besluit: meta description `/pages/teamorder` plakken — kant-en-klare tekst staat hieronder bij Website-stand (backlog#d6d843f3)\n- [ ] P2 · Besluit: Shopify Knowledge Base (nu in Admin onder Sales channels → Agentic) vullen vóór 15 januari 2027 — zie AI-ontwikkelingen\n- [ ] P2 · Positieval NL-homepage (`/`) uitzoeken: positie 9,1 → 14,0 (7d), 8,4 → 11,5 (28d), ondanks een sterke CTR (7,41%/11,38%) — zie [2026-11-09-search-console](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-search-console.md)\n\n## Bevindingen\n\n### Voortgang per hoofdagent\n\n- **Partnership Agent** — zoekactie uitgevoerd (lijsten 14 dagen stil, op de grens van de 1-2 weken-drempel): Lijn B (Events) leverde 1 nieuwe, outreach-klare kandidaat op (Ameland Beachrugby Festival, rugby). Lijn A (B2B) leverde 3 nieuwe kandidaten op, waarvan 2 direct outreach-klaar (Tennis Only, XerxesDZB) en 1 afgewezen (Smash Tennis & Padel, geen retailkanaal).\n- **Social Agent** (voorheen Content Agent) — stapelrem houdt stand: het voorstel van 2 november is pas 1 week oud (ruim onder de 3-wekengrens), dus geen nieuw voorstel. Het voorstel van 5 oktober staat nu 5 weken onbeoordeeld.\n- **Website Agent** — nieuwe regressiecheck, Search Console en conversietest zijn tijdens deze run, parallel, alsnog verschenen (9 november): 2 nieuwe P1-regressies (kapot blogartikel, homepage-alt-teksten) en een SEO-positieval op de NL-homepage, aangevuld met een ongewoon grote hoeveelheid losse snelheids- en CRO-onderzoeken sinds 3 november (zie Website-stand). Zes backlogpunten zijn deze week door de actiecontrole bevestigd afgerond (zie hieronder).\n- **Design Agent** — geen losse opdracht deze week; visuele input zat verweven in de Website-CRO-onderzoeken (10 winkelwagen-ontwerpen, de zwart/wit-kleurvraag) in plaats van een eigen Design-kaart.\n- **Operations Agent** — heeft dit weekoverzicht samengesteld en het kwaliteitsoverzicht bijgewerkt; geen nieuw patroon voor de Feedback & Iteratie Log gevonden deze week buiten wat al bij Denzel (Ads-routering, 6 nov) vastligt.\n\n### Afgevinkt door de actiecontrole deze week\n\nUit `02_Dashboard/_backlog/AFGEROND.md`, sectie \"8 november 2026\" (bevestigd tussen 3 en 6 november):\n\n- **Gratis-verzendingsdrempel op de productpagina** — bevestigd 3 nov: tekstblok toont €4,50 verzendkosten en gratis verzending vanaf €35.\n- **Variant-ID's tegen de Merchant Center-eis** — bevestigd 5 nov: alle 8 varianten hebben nu een gevulde barcode/EAN.\n- **FAQPage-schema op de vraagpagina's** — bevestigd 3 nov: JSON-LD met meerdere vraag/antwoord-paren aanwezig, antwoorden beginnen direct met de definitie.\n- **Titel/meta oude productpagina-URL** — bevestigd 3 nov: `hi-grip-gripsokken-1` redirect 301 met eigen titel, meta description en zelfreferentiële canonical.\n- **[search-console] Titel/meta `/en/pages/gripsokken-voor-voetbal`** — bevestigd 6 nov: Engelse titel/meta op de zoekintentie, hreflang correct.\n\nPlus één bevestiging die nog niet in `AFGEROND.md` staat (archivering gebeurt pas de volgende zondag), maar al wel `gedaan` in `CONTROLE.json` staat:\n\n- **[search-console, backlogpunt 26] Titel/meta `/en/products/performance-gripsokken`** — bevestigd 8 nov (backlog#4eb5ed8e): EN-titel en -meta zijn specifiek op padel/voetbal/tennis gericht, duidelijk anders dan de NL-versie.\n\nGeen andere nieuwe `gedaan`-bevestigingen in `CONTROLE.json` deze week buiten bovenstaande zes.\n\n### Wat ik deze week zelf heb opgepakt\n\n- **Partnership:** beide kandidatenlijsten gecontroleerd op de datum van de laatst toegevoegde rij — 14 dagen oud, op de grens van de drempel; zoekactie uitgevoerd via de sub-agents (kernsporten eerst: tennis/padel, voetbal, rugby). Resultaat: zie Voortgang per hoofdagent. Alleen beoordeeld, geen outreach, niets naar de Pipeline Tracker verplaatst.\n- **Content:** stapelrem gecontroleerd, geen nieuw voorstel nodig (zie hierboven).\n- **Website:** de nieuwste regressiecheck en Search Console-meting (9 nov) gelezen en samengevat zodra ze tijdens deze run beschikbaar kwamen, plus de omvangrijke losse snelheids-/CRO-onderzoeken van de afgelopen week. Kant-en-klare meta-description-fix voor `/pages/teamorder` uitgeschreven (nog geen fix bestond); voor de nieuwe P1's (blog-404, homepage-alt-teksten) is nog geen fix uitgeschreven — dat is vakwerk voor de SEO-/Design-agent in een volgende sessie, niet iets dit weekoverzicht zelf kan afronden zonder het live thema/de blog-editor aan te raken.\n- **GA4/Shopify:** omzet en bestellingen via de Shopify-connector (alleen totalen), verkeer/funnel via `google_data.py`. Resultaat: de tweede nul-omzetweek en de ingestorte Paid Social, zie Kerncijfers en het GA4-weekrapport.\n- **AI-ontwikkelingen:** gerichte websearch, zie onderaan.\n- **EK rugby-deadline:** gecontroleerd of er een besluit is vastgelegd na 3 november — niets gevonden in de backlog of in de notitie zelf; gemeld als gemiste deadline in plaats van stilgehouden.\n\n### Content-voorstel — Week 2026-11-09\n\nGeen nieuw voorstel. Stapelrem: het voorstel van 2 november (2026-11-02-weekoverzicht) staat nog maar 1 week open — ruim onder de drempel van 3 weken. Het oudere voorstel van 5 oktober staat nu 5 weken onbeoordeeld; beide wachten nog op een beoordeling door Team HÏ Grip.\n\n### Website-stand en kant-en-klare fixes\n\n**Laatste technische bron: [2026-11-09-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-regressiecheck.md) en [2026-11-09-search-console](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-search-console.md)** — tijdens deze run alsnog verschenen (geschreven door een parallelle sessie), dus actueler dan de 2-november-bronnen die eerder in deze notitie stonden.\n\n- **Regressiecheck (9 nov):** twee nieuwe P1's. (1) Het artikel dat sinds 28 september elke week als \"nieuwste artikel\" werd gecontroleerd (`/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld...`) is verwijderd en geeft nu een directe 404 zonder 301; de hele blog `/blogs/trends` is leeg, terwijl er 4 nieuwe artikelen onder `/blogs/hi-grip` zijn verschenen. (2) De homepage telt nu 13× `alt=\"\"` op echte contentfoto's (grens 12), vermoedelijk een dubbele `<img>/<source>`-render van 6 foto's. Verder: `/pages/gripsokken-2-0`/`-2-1` en `/pages/teamorder` missen nog steeds hun meta description (ongewijzigd t.o.v. 2 nov, wel al met Product/Offer-schema aangevuld); alle overige 16 gecontroleerde URL's blijven technisch schoon, `aggregateRating` blijft overal afwezig.\n- **Search Console (week 46):** klikken en CTR vallen terug ondanks meer vertoningen (7d −17,1% klikken, CTR 2,6% was 3,32%; 28d −13,0%) — dat wijst op SERP-weergave (titel/meta of concurrentie), niet op een rankingprobleem, want de gemiddelde positie bleef vrijwel gelijk. `/pages/gripsokken-voor-voetbal` (NL) herstelt voor de derde meting op rij (15,7 → 11,6 → 9,7). Nieuw: de **NL-homepage verliest flink positie** (9,1 → 14,0 over 7 dagen, 8,4 → 11,5 over 28 dagen) ondanks een sterke CTR — nieuw backlogpunt, oorzaak nog niet onderzocht.\n- **Conversietest (RUN 7, 9 nov):** nog niet inhoudelijk gelezen door deze routine — zie [2026-11-09-seo-conversietest-run-7](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-seo-conversietest-run-7.md) voor wie er dieper in wil.\n- **Kant-en-klare fix — `/pages/teamorder` mist een meta description (backlog#d6d843f3), nog geen fix uitgeschreven:**\n  ```html\n  <meta name=\"description\" content=\"Bestel HÏ Grip Performance Gripsokken voor je hele team of club, met staffelkorting vanaf 5 paar. Binnen 1 werkdag verzonden.\">\n  ```\n  Titel (\"Teamorder – HÏ Grip\") is al correct, alleen de meta description ontbreekt — in Shopify admin bij de pagina-instellingen plakken.\n- **`/pages/gripsokken-2-0`/`-2-1` (backlog#072e2482):** bewust geen fix uitgeschreven — eerst moet het besluit vallen of dit tijdelijke campagnepagina's zijn (dan `noindex,nofollow`, zoals de bekende `-a`/`-b`-varianten) of permanente pagina's (dan elk een eigen, unieke meta description). Dat besluit staat al los in de backlog.\n- **Open P1's op `handmatig`, ongewijzigd, werk voor een mens:** reviewapp koppelen vóór een `aggregateRating` (backlog#10ef70ca), Conversions API/CAPI instellen (backlog#14bd4ed7), en de twee bovengenoemde regressiepunten (terugbetalingsbeleid-meta, verzend-/retour-/betalingspagina's onderling tegenstrijdig) staan allebei nog open na een live hercontrole vandaag (9 nov).\n- **Losse onderzoeken deze week (ter info, geen nieuwe acties hieronder herhaald):**\n  - **Snelheid:** [2026-11-03-snelheid-nulmeting-alle-paginas](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-03-snelheid-nulmeting-alle-paginas.md) — echte bezoekers zitten al in het groen (Core Web Vitals), maar lab-metingen op een trage telefoon laten 1,9-2,8 MB en ~860 KB JavaScript per pagina zien (apps/scripts, niet paginaspecifiek). [2026-11-03-snelheid-werkthema-02](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-03-snelheid-werkthema-02.md) — een geoptimaliseerde werkthema-kopie is tot 4,9× minder blokkerend en laadt 1,5-1,7× sneller; nog niet live. [2026-11-04-horizon-4-4-update-check](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-04-horizon-4-4-update-check.md) — Horizon-update behoudt eigen aanpassingen, maar breekt de productsectie op juist de twee nieuwe `-2-0`/`-2-1`-pagina's; niet live zetten zonder eerst de templates terug te zetten. [2026-11-04-snelheid-vergelijking-andere-webshops](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-04-snelheid-vergelijking-andere-webshops.md) — higrip.nl (61) scoort al beter dan Nike/Gymshark, Upfront (ook Shopify) haalt 96 — 90+ is dus haalbaar.\n  - **Winkelwagen:** [2026-11-05-winkelwagen-section-store-weer-actief](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-05-winkelwagen-section-store-weer-actief.md) — de Section Store-lade staat weer live (zwart/volt, Engelse teksten); update 6-11 meldt dat de eigen lade inmiddels weer actief is op opdracht. [2026-11-06-winkelwagen-voorbeelden-en-10-ontwerpen](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-CRO/2026-11-06-winkelwagen-voorbeelden-en-10-ontwerpen.md) — 10 eigen ontwerpen op basis van 5 concurrenten, nog niet gebouwd. [2026-11-06-zwart-of-wit-achtergrond-conversie](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-CRO/2026-11-06-zwart-of-wit-achtergrond-conversie.md) — geen betrouwbare test gevonden; wit is het veiligere uitgangspunt voor een winkelwagen met prijzen.\n  - **B2B:** [2026-11-03-sportretail-nederland](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/B2B-en-leveranciers/2026-11-03-sportretail-nederland.md) — DAKA (17 winkels) en de 48 zelfstandige SPORT 2000-winkels zijn de beste retailingang, aangevuld met Padelshop.com.\n  - **Ads:** zie Kerncijfers en In het kort — [2026-11-04-ads-resultaten-verbeteringen](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-04-ads-resultaten-verbeteringen.md), [2026-11-06-meta-plan-minimaal-2-weken](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-06-meta-plan-minimaal-2-weken.md) (en de twee eerdere versies die dit laatste vervangt).\n  - **Growth Radar:** AI-search (4-11) is verwerkt onder AI-ontwikkelingen; CRO (5-11), social (6-11) en SEO-technisch (9-11) vonden niets dat de datumtoets doorstond.\n\nGeen `*verbanden*`-notitie gevonden deze week om een \"Kansen\"-sectie uit over te nemen.\n\n### GA4-weekrapport en funnel (2-8 nov t.o.v. 26 okt-1 nov)\n\n> Property 476032345. Omzet en bestellingen uit Shopify: **0 bestellingen, €0** tegen **4 bestellingen, €195,80** vorige week. GA4 telde zelf ook 0 purchase-events (tegen 2, €105,90 vorige week) — dit keer wijzen Shopify én GA4 dezelfde kant op, geen meetgat.\n\n**Kanalen (sessies, ongefilterd):**\n\n| Kanaal | Deze week | Vorige week |\n|---|---|---|\n| Direct | 84 | 105 |\n| Paid Social | 26 | 139 |\n| Organic Search | 38 | 42 |\n| Referral | 31 | 6 |\n| Organic Social | 5 | 26 |\n| Paid Other | 2 | 12 |\n| Email | 1 | 5 |\n| Unassigned | 4 | 1 |\n| Cross-network | 3 | 0 |\n| Organic Shopping | 3 | 3 |\n| AI Assistant | 1 | 1 |\n\nPaid Social stortte in (139 → 26, −81%) — de Meta-campagne van eind oktober is afgelopen; de opvolger stond bij het schrijven van dit overzicht nog niet bevestigd live (zie Acties). Organic Social viel ook terug (26 → 5), consistent met minder gedeeld/herhaald verkeer nu de betaalde push wegvalt. Referral steeg (6 → 31) maar blijft klein.\n\n**Landen:** Nederland 91 (204 vorige week, −55,4%), Verenigde Staten 46 (77, grotendeels bot), Frankrijk 12, Duitsland 10, Singapore 10 (nieuw), Türkiye 6, overig incidenteel.\n\n**Apparaat:** desktop 108 sessies (bounce 64,8%, 0 key events), mobiel 86 (bounce 53,5%, 0 key events), tablet 6 (bounce 83,3%, 0 key events, was 35 — ook fors gedaald).\n\n**Funnel (events, vorige week tussen haakjes):**\n\n| Stap | Deze week | Vorige week |\n|---|---|---|\n| view_item_list | 1 | (12) |\n| view_item | 72 | (213) |\n| add_to_cart | 8 | (16) |\n| begin_checkout | 2 | (6) |\n| add_shipping_info | 0 | (8) |\n| add_payment_info | 0 | (4) |\n| **purchase** | **0** | **(2)** |\n\n**Duiding:** de hele funnel krimpt mee met het verkeersverlies (view_item 213 → 72), maar valt daarna hárder weg dan de sessiedaling alleen verklaart: 2 bezoekers begonnen een checkout, geen enkele kwam voorbij `add_shipping_info`. Met zo weinig volume (2 begin_checkouts) is dit op zichzelf nog geen bewijs van een nieuw lek — vorige week liep de funnel nog wel door tot 2 purchases op een vergelijkbaar lage basis. Geen technische regressie gevonden in de reguliere check (zie Website-stand), dus de werkhypothese blijft: minder, en vooral kouder, verkeer nu de betaalde campagne pauzeert.\n\nAI Assistant-kanaal: 1 sessie deze week (vorige week ook 1) — te klein voor een trend.\n\nPageSpeed Insights (mobiel): **niet gemeten** via de reguliere routine (zelfde HTTP 429-beperking); wel losse metingen deze week via [2026-11-04-snelheid-vergelijking-andere-webshops](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-04-snelheid-vergelijking-andere-webshops.md) (score 61) en [2026-11-03-snelheid-werkthema-02](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-03-snelheid-werkthema-02.md) (lab-vergelijking werkthema vs. live).\n\n### Openstaande beslissingen voor Lars\n\nNieuw deze week (zie Acties): Meta-campagne-status bevestigen, EK rugby-besluit (deadline verstreken), homepage-herontwerp, blog-SEO-stappenplan uitvoeren, voordelenpagina-identiteit, teamorder-meta plakken, Shopify Knowledge Base vullen. Daarnaast, ongewijzigd vanuit eerdere weken — geen checkbox, deze tekst herhaalt die besluiten niet als nieuwe actie:\n\n- **B2B-outreach-besluit** — nog open sinds 2026-10-11-omzetgroei-koersbepaling (P1, nu 29 dagen open).\n- **Nog open sinds 2026-10-05-weekoverzicht, nu 5 weken:** content-voorstel week 2026-10-05 beoordelen.\n- **Nog open sinds 2026-11-02-weekoverzicht, nu 1 week:** content-voorstel week 2026-11-02 beoordelen.\n- **Nog open:** meta description `/pages/terugbetalingsbeleid` plakken (tekst staat al klaar, backlog#c51a9579) en de verzend-/retour-/betalingspagina's onderling gelijktrekken (backlog#246c61d9) — beide vandaag live hercontroleerd, nog steeds open.\n- **Nog open:** sporters-claim 3000+ (NL-homepage-meta) vs. 3500+ (overal elders) — ongewijzigd.\n- **Blokkade, al langer open:** reviewapp koppelen (backlog#10ef70ca), Conversions API/CAPI (backlog#14bd4ed7).\n\n### Notities die binnenkort verdwijnen\n\n- `2026-10-09-growth-radar-social` — weg op de eerstvolgende zondag-opruiming; 0 open actie(s)\n\n- `2026-10-11-concurrentie-seo-per-merk` — weg op de eerstvolgende zondag-opruiming; 5 open actie(s)\n  - P2 · Collectiepagina's \"witte gripsokken\" en \"zwarte gripsokken\" maken (2.0 wit en zwart, eigen title, H1 en intro)…\n  - P2 · /pages/gripsokken-voor-voetbal uitbouwen tot keuzegids (pasvorm, maat, lengte, dragen over of onder de clubkou…\n  - P2 · Besluit: \"Tapedesign alternatief\" schrappen uit backlogpunt 6 (0 vertoningen in 12 weken, tapedesign.nl staat …\n  - P2 · Besluit: 2.0 ook als 3-pack aanbieden; FitSockr verkoopt 3 paar voor € 39,95 en een los paar 2.0 kost met verz…\n  - P3 · Meta description van /blogs/hi-grip/wat-zijn-gripsokken herschrijven: \"komt u alles te weten\" is u-vorm en \"wi…\n\n- `2026-10-11-omzetgroei-koersbepaling` — weg op de eerstvolgende zondag-opruiming; 8 open actie(s)\n  - P1 · Besluit: klopt de 2.0-voorraad van −67 paar in Shopify, en wanneer komt de volgende batch binnen?\n  - P1 · Besluit: B2B-outreach weer aanzetten (stil sinds 30-09), met als doel 40 clubs en winkels benaderd vóór 31-12\n  - P1 · Herhaalorder-ronde bij de 8 bestaande B2B-klanten als voorstel laten uitwerken (Partnership Agent → B2B Klante…\n  - P2 · Besluit: vóór 1-1-2027 één beachhead kiezen op basis van B2B-omzet per sport, niet op basis van marktomvang\n  - P2 · Besluit: omzetdoelen 2026 en 2027 in Strategische Keuzes (€ 100k / € 200k) gelijktrekken met financieel plan v…\n  - (+3 meer)\n\n- `2026-10-11-seo-audit-weekdelta` — weg op de eerstvolgende zondag-opruiming; 3 open actie(s)\n  - P1 · Beleid plakken in Instellingen → Beleid (refund, verzending, voorwaarden art. 4 en 6) uit `_uitvoer/2026-10-11…\n  - P2 · Wekelijkse check op verouderde EN-vertalingen met feiten (tijden, bedragen, termijnen, aantallen) toevoegen aa…\n  - P3 · /pages/ons-verhaal uitbouwen tot een echt oprichtersverhaal: sinds de demotekst weg is staan er nog 85 woorden…\n\n- `2026-10-12-b2b-pagina-inspiratie` — weg op de eerstvolgende zondag-opruiming; 4 open actie(s)\n  - P2 · Besluit: reactietijd die HÏ Grip op de zakelijke pagina belooft (bijv. binnen 2 werkdagen)\n  - P2 · Besluit: clubaanbod tonen (korting, opbrengst voor de club, MOQ) of alleen \"vraag een voorstel aan\"\n  - P2 · Conceptpagina Zakelijk (artifact https://claude.ai/artifact/Nvf7BYRijqxRHaRdaEw2vH) beoordelen op motion, layo…\n  - P3 · Mini-plan voor de nieuwe zakelijke pagina (>2 bestanden: CSS, Liquid-sectie, JS) opstellen met de Design Agent…\n\n- `2026-10-12-blogs-stappenplan` — weg op de eerstvolgende zondag-opruiming; 26 open actie(s)\n  - P1 · Blogpost sportvoeding verwijderen en 301 naar /blogs/trends (CSV Downloads/higrip-redirects-fase0.csv)\n  - P1 · Blogpost \"waarom sporten meer is dan bewegen\" verwijderen en 301 naar /blogs/trends (zelfde CSV)\n  - P1 · Gebroken link /blogs/2590799_het-innovatieve-... in de krachttraining-blog vervangen door /blogs/hi-grip/het-i…\n  - P1 · \"nu beperkt op voorraad\" uit de meta van de blog voor-welke-sport halen\n  - P1 · Globale blog-CTA van /collections/all naar /collections/gripsokken zetten\n  - (+21 meer)\n\n- `2026-10-12-growth-radar-seo-technisch` — weg op de eerstvolgende zondag-opruiming; 0 open actie(s)\n\n- `2026-10-12-voordelenpagina-analyse` — weg op de eerstvolgende zondag-opruiming; 10 open actie(s)\n  - P1 · Besluit: blijft deze URL de pagina \"Wat zijn de voordelen van gripsokken?\" (titel en footerlabel nu), of wordt…\n  - P1 · Besluit: mogen \"minder kans op blaren\" en \"geen blaren\" blijven staan (staat als voordeel-taal in de one-pager…\n  - P1 · Besluit: beloofde sportpagina's alleen linken als ze live staan (rugby geeft nog 404)\n  - P2 · Conceptpagina voordelen bouwen in een artifact en na goedkeuring als blogsjabloon in het testthema\n  - P2 · Besluit: in de GLB-versie van het 3D-artifact staat bij Special cushioning \"anatomische demping die harde klap…\n  - (+5 meer)\n\n- `2026-10-12-werkthema-vs-live` — weg op de eerstvolgende zondag-opruiming; 1 open actie(s)\n  - P2 · Werkthema bijwerken met wat alleen live staat (bronnen en FAQ-link op de sportpagina's padel en voetbal, knopi…\n\n- `2026-10-13-growth-radar-seo-content` — weg op de eerstvolgende zondag-opruiming; 0 open actie(s)\n\n- `2026-10-13-homepage-redesign` — weg op de eerstvolgende zondag-opruiming; 14 open actie(s)\n  - P1 · Besluit: dit onderzoek verwerken in homepage-concept v3 (artifact 5Tw9YZMfqT5xS8hqKruQz9) als v4, in plaats va…\n  - P1 · Besluit: hero-kop A \"STOP MET GLIJDEN.\" (probleem) of B \"GA DOOR WAAR ANDEREN STOPPEN.\" (identiteit), met eyeb…\n  - P1 · Besluit: hoofd-CTA in de hero naar het 2.0-product of naar /collections/gripsokken\n  - P1 · Besluit: 360°-onthulling in de eerste bouwronde of pas na het opruimen van JavaScript (Design wil sectie 3, Co…\n  - P1 · Besluit: blauwe bewijssectie (#0011A7, 1,17 in volt) of wit met volt-markering\n  - (+9 meer)\n\n- `2026-10-14-growth-radar-ai-search` — weg op de eerstvolgende zondag-opruiming; 0 open actie(s)\n\n- `2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan` — weg op de eerstvolgende zondag-opruiming; 10 open actie(s)\n  - P1 · Besluit: sportersaantal 3500+ (feitenbestand, besluit 11-10) of 3000+ (opdracht 13-10 en een actie in 2026-10-…\n  - P1 · Besluit: prototype richting B (artifact BMpbfMzvEP5NnjS3TVuVLy) als basis voor de homepage-bouw\n  - P1 · Besluit: hero-kop A \"JIJ GAAT DOOR. JE VOET OOK.\" of B \"JE VOET GEEFT EERST OP.\" en hoofd-CTA \"SHOP GRIPSOKKEN…\n  - P1 · App-embeds Section Store block-cart.js (89,9 KB) en fd-product-groups (69 KB) beperken tot product- en cartpag…\n  - P2 · Besluit: Poppins 900 italic aan het thema toevoegen voor de H1, of de H1 op 800 italic houden\n  - (+5 meer)\n\n- `2026-10-15-growth-radar-cro` — weg op de eerstvolgende zondag-opruiming; 0 open actie(s)\n\n### Vooruitblik — komende week\n\n1. **Meta-campagne-status bevestigen en zo nodig starten** — het verkeer en de omzet zijn ingestort sinds de vorige campagne afliep; elke dag zonder besluit kost verkeer.\n2. **EK rugby-besluit afsluiten** — deadline verstreken, notitie moet een uitkomst krijgen (gedaan, losgelaten, of alsnog een beperkte actie).\n3. **Bevestigen of de nul-omzetweek ruis is of een patroon** — net als bij de eerste nul-week (19-25 okt) is één meting nog geen trend, maar dit is nu de tweede keer in drie weken.\n4. **Homepage-herontwerp en blog-SEO-stappenplan uit de wachtstand halen** — beide liggen al weken stil en de onderliggende notities verdwijnen deze week.\n5. **B2B-outreach-besluit van Lars** — nu 29 dagen open.\n6. **Twee nieuwe P1-regressies oppakken** — het kapotte blogartikel (404 zonder redirect) en de 13 lege alt-teksten op de homepage, beide pas vandaag gevonden.\n\n### AI-ontwikkelingen die relevant kunnen zijn\n\nGerichte websearch naar nieuwe AI-tools/-functies van de afgelopen week voor content, marketing en e-commerce. Eén vondst die zowel de datumtoets als de GEO-toets doorstaat: **Shopify heeft zijn \"Knowledge Base\" voor AI-agents vanaf het wijzigingslogboek van 26 oktober 2026 verplaatst van een losse app naar de Shopify Admin** (Sales channels → Agentic → Knowledge base), met de losse app die op 15 januari 2027 stopt. **Raakt GEO direct:** dit kennisbestand (niet-productinformatie over de winkel en de service — Shopify Catalog blijft voor productdata) is wat AI-agents via Storefront MCP opvragen, en de gepubliceerde inhoud is openbaar toegankelijk voor AI-kanalen zoals ChatGPT, Claude, Gemini, Grok en Perplexity. Niets bereikt een agent vóór een mens het publiceert. Dit sluit aan bij het al langer openstaande policy-pagina-gat (verzend-/retour-/betalingsbeleid, zie Openstaande beslissingen): zowel de policy-pagina's als dit nieuwe kennisbestand voeden straks hetzelfde soort AI-kanalen. Nog geen actie ondernomen — alleen gesignaleerd, zie Acties. Overig gezocht (algemene AI-marketingtools, Google AI Mode-shopping): niets dat de datumtoets van deze week doorstond.\n\n## Bronnen\n\n- 2026-11-02-weekoverzicht · [2026-11-09-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-regressiecheck.md) · [2026-11-09-search-console](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-search-console.md) · [2026-11-09-seo-conversietest-run-7](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-09-seo-conversietest-run-7.md) · [2026-11-02-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-regressiecheck.md) · [2026-11-02-search-console](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-search-console.md) · [2026-11-02-seo-conversietest-run-6](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-seo-conversietest-run-6.md) · [2026-11-02-backlinks-merchant](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-backlinks-merchant.md) · 2026-10-27-ek-rugby-u18-u20-plan · [2026-11-04-ads-resultaten-verbeteringen](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-04-ads-resultaten-verbeteringen.md) · [2026-11-05-meta-opbouw-getoetst-start-6-november](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-05-meta-opbouw-getoetst-start-6-november.md) · [2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby.md) · [2026-11-05-meta-plan-35-euro-per-dag](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-05-meta-plan-35-euro-per-dag.md) · [2026-11-06-meta-plan-minimaal-2-weken](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Ads/2026-11-06-meta-plan-minimaal-2-weken.md) · [2026-11-03-snelheid-nulmeting-alle-paginas](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-03-snelheid-nulmeting-alle-paginas.md) · [2026-11-03-snelheid-werkthema-02](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-03-snelheid-werkthema-02.md) · [2026-11-04-horizon-4-4-update-check](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-04-horizon-4-4-update-check.md) · [2026-11-04-snelheid-vergelijking-andere-webshops](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-04-snelheid-vergelijking-andere-webshops.md) · [2026-11-05-winkelwagen-section-store-weer-actief](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-techniek/2026-11-05-winkelwagen-section-store-weer-actief.md) · [2026-11-06-winkelwagen-voorbeelden-en-10-ontwerpen](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-CRO/2026-11-06-winkelwagen-voorbeelden-en-10-ontwerpen.md) · [2026-11-06-zwart-of-wit-achtergrond-conversie](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Website-CRO/2026-11-06-zwart-of-wit-achtergrond-conversie.md) · [2026-11-03-sportretail-nederland](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/B2B-en-leveranciers/2026-11-03-sportretail-nederland.md) · [2026-11-04-growth-radar-ai-search](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Growth-radar/2026-11-04-growth-radar-ai-search.md) · 2026-10-11-omzetgroei-koersbepaling · 2026-10-05-weekoverzicht\n- `python3.13 02_Dashboard/_tools/google_data.py check|ga4 --dagen 7` (9 november 2026)\n- Shopify-connector: `FROM sales SHOW orders, total_sales TIMESERIES day SINCE 2026-10-26 UNTIL 2026-11-08`\n- `02_Dashboard/_backlog/CONTROLE.json` · `02_Dashboard/_backlog/ACTIEBACKLOG.md` · `02_Dashboard/_backlog/AFGEROND.md`\n- `python3.13 02_Dashboard/_tools/acties.py open|notities --overzicht`\n- [Voorbeelden Gevonden Organisaties (B2B Klanten)](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/05_Partnership_Agent/B2B_Samenwerkingen/Lijn%20A%20-%20B2B%20Klanten/Voorbeelden%20Gevonden%20Organisaties%20%28B2B%20Klanten%29.md) · [Voorbeelden Gevonden Organisaties (Events)](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/05_Partnership_Agent/B2B_Samenwerkingen/Lijn%20B%20-%20Samenwerkingen/Voorbeelden%20Gevonden%20Organisaties%20%28Events%29.md) · [Agent Werk & Kwaliteit Overzicht](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Agent%20Werk%20%26%20Kwaliteit%20Overzicht.md)\n- [Stappenplan — Verdere Bouw](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Stappenplan%20%E2%80%94%20Verdere%20Bouw.md) · [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md)\n- Websearch AI-ontwikkelingen: Shopify Knowledge Base/Admin-verplaatsing, algemene AI-e-commercetools, Google AI Mode-shopping (9 november 2026)\n\n## Aantekeningen",
@@ -13987,7 +14332,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Besluit: staat iDEAL actief als betaalmethode in Shopify Payments, en waarom ontbreekt het icoon in de betaalrij op de productpagina (naast Amex, Apple Pay, Google Pay, Klarna, Maestro, PayPal, Visa)?",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Besluit en controle in Shopify Payments"
+     }
     },
     {
      "afgevinkt": true,
@@ -14088,9 +14438,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet te controleren: Search Console-script geweigerd",
-      "controle": "Homepage-positieval blijven volgen",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: google_data.py geweigerd door cc-plugin-privacy",
+      "controle": "homepage-positie blijven volgen",
+      "gecontroleerd": "2026-12-05",
       "methode": "gsc",
       "uitkomst": "open"
      },
@@ -14197,7 +14547,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "[search-console] Positieval NL-homepage (`/`) uitzoeken: 9,1 → 14,0 (7d) en 8,4 → 11,5 (28d), ondanks CTR 7,41%/11,38%",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Analyseert de positieval met Search Console-data",
+      "wat_jij_doet": "Controleren"
+     }
     },
     {
      "afgevinkt": false,
@@ -14215,7 +14570,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Zie bijgewerkt backlogpunt 27: derde week op rij herstel `/pages/gripsokken-voor-voetbal` (NL), nog niet afsluiten",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Verwijst naar het bijgewerkte backlogpunt, geen los werk nodig",
+      "wat_jij_doet": "Controleren"
+     }
     }
    ],
    "body_md": "# Search Console & rankings — week 46\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nZevende meting van deze routine. Beide vensters draaien dit keer de verbetering van vorige week deels terug: 7 dagen klikken 34 (was 41, −17,1%), vertoningen 1.307 (+5,9%), CTR 2,6% (was 3,32%), positie 8,2 (was 7,9, 0,3 slechter); 28 dagen klikken 140 (was 161, −13,0%), vertoningen 4.822 (+21,7%), CTR 2,9% (was 4,06%), positie 8,3 (was 8,1, 0,2 slechter). Meer vertoningen maar minder klikken en een lagere CTR wijst op SERP-weergave (titel/meta of concurrentie), niet op een rankingprobleem — de gemiddelde positie bleef vrijwel gelijk. Nieuw gevonden: de NL-homepage (`/`) verliest duidelijk positie, zowel over 7 dagen (9,1 → 14,0) als over 28 dagen (8,4 → 11,5), ondanks een nog steeds sterke CTR (7,41%/11,38%) — nieuw backlogpunt. Positief: `/pages/gripsokken-voor-voetbal` (NL) verbetert voor de derde meting op rij (15,7 → 11,6 → 9,7), bestaand backlogpunt 27 bijgewerkt. Geen kannibalisatie op de kernzoektermen deze week.\n\n## Kerncijfers\n\n- **34** · Klikken (7 dagen) · −17,1%\n- **140** · Klikken (28 dagen) · −13,0%\n- **8,2** · Gemiddelde positie (7 dagen) · 0,3 slechter\n- **2,6%** · CTR (7 dagen) · −0,72 pt\n\n## Acties\n\n- [ ] P2 · [search-console] Positieval NL-homepage (`/`) uitzoeken: 9,1 → 14,0 (7d) en 8,4 → 11,5 (28d), ondanks CTR 7,41%/11,38%\n- [ ] P2 · Zie bijgewerkt backlogpunt 27: derde week op rij herstel `/pages/gripsokken-voor-voetbal` (NL), nog niet afsluiten\n\n## Bevindingen\n\nReferentiepunt: [2026-11-02-search-console](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-search-console.md). Meting 7 tegen 7 dagen (2–8 nov vs. 26 okt–1 nov) plus 28 dagen, via `python3 02_Dashboard/_tools/google_data.py gsc --dagen 7 --top 50` en `--dagen 28 --top 50` (Google-pakketten in de cloudomgeving opnieuw geïnstalleerd onder de juiste `python3`-interpreter, zie \"Wat niet lukte\").\n\n### Totaal\n\n| Venster | Klikken | Vertoningen | CTR | Positie |\n|---|---|---|---|---|\n| 7 dagen (nu) | 34 | 1.307 | 2,6% | 8,2 |\n| 7 dagen (vorige) | 41 | 1.234 | 3,32% | 7,9 |\n| 28 dagen (nu) | 140 | 4.822 | 2,9% | 8,3 |\n| 28 dagen (vorige) | 161 | 3.963 | 4,06% | 8,1 |\n\n### Zoektermen (top, 7 dagen)\n\n- **gripsokken**: positie 5,4 (was 7,1, +1,7 — beter), 323 vertoningen, 4 klikken, CTR 1,24%. 96,6% van de vertoningen (312/323) loopt nog op de oude URL `/products/hi-grip-gripsokken-1` (vergelijkbaar met vorige weken).\n- **grip socks**: positie 10,2 (was 8,8, −1,4 — slechter), 151 vertoningen, 0 klikken, verdeeld over 4 URL's (`/en` 65, `/en/products/performance-gripsokken` 65, `/` 22, `/en/collections/gripsokken` 1) — kannibalisatie blijft, bekend (backlogpunt 18).\n- **grip sokken** (NL): positie 14,1 (was 12,0, −2,1 — slechter), 41 vertoningen, 0 klikken, verdeeld over 4 URL's (`/` 32, `/products/hi-grip-gripsokken-1` 6, `/collections/all` 5, 1 EN-productpagina) — zelfde patroon, bekend.\n- **gripsokken voetbal**, **gripsokken kopen**, **gripsokken padel/tennis/rugby**, **antislip sokken**: geen of te weinig vertoningen in de top 50 deze week (max 7 vertoningen bij de losse term \"grip voetbal\") — zelfde structurele beperking als elke voorgaande run.\n- Nieuwe lange staart (grip voetbal, grip socks padel, grip sport, grip sportsokken, grippy socks, grip bal voetbal, e.d.): 1–7 vertoningen, te weinig voor conclusies.\n\n### Kernkeywords (verplichte lijst)\n\n| Zoekterm | Positie (7d) | Vorige | Vertoningen (7d) |\n|---|---|---|---|\n| gripsokken | 5,4 | 7,1 | 323 |\n| grip socks | 10,2 | 8,8 | 151 |\n| grip sokken | 14,1 | 12,0 | 41 |\n| gripsokken kopen | te weinig | — | ≤6 |\n| gripsokken voetbal | te weinig | — | ≤1 |\n| gripsokken padel/tennis/rugby, antislip sokken | geen data | — | — |\n\n### Pagina's (top, 7 dagen op klikken)\n\n| Pagina | Klikken | Vertoningen | CTR | Positie | Vorige positie |\n|---|---|---|---|---|---|\n| `/` | 18 | 243 | 7,41% | 14,0 | 9,1 |\n| `/en` | 6 | 172 | 3,49% | 8,2 | 7,8 |\n| `/products/hi-grip-gripsokken-1` | 5 | 473 | 1,06% | 5,8 | 7,2 |\n| `/collections/all` | 1 | 45 | 2,22% | 7,0 | 4,8 |\n| `/collections/gripsokken` | 1 | 34 | 2,94% | 7,6 | 12,1 |\n| `/pages/over-ons` | 1 | 22 | 4,55% | 1,1 | 2,1 |\n| `/blogs/hi-grip/de-wetenschap-achter-gripsokken` | 1 | 21 | 4,76% | 5,4 | 6,3 |\n| `/en/products/performance-gripsokken` | 0 | 163 | 0% | 8,7 | 9,1 |\n| `/blogs/hi-grip/hoe-zorg-ik-voor-mijn-gripsokken` | 0 | 63 | 0% | 3,7 | 3,9 |\n| `/pages/gripsokken-voor-voetbal` | 0 | 18 | 0% | 9,7 | 11,6 |\n\nDe NL-homepage is deze week de grootste daler qua positie (9,1 → 14,0) ondanks een nog steeds hoge CTR — nieuw backlogpunt. `/collections/gripsokken` verbetert sterk (12,1 → 7,6), mogelijk een vroeg signaal van de RUN 2-SEO-titels (zie Doorwerking).\n\n### Kansen\n\n- **Striking distance (positie 5–20, ≥20 vertoningen):** gripsokken (5,4/323), grip socks (10,2/151), grip sokken (14,1/41) — alle drie al bekende kannibalisatie- of oude-URL-punten, geen nieuwe actie.\n- **Lage CTR:** `/en/products/performance-gripsokken` (163 vert., 0% CTR, bekend punt 26 — ondanks de op 8 nov bevestigde titel/meta-herschrijving nog geen klikeffect zichtbaar, 1 dag oud) en `/pages/gripsokken-voor-voetbal` (18 vert., 0% CTR, maar te weinig volume deze week voor een conclusie).\n\n### Kannibalisatie\n\nGeen gevonden op de kernzoektermen: \"gripsokken voetbal\" rankt alleen via de eigen sportpagina (1 vertoning), \"gripsokken kopen\" te weinig volume voor een conclusie. \"grip socks\" en \"grip sokken\" blijven over meerdere URL's verdeeld (bekend, backlogpunt 18, geen nieuw punt).\n\n### Indexering\n\nGeen tool voor het indexeringsrapport of het generatieve-AI-impressierapport beschikbaar in deze koppeling — zelfde beperking als elke voorgaande meting.\n\n### Doorwerking\n\n- **Backlogpunt 27** (positieval `/pages/gripsokken-voor-voetbal`, NL): derde meting op rij herstel — 15,7 → 11,6 → 9,7, op afnemend maar consistent volume (18 vertoningen/7d, minder dan voorheen). Backlogpunt bijgewerkt met deze datum; nog niet afsluiten (dat doet alleen de actiecontrole), wel het patroon nu stevig genoeg om als \"herstel bevestigd\" te labelen.\n- **Punt 26** (`/en/products/performance-gripsokken`): titel/meta op 8 november door de actiecontrole bevestigd als live. Nog maar 1 dag oud, dus nog geen CTR-effect te zien (0% deze week) — te vroeg om te beoordelen.\n- **Punten 19, 21, 22** (resp. `/pages/ontdek-jouw-sport`, blog \"hoe zorg ik\", blog \"waarom HÏ Grip\"): niet in de top-15-paginalijst van deze week beland, dus geen directe nieuwe cijfers; geen aanleiding om de bestaande status te wijzigen.\n- **Nieuw backlogpunt `/en` (EN-homepage, 2 nov):** CTR verbetert verder naar 3,49% (was 1,88% op 2 nov) op positie 8,2 — duidelijke verbetering, nog niet afsluiten.\n- **SEO-titels 2.0/collectie gripsokken** (live sinds 11 okt, nu ±4 weken oud): `/collections/gripsokken` verbetert deze week sterk in positie (12,1 → 7,6); evaluatievenster is bereikt — volledige KPI-evaluatie (inclusief Shopify Analytics-conversie) hoort bij module C van deze run.\n\n### Te weinig data\n\n\"gripsokken kopen\", \"gripsokken voetbal\", \"gripsokken padel/tennis/rugby\" en \"antislip sokken\": allemaal onder de drempel voor een conclusie deze week.\n\n## Wat niet lukte\n\n- De Google-pakketten (`google-analytics-data`, `google-api-python-client`, `google-auth`) ontbraken bij de start van deze run in de cloudomgeving onder de `python3`-interpreter die `google_data.py` gebruikt (gaf `ModuleNotFoundError`); opgelost met `python3 -m pip install cffi google-analytics-data google-api-python-client google-auth`, verder geen vault-wijziging nodig.\n- Geen tool voor het indexeringsrapport (geïndexeerd vs. niet-geïndexeerd met redenen) of het generatieve-AI-impressierapport (AI Overviews/AI Mode) — zelfde structurele beperking als elke voorgaande meting.\n\n## Bronnen\n\n- `python3 02_Dashboard/_tools/google_data.py gsc --dagen 7 --top 50` en `--dagen 28 --top 50`, 9 november 2026.\n- Backlog: `02_Dashboard/_backlog/ACTIEBACKLOG.md`, punten 18, 19, 21, 22, 26, 27, en het EN-homepage-punt van 2 nov.\n\n## Aantekeningen",
@@ -14402,7 +14762,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "[regressie] `/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters` geeft nu een directe 404 zonder redirect; de blog `/blogs/trends` zelf is leeg",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Stelt een 301-herstel voor",
+      "wat_jij_doet": "Beoordelen en live zetten"
+     }
     },
     {
      "afgevinkt": false,
@@ -14420,7 +14785,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "[regressie] Homepage: 13× `alt=\"\"` op contentafbeeldingen (grens 12), waarschijnlijk een dubbele render van 6 foto's",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Schrijft beschrijvende alt-teksten",
+      "wat_jij_doet": "Controleren en live zetten"
+     }
     }
    ],
    "body_md": "# SEO-regressiecheck — 9 november 2026\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nDe verplichte URL-lijst blijft qua samenstelling gelijk aan 2 november (16 URL's), maar het \"nieuwste artikel\" is gewisseld: `/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters` — dat sinds 28 september elke week als nieuwste artikel werd gecontroleerd — is uit de sitemap verdwenen en geeft nu een directe 404 zonder redirect. De hele blog `/blogs/trends` is leeg (\"geen artikelen in deze blog\"). Tegelijk zijn er 4 nieuwe artikelen onder `/blogs/hi-grip` verschenen (lastmod ~5 nov), met `waarom-glijdt-je-voet-in-je-schoen` als nieuwste. Verder nieuw: de homepage telt 13× `alt=\"\"` op echte contentafbeeldingen (grens is 12, waarschijnlijk een dubbele `<img>/<source>`-render van 6 foto's). Alle 16 URL's zijn verder technisch schoon (200, <1,5s, 1 title/H1, canonicals/hreflang correct, `aggregateRating` blijft schoon). GA4 laat deze week 0 key events zien (vorige week 2) bij een daling naar 198 sessies (−41,8%, door het aflopen van de betaalde social-campagne) — net als op 15 september een week met 0 geregistreerde key events, mogelijk gewoon een week zonder aankopen via dat kanaal, geen directe actie.\n\n## Kerncijfers\n\n- **16** · gecontroleerde URL's\n- **2** · nieuwe afwijkingen (beide P1 regressie)\n- **198** · GA4-sessies (7 dagen) · −41,8% t.o.v. vorige week (340)\n- **0** · GA4 key events (7 dagen) · vorige week 2, omzet €0 (vorige €105,90)\n\n## Acties\n\n- [ ] P1 · [regressie] `/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters` geeft nu een directe 404 zonder redirect; de blog `/blogs/trends` zelf is leeg\n- [ ] P1 · [regressie] Homepage: 13× `alt=\"\"` op contentafbeeldingen (grens 12), waarschijnlijk een dubbele render van 6 foto's\n\n## Bevindingen\n\nReferentiepunt: [2026-11-02-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-regressiecheck.md). Verplichte URL-lijst dit keer (16): homepage, de drie productpagina's, de collectie `gripsokken`, de vijf `/pages/gripsokken-*`-pagina's (padel, tennis, voetbal, rugby, vergelijken), de twee campagnepagina's `gripsokken-2-0`/`-2-1`, beide blogindexen (`hi-grip`, `trends`), het nieuwste artikel en `/en/`.\n\n### Wijziging t.o.v. 2 nov\n\nGeen nieuwe of verdwenen pagina's in de verplichte lijst zelf, maar het nieuwste artikel wisselde: zie Afwijkingen. `sitemap_metaobject_pages_1.xml` (altijd al leeg) staat deze week niet meer in de hoofd-`sitemap.xml` — geen actie.\n\n### Afwijkingen (nieuw)\n\n1. **`/blogs/trends/de-twee-grootste-problemen-in-de-sportwereld-het-antwoord-van-4-ondernemende-sporters`: directe 404, geen redirect; `/blogs/trends` is leeg (nieuw, 9 nov 2026)**\n   Deze URL stond minimaal sinds 28 september elke week in de verplichte lijst als \"nieuwste artikel\" en was dus geïndexeerd. Hij is nu uit `sitemap_articles_1.xml` verwijderd en geeft 404 in plaats van een 301. De blog `/blogs/trends` zelf bestaat nog maar toont \"geen artikelen in deze blog. Kom snel terug.\" Tegelijk zijn er 4 nieuwe/andere artikelen onder `/blogs/hi-grip` verschenen (lastmod ~5 nov): `hoe-zorg-ik-voor-mijn-gripsokken`, `de-wetenschap-achter-gripsokken`, `welke-maat-gripsokken`, `waarom-glijdt-je-voet-in-je-schoen` (nieuwste, als verplichte check gebruikt).\n   **Fix:** of het artikel herstellen/verplaatsen met een 301 vanaf de oude URL naar een vervangend artikel of naar `/blogs/hi-grip`, zodat eventuele backlinks en resterende ranking niet verloren gaan; of, als bewust verwijderd, alsnog een 301 zetten.\n2. **Homepage: 13× `alt=\"\"` op contentafbeeldingen (nieuw, 9 nov 2026)**\n   Het gaat om echte product-/sfeerfoto's (o.a. `hp-sh-sok-10`, `hp-sh-sok-20-zwart`, `IMG_0269`, `IMG_0231`, `IMG_0252`, `IMG_0258`, elk 2×, waarschijnlijk door een dubbele `<img>/<source>`-render), niet om decoratieve iconen.\n   **Fix:** beschrijvende alt-tekst toevoegen (bv. \"HÏ Grip gripsokken 2.0 zwart in actie\").\n\n### Al bekend, blijft open (staat open in de backlog — geen nieuw punt, niet gewijzigd)\n\n- **`/pages/terugbetalingsbeleid`**: titel is \"Betalingsbeleid\" (opgelost), meta description ontbreekt nog steeds.\n- **Verzend/retour-tegenspraak**: `/policies/shipping-policy` toont nog \"vóór 16:00\", `/policies/refund-policy` toont nog \"14 dagen\" + \"25%\"; de nieuwe `/pages/verzendbeleid` en `/pages/retourbeleid` zijn zelf al correct (€4,50/€35-drempel, 30 dagen zonder 25%/ongeopend-eis).\n- **`FAQPage`-schema op de drie productpagina's**: ontbreekt nog (Product/ProductGroup/Offer, inclusief correcte `MerchantReturnPolicy` van 30 dagen, is wel compleet).\n- **`/pages/gripsokken-2-0` en `/pages/gripsokken-2-1`**: missen nog steeds meta description én `robots`-meta, blijven bijna-identieke duplicaten. Vooruitgang: beide hebben inmiddels wél Product/ProductGroup/Offer/Brand-schema (was er bij de vorige check nog niet) — geen apart punt, alleen een verbetering.\n- **`/pages/teamorder`**: mist nog steeds meta description.\n- **`/blogs/intern`**: nog steeds publiek, zonder `noindex`.\n- **`/collections/all`** (200, los van de sitemap) en **`/collections/frontpage`** (404): ongewijzigd.\n- **Sporters-claim 3500+**: bevestigd op homepage, EN-homepage, alle sportpagina's, producten, vergelijkpagina en teamorder; alleen `/collections/gripsokken` toont nog \"3000+ sporters\" (JSON-LD description én zichtbare USP-balk) — bekend sinds 12 okt via 2026-10-11-seo-audit-weekdelta, geen apart backlogpunt.\n- **Redirect-keten** `hi-grip-gripsokken-1` → `hi-grip-gripsokken` → `performance-gripsokken`: nog steeds 2 stappen (meer dan de toegestane 1), eindigt op 200.\n\n### Ongewijzigd / schoon\n\n- Alle 16 URL's: HTTP 200, responstijd 0,30–0,90s (ruim onder 1,5s). Precies 1 niet-lege document-`<title>` + 1 niet-lege meta description (behalve de 3 bekende lege-meta-URL's) en precies 1 `<h1>` op elke pagina.\n- Canonical naar www.higrip.nl en hreflang (nl/en/x-default) correct op alle 16.\n- **`aggregateRating`** op geen van de 16 pagina's gevonden — kritieke check blijft schoon.\n- 8 van de 16 URL's volledig schoon: `/pages/gripsokken-voor-padel`, `-tennis`, `-voetbal`, `-rugby`, `/pages/gripsokken-vergelijken`, `/blogs/hi-grip`, `/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen`, `/en/`.\n- `shopify theme check`: niet uitgevoerd — thema-map niet beschikbaar in de cloudomgeving.\n\n### Trend\n\nGA4, sessies per kanaal, laatste 7 dagen (2–8 nov) vs. de 7 dagen daarvoor (26 okt–1 nov):\n\n| Kanaal | Deze week | Vorige week |\n|---|---|---|\n| Paid Social | 26 | 139 |\n| Organic Search | 38 | 42 |\n| **Totaal** | **198** | **340** |\n\nDe daling (−41,8%) komt grotendeels door het aflopen van de betaalde social-campagne (Paid Social −81%); Organic Search bleef vrijwel stabiel (−9,5%). **Key events: 0 (vorige 2), omzet €0 (vorige €105,90)** — net als bij de allereerste meting (15 sep) een week zonder geregistreerde aankopen via GA4; of dit een echte lege week is of een hernieuwd meetgat, wordt duidelijk uit de Shopify Analytics-cijfers van module C van vandaag.\n\n30 dagen: 716 sessies (vorige periode 439, +63%), key events 5 (vorige 7), omzet €276,65 (vorige €168,92).\n\nAI Assistant-kanaal, laatste 30 dagen: **3 sessies** (vorige meting 2 nov, 30-daags venster: 4), key events 0 — te klein voor een trend.\n\nPageSpeed Insights (mobiel): **niet gemeten** — openbaar PSI-quotum zit nog vast op HTTP 429 voor het project `higrip-analytics`, zelfde beperking als elke eerdere run.\n\n## Wat niet lukte\n\n- **PageSpeed Insights** (homepage, 1 collectie, 1 product): HTTP 429, quotum op. Nodig: `PageSpeed Insights API` aanzetten in `higrip-analytics` of een `PAGESPEED_API_KEY`.\n- **`shopify theme check`**: thema-map niet beschikbaar in deze cloudomgeving.\n- De Google-pakketten (`google-analytics-data`, `google-api-python-client`, `google-auth`) ontbraken aanvankelijk onder de `python3`-interpreter van deze cloudsessie; opgelost met `python3 -m pip install cffi google-analytics-data google-api-python-client google-auth` — geen vault-wijziging nodig, werkt nu ook voor module B en C.\n\n## Bronnen\n\n- Live site: curl op de 16 verplichte URL's + sitemap-bestanden (NL en EN), 9 november 2026.\n- `python3 02_Dashboard/_tools/google_data.py ga4 --dagen 7` / `--dagen 30`.\n- Feitenbestand: `00_Brand_Core/Feiten & Actuele Staat.md`.\n\n## Aantekeningen",
@@ -16132,9 +16502,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "/pages/gripsokken-voor-rugby bevat deze claims nog ongewijzigd ('Geen doorglijden' 1x, 'Je voet staat vast' 1x, 'Minder schuiven' 2x), niet omgezet naar vergelijkende/onderzoeksformulering",
-      "controle": "Rugbylanding gecontroleerd op absolute claims 'Geen doorglijden'/'Je voet staat vast'",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "/pages/gripsokken-voor-rugby bevat nog 'Geen doorglijden', 'Je voet staat vast', 'zet scherper af', 'Minder schuiven' en '19,95'",
+      "controle": "absolute claims en doorgestreepte prijs op rugbylanding",
+      "gecontroleerd": "2026-12-05",
       "methode": "site",
       "uitkomst": "open"
      },
@@ -16250,9 +16620,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "2.0-zwart: -7/-30/-37, 2.0-wit: -10/-20/-33 (nog negatief); 1.0 positief (95/61). Oorzaak van de negatieve voorraad niet verklaard",
-      "controle": "Voorraad 2.0 en 1.0 gecontroleerd via Shopify Admin (GraphQL)",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "voorraad nog negatief en verder gezakt: zwart -7/-30/-37, wit -10/-20/-33 (was -6/-27/-37 en -10/-18/-35 op 4-12); geen verklaring vastgelegd",
+      "controle": "negatieve 2.0-voorraad live nakijken en verklaren",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -17105,9 +17475,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet te controleren zonder JavaScript-rendering (bekende beperking); geen aparte theme-instelling hiervoor aangetroffen",
-      "controle": "Cookiebanner-knoppen (Accepteren/Afwijzen) op kleurvulling",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren zonder JavaScript-rendering (bekende beperking); geen theme-instelling hiervoor aangetroffen",
+      "controle": "kleurvulling cookiebanner-knoppen",
+      "gecontroleerd": "2026-12-05",
       "methode": "geen",
       "uitkomst": "open"
      },
@@ -17718,7 +18088,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "Voorraad 2.0 fysiek tellen en de negatieve telling per maat en kleur verklaren vóór er ads op draaien",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Voorraad fysiek tellen en verklaren"
+     }
     },
     {
      "afgevinkt": false,
@@ -17758,7 +18133,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P1",
      "prioriteit_effectief": "P1",
      "tekst": "In Events Manager controleren of bekijken, winkelwagen en aankoop binnenkomen zonder dubbeltelling",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Meta Events Manager controleren op dubbeltelling"
+     }
     },
     {
      "afgevinkt": true,
@@ -18104,9 +18484,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen formeel claimregister-oordeel over deze specifieke claim aangetroffen in Brand Core; niet als getoetst te bevestigen",
-      "controle": "'Geen blaren'-claim op productpagina 2.0 getoetst aan claimregels",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "Brand Core noemt 'geen blaren' alleen als algemene voordeel-taal, geen formeel claimregister-oordeel over deze specifieke claim vóór betaald verkeer",
+      "controle": "'Geen blaren'-claim formeel getoetst aan claimregels",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -18227,9 +18607,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen verwijzing naar upfront.nl aangetroffen in de Website Agent-documentatie",
-      "controle": "Werkthema-notitie gecontroleerd op Upfront (upfront.nl) als referentie",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "geen verwijzing naar upfront.nl aangetroffen in 06_Website_Agent/",
+      "controle": "upfront.nl als referentie in Website Agent-documentatie",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -18249,9 +18629,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen vastgelegde doelstelling in deze vorm aangetroffen in de Website Agent-documentatie",
-      "controle": "Werkthema-notitie gecontroleerd op vastgelegde snelheidsdoelen (PSI 80+, TBT<300ms, LCP<2,5s)",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "geen vastgelegde doelstelling in deze vorm aangetroffen in 06_Website_Agent/",
+      "controle": "PageSpeed-doelstelling (80+, TBT<300ms, LCP<2,5s) vastgelegd",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -18807,9 +19187,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "huidige 28d-cijfers opgehaald (product LCP 1156ms/INP 128ms), maar geen dedicated voor/na-vergelijking als deliverable aangetroffen",
-      "controle": "Velddata (LCP/INP) 30 dagen voor/na livegang vergeleken",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: run-analytics-query-tool niet beschikbaar in deze sessie",
+      "controle": "velddata voor/na livegang (web_performance)",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -18999,9 +19379,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "assets/hi-site.css bestaat nog niet (NOT_FOUND); de 3 losse CSS-bestanden staan nog naast elkaar",
-      "controle": "Live thema gecontroleerd op hi-site.css (samenvoeging van hi-sale-price/hi-headings/hi-app-fixes.css)",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "assets/hi-site.css bestaat nog niet (NOT_FOUND), de 3 losse bestanden staan er nog los naast elkaar",
+      "controle": "hi-sale-price.css/hi-headings.css/hi-app-fixes.css samenvoegen tot hi-site.css",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -19061,9 +19441,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "veld-FCP/LCP opgehaald (928/1156ms, 28d p75) maar geen dedicated doorlichting als apart document aangetroffen",
-      "controle": "Productpagina 2.0 apart doorgelicht op FCP/LCP",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: PSI/web_performance-tool niet beschikbaar in deze sessie",
+      "controle": "FCP/LCP productpagina 2.0 (lab)",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -19243,9 +19623,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen 'hook-eerst' aangetroffen in de Social Agent-documentatie",
-      "controle": "Stijlgids gecontroleerd op regel 'hook-eerst'",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "'hook-eerst' niet aangetroffen in 04_Social_Agent/",
+      "controle": "regel 'hook-eerst' in stijlgids",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -19265,9 +19645,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen 'match-cut' aangetroffen in de Social Agent-documentatie",
-      "controle": "Stijlgids gecontroleerd op match-cut-uitzondering",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "'match-cut' niet aangetroffen in 04_Social_Agent/",
+      "controle": "'match-cut' als uitzondering in stijlgids",
+      "gecontroleerd": "2026-12-05",
       "methode": "vault",
       "uitkomst": "open"
      },
@@ -19388,7 +19768,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "(zie regressiecheck van vandaag) `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` missen meta description en robots-meta — geen nieuwe actie hier, zelfde punt",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptmeta description klaarzetten",
+      "wat_jij_doet": "Plakken in Shopify admin"
+     }
     }
    ],
    "body_md": "# SEO- en conversietest run 6 — auditblok C (content en AI-zichtbaarheid), omzetpiek door betaalde campagne\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nZesde run van de wekelijkse SEO- en conversietest (modus CONCEPT: niets live gewijzigd, niets nieuw gelogd deze run). Auditblok deze run: **C — content en AI-zichtbaarheid** (rotatie B→C→D→B, vorige run blok B op 19 okt; volgende run blok D). De grote sessie- en omzetstijging deze week komt via Shopify Analytics bevestigd niet van SEO, maar van een actieve betaald-social-campagne naar `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` — al gesignaleerd in de regressiecheck van vandaag, hier bevestigd vanuit Shopify's eigen cijfers. De prijs op die pagina's (€19,95 doorgestreept, €17,95 \"met korting\") is gecontroleerd en correct.\n\n## Kerncijfers\n\n- **536** · sessies deze week (27 okt–2 nov) · vorige week 318 (+68,6%), nulmeting 23 sep: 346\n- **€150,85** · omzet deze week · vorige week €44,95 (+235,6%), nulmeting €72,74\n- **11** · cart-additions deze week · vorige week 3 (+267%)\n- **3** · orders deze week (AOV €50,28) · vorige week 1, nulmeting 3\n\n## Acties\n\n- [ ] P2 · (zie regressiecheck van vandaag) `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` missen meta description en robots-meta — geen nieuwe actie hier, zelfde punt\n\n## Bevindingen\n\n### Meten (Shopify Analytics)\n\n| KPI | Deze week (27/10–2/11) | Vorige week (20–26/10) | Nulmeting (23 sep) | Verschil (w/w) |\n|---|---|---|---|---|\n| Sessies | 536 | 318 | 346 | +68,6% |\n| Sessies via zoekmachines (referrer) | 19 | 21 | 16 | −9,5% |\n| Cart-additions | 11 | 3 | — | +266,7% |\n| Checkout bereikt | 5 | 2 | — | +150% |\n| Checkout voltooid / conversieratio | 3 / 0,56% | 0 / 0% | 3 orders | n.v.t. |\n| Orders | 3 | 1 | 3 | +200% |\n| Omzet | €150,85 | €44,95 | €72,74 | +235,6% |\n| Gem. orderwaarde | €50,28 | €44,95 | €24,25 | +11,9% |\n\n**Let op venster-verschil:** Shopify-sessies tellen t/m vandaag (2 nov), GA4 t/m gisteren (1 nov), Search Console t/m vrijdag (30 okt) — niet als gelijk venster naast elkaar zetten. Zowel Shopify als GA4 wijzen onafhankelijk op dezelfde oorzaak: een betaalde social-campagne (GA4: Paid Social 0 → 139 sessies deze week) die naar `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` leidt.\n\n### Audit — blok C: content en AI-zichtbaarheid (diep)\n\n- **`/pages/gripsokken-vergelijken`** (nieuw deze week): een interactieve keuzehulp/quiz (\"1.0 of 2.0? Kies je grip\"), geen vraag-en-antwoord-content. `FAQPage`-schema is hier terecht afwezig — geen gebrek, geen actie.\n- Geen nieuwe content-gaten gevonden ten opzichte van wat al openstaat. De bestaande EEAT-, Article-schema- en AI-zichtbaarheidspunten uit `2026-10-08-audit-higrip-nl-seo-aeo-geo-aio-sxo-nieuwe-run` en `2026-10-08-seo-aeo-geo-aio-sxo-audit` dekken dit onderwerp al; niets dubbel voorgesteld.\n- Volgende run: **blok D (conversie)**.\n\n### Bouwen\n\nNiets nieuws gebouwd of gelogd deze run. Bevestigd dat eerder gebouwde conceptitems ongewijzigd in het testthema `SEO TEST - HI Grip WEBSITE` (200249901383) staan:\n- **Waardebalk** (`blocks/hi-pack-value-bar.liquid`, dekt backlogpunt 1 + 12): nog gekoppeld in `templates/product.json`, niet live.\n- **RUN 5-concepten** (GTIN/productType-koppeling): nog niet gepubliceerd.\n\n### Evalueren\n\n| Item | Status | Toelichting |\n|---|---|---|\n| Waardebalk (gratis-verzenddrempel + prijs per paar) | **Te vroeg** | Staat alleen in het testthema, wacht nog op publicatie door de eigenaar. Ongewijzigd t.o.v. 19 okt. |\n| RUN 5: GTIN/productType-concept | **Te vroeg** | Nog niet gepubliceerd. |\n| RUN 2: SEO-titels/meta's, collectiebeschrijving, alt-teksten | **Te vroeg** | Live sinds 11 okt, evaluatievenster (4-8 weken) loopt rond ±8 nov — volgende run beoordelen. |\n\n### Nieuwe pagina's `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1`\n\nDe prijsweergave is gecontroleerd in de live HTML en is **correct**: €19,95 staat doorgestreept als \"Normale prijs\" (compare-at), €17,95 is de echte \"Prijs met korting\" — in lijn met het besluit van 29 oktober (adviesprijs retail €19,95, webshop blijft €17,95). Geen conversie- of prijsfout. Het technische punt (ontbrekende meta description, geen robots-meta, bijna-identieke duplicaten) staat als nieuw backlogpunt onder de regressiecheck van vandaag ([2026-11-02-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-regressiecheck.md)) — niet hier dubbel opgevoerd.\n\n## Wat niet lukte\n\nNiets — alle benodigde Shopify-queries en de theme-check liepen door.\n\n## Bronnen\n\n- Shopify Analytics (`run-analytics-query`), 2 november 2026.\n- Shopify-testthema `SEO TEST - HI Grip WEBSITE` (200249901383), `templates/product.json`.\n- Live HTML van `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` (prijscontrole).\n- [2026-11-02-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-regressiecheck.md) voor de GA4-kant van de verkeerspiek.\n- Logboek: `seo-routine-logboek` (https://admin.shopify.com/store/raqds3-tb/pages/168287895879).\n\n## Aantekeningen",
@@ -19471,7 +19856,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Zie bijgewerkt backlogpunt 27: positieherstel `/pages/gripsokken-voor-voetbal` (NL) volgende week bevestigen",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "ja",
+      "wat_claude_doet": "Verwijst naar het bijgewerkte backlogpunt, geen los werk nodig",
+      "wat_jij_doet": "Controleren"
+     }
     }
    ],
    "body_md": "# Search Console & rankings — week 45\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nZesde meting van deze routine. Beide vensters laten herstel zien na de terugval van 21 oktober: 7 dagen klikken 41 (was 27, +51,9%), vertoningen 1.234 (+17,9%), CTR 3,32% (was 2,58%), positie 7,9 (was 8,9, 1,0 beter); 28 dagen klikken 174 (+30,8%), vertoningen 4.534 (+15,5%), CTR 3,84% (was 3,39%), positie 8,2 (was 8,8). Dit komt overeen met GA4, waar Organic Search deze week ook steeg (42 sessies, was 26) — al is de grootste GA4-stijging dit keer Paid Social, niet organisch (zie de regressiecheck van vandaag). Positief: `/pages/gripsokken-voor-voetbal` (NL), al drie metingen op rij slechter, verbetert voor het eerst (positie 15,7 → 11,6) op vergelijkbaar volume — bestaand backlogpunt 27 bijgewerkt, niet gesloten. Geen kannibalisatie gevonden op de kernzoektermen: \"gripsokken voetbal\" rankt alleen via de eigen sportpagina, en \"gripsokken\" blijft voor 95,6% op de oude URL `/products/hi-grip-gripsokken-1` (vergelijkbaar met vorige weken). Nieuw: `/en` (de EN-homepage) combineert 266 vertoningen op positie 7,8 met maar 1,88% CTR — nieuw backlogpunt.\n\n## Kerncijfers\n\n- **41** · Klikken (7 dagen) · +51,9%\n- **174** · Klikken (28 dagen) · +30,8%\n- **7,9** · Gemiddelde positie (7 dagen) · 1,0 beter\n- **3,32%** · CTR (7 dagen) · +0,74 pt\n\n## Acties\n\n- [x] P2 · [search-console] Titel/meta van `/en` (EN-homepage) herschrijven: positie 7,8, 266 vertoningen (7 dagen), maar 1,88% CTR\n- [ ] P2 · Zie bijgewerkt backlogpunt 27: positieherstel `/pages/gripsokken-voor-voetbal` (NL) volgende week bevestigen\n\n## Bevindingen\n\nReferentiepunt: 2026-10-21-search-console. Meting 7 tegen 7 dagen (26 okt–1 nov vs. 19–25 okt) plus 28 dagen, via `python3.13 02_Dashboard/_tools/google_data.py gsc`.\n\n### Totaal\n\n| Venster | Klikken | Vertoningen | CTR | Positie |\n|---|---|---|---|---|\n| 7 dagen (nu) | 41 | 1.234 | 3,32% | 7,9 |\n| 7 dagen (vorige) | 27 | 1.047 | 2,58% | 8,9 |\n| 28 dagen (nu) | 174 | 4.534 | 3,84% | 8,2 |\n| 28 dagen (vorige) | 133 | 3.925 | 3,39% | 8,8 |\n\n### Zoektermen (top, 7 dagen)\n\n- **gripsokken**: positie 7,1 (was 5,8, −1,4 — iets slechter), 180 vertoningen, 7 klikken. 95,6% van de vertoningen (172/180) loopt nog via de oude URL `/products/hi-grip-gripsokken-1` (vergelijkbaar met de ~100% van vorige week).\n- **grip socks**: positie 8,8 (was 10,0, +1,2 — beter), 142 vertoningen, verdeeld over 5 URL's (`/en` 106, `/en/products/performance-gripsokken` 22, `/` 14, `/en/collections/gripsokken` 2, `/products/hi-grip-gripsokken-1` 1) — kannibalisatie blijft, bekend (backlogpunt 18).\n- **grip sokken** (NL): positie 12,0 (was 9,4, −2,5 — slechter), 29 vertoningen, verdeeld over 3 URL's (`/products/hi-grip-gripsokken-1` 18, `/` 11, 1 blog) — zelfde patroon als vorige weken, bekend.\n- **gripsokken voetbal**: positie 25,0 (was 27,0), slechts 6 vertoningen — te weinig voor een conclusie. Rankt uitsluitend via `/pages/gripsokken-voor-voetbal` (geen kannibalisatie door `/`).\n- **gripsokken kopen**: positie 10,9 (was 3,5), 8 vertoningen — grote uitslag maar te weinig data voor een conclusie.\n- **gripsokken padel / tennis / rugby, antislip sokken**: geen vertoningen in de top 50 (7 en 28 dagen) — zelfde beperking als elke voorgaande run.\n- Overige lange staart (grips, gripsok, grip socks men, football socks grip, e.d.): allemaal 1–6 vertoningen, te weinig voor conclusies; enkele nieuwe termen (grip, gripsokke, grip socken, grip socks near me, blauwe gripsokken, free grip socks, grip docks) met 1–3 vertoningen — ruis, geen actie.\n\n### Kernkeywords (verplichte lijst)\n\n| Zoekterm | Positie (7d) | Vorige | Vertoningen (7d) |\n|---|---|---|---|\n| gripsokken | 7,1 | 5,8 | 180 |\n| grip socks | 8,8 | 10,0 | 142 |\n| grip sokken | 12,0 | 9,4 | 29 |\n| gripsokken kopen | 10,9 | 3,5 | 8 (te weinig) |\n| gripsokken voetbal | 25,0 | 27,0 | 6 (te weinig) |\n| gripsokken padel/tennis/rugby, antislip sokken | geen data | — | — |\n\n### Pagina's (top, 7 dagen op klikken)\n\n| Pagina | Klikken | Vertoningen | CTR | Positie | Vorige positie |\n|---|---|---|---|---|---|\n| `/` | 23 | 182 | 12,64% | 9,1 | 12,7 |\n| `/products/hi-grip-gripsokken-1` | 8 | 374 | 2,14% | 7,2 | 7,4 |\n| `/en` | 5 | 266 | 1,88% | 7,8 | 7,5 |\n| `/blogs/hi-grip/hoe-zorg-ik-voor-mijn-gripsokken` | 2 | 60 | 3,33% | 3,9 | 4,5 |\n| `/en/products/performance-gripsokken` | 1 | 99 | 1,01% | 9,1 | 7,6 |\n| `/collections/all` | 1 | 56 | 1,79% | 4,8 | 12,5 |\n| `/en/collections/gripsokken` | 1 | 38 | 2,63% | 6,7 | 11,1 |\n| `/collections/gripsokken` | 1 | 12 | 8,33% | 12,1 | 10,5 |\n| `/pages/gripsokken-voor-voetbal` | 0 | 41 | 0% | 11,6 | 16,1 |\n\nDe homepage verbetert sterk (positie 12,7 → 9,1, CTR 12,64%); `/collections/all` en `/en/collections/gripsokken` verbeteren ook flink in positie (bekende meta-descriptionpunten, geen nieuwe actie — zie regressiecheck van vandaag voor `/collections/all`).\n\n### Kansen\n\n- **Striking distance (positie 5–20, ≥20 vertoningen):** gripsokken (7,1/180), grip socks (8,8/142), grip sokken (12,0/29) — alle drie al bekende kannibalisatie- of oude-URL-punten, geen nieuwe actie.\n- **Lage CTR (nieuw):** `/en` — 266 vertoningen, positie 7,8, CTR 1,88%. Nieuw backlogpunt, want niet gedekt door de bestaande EN-punten (die gaan over `/en/pages/gripsokken-voor-voetbal` en `/en/products/performance-gripsokken` specifiek, niet de EN-homepage zelf).\n\n### Kannibalisatie\n\nGeen gevonden op de kernzoektermen deze week: `/` rankt niet voor \"gripsokken voetbal\" (die term rankt uitsluitend via de sportpagina). \"grip socks\" en \"grip sokken\" blijven wel over meerdere URL's verdeeld (bekend, backlogpunt 18, geen nieuw punt).\n\n### Indexering\n\nGeen tool voor het indexeringsrapport of het generatieve-AI-impressierapport beschikbaar in deze koppeling — zelfde beperking als elke voorgaande run.\n\n### Doorwerking\n\n- **Backlogpunt 27** (positieval `/pages/gripsokken-voor-voetbal`, NL): voor het eerst herstel, 15,7 → 11,6 op vergelijkbaar volume (41 vertoningen). Backlogpunt bijgewerkt met deze datum, niet gesloten — nog geen verklaring, bevestiging nodig volgende week.\n- **Punt 19** (`/pages/ontdek-jouw-sport`, lage CTR): nog steeds 0% CTR (15 vert./7d, 49/28d) ondanks een goede positie (4,1–5,4) — ongewijzigd, blijft open.\n- **Punten 25/26** (`/en/pages/gripsokken-voor-voetbal`, `/en/products/performance-gripsokken`): CTR blijft laag (0% resp. 1,01%/0,98%) — punt 26 verbeterde licht t.o.v. 14 okt (was 0%), maar nog ver onder een gezond niveau. Beide blijven open, geen wijziging in het backlogpunt.\n- **Punt 21** (blog \"hoe zorg ik voor mijn gripsokken\"): CTR is nu 3,33% (7d)/2,08% (28d) op een goede positie (3,9–4,0) — duidelijk verbeterd t.o.v. de 1,x% waarop het punt destijds werd geopend. Mogelijk al (deels) opgepakt; niet zelf afgevinkt (dat doet alleen de actiecontrole), wel vermeld hier.\n- **Punt 22** (blog \"waarom HÏ Grip gripsokken\"): CTR blijft 0% op 42 (7d)/164 (28d) vertoningen — ongewijzigd, blijft open.\n- **SEO-titels 2.0/collectie gripsokken** (live sinds 11 okt): nu 3+ weken oud, evaluatievenster (±8 nov) bijna bereikt — volgende run beoordelen.\n\n### Te weinig data\n\n\"gripsokken kopen\" (8 vert.), \"gripsokken voetbal\" (6 vert.), \"gripsokken padel/tennis/rugby\" en \"antislip sokken\" (geen data): allemaal onder de drempel voor een conclusie.\n\n## Wat niet lukte\n\n- Geen tool voor het indexeringsrapport (geïndexeerd vs. niet-geïndexeerd met redenen) of het generatieve-AI-impressierapport (AI Overviews/AI Mode) — zelfde structurele beperking als elke voorgaande meting.\n\n## Bronnen\n\n- `python3.13 02_Dashboard/_tools/google_data.py gsc --dagen 7 --top 50` en `--dagen 28 --top 50`, 2 november 2026.\n- GA4 (zie [2026-11-02-regressiecheck](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-02-regressiecheck.md)) voor de vergelijking met organisch verkeer.\n- Backlog: `02_Dashboard/_backlog/ACTIEBACKLOG.md`, punten 18, 19, 21, 22, 25, 26, 27.\n\n## Aantekeningen",
@@ -19537,7 +19927,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "Nieuwe pagina's `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` missen een meta description, hebben geen `robots`-meta (dus indexeerbaar, anders dan de bekende noindex `-a`/`-b`-varianten) en zijn bijna-identieke duplicaten van elkaar met overlappend Product/Offer/ProductGroup-schema — bevestigen of dit tijdelijke campagnepagina's zijn (dan noindex,nofollow) of permanent (dan unieke meta's)",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptmeta description klaarzetten",
+      "wat_jij_doet": "Plakken in Shopify admin"
+     }
     },
     {
      "afgevinkt": false,
@@ -19555,7 +19950,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "`/pages/teamorder` (nieuw in de sitemap) mist een meta description",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "deels",
+      "wat_claude_doet": "Conceptmeta description klaarzetten",
+      "wat_jij_doet": "Plakken in Shopify admin"
+     }
     }
    ],
    "body_md": "# SEO-regressiecheck — 2 november 2026\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nDe sitemap bevat deze week vier nieuwe `/pages/*`-URL's: `gripsokken-vergelijken`, `gripsokken-2-0`, `gripsokken-2-1` en `teamorder`. De laatste twee zijn vrijwel identiek aan elkaar en missen een meta description. GA4 bevestigt dat dit geen theoretisch risico is: Paid Social ging van 0 naar 139 sessies deze week, voor een flink deel landend op precies deze pagina's (met varianten als `?view=ab-b` en `?eaPreview=true&pb=0`, wat op een actieve advertentie- of AB-testcampagne wijst). Het doel van deze pagina's stond al als Besluit-punt open sinds de audit van 27 oktober (toen nog als `/pages/gripsokken-2-0-a`/`-b`, noindex); dit keer zijn ze zonder `-a`/`-b`-suffix en, anders dan die bekende varianten, zonder `noindex`-meta beland — dus gewoon indexeerbaar. De prijs zelf is **geen fout**: €19,95 staat correct doorgestreept als \"Normale prijs\" en €17,95 is de echte \"Prijs met korting\", in lijn met het besluit van 29 oktober (adviesprijs €19,95, webshop blijft €17,95) — module C (conversietest) bevestigde dit onafhankelijk via de live HTML. Verder: vooruitgang op schema (WebSite en ItemList staan nu ook op de collectie en de productpagina's) en op de titel van `/pages/terugbetalingsbeleid` (niet meer \"American Express\"), maar de meta description daar ontbreekt nog steeds.\n\n## Kerncijfers\n\n- **16** · gecontroleerde URL's (verplichte lijst + de 3 nieuwe `/pages/gripsokken-*`-pagina's)\n- **2** · nieuwe afwijkingen (beide P2)\n- **340** · GA4-sessies (7 dagen) · +325% t.o.v. vorige week (80), vrijwel volledig door Paid Social (139, vorige week 0)\n- **2** · GA4 key events (7 dagen) · omzet €105,90 (vorige week €0)\n\n## Acties\n\n- [ ] P2 · Nieuwe pagina's `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` missen een meta description, hebben geen `robots`-meta (dus indexeerbaar, anders dan de bekende noindex `-a`/`-b`-varianten) en zijn bijna-identieke duplicaten van elkaar met overlappend Product/Offer/ProductGroup-schema — bevestigen of dit tijdelijke campagnepagina's zijn (dan noindex,nofollow) of permanent (dan unieke meta's)\n- [ ] P2 · `/pages/teamorder` (nieuw in de sitemap) mist een meta description\n\n## Bevindingen\n\nReferentiepunt: 2026-10-19-regressiecheck. Verplichte URL-lijst dit keer (16): homepage, de drie productpagina's, de collectie `gripsokken`, zeven `/pages/gripsokken-*`-pagina's (padel, tennis, voetbal, rugby, **nieuw:** vergelijken, 2-0, 2-1), beide bestaande blogindexen (`hi-grip`, `trends`), het nieuwste artikel (ongewijzigd: \"De twee grootste problemen in de sportwereld...\", lastmod 9 okt) en `/en/`.\n\n### Nieuw ontdekt in de sitemap t.o.v. vorige week (19 okt)\n\n- **`/pages/gripsokken-vergelijken`** — vergelijkingspagina \"1.0 of 2.0? Kies je grip\", eigen H1, titel en meta description aanwezig, geen technisch probleem gevonden.\n- **`/pages/gripsokken-2-0` en `/pages/gripsokken-2-1`** — zie Afwijkingen.\n- **`/pages/teamorder`** — zie Afwijkingen.\n- **`sitemap_pages_1.xml`** bevat verder dezelfde eerder al geziene uitbreiding (over-ons, zakelijk, contact, veelgestelde-vragen, missie/waarden/visie, privacybeleid, retail, pilates, clubwear, collection, de 3 beleidspagina's) — buiten de verplichte checklist, niet individueel gecontroleerd.\n\n### Afwijkingen\n\n1. **`/pages/gripsokken-2-0` en `/pages/gripsokken-2-1`: geen meta description, geen `robots`-meta, bijna-identieke duplicaten (nieuw, 2 nov 2026)**\n   Beide pagina's hebben hetzelfde H1 (\"Performance Gripsokken 2.0 Wit\"), dezelfde Product/Brand/Offer/ProductGroup-schema en geen `<meta name=\"description\">`. De prijsweergave zelf is **correct**: €19,95 staat terecht doorgestreept als \"Normale prijs\" (compare-at) en €17,95 is de echte \"Prijs met korting\" — in lijn met het besluit van 29 oktober (adviesprijs €19,95, webshop blijft €17,95); module C (conversietest) bevestigde dit onafhankelijk. Wat wél opvalt: deze twee URL's hebben, anders dan de al bekende `/pages/gripsokken-2-0-a`/`-b`-varianten (noindex,nofollow), géén `robots`-meta — dus standaard indexeerbaar — terwijl ze inhoudelijk nagenoeg identiek zijn aan elkaar en overlappen met de echte productpagina's. GA4 (7 dagen) laat op deze pagina's en hun varianten (`?view=ab-b`, `?eaPreview=true&pb=0`, `?fbclid=...`) samen zeker 27 sessies zien met bouncerates van 83–100%, en Paid Social ging deze week van 0 naar 139 sessies — een actieve betaalde campagne landt hier.\n   - **Gerelateerd, al open — niet gewijzigd:** 2026-10-27-seo-audit-higrip-nl heeft al \"Besluit: A/B-testpagina's `/pages/gripsokken-2-0-a` en `-b` (noindex,nofollow) staan in de sitemap; doel bevestigen voordat iets verandert\" open staan (laatst gecontroleerd 28-10, nog `handmatig`) — dat besluit dekt nu ook deze twee niet-geïndexeerd-gemarkeerde varianten. Het aparte prijsbesluit-punt (€19,95) is met deze live-check beantwoord (de opzet is correct) maar niet aangepast, zoals de regel voorschrijft.\n2. **`/pages/teamorder` mist een meta description (nieuw, 2 nov 2026)**\n   Titel (\"Teamorder – HÏ Grip\") is aanwezig en correct, maar er is geen `<meta name=\"description\">`.\n\n### Al bekend, blijft open (staat open in de backlog — geen nieuw punt, niet gewijzigd)\n\n- **`/pages/terugbetalingsbeleid`**: de titel is inmiddels \"Betalingsbeleid | HÏ Grip\" (niet meer \"American Express\" — opgelost), maar de meta description ontbreekt nog steeds. Komt overeen met het bewijs dat de actiecontrole vandaag (2-11) al vastlegde op `backlog#c51a9579`.\n- **`FAQPage`-schema op de drie productpagina's**: ontbreekt nog, terwijl de pagina's een zichtbare \"Veelgestelde Vragen\"-sectie hebben (bevestigd op `/products/performance-gripsokken-2-0-zwart`).\n- **`/blogs/intern`**: staat nog steeds publiek (HTTP 200) zonder `noindex`.\n- **`/collections/all`**: nog geen meta description.\n- **`/collections/frontpage`**: nog een directe 404.\n- **Sporters-claim 3000+ vs 3500+**: de homepage-meta (NL) toont nog \"3000+ sporters\"; productpagina's en EN-homepage zijn al op 3500+ gecorrigeerd. Ongewijzigd.\n- **Redirect-keten** `hi-grip-gripsokken-1` → `hi-grip-gripsokken` → `performance-gripsokken`: niet opnieuw getest deze week, vermoedelijk ongewijzigd (2 stappen).\n\n### Vooruitgang (geen nieuw punt, update van een bekend schemapunt)\n\n- `WebSite` staat nu ook op de collectiepagina en op alle drie productpagina's (eerder ontbrekend op precies die pagina's).\n- `ItemList` staat nu op de collectiepagina (eerder ontbrekend).\n- Dit lost het bekende backlogpunt over onvolledige schema (`backlog#fac26f6c`) niet volledig op: `FAQPage` op de productpagina's blijft het resterende gat.\n\n### Ongewijzigd / schoon\n\n- Alle 16 gecontroleerde URL's: HTTP 200. Twee eerste metingen gaven een uitschieter (2,29s en 2,02s); bij 3× herhalen op diezelfde URL's kwam de tijd steeds onder 1,5s uit — netwerk-uitschieter, geen structurele regressie.\n- Alle 16: precies één niet-lege document-`<title>` (de generieke titelteller ving ook `<title>`-elementen van betaalicoon-SVG's in de footer op zoals \"American Express\"/\"Visa\" op elke pagina — dat zijn accessibility-titels van de SVG's, geen document-titel, en geen regressie) en precies één `<h1>`.\n- Canonical en `hreflang` (nl/en/x-default) correct op alle 16.\n- **Geen enkele van de 16 pagina's bevat `aggregateRating`** — kritieke check blijft schoon.\n- Homepage en `/en/`: 8 `alt=\"\"`-afbeeldingen elk — onder de meldgrens van 12.\n- Live prijzen op de **echte** productpagina's kloppen met het feitenbestand (€14,95 1-pack, €17,95 voor beide 2.0-varianten); verzendkosten (€4,50), -drempel (€35) en -belofte (binnen 1 werkdag) komen overeen in de metadescriptions van homepage, productpagina's en `/en/`.\n- `/collections/all` (200) en `/collections/frontpage` (404) bestaan nog los van de sitemap, zelfde status als voorgaande weken.\n- `/blogs/intern` nog steeds 200, zonder artikelen.\n- `shopify theme check`: niet uitgevoerd — thema-map niet beschikbaar in de cloudomgeving.\n\n### Trend\n\nGA4-property 476032345, sessies per kanaal, laatste 7 dagen (26 okt–1 nov) vs. de 7 dagen daarvoor (19–25 okt):\n\n| Kanaal | Deze week | Vorige week |\n|---|---|---|\n| Paid Social | 139 | 0 |\n| Direct | 105 | 37 |\n| Organic Search | 42 | 26 |\n| Organic Social | 26 | 5 |\n| Paid Other | 12 | 0 |\n| Organic Shopping | 3 | 7 |\n| Referral | 6 | 3 |\n| Email | 5 | 0 |\n| Unassigned | 4 | 1 |\n| AI Assistant | 1 | 1 |\n| **Totaal** | **340** | **80** |\n\nDe stijging is niet alleen Paid Social: Direct (+184%) en Organic Social (+420%) stegen ook fors, wat past bij een campagne die ook los van de ad-click doorwerkt (merkzoekopdrachten, delen). Botverkeer (\"United States | Direct\", 57 sessies, 15,8% engagement) blijft fors maar is er in beide perioden; filteren verandert de richting van de trend niet. Funnel (7 dagen): 213 productweergaven, 16 add-to-cart, 6 begin-checkout, 2 purchases (vorige week: 25 / 3 / 2 / 0) — de funnel werkt door tot aankoop, al blijft het absolute aantal klein.\n\nAI Assistant-kanaal, laatste 30 dagen: **2 sessies** (vorige meting 19 okt, 30-daags venster: 5) — te klein voor een trend.\n\nPageSpeed Insights (mobiel): **niet gemeten** — openbaar PSI-quotum zit nog vast op HTTP 429 voor het project `higrip-analytics`, zelfde beperking als elke eerdere run.\n\n## Wat niet lukte\n\n- **PageSpeed Insights** (homepage, `/collections/gripsokken`, `/products/performance-gripsokken`): HTTP 429, quotum op. Nodig: `PageSpeed Insights API` aanzetten in `higrip-analytics` of een `PAGESPEED_API_KEY`.\n- **`shopify theme check`**: thema-map niet beschikbaar in deze cloudomgeving.\n\n## Bronnen\n\n- Live site: curl op de 16 verplichte URL's + sitemap-bestanden (NL en EN) + `/pages/teamorder`, `/collections/all`, `/collections/frontpage`, `/blogs/intern`, 2 november 2026.\n- Shopify product-JSON (`.js`) voor de drie echte productpagina's (prijscontrole).\n- `python3.13 02_Dashboard/_tools/google_data.py ga4 --dagen 7` / `--dagen 30` (python3 in deze cloudomgeving mist de GA4-modules; gebruik python3.13).\n- `python3.13 02_Dashboard/_tools/google_data.py cwv` (PageSpeed, gefaald op quotum).\n- Feitenbestand: `00_Brand_Core/Feiten & Actuele Staat.md`.\n\n## Aantekeningen",
@@ -19643,7 +20043,12 @@ window.HI_RESEARCH = {
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
      "tekst": "[merchant] Merchant Center koppelen aan de servicesleutel (`ga4-mcp@higrip-analytics.iam.gserviceaccount.com`) — zonder koppeling blijft deze module elke maand blind voor productstatussen en feedfouten",
-     "uitvoerbaar": null
+     "uitvoerbaar": {
+      "beoordeeld": "2026-12-05",
+      "claude": "nee",
+      "wat_claude_doet": "niets",
+      "wat_jij_doet": "Servicesleutel koppelen in Google Merchant Center (externe account-toegang nodig)"
+     }
     }
    ],
    "body_md": "# Backlinks & Merchant Center — 2026-11-02 (eerste run)\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nEerste run van module D. De guard (laatste `| run |`-regel in het geheugen) gaf geen uitvoer, dus dit is per definitie de eerste keer dat deze module draait — geen 25-dagentermijn om tegen te toetsen, geen linkinventaris om \"verloren\" tegen te checken, en geen voorgaande Merchant-stand om een trend tegen af te zetten.\n\n## Kerncijfers\n\n- **0** · Merchant Center-producten gemeten (niet gekoppeld)\n- **0** · gevonden backlinks of merkvermeldingen van HÏ Grip buiten de eigen site\n- **4** · websearches uitgevoerd (van maximaal 6)\n\n## Acties\n\n- [ ] P2 · [merchant] Merchant Center koppelen aan de servicesleutel (`ga4-mcp@higrip-analytics.iam.gserviceaccount.com`) — zonder koppeling blijft deze module elke maand blind voor productstatussen en feedfouten\n\n## Bevindingen\n\n### Merchant Center\n\n`python3.13 02_Dashboard/_tools/google_data.py merchant` geeft aan dat er geen `merchant.account_id` staat in `02_Dashboard/_data/instellingen.json` en dat de servicesleutel geen toegang heeft in Merchant Center. Geen productstatussen (goedgekeurd/afgekeurd/beperkt), geen probleemgroepering en geen GTIN-/merk-controle mogelijk zolang dit niet is opgelost. Benodigd om te koppelen: (1) Merchant API aanzetten in het Google Cloud-project `higrip-analytics`, (2) de servicesleutel toevoegen als lezer onder Merchant Center → Instellingen → Mensen en toegang, (3) het Merchant Center-account-ID invullen als `merchant.account_id` in `instellingen.json`.\n\n### Backlinks\n\nGeen Ahrefs- of Similarweb-connector beschikbaar. De linkinventaris in het geheugen is leeg (eerste run), dus er was niets om op \"verloren\" te controleren. Vier websearches uitgevoerd (binnen het maximum van 6):\n\n| Zoekopdracht | Resultaat |\n|---|---|\n| `\"higrip.nl\" -site:higrip.nl` | Geen vermelding van het domein; alleen ongerelateerde \"HI-GRIP\"-slangklemmen (RS Components) en een bosbouwmachine. |\n| `\"HÏ Grip\" OR \"HI Grip\" gripsokken -site:higrip.nl` | Geen vermelding van het merk; alleen Decathlon-gripsokken en ongerelateerde \"HI-GRIP\"-producten. |\n| `\"HÏ Grip\" sokken OR socks review` | Geen enkele review of vermelding van het merk. |\n| `FitSockr backlinks \"fitsockr.nl\" voetbalclub OR bond OR vergelijk` (zoekrichting concurrent) | Geen bruikbaar backlinkprofiel zonder gespecialiseerd tool; alleen Decathlon-marketplace- en reviewplatform-vermeldingen (Trustpilot, Trusted Shops), geen club-, bond- of vergelijker-links gevonden. |\n\n**Resultaat:** nul nieuwe links, nul verloren links (niets om te verliezen), nul link-kansen gevonden. Voor een klein, nieuw merk zonder outreach is dit een verwachte uitkomst, geen zorgsignaal op zich — maar het betekent ook dat linkopbouw nog niet begonnen is. Concurrentenonderzoek (FitSockr) leverde geen bruikbare zoekrichting op zonder een eigen backlink-tool (Ahrefs/Semrush/Majestic); dat blijft een structurele beperking van deze module zolang zo'n tool niet gekoppeld is.\n\n### Doorwerking\n\nNiet van toepassing — eerste run, niets om tegen af te zetten.\n\n## Wat niet lukte\n\n- **Merchant Center-meting**: niet gekoppeld (zie boven).\n- **Backlinkprofiel van de eigen site en concurrenten**: geen Ahrefs/Similarweb/Semrush-tool beschikbaar; alleen losse websearches mogelijk, die geen volledig profiel geven.\n\n## Bronnen\n\n- `python3.13 02_Dashboard/_tools/google_data.py merchant`, 2 november 2026.\n- Websearch (4 zoekopdrachten, zie tabel), 2 november 2026.\n- Feitenbestand: `00_Brand_Core/Feiten & Actuele Staat.md` (concurrentenlijst).\n\n## Aantekeningen",
@@ -19983,9 +20388,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "hp-02 nog op 50vw/50vw (niet 38vw), hp-10 nog op 30vw/92vw (niet 46vw); hp-09 is herbouwd zonder <img>/sizes-attribuut (CSS-logoblokken), dus niet meer op de oorspronkelijke manier te corrigeren",
-      "controle": "hp-02/hp-09/hp-10 gecontroleerd op gecorrigeerde sizes-waarden",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "hp-02 nog 50vw (niet 38vw), hp-10 nog 30vw/92vw (niet 46vw), hp-09 is herbouwd zonder sizes-attribuut (CSS-logoblokken)",
+      "controle": "sizes-attribuut hp-09/hp-10/hp-02",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -20028,9 +20433,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "assets/build.py bestaat niet (NOT_FOUND); hp-home.css is nog één monolithisch bestand, geen aparte sectie-CSS",
-      "controle": "Live thema gecontroleerd op build.py en gesplitste hp-home.css",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "build.py bestaat nog niet (NOT_FOUND) in het live-thema",
+      "controle": "build.py voor hp-home.css splitsen",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -20095,9 +20500,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "geen dedicated PSI-vergelijking met de nulmeting (76/60) aangetroffen; alleen lopende web_performance-veldcijfers beschikbaar",
-      "controle": "PSI mobiel/desktop na livegang opnieuw gedraaid en vergeleken met nulmeting",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: PSI/run-analytics-query-tool niet beschikbaar in deze sessie",
+      "controle": "PSI mobiel/desktop na livegang vs. nulmeting",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -20231,9 +20636,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet opnieuw gemeten deze run; geen bewijs van verkleining aangetroffen",
-      "controle": "Mobiele merkvideo-bestandsgrootte gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren: video-bestandsgrootte niet opnieuw gemeten deze run (tijdsbudget)",
+      "controle": "bestandsgrootte mobiele merkvideo",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -20253,9 +20658,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "hpLightbox komt nog 4x voor in hp-home.js; hp-urltest.webp staat nog als los asset-bestand in het live thema (0x gebruikt in hp-home.js zelf, dus dood bestand); chat-drawer-render 0x (al weg)",
-      "controle": "hp-home.js gecontroleerd op dode code (hpLightbox, hp-urltest.webp, chat-drawer-render)",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "hpLightbox nog 4x, hp-urltest.webp bestaat nog als asset; chat-drawer-render 0x (al verwijderd)",
+      "controle": "dode code (chat-drawer-render/hpLightbox/hp-urltest) in hp-home.js",
+      "gecontroleerd": "2026-12-05",
       "methode": "shopify",
       "uitkomst": "open"
      },
@@ -20297,10 +20702,10 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "sections/footer-group.json gebruikt in dit blok nog 'mailto:info@higrip.nl', niet 'tel:'",
-      "controle": "Footer-telefoonlink (text_TxDeYL) gecontroleerd op mailto: vs tel:",
-      "gecontroleerd": "2026-12-04",
-      "methode": "shopify",
+      "bewijs": "homepage-footer toont nog 2x href=\"mailto:info@higrip.nl\", geen tel:-link",
+      "controle": "telefoonlink footer mailto: naar tel:",
+      "gecontroleerd": "2026-12-05",
+      "methode": "site",
       "uitkomst": "open"
      },
      "id": "2026-10-30-snelheid-code-audit-homepage#0d3f9d8c",
@@ -20478,9 +20883,9 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": {
-      "bewijs": "niet te controleren zonder JavaScript-rendering van de popup; app-eigen instelling niet via de connector te lezen",
-      "controle": "Popupknop EcomSend merkconform (pill/chevron, wit op zwart) gecontroleerd",
-      "gecontroleerd": "2026-12-04",
+      "bewijs": "niet te controleren zonder JavaScript-rendering; app-eigen instelling niet via de connector te lezen",
+      "controle": "EcomSend-popupknop merkconform",
+      "gecontroleerd": "2026-12-05",
       "methode": "geen",
       "uitkomst": "open"
      },
@@ -20777,8 +21182,8 @@ window.HI_RESEARCH = {
  "stats": {
   "open_per_prioriteit": {
    "P1": 221,
-   "P2": 259,
-   "P3": 78
+   "P2": 258,
+   "P3": 77
   },
   "per_categorie": {
    "B2B": 2,

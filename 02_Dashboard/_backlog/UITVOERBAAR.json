@@ -2591,6 +2591,36 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "Zelf contact opnemen met het Nederlandse EEN-contactpunt (RVO/KvK)."
  },
+ "2026-11-02-backlinks-merchant#3d6ac5d7": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Servicesleutel koppelen in Google Merchant Center (externe account-toegang nodig)"
+ },
+ "2026-11-02-regressiecheck#3dde83c8": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptmeta description klaarzetten",
+  "wat_jij_doet": "Plakken in Shopify admin"
+ },
+ "2026-11-02-regressiecheck#54cbdf16": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptmeta description klaarzetten",
+  "wat_jij_doet": "Plakken in Shopify admin"
+ },
+ "2026-11-02-search-console#2a4544e7": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Verwijst naar het bijgewerkte backlogpunt, geen los werk nodig",
+  "wat_jij_doet": "Controleren"
+ },
+ "2026-11-02-seo-conversietest-run-6#e3f90559": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptmeta description klaarzetten",
+  "wat_jij_doet": "Plakken in Shopify admin"
+ },
  "2026-11-02-video-edit-en-stijl-onderzoek#3b95512c": {
   "beoordeeld": "2026-11-03",
   "claude": "deels",
@@ -2891,6 +2921,12 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "Campagne opzetten bij groen licht"
  },
+ "2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby#52739ead": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Meta Events Manager controleren op dubbeltelling"
+ },
  "2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby#8f0c74ca": {
   "beoordeeld": "2026-11-06",
   "claude": "nee",
@@ -2908,6 +2944,12 @@
   "claude": "deels",
   "wat_claude_doet": "Winterstopdata per competitie opzoeken",
   "wat_jij_doet": "De planning aanpassen"
+ },
+ "2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby#a4a665f5": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Voorraad fysiek tellen en verklaren"
  },
  "2026-11-05-meta-opbouw-statische-ads-voetbal-en-rugby#ed9806c9": {
   "beoordeeld": "2026-11-06",
@@ -3617,6 +3659,18 @@
   "wat_claude_doet": "conceptteksten/meta's in de vault",
   "wat_jij_doet": "de tekst controleren en op de site plakken"
  },
+ "2026-11-09-regressiecheck#287e0c2c": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Stelt een 301-herstel voor",
+  "wat_jij_doet": "Beoordelen en live zetten"
+ },
+ "2026-11-09-regressiecheck#c1cce4e9": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Schrijft beschrijvende alt-teksten",
+  "wat_jij_doet": "Controleren en live zetten"
+ },
  "2026-11-09-regressiecheck-handmatig#0d5d5f82": {
   "beoordeeld": "2026-11-18",
   "claude": "nee",
@@ -3635,6 +3689,18 @@
   "wat_claude_doet": "conceptteksten/meta's in de vault",
   "wat_jij_doet": "de tekst controleren en op de site plakken"
  },
+ "2026-11-09-search-console#a3999643": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Verwijst naar het bijgewerkte backlogpunt, geen los werk nodig",
+  "wat_jij_doet": "Controleren"
+ },
+ "2026-11-09-search-console#c6697322": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Analyseert de positieval met Search Console-data",
+  "wat_jij_doet": "Controleren"
+ },
  "2026-11-09-search-console-handmatig#b57358d7": {
   "beoordeeld": "2026-11-18",
   "claude": "ja",
@@ -3646,6 +3712,12 @@
   "claude": "deels",
   "wat_claude_doet": "concept of voorbereiding in de vault waar mogelijk",
   "wat_jij_doet": "het resterende mensenwerk afmaken"
+ },
+ "2026-11-09-seo-conversietest-run-7#47fddbfa": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit en controle in Shopify Payments"
  },
  "2026-11-09-seo-conversietest-run-7#a76ea6d5": {
   "beoordeeld": "2026-11-26",
@@ -3719,11 +3791,29 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "EK rugby U18/U20 besluit bevestigen (losgelaten of alsnog iets uitgaat)"
  },
+ "2026-11-09-weekoverzicht#5b9b55ee": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptmeta description klaarzetten",
+  "wat_jij_doet": "Plakken in Shopify admin"
+ },
+ "2026-11-09-weekoverzicht#70b29197": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Stelt een 301-herstel of vervangend artikel voor",
+  "wat_jij_doet": "Beoordelen en live zetten"
+ },
  "2026-11-09-weekoverzicht#be6f9509": {
   "beoordeeld": "2026-11-10",
   "claude": "nee",
   "wat_claude_doet": "niets",
   "wat_jij_doet": "bevestigen of er een live Meta-campagne is en zo nodig het geadviseerde plan starten"
+ },
+ "2026-11-09-weekoverzicht#cc7365f9": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Analyseert de positieval met Search Console-data",
+  "wat_jij_doet": "Controleren"
  },
  "2026-11-09-weekoverzicht#d348b118": {
   "beoordeeld": "2026-11-10",
@@ -3736,6 +3826,12 @@
   "claude": "deels",
   "wat_claude_doet": "conceptinhoud voor de Shopify Knowledge Base opstellen in de vault",
   "wat_jij_doet": "de inhoud in Shopify Admin onder Sales channels, Agentic plaatsen vóór 15 januari 2027"
+ },
+ "2026-11-09-weekoverzicht#ff31d3af": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Schrijft beschrijvende alt-teksten en zet ze in het testthema/via de connector",
+  "wat_jij_doet": "Controleren en live zetten"
  },
  "2026-11-10-ads-plan-bereik-conversie-sales#038f881b": {
   "beoordeeld": "2026-11-18",
@@ -4343,6 +4439,18 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "beslissen over het al dan niet verlengen van Early Access en dit aanpassen in Meta Ads Manager"
  },
+ "2026-11-23-regressiecheck#12bc123c": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit nemen over higripsportswear.com"
+ },
+ "2026-11-23-regressiecheck#4ea9d69f": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Beoordeelt of de pagina's tijdelijk zijn en stelt meta description of noindex voor",
+  "wat_jij_doet": "Bevestigen en toepassen"
+ },
  "2026-11-23-seo-conversietest-run-9#81f37ff1": {
   "beoordeeld": "2026-11-24",
   "claude": "deels",
@@ -4384,6 +4492,12 @@
   "claude": "nee",
   "wat_claude_doet": "niets",
   "wat_jij_doet": "het besluit nemen welke landingspagina-versie als basis dient en dat laten uitvoeren"
+ },
+ "2026-11-24-landingspaginas-live-ads-message-match#96d42a90": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Onderzoekt waarom het iDEAL-icoon ontbreekt",
+  "wat_jij_doet": "Betaalinstellingen in Shopify Payments aanpassen (checkout, Claude mag dit niet wijzigen)"
  },
  "2026-11-24-landingspaginas-live-ads-message-match#d92e2723": {
   "beoordeeld": "2026-11-25",
@@ -4468,6 +4582,12 @@
   "claude": "ja",
   "wat_claude_doet": "Zet de schemafixes (http-context, sameAs, GTIN, verzend/retourgegevens) klaar in het testthema",
   "wat_jij_doet": "Controleren en live zetten"
+ },
+ "2026-11-26-productpagina-2-0-onderzoek-en-prototype#d84a75c7": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptteksten voor de beleidspagina's opstellen",
+  "wat_jij_doet": "Teksten plaatsen en live zetten"
  },
  "2026-11-26-productpagina-2-0-onderzoek-en-prototype#e04ed243": {
   "beoordeeld": "2026-11-27",
@@ -4804,6 +4924,12 @@
   "claude": "nee",
   "wat_claude_doet": "niets",
   "wat_jij_doet": "echte voorraadstatus bevestigen"
+ },
+ "2026-11-30-seo-conversietest-run-10#86171b72": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Schrijft unieke alt-teksten en zet ze via de Shopify-connector op de 1.0-productmedia",
+  "wat_jij_doet": "Controleren"
  },
  "2026-11-30-seo-conversietest-run-10#93560d39": {
   "beoordeeld": "2026-12-01",
@@ -5650,6 +5776,168 @@
   "claude": "ja",
   "wat_claude_doet": "Concepttussenkoppen voor de blog schrijven",
   "wat_jij_doet": "Beoordelen en live zetten"
+ },
+ "2026-12-04-enquete-rugbyers-deelplekken-online#a9d18d13": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Schrijft de DM-tekst voor clubbesturen/captains",
+  "wat_jij_doet": "Versturen"
+ },
+ "2026-12-04-enquete-rugbyers-deelplekken-online#b6be0117": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Clubs zelf benaderen"
+ },
+ "2026-12-04-enquete-rugbyers-deelplekken-online#bbed0782": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Clubs zelf benaderen"
+ },
+ "2026-12-04-enquete-rugbyers-deelplekken-online#dd80a0a2": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Lijst zelf afstrepen"
+ },
+ "2026-12-04-enquete-rugbyers-deelplekken-online#f1c02906": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Podcast/magazine zelf vragen"
+ },
+ "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#18174a06": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit en campagne-instelling in Meta Ads Manager aanpassen"
+ },
+ "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#66ada08a": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit nemen"
+ },
+ "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#7c01e311": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit en uitvoering in Meta Ads Manager"
+ },
+ "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#c80fbf3f": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Audience Network uitzetten in Meta Ads Manager"
+ },
+ "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#ef2425cf": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptbannertekst in de HÏ Grip-stem voorstellen",
+  "wat_jij_doet": "Instellen in de cookiebanner-app en live zetten"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#10081cb5": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Codevoorstel voor Meta-events in het testthema",
+  "wat_jij_doet": "Verifiëren in GA4 Realtime/Ads Manager en live zetten"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#2f3ec52f": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Timo bevestigt/vastlegt de fotorechten"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#5460d41b": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptbrief/tekstvoorstel voor de chat-ad",
+  "wat_jij_doet": "Creative laten maken (Canva/Design) en goedkeuren"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#59e1b58b": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Test de teamorderflow zo ver als zonder echte advertentie-UTM/Meta-app mogelijk is en rapporteert bevindingen",
+  "wat_jij_doet": "Echte advertentie-click-test en GA4 Realtime-check"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#965d4e06": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit van Timo/Lars over advertentiebudget"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#99a592cb": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptprijstekst voor beide ads",
+  "wat_jij_doet": "Ad-creative aanpassen in Ads Manager"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#b9ae1e7d": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Teamlink opgenomen in Feiten (al gedaan)",
+  "wat_jij_doet": "Controleren"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#c0769ff2": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Voegt de leerregel toe aan de Operations-documentatie",
+  "wat_jij_doet": "Controleren"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#c741a56b": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit van Timo en Lars samen"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#ffb52cec": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Beoordeelt de vraagtest op 21 december met de vastgelegde drempels en schrijft de opzet voor januari",
+  "wat_jij_doet": "Goedkeuren"
+ },
+ "2026-12-04-teamorder-staffel-kortingsgevoel#46b5d7e8": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "B2B-prijs opgezocht en vastgelegd in Feiten (al gedaan)",
+  "wat_jij_doet": "Controleren"
+ },
+ "2026-12-04-teamorder-staffel-kortingsgevoel#60241c42": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptherotekst klaarzetten in het testthema",
+  "wat_jij_doet": "Beoordelen en live zetten"
+ },
+ "2026-12-04-teamorder-staffel-kortingsgevoel#700c5c60": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptnudge-tekst en cart-codevoorstel in het testthema",
+  "wat_jij_doet": "Beoordelen en live zetten"
+ },
+ "2026-12-04-teamorder-staffel-kortingsgevoel#70750405": {
+  "beoordeeld": "2026-12-05",
+  "claude": "ja",
+  "wat_claude_doet": "Analyseert hoe 2+1-actie en teamstaffel in de winkelwagen samengaan en legt dit vast",
+  "wat_jij_doet": "Controleren en eventueel aanpassen"
+ },
+ "2026-12-04-teamorder-staffel-kortingsgevoel#9a77b468": {
+  "beoordeeld": "2026-12-05",
+  "claude": "deels",
+  "wat_claude_doet": "Conceptdeeltekst voor de teamlink opstellen",
+  "wat_jij_doet": "Beoordelen en live zetten"
+ },
+ "2026-12-04-teamorder-staffel-kortingsgevoel#d0a62a27": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Werkthema na akkoord live zetten"
+ },
+ "2026-12-04-top-5-sportblessures-veiligheidnl#0ac74955": {
+  "beoordeeld": "2026-12-05",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Tigo verwijdert de oude top-5-versies zelf in Buffer"
  },
  "backlog#01dc4258": {
   "beoordeeld": "2026-09-26",

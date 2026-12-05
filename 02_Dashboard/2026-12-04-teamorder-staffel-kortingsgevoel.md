@@ -37,7 +37,7 @@ Het probleem zit niet in de hoogte van de korting (bij 16 paar 2.0 is dat al €
 - [ ] P2 · Deeltekst van de teamlink: prijs per paar met "normaal €17,95" erbij
 - [x] P2 · Na het besluit: kortingscodes TEAM10, TEAM15 en TEAM25 aanpassen en TEAM20, TEAM30, TEAM35, TEAM40 en TEAM45 uitzetten (Shopify admin, door een mens)
 - [ ] P2 · Controleren hoe de december-actie 2+1 en de teamstaffel samengaan in de winkelwagen (2+1 is €11,97 per paar 2.0)
-- [ ] P3 · B2B-prijs van de 1.0 opzoeken en vastleggen; de 1.0-bodem (€8,95, €7,40 excl. btw) moet erboven blijven
+- [x] P3 · B2B-prijs van de 1.0 opzoeken en vastleggen; de 1.0-bodem (€8,95, €7,40 excl. btw) moet erboven blijven
 - [ ] P1 · Werkthema "Teamorder weergave 04-12-2026" (`206109671751`) live zetten na akkoord; daarmee gaan ook hero, nudge en deeltekst live
 
 ## Bevindingen

@@ -28,7 +28,7 @@ status: voorraad voor de ochtendroutine
 | E1 | Blaren | Je blaar komt niet door wat jij denkt | voetbal, rugby, tennis, padel | gebruikt 2026-12-02 |
 | E2 | Blauwe teennagel | Blauwe teen? Kijk naar de neus van je schoen | tennis, padel, voetbal | gebruikt 2026-12-03 |
 | E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | verwijderd 2026-12-04 |
-| E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | open |
+| E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | gebruikt 2026-12-05 |
 | E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | open |
 | E6 | Hielpijn bij jeugdspelers | Je kind heeft hielpijn na rugby | rugby, voetbal (ouders) | wacht op bronnen |
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
@@ -90,6 +90,8 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 **[CHECK]** Doe de strik eerst zelf na en test hem. Stevig onderzoek is er niet.
 
 ## E4 · Te brede of te smalle schoen: de inlegzooltest
+
+**Status:** gebruikt 2026-12-05 als `PAST JE SCHOEN ECHT? DOE DE INLEGZOOLTEST | REEL | 16 FEB` (Upfront-stijl, script en productieblok, Buffer-ID 6b13c3c86214dd36c9325db6). Cijfer: Buldt en Menz, J Foot Ankle Res 2018 (18 studies, 63 tot 72% droeg schoenen die niet pasten; hele bevolking, dus "mensen"), pubmed.ncbi.nlm.nih.gov/30065787. Eerlijk gripsokblok: in de ruimte voor je tenen schuift de voorvoet bij afremmen; Apps 2022 zag minder schuiven, Friedl 2023 niet. Geen sok lost een verkeerde schoen op.
 
 **Titel:** `PAST JE SCHOEN ECHT? DOE DE INLEGZOOLTEST | REEL | <datum>`
 **Kern:** haal de inlegzool eruit en ga erop staan. Steken je tenen of de zijkant van je voet eroverheen, dan is de schoen waarschijnlijk te klein of te smal. Hou je rondom veel rand over, dan is hij waarschijnlijk te groot of te breed.

@@ -5,8 +5,8 @@
 **Dit is het enige bestand dat je dagelijks hoeft te openen.**
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
-Laatst bijgewerkt: 5 december 2026 (actiecontrole)
-Open: 39 · Afgerond: 20 (1 afgevinkt, wordt zondag verplaatst naar AFGEROND.md)
+Laatst bijgewerkt: 6 december 2026 (actiecontrole)
+Open: 39 · Afgerond: 21
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
 
@@ -183,13 +183,6 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waar:** `/pages/ontdek-jouw-sport` — titel en meta description via Shopify admin
 **Wat:** SERP-titel en meta description herschrijven zodat ze de zoekintentie dekken (waarschijnlijk een sportkeuze-/overzichtspagina); nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft.
 **Gevonden op:** 30 september 2026 (Search Console & rankings)
-
-### [x] 22. [search-console] Titel/meta van de blog "waarom HÏ Grip gripsokken" herschrijven (nieuw 8 okt 2026)
-**Bevestigd:** 3 december 2026 door actiecontrole — 301-redirect naar /blogs/hi-grip/wat-zijn-gripsokken; eindpagina heeft titel "HÏ Grip | Wat zijn gripsokken? Waarom gripsokken dragen?" en een meta description.
-**Waarom:** Search Console-meting (routine "Search Console & rankings", derde run): de pagina rankt op gemiddelde positie 7,2 over 28 dagen, met 189 vertoningen en maar 1,06% CTR.
-**Waar:** `/blogs/hi-grip/waarom-hi-grip-gripsokken` — titel en meta description via Shopify admin
-**Wat:** SERP-titel en meta description herschrijven zodat ze de zoekintentie dekken; nagaan welke zoektermen de vertoningen opleveren voordat je herschrijft.
-**Gevonden op:** 8 oktober 2026 (Search Console & rankings)
 
 ### [ ] 27. [search-console] Positieval `/pages/gripsokken-voor-voetbal` (NL) uitzoeken — derde week op rij slechter (nieuw 21 okt 2026)
 **Waarom:** Search Console-meting (routine "Search Console & rankings", vijfde run): de gemiddelde positie van deze pagina daalt al drie metingen op rij — 6,4 (7 okt) → 12,2 (14 okt) → 15,7 (21 okt), over steeds vergelijkbaar volume (64-80 vertoningen/7 dagen). Geen kannibalisatie: de zoekterm "gripsokken voetbal" zelf rankt wél nog op de juiste pagina (positie 27,4, maar slechts 14 vertoningen — te weinig voor een zoekterm-conclusie). De daling zit dus in de bredere mix van zoektermen die op deze URL binnenkomen, niet in één specifieke term.

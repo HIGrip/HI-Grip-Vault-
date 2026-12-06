@@ -9,7 +9,7 @@ categorie: Techniek
 status: verwerkt
 prioriteit: P1
 samenvatting: "De Shopify-update naar Horizon 4.5.0 (kopie 204874187079) houdt alle eigen HÏ-code intact, maar overschrijft 14 templates: de A/B-pagina's verliezen hun productsectie en knop In winkelwagen, de blog verliest het eigen overzicht, artikelen staan er dubbel en 10 pagina's krijgen een tweede H1. Na het terugzetten van die templates uit live is de kopie gelijk aan live, plus een quick add met maatkeuze en snellere collectiepagina's; live is niet aangeraakt."
-gerelateerd: [2026-11-04-horizon-4-4-update-check]
+gerelateerd: []
 vervangt: []
 bronbestand: ""
 deadline: ""

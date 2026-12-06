@@ -29,7 +29,7 @@ status: voorraad voor de ochtendroutine
 | E2 | Blauwe teennagel | Blauwe teen? Kijk naar de neus van je schoen | tennis, padel, voetbal | gebruikt 2026-12-03 |
 | E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | verwijderd 2026-12-04 |
 | E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | gebruikt 2026-12-05 |
-| E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | open |
+| E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | gebruikt 2026-12-06 |
 | E6 | Hielpijn bij jeugdspelers | Je kind heeft hielpijn na rugby | rugby, voetbal (ouders) | wacht op bronnen |
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
 
@@ -112,6 +112,8 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 **[CHECK]** Niet elke inlegzool volgt de binnenmaat van de schoen precies en niet elke voetbalschoen heeft een losse zool. Zeg daarom "waarschijnlijk".
 
 ## E5 · Voetschimmel
+
+**Status:** gebruikt 2026-12-06 als `DIT VERGEET BIJNA IEDEREEN NA HET DOUCHEN | REEL | 25 FEB` (Upfront-stijl, script en productieblok, Buffer-ID 6b154307c225d0e303721dd4). Cijfer gesproken: NVDV, "zeker 10% van de bevolking" (nvdv.nl/folders/voetschimmel, gelezen 6-12-2026). Klein op de kaart: Burzykowski e.a., Mycoses 2003, Achilles-studie, 70.497 patiënten bij huisarts of dermatoloog in 16 landen, 34,9% schimmel aan voet of nagel (pubmed.ncbi.nlm.nih.gov/14641624). Eerlijk gripsokblok: geen bewijs dat een gripsok helpt, dus nee. NVDV adviseert wassen op 60 graden: niet noemen tot het wasadvies van onze sok bekend is.
 
 **Titel:** `DIT VERGEET BIJNA IEDEREEN NA HET DOUCHEN | REEL | <datum>`
 **Kern:** voetschimmel (ook wel zwemmerseczeem) groeit goed in warmte en vocht en kun je oplopen op natte vloeren die je deelt. Slippers aan, goed drogen ook tussen je tenen, elke dag schone sokken, ventilerende schoenen.

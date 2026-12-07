@@ -10,6 +10,8 @@ status: concept
 
 **Copywriting (akkoord Lars, 26-11-2026):** laad bij elke tekst voor HÏ Grip (caption, advertentie, pagina, mail) de skill `higrip-copywriting` (v1.0). Werkwijze, geen merkregels; vault en Brand Core gaan altijd voor. Naslag: getoetste stijlreferenties van sportmerken in de skill, bestand `references/stijlreferenties-sportmerken.md`.
 
+**Extra skills (07-12-2026):** `/ai-seo` (zichtbaarheid in ChatGPT, Perplexity, AI Overviews), `/popups` (e-mailcapture, timing), `/lead-magnets`, `/offers` (bundels, garanties, eerlijke urgentie; nooit zelf prijzen of kortingen wijzigen), `/referrals` (doorverwijzen en reviewcampagnes), `/launch` (productlanceringen), `/customer-research` (reviews en klantfeedback duiden; alleen totalen, AVG). Context: `.claude/product-marketing.md` verwijst naar de vault.
+
 Basisregels: [[user]]. Briefing-opbouw: [[Opdrachtprotocol]]. Merkregels: zie bovenstaande links en skill `higrip-vault`. Feiten (prijzen, aantallen, ID's, thema-ID's) staan hier nooit; haal ze gericht uit de Brand Core of uit `shopify theme list`.
 
 ## 1. Hoofdagent: Website Agent

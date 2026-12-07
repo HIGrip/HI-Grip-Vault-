@@ -288,6 +288,24 @@ Zodra lars project-ID, credentials-pad en Property-ID doorgeeft: agent registree
 
 ---
 
+## Skills uit TikTok-tip "10 Claude skills" — ✅ GEÏNSTALLEERD 2026-12-07
+
+Bron: TikTok-carrousel @artemnovitckii (10 skills). Elke repo gekloond en statisch gecontroleerd vóór installatie: scripts, hooks, netwerkcalls, verborgen Unicode en prompt-injectie. Geen malware gevonden.
+
+| Skill | Repo | Status | Waar |
+|---|---|---|---|
+| obsidian-markdown, obsidian-bases, json-canvas, defuddle, obsidian-cli | kepano/obsidian-skills (MIT) | geïnstalleerd, alleen Markdown | vault `.claude/skills/` (team + routines) |
+| 12 marketingskills: ad-creative, ai-seo, customer-research, influencer-marketing, lead-magnets, referrals, popups, competitor-profiling, marketing-ideas, launch, offers, community-marketing | coreyhaines31/marketingskills (MIT) | geïnstalleerd zonder evals; context via `.claude/product-marketing.md` (verwijst naar vault) | vault `.claude/skills/` |
+| unslop | heydamir/unslop (CC BY 4.0) | geïnstalleerd; scripts draaien lokaal (Chrome-snapshot, ffmpeg), geen upload | vault `.claude/skills/` |
+| i-have-adhd | ayghri/i-have-adhd (MIT) | geïnstalleerd als skill, niet always-on | `~/.claude/skills/` (Lars) |
+| planning-with-files | OthmanAdi/planning-with-files (MIT) | geïnstalleerd; hooks lokaal, alleen actief bij `task_plan.md`; werkbestanden staan in `.gitignore` | `~/.claude/skills/` (Lars) |
+| prompt-master, skill-creator | - | stond al | - |
+| understand (Understand-Anything) | Egonex-AI | niet geïnstalleerd: dubbel met graphify, trekt veel Python-pakketten | - |
+| brag | latent-spaces/brag | niet geïnstalleerd: lanceringsvideo voor softwareprojecten, past niet bij HÏ Grip | - |
+| mem-search (claude-mem) | thedotmack/claude-mem | niet geïnstalleerd: achtergrondproces dat alle sessies opslaat, PostHog-analytics en optionele cloudsync (cmem.ai); botst met AVG en "vault boven geheugen" | - |
+
+Bestaande versies van copywriting, copy-editing, content-strategy, co-marketing, events en marketing-psychology wijken af van de repo en zijn bewust niet overschreven.
+
 ## Nog aan te vullen
 
 - Overige tool/API-koppelingen zodra ze ontstaan

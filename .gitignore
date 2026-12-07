@@ -32,3 +32,9 @@ _prive/
 # Bevat deels contactgegevens van derden (AVG). Eindproducten horen op Drive.
 output/
 graphify-out/
+
+# planning-with-files werkbestanden (tijdelijk, per sessie)
+task_plan.md
+findings.md
+progress.md
+.planning/

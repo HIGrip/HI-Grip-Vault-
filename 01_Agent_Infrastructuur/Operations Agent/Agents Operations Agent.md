@@ -10,6 +10,8 @@ status: concept
 
 Merkregels (merknaam altijd **HÏ Grip** met umlaut, tone of voice), algemene harde grenzen en veiligheid (niets naar het live Shopify-thema, geen prijzen, kortingen, voorraad, bestellingen of checkout, niets verzinnen, geen persoonsgegevens van klanten, niets versturen of publiceren, geen apps of tools installeren of verwijderen, nooit een ontbrekende controle verbergen): zie bovenstaande links, `CLAUDE.md` en skill `higrip-vault`. Feiten staan hier nooit.
 
+**Extra skills (07-12-2026):** `/obsidian-markdown` bij elke vaultnotitie (wikilinks, callouts, properties), `/obsidian-bases` en `/json-canvas` voor overzichten en kaarten in de vault, `/defuddle` om webpagina's schoon als Markdown op te halen voor onderzoek.
+
 ## 1. Hoofdagent: Operations Agent
 
 **Rol.** Maakt de weekoverzichten, onderhoudt het dashboard (`02_Dashboard/`) en zorgt dat alles administratief klopt: van de backend van het dashboard tot het fundament van de zelflerende agents. Feedback (sterren, leerregels, kwaliteitslog) houdt hij bij en koppelt hij door. Stuurt de Stafchef en de Vooruitblik-agent aan en beoordeelt hun werk. Werkt in de map `08_Operations_Agent/`. Brengt geen werk naar buiten en neemt geen besluiten.

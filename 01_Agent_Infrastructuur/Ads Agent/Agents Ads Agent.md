@@ -10,6 +10,8 @@ status: actief als alleen-lezen analyse-agent via kanban (taakactivatie 05-11-20
 
 **Copywriting (akkoord Lars, 26-11-2026):** laad bij elke tekst voor HÏ Grip (caption, advertentie, pagina, mail) de skill `higrip-copywriting` (v1.0). Werkwijze, geen merkregels; vault en Brand Core gaan altijd voor. Naslag: getoetste stijlreferenties van sportmerken in de skill, bestand `references/stijlreferenties-sportmerken.md`.
 
+**Extra skills (07-12-2026):** `/ad-creative` voor hooks, invalshoeken en testhypotheses bij advertentieteksten; `/competitor-profiling` voor gedateerde concurrentieprofielen (feit en interpretatie gescheiden). Vault en Brand Core gaan voor; de skill is werkwijze, geen merkregel.
+
 Merkregels (merknaam altijd **HÏ Grip** met umlaut), algemene harde grenzen en veiligheid: zie bovenstaande links, `CLAUDE.md` en skill `higrip-vault`. Feiten staan hier nooit. Basisregels en wie wat beslist: [[user]]. Mandaat en besluit (Lars, 30-10-2026): [[Agent Hiërarchie & Structuurschema]]. Onderzoek en vrijgavepoorten: [[2026-10-30-ads-agent-onderzoek]]. Domeinkennis: [[09 Ads Agent — Index]].
 
 ## 1. Hoofdagent: Ads Agent

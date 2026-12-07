@@ -10,6 +10,8 @@ status: concept (QA 25-10-2026: voldoende met herstel, herstel verwerkt)
 
 **Copywriting (akkoord Lars, 26-11-2026):** laad bij elke tekst voor HÏ Grip (caption, advertentie, pagina, mail) de skill `higrip-copywriting` (v1.0). Werkwijze, geen merkregels; vault en Brand Core gaan altijd voor. Naslag: getoetste stijlreferenties van sportmerken in de skill, bestand `references/stijlreferenties-sportmerken.md`.
 
+**Extra skills (07-12-2026):** `/influencer-marketing` voor creator-fit, briefs en rechten bij samenwerkingen; `/community-marketing` voor teamaccounts en atletencommunity; `/marketing-ideas` als ideeënbron bij een nieuwe contentperiode. Hype-advies uit deze skills overrult de merkstem niet.
+
 Merkregels (merknaam altijd **HÏ Grip** met umlaut, tone of voice), algemene harde grenzen en veiligheid (uitgaand nooit zelf versturen of publiceren, geen gevoelige bestanden of tokens, nooit naar het live thema pushen, geen prijzen of voorraad wijzigen, grote logs niet volledig lezen, sub-agents leveren max ~400 woorden): zie bovenstaande links, `CLAUDE.md` en skill `higrip-vault`. Feiten staan hier nooit.
 
 ## 1. Hoofdagent: Social Agent (voorheen Content Agent)

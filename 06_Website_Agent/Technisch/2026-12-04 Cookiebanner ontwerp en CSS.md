@@ -18,37 +18,37 @@ Opdracht Timo (4-12): een nieuwe cookiebanner die meer bezoekers op Akkoord laat
 - Positie: maakt niet uit; de CSS zet de banner onderaan op de telefoon (binnen bereik van de duim) en midden in beeld op laptop en groter.
 
 ## CSS (in het thema, eerst het werkthema)
-De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site): banner 221 px hoog op 390 x 844 en op 375 x 667 (nu 410 px), 245 px op 360 px breed (kop op twee regels), op laptop (1280 x 800 en 1440 x 900) een pop-up van 520 x 322 px midden in beeld. Telefoon: Accepteren 52 px hoog over de volle breedte, Voorkeuren en Weigeren als tekstlinks (44 px aanraakvlak). Laptop: Voorkeuren (Carbon) en Accepteren (volt) als even grote knoppen naast elkaar, Weigeren als tekstlink eronder.
+De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site). Telefoon (390 x 844): pop-up van 351 px hoog onderaan, kop 24 px, Voorkeuren (Carbon, 52 px) boven Accepteren (volt, 56 px, onder de duim), Weigeren als kleine link (13 px, 44 px aanraakvlak) eronder; op 375 x 667 374 px hoog. Laptop (1280 x 800): pop-up van 520 x 314 px midden in beeld, Voorkeuren en Accepteren naast elkaar, Weigeren als kleine link eronder. Huidige banner: 410 px.
 
 ```css
 /* HÏ Grip cookiebanner (Shopify Customer Privacy), voorstel 07-12-2026 */
-#shopify-pc__banner.shopify-pc__banner__dialog{top:auto;bottom:12px;left:12px;right:12px;width:auto;min-width:0;max-width:none;transform:none;padding:22px 20px 12px;border-radius:20px;background:#0A0A0A;border:1px solid #1A1A1A;box-shadow:0 0 0 100vmax rgba(10,10,10,.6),0 18px 48px rgba(0,0,0,.45);font-family:Poppins,sans-serif;text-align:center}
+/* telefoon: grote pop-up onderaan, Accepteren onder de duim */
+#shopify-pc__banner.shopify-pc__banner__dialog{top:auto;bottom:12px;left:12px;right:12px;width:auto;min-width:0;max-width:none;transform:none;padding:28px 24px 10px;border-radius:24px;background:#0A0A0A;border:1px solid #1A1A1A;box-shadow:0 0 0 100vmax rgba(10,10,10,.6),0 18px 48px rgba(0,0,0,.45);font-family:Poppins,sans-serif;text-align:center}
 #shopify-pc__banner .shopify-pc__banner__wrapper{display:block}
 #shopify-pc__banner .shopify-pc__banner__body{margin:0}
-#shopify-pc__banner h2{margin:0 0 6px;padding:0;font-size:18px;line-height:1.3;text-wrap:balance;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
-#shopify-pc__banner p{margin:0;font-size:14px;line-height:1.5;letter-spacing:-.02em;color:#909194}
+#shopify-pc__banner h2{margin:0 0 10px;padding:0;font-size:24px;line-height:1.25;text-wrap:balance;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
+#shopify-pc__banner p{margin:0;font-size:15px;line-height:1.5;letter-spacing:-.02em;color:#909194}
 #shopify-pc__banner p a{color:#fff;text-underline-offset:3px}
-#shopify-pc__banner .shopify-pc__banner__btns{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-top:16px}
+#shopify-pc__banner .shopify-pc__banner__btns{display:grid;grid-template-columns:1fr;gap:10px;margin-top:24px}
 #shopify-pc__banner button{margin:0;min-width:0;width:auto;box-shadow:none;font-family:inherit;line-height:1;border-radius:999px;letter-spacing:-.01em}
-#shopify-pc__banner #shopify-pc__banner__btn-accept{order:0;grid-column:1/-1;height:52px;padding:0 16px;background:#CCFF00;border:0;color:#0A0A0A;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{order:1;height:52px;padding:0 16px;background:#1A1A1A;border:0;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs span{text-decoration:none}
+#shopify-pc__banner #shopify-pc__banner__btn-accept{order:2;height:56px;padding:0 16px;background:#CCFF00;border:0;color:#0A0A0A;font-size:16px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}
 #shopify-pc__banner #shopify-pc__banner__btn-accept::after{content:"";width:8px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 12'%3E%3Cpath d='M1.5 1.5 6 6l-4.5 4.5' stroke='%230A0A0A' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat}
-#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{order:1}
-#shopify-pc__banner #shopify-pc__banner__btn-decline{order:2}
-#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs,#shopify-pc__banner #shopify-pc__banner__btn-decline{height:44px;padding:0 8px;background:transparent;border:0;color:#909194;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
-/* laptop en groter: midden in beeld, zoals een pop-up */
+#shopify-pc__banner #shopify-pc__banner__btn-decline{order:3;justify-self:center;height:44px;padding:0 12px;background:transparent;border:0;color:#909194;font-size:13px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+/* laptop en groter: midden in beeld */
 @media (min-width:750px){
-#shopify-pc__banner.shopify-pc__banner__dialog{top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:520px;padding:40px 40px 24px;border-radius:24px}
+#shopify-pc__banner.shopify-pc__banner__dialog{top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:520px;padding:40px 40px 16px}
 #shopify-pc__banner h2{margin:0 0 12px;font-size:28px;line-height:1.2}
-#shopify-pc__banner p{font-size:15px}
-#shopify-pc__banner .shopify-pc__banner__btns{gap:8px 12px;margin-top:28px}
-#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{order:1;height:52px;padding:0 16px;background:#1A1A1A;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
-#shopify-pc__banner #shopify-pc__banner__btn-accept{order:2;grid-column:auto}
-#shopify-pc__banner #shopify-pc__banner__btn-decline{order:3;grid-column:1/-1;justify-self:center}
+#shopify-pc__banner .shopify-pc__banner__btns{grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:28px}
+#shopify-pc__banner #shopify-pc__banner__btn-accept{height:52px;font-size:15px}
+#shopify-pc__banner #shopify-pc__banner__btn-decline{grid-column:1/-1}
 }
 ```
 
 ## Randje-keuzes (bewust)
-- Versie 7-12: Accepteren is de enige knop (volt, volle breedte op de telefoon, rechts op desktop); Voorkeuren en Weigeren zijn tekstlinks in Titanium (6,3:1). Dit gaat verder dan de versie van 4-12 (Weigeren als even grote omlijnde knop). Weigeren blijft in de eerste laag, leesbaar en één tik, maar is duidelijk minder opvallend: precies wat de Autoriteit Persoonsgegevens als probleem noemt. Dit is het randje.
+- Versie 7-12 (laatste): op verzoek van Timo zoals Cloudpillo. Twee knoppen, Voorkeuren (Carbon) en Accepteren (volt, groter); Weigeren klein als link. Op de telefoon is de pop-up groter, met Accepteren onderaan onder de duim.
+- Eerdere versie 7-12: Accepteren is de enige knop (volt, volle breedte op de telefoon, rechts op desktop); Voorkeuren en Weigeren zijn tekstlinks in Titanium (6,3:1). Dit gaat verder dan de versie van 4-12 (Weigeren als even grote omlijnde knop). Weigeren blijft in de eerste laag, leesbaar en één tik, maar is duidelijk minder opvallend: precies wat de Autoriteit Persoonsgegevens als probleem noemt. Dit is het randje.
 - Donkere laag over de pagina zolang er geen keuze is; de pagina blijft klikbaar. Meer bezoekers maken een keuze, en wie niets kiest wordt ook niet gemeten.
 - Partners (Shopify, Meta, Google) niet meer in de eerste laag; wel in het voorkeurenscherm en het privacybeleid.
 - Schakelaar Veilig in het artifact: Weigeren en Accepteren als even grote knoppen naast elkaar, Voorkeuren als tekstlink, zonder donkere laag.

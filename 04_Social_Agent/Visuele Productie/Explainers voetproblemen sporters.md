@@ -29,7 +29,7 @@ status: voorraad voor de ochtendroutine
 | E2 | Blauwe teennagel | Blauwe teen? Kijk naar de neus van je schoen | tennis, padel, voetbal | gebruikt 2026-12-03 |
 | E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | verwijderd 2026-12-04 |
 | E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | gebruikt 2026-12-05 |
-| E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | gebruikt 2026-12-06 |
+| E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | verwijderd 2026-12-07 |
 | E6 | Hielpijn bij jeugdspelers | Je kind loopt mank na de training | rugby, voetbal (ouders) | gebruikt 2026-12-07 |
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
 
@@ -113,7 +113,7 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 
 ## E5 · Voetschimmel
 
-**Status:** gebruikt 2026-12-06 als `DIT VERGEET BIJNA IEDEREEN NA HET DOUCHEN | REEL | 25 FEB` (Upfront-stijl, script en productieblok, Buffer-ID 6b154307c225d0e303721dd4). Tigo wilde een andere hook of opbouw; versie 2: `JE LOOPT DIT NIET OP OP HET VELD | REEL | 25 FEB` (hook veld en dan kleedkamervloer, drie fouten in de volgorde na de training, Buffer-ID 6b15d5f5022b2b491616af5c). Cijfer gesproken: NVDV, "zeker 10% van de bevolking" (nvdv.nl/folders/voetschimmel, gelezen 6-12-2026). Klein op de kaart: Burzykowski e.a., Mycoses 2003, Achilles-studie, 70.497 patiënten bij huisarts of dermatoloog in 16 landen, 34,9% schimmel aan voet of nagel (pubmed.ncbi.nlm.nih.gov/14641624). Eerlijk gripsokblok: geen bewijs dat een gripsok helpt, dus nee. NVDV adviseert wassen op 60 graden: niet noemen tot het wasadvies van onze sok bekend is.
+**Status:** verwijderd 2026-12-07. Tigo: "ik hoef niks over voetschimmel" (leerregel in het geheugen). Niet opnieuw gebruiken. Eerder: gebruikt 2026-12-06 als `DIT VERGEET BIJNA IEDEREEN NA HET DOUCHEN | REEL | 25 FEB` (Upfront-stijl, script en productieblok, Buffer-ID 6b154307c225d0e303721dd4). Tigo wilde een andere hook of opbouw; versie 2: `JE LOOPT DIT NIET OP OP HET VELD | REEL | 25 FEB` (hook veld en dan kleedkamervloer, drie fouten in de volgorde na de training, Buffer-ID 6b15d5f5022b2b491616af5c). Cijfer gesproken: NVDV, "zeker 10% van de bevolking" (nvdv.nl/folders/voetschimmel, gelezen 6-12-2026). Klein op de kaart: Burzykowski e.a., Mycoses 2003, Achilles-studie, 70.497 patiënten bij huisarts of dermatoloog in 16 landen, 34,9% schimmel aan voet of nagel (pubmed.ncbi.nlm.nih.gov/14641624). Eerlijk gripsokblok: geen bewijs dat een gripsok helpt, dus nee. NVDV adviseert wassen op 60 graden: niet noemen tot het wasadvies van onze sok bekend is.
 
 **Titel:** `DIT VERGEET BIJNA IEDEREEN NA HET DOUCHEN | REEL | <datum>`
 **Kern:** voetschimmel (ook wel zwemmerseczeem) groeit goed in warmte en vocht en kun je oplopen op natte vloeren die je deelt. Slippers aan, goed drogen ook tussen je tenen, elke dag schone sokken, ventilerende schoenen.
@@ -139,6 +139,7 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 **Kern:** in een groeispurt groeit het onderbeenbot sneller dan de achillespees; die trekt aan de zachtere groeischijf van het hielbeen. Rennen, springen en noppen geven extra druk. Vooral 8 tot 12 jaar, meestal na 2 tot 3 jaar over zonder blijvende klachten.
 **Bronnen (zelf gelezen 7-12-2026):** Wiegerinck e.a., Huisarts en Wetenschap 2012, samenvatting: niet-traumatische hielpijn bij kinderen is meestal de ziekte van Sever (henw.org/artikelen/hielpijn-bij-kinderen). Wiegerinck e.a., Eur J Pediatr 2014, abstract: 34 Nederlandse huisartspraktijken, 16.383 dossiers van 6 tot 17 jaar, 3,7 per 1000, in werkelijkheid waarschijnlijk hoger (pubmed.ncbi.nlm.nih.gov/24297670). healthdirect (Australische overheid, herzien aug 2024): leeftijd, mechanisme, noppen als risico, herstel (healthdirect.gov.au/conditions/joint-and-muscle-diseases/severs-disease). Thuisarts heeft geen eigen pagina over de ziekte van Sever (gezocht 7-12-2026).
 **Eerlijk gripsokblok:** nee, geen onderzoek naar gripsokken en de ziekte van Sever; "dit is groei, geen sokprobleem".
+**Tweede versie (7-12-2026, dubbel):** als vervanger van E5 gemaakt zonder de ochtendversie te zien: `JE KIND HEEFT HIELPIJN NA RUGBY? | REEL | 25 FEB` (Buffer-ID 6b167ece0b5e85ee628ae448), met zelfgemaakt hielmodel en extra kaart uit Fares e.a., J Am Podiatr Med Assoc 2023 (review, 28 studies, 1.362 gevallen, 71,4% jongens, 43,2% beide hielen, pubmed.ncbi.nlm.nih.gov/37713414). Tigo kiest één van de twee.
 
 ## E7 · Hete of brandende voeten op kunstgras (niet gebruiken)
 

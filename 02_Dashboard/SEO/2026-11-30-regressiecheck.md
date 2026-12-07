@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P3
 samenvatting: "Geen afwijkingen deze week: alle 16 verplichte URL's zijn schoon op title/meta/H1/canonical/hreflang/schema en geen aggregateRating. Alle eerder bekende afwijkingen staan ongewijzigd open, behalve de homepage die weer binnen de limiet van 12 lege alt-teksten valt (was 13)."
-gerelateerd: [2026-11-30-seo-geo-sitemap-audit, 2026-11-23-regressiecheck, 2026-11-30-seo-conversietest-run-10]
+gerelateerd: [2026-11-30-seo-geo-sitemap-audit, 2026-11-23-regressiecheck, 2026-11-30-seo-conversietest-run-10, 2026-12-07-regressiecheck]
 vervangt: []
 bronbestand: ""
 deadline: ""

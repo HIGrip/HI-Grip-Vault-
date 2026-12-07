@@ -9,7 +9,7 @@ categorie: CRO
 status: nieuw
 prioriteit: P1
 samenvatting: "Shopify Analytics bevestigt een forse omzetpiek (€456,42, 17 orders, was €22,95/1 order) door een actieve Black Friday-/productcampagne — niet door SEO. Auditblok B (producten en collecties) bevestigt dat de collectiebeschrijving terug is maar nog de oude, linkloze versie met verouderde '3000+ sporters' toont, en dat de negatieve 2.0-voorraad verder is opgelopen."
-gerelateerd: [2026-11-23-seo-conversietest-run-9, 2026-11-30-regressiecheck]
+gerelateerd: [2026-11-23-seo-conversietest-run-9, 2026-11-30-regressiecheck, 2026-12-07-seo-conversietest-run-11]
 vervangt: []
 bronbestand: ""
 deadline: ""

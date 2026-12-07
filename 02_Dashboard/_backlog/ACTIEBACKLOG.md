@@ -5,8 +5,8 @@
 **Dit is het enige bestand dat je dagelijks hoeft te openen.**
 De dagrapporten zijn archief; hier staat wat er te doen is.
 
-Laatst bijgewerkt: 7 december 2026 (growth-radar)
-Open: 39 · Afgerond: 21
+Laatst bijgewerkt: 7 december 2026 (seo)
+Open: 41 · Afgerond: 21
 
 Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten elke zondag op en verplaatst ze naar `AFGEROND.md`.
 
@@ -45,6 +45,13 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waar:** `/collections/gripsokken` — Shopify admin, `descriptionHtml` + SEO-titel
 **Wat:** Een kant-en-klare conceptbeschrijving (161 woorden, met interne links en 3500+) + kortere titel (57 tekens) staan al in het Shopify-logboek `seo-routine-logboek`, sectie 9.2. `[CHECK]` in dat concept blijft open: een mens kiest en plakt de definitieve tekst in `descriptionHtml`.
 **Gevonden op:** 16 november 2026 (SEO- en conversietest, Shopify-logboek RUN 8 — nooit in de vault geregistreerd), bevestigd en verduidelijkt 23 november 2026 (RUN 9) en 30 november 2026, zie [[2026-11-23-seo-conversietest-run-9]] en [[2026-11-30-seo-conversietest-run-10]]
+**Update 7 december 2026 (RUN 11):** ongewijzigd — `descriptionHtml` (192 woorden) bevat nog steeds geen interne links naar de sportpagina's en nog steeds "3000+ sporters" in plaats van 3500+. Het concept uit RUN 8 (seo-routine-logboek 9.2) staat klaar om te plakken.
+
+### [ ] [conversietest] Besluit: Waardebalk-blok publiceren of loslaten — voor de derde keer verloren door thema-wissels (nieuw 7 december 2026, eerder bevestigd 24 november 2026)
+**Waarom:** Het Waardebalk-blok (`hi-pack-value-bar`: gratis-verzenddrempel + prijs per paar) is af en getest sinds RUN 3 (5 okt 2026). Het is twee keer eerder "verloren" aangetroffen doordat het MAIN-thema en het unpublished testthema steeds door nieuwe kopieën worden vervangen (RUN 7, 9 nov; herbouwd RUN 9, 23 nov; door de actiecontrole bevestigd op 24 nov in thema `204029296967`). Vandaag (RUN 11) bestaat `204029296967` niet meer in de actieve themalijst en staat het blok nergens meer: niet in het huidige MAIN-thema (`205814956359`, "Live Website 1-12-26") en niet in het nieuwste SEO-testthema (`205822394695`, "SEO-audit fixes 30-11-2026"). Sinds 23 nov zijn er minstens 10 nieuwe unpublished thema-kopieën bijgekomen (Black Friday, snelheidstests, teamorder, PageSpeed-tests) die telkens los van elkaar worden gemaakt zonder het blok over te nemen. Opnieuw herbouwen in weer een nieuwe kopie lost het onderliggende probleem niet op.
+**Waar:** Shopify-thema's (MAIN en unpublished kopieën); blok bestond laatst in `204029296967`
+**Wat:** Team HÏ Grip besluit: (1) het blok publiceren naar het live thema nu het al twee maanden getest en bevestigd is, of (2) bewust loslaten als het niet meer gewenst is. Zonder besluit blijft dit elke paar weken opnieuw "verloren" en "herbouwd" zonder ooit klanten te bereiken.
+**Gevonden op:** 7 december 2026 (SEO- en conversietest RUN 11), eerder 9 november en 23 november 2026, bevestigd 24 november 2026 door de actiecontrole
 
 ### [ ] Besluit: B2B-outreach weer aanzetten (stil sinds 30 sep 2026) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie — kritiek verlies)
 **Waarom:** Dit is sinds de koersbepaling van 11 oktober 2026 herhaaldelijk het belangrijkste openstaande besluit genoemd (o.a. geheugenregel 12-10: "B2B-koersbepaling van 11-10 (83% van de omzet uit B2B, outreach stil sinds 30-09) staat nog open bij Lars — belangrijkste besluit van de maand"). De dragende notitie `2026-10-11-omzetgroei-koersbepaling` (8 open acties) is op 29 november 2026 door de bewaartermijn-opruiming verwijderd zónder migratie naar deze backlog — ondanks dat de Denzel-weekoverzicht-routine van 23 november ten onrechte meldde dat dit al als los backlogpunt stond. Van de 8 oorspronkelijke acties zijn er via het weekoverzicht van 23-11 nog 5 bekend (zie hieronder); 3 andere zijn niet meer te achterhalen.
@@ -87,6 +94,13 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waar:** Google Cloud-project `higrip-analytics` (Merchant API aanzetten) + Merchant Center → Instellingen → Mensen en toegang + `02_Dashboard/_data/instellingen.json`
 **Wat:** Merchant API aanzetten, de servicesleutel toevoegen als lezer in Merchant Center, en het Merchant Center-account-ID invullen in `instellingen.json`.
 **Gevonden op:** 2 november 2026 (Backlinks & Merchant Center)
+**Update 7 december 2026:** nog steeds niet gekoppeld (`merchant.account_id` nog `null`).
+
+### [ ] [backlinks] Opname aanvragen in gripsokken-vergelijkingslijstjes (nieuw 7 december 2026)
+**Waarom:** Websearch naar `"higrip.nl" -site:higrip.nl` en `"HÏ Grip" OR "HI Grip" gripsokken -site:higrip.nl` (laatste maand) leverde geen vermeldingen of backlinks op — zelfde uitkomst als de eerste run (2 nov). Eén van de gevonden pagina's, `thuisfitness.nl/gripsokken-voetbal/` ("Beste gripsokken voetbal van 2026 – Top 10"), noemt 10 andere gripsokken-merken (Prostec, THR, CALSOVO, FitSockr e.a.) maar HÏ Grip niet — een gemiste kans in een niche-vergelijkingslijst die al op gripsokken rankt.
+**Waar:** `thuisfitness.nl/gripsokken-voetbal/` (en vergelijkbare "beste gripsokken"-lijstjes)
+**Wat:** Contact leggen met dit soort contentsites om HÏ Grip toe te voegen aan hun vergelijkingslijst; dit is een voorstel, geen verzoek — uitvoeren doet een mens.
+**Gevonden op:** 7 december 2026 (Backlinks & Merchant Center)
 
 ### [ ] [conversietest] Productbeschrijvingen 1.0 en 2.0 missen padel/tennis/rugby en bevatten een storende `<code>`-tag (nieuw 19 okt 2026)
 **Waarom:** Geen van de drie productbeschrijvingen noemt alle kernsporten. De 1.0-beschrijving noemt "padel, voetbal, hockey, fitness en meer" (tennis en rugby ontbreken uit de opsomming); de 2.0-beschrijving (zwart én wit) noemt alleen "tennis, basketbal, fitness en pilates" — padel (de grootste beachhead) en rugby (sinds deze week een eigen sportpagina) ontbreken volledig. Daarnaast staat er, al sinds de nulmeting van 23 sep gesignaleerd maar nooit als apart punt vastgelegd, nog steeds een `<code>`-tag in de 2.0-beschrijving rond "Voetbalsokken met grip, ook perfect voor tennis, basketbal, fitness en pilates" — dat tag rendert doorgaans in een monospace-fallbackfont, in strijd met de harde merkregel "alleen Poppins" (CLAUDE.md §4).
@@ -268,6 +282,7 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Waar:** `/pages/early-access`, `/pages/early-access-bedankt` — Shopify admin
 **Wat:** Bevestigen of dit tijdelijke campagnepagina's zijn (dan `noindex,nofollow`, zoals de bekende `-a`/`-b`-testpagina's) of dat ze een meta description moeten krijgen voor de duur van de campagne.
 **Gevonden op:** 23 november 2026 (regressiecheck)
+**Update 7 december 2026 (regressiecheck):** `/pages/early-access-bedankt` staat niet meer in de sitemap en geeft nu een directe 404 (campagne lijkt afgerond). `/pages/early-access` bestaat nog (200) en mist nog steeds de meta description en robots-meta.
 
 ### [ ] Besluit: homepage-herontwerp (hero-kop, hoofd-CTA-doel, 360°-sectie, kleur bewijssectie) (nieuw 30 nov 2026, gemigreerd uit een verdwenen weekoverzicht-actie)
 **Waarom:** 24 losse besluitpunten over het homepage-herontwerp stonden alleen in de notities `2026-10-13-homepage-redesign` en `2026-10-14-homepage-herontwerp-vanaf-leeg-canvas-richting-b-doorgaan`. Beide notities zijn op 29 november 2026 door de bewaartermijn-opruiming verwijderd zónder dat deze beslissing eerder naar deze backlog was gemigreerd — de 23-11-weekoverzicht-routine meldde ten onrechte dat dit al als los backlogpunt stond. De 24 losse besluitpunten zelf zijn daardoor niet meer te raadplegen; alleen deze samenvatting (uit [[2026-11-09-weekoverzicht]], die zelf over enkele dagen ook verdwijnt) is behouden.

@@ -1183,7 +1183,7 @@ window.HI_RESEARCH = {
    "dubbel": 26,
    "gedaan": 42,
    "handmatig": 453,
-   "ongecontroleerd": 16,
+   "ongecontroleerd": 19,
    "open": 88
   },
   "vandaag_gedaan": [],
@@ -2326,7 +2326,7 @@ window.HI_RESEARCH = {
    "toegepast": 0
   }
  },
- "gebouwd": "2026-12-07T14:28:46+00:00",
+ "gebouwd": "2026-12-07T14:29:56+00:00",
  "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 46 notities\n- B2B-en-leveranciers: 3 notities\n- Dashboard-en-vault: 5 notities\n- Growth-radar: 21 notities\n- Onderzoek: 26 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 6 notities\n- Routines: 16 notities\n- SEO: 19 notities\n- Social-en-video: 1 notities\n- Website-CRO: 10 notities\n- Website-techniek: 6 notities\n- Weekoverzichten: 5 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
   {
@@ -2711,6 +2711,88 @@ window.HI_RESEARCH = {
      "beheer": null,
      "besluit": false,
      "controle": null,
+     "id": "2026-12-07-bing-webmaster-meting#cb681d01",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Productpagina /products/performance-gripsokken laten citeren door Copilot: duidelijke antwoordzinnen (wat zijn gripsokken, meetbare grip, maten) bovenaan de pagina, want nu krijgt de homepage 349 van de 404 citaties en de productpagina maar 13",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-07-bing-webmaster-meting#c7558239",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Na de URL-wissel de nieuwe en de doorverwezen product-URL's handmatig indienen via URL Submission in Bing Webmaster, omdat IndexNow via Shopify alleen nieuwe of gewijzigde producten meldt",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-07-bing-webmaster-meting#00fd4543",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "Bing AI Performance (citaties en citatieaandeel op \"gripsokken\") maandelijks meenemen in de GEO-meting naast GA4",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# Bing Webmaster: tweede meting na de nulmeting van september\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\n\nDit is de tweede meting na de nulmeting van 28-9-2026 in [Bing Webmaster Tools — GEO-aanvulling](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/SEO/Technisch/Bing%20Webmaster%20Tools%20%E2%80%94%20GEO-aanvulling.md). De periode is 7-9 t/m 5-12-2026 (de standaard \"3 M\" in Bing Webmaster). De gegevens zijn in Chrome uit het dashboard gelezen, omdat de API-key niet op deze Mac staat.\n\nWat nieuw is: Bing heeft een rapport **AI Performance** (bèta). Het laat zien hoe vaak Copilot en partners higrip.nl als bron noemen. Dat is precies de GEO-meting die in september nog ontbrak.\n\n## Kerncijfers\n\n- **404** · Citaties in Copilot en partners (7-9 t/m 5-12)\n- **18,54%** · Citatieaandeel op de zoekvraag \"gripsokken\" (241 citaties)\n- **9,5** · Bing-vertoningen per dag · was 2,3 (nulmeting)\n- **3** · Verwijzende domeinen volgens Bing · was 0\n\n## Acties\n\n- [ ] P2 · Productpagina /products/performance-gripsokken laten citeren door Copilot: duidelijke antwoordzinnen (wat zijn gripsokken, meetbare grip, maten) bovenaan de pagina, want nu krijgt de homepage 349 van de 404 citaties en de productpagina maar 13\n- [ ] P2 · Na de URL-wissel de nieuwe en de doorverwezen product-URL's handmatig indienen via URL Submission in Bing Webmaster, omdat IndexNow via Shopify alleen nieuwe of gewijzigde producten meldt\n- [ ] P3 · Bing AI Performance (citaties en citatieaandeel op \"gripsokken\") maandelijks meenemen in de GEO-meting naast GA4\n\n## Bevindingen\n\n### 1. Copilot citeert HÏ Grip al flink, op de zoekvraag \"gripsokken\"\n- 404 citaties in drie maanden, gemiddeld 1 geciteerde pagina per dag met citaties. De eerste citaties verschenen in de tweede week van september. Vanaf begin oktober zijn er bijna elke week citaties.\n- Twee zoekvragen waarvoor Copilot higrip.nl gebruikt (Grounding Queries):\n  - **gripsokken**: 241 citaties, 18,54% citatieaandeel (Bing labelt de intent als informatief).\n  - **high grip**: 11 citaties, 47,83% citatieaandeel.\n- Bing meldt zelf dat het een steekproef is en dat de cijfers nog kunnen veranderen.\n\n### 2. Bijna alle citaties gaan naar de homepage\n| Pagina | Citaties |\n|---|---|\n| / (homepage) | 349 |\n| /products/performance-gripsokken | 13 |\n| /blogs/hi-grip/wat-zijn-gripsokken | 12 |\n| /blogs/hi-grip/welke-maat-gripsokken (zonder www) | 10 |\n| /blogs/hi-grip/hoe-zorg-ik-voor-mijn-gripsokken | 5 |\n| /en/blogs/hi-grip/de-wetenschap-achter-gripsokken | 4 |\n| /blogs/trends/waarom-gripsokken-verplicht-zijn-bij-pilates | 4 |\n| overige 5 pagina's | 1 à 2 |\n\nDe productpagina en de uitlegblogs worden weinig geciteerd. Een citatie naar de productpagina brengt een lezer direct bij de koopknop; een citatie naar de homepage kost een extra klik.\n\n### 3. Het Bing-zoekverkeer groeit\n- 859 vertoningen en 42 klikken (CTR 4,89%) in 90 dagen, tegen 502 vertoningen en 19 klikken in ruim zeven maanden bij de nulmeting. Per dag zijn dat ongeveer vier keer zoveel vertoningen. Let op: de periodes overlappen van 7-9 t/m 25-9.\n- 142 unieke zoektermen (was 104).\n- Top: higrip 142 vertoningen / 19 klikken (positie 5,1), **grip sokken 119 / 2 (positie 4,0, was 40 vertoningen)**, high grip 32 / 5, higrip socks 7.\n- \"grip sokken\" staat op positie 4 maar krijgt maar 1,7% CTR. De zoekterm groeit, de klikken blijven achter.\n- Merkvarianten met tikfouten blijven vaak voorkomen (hi grib, himgrip, higripp, high gripz, hicrip).\n- Opvallende zoekterm: \"hï grip sokken 1,17 0,60 95% grip wetenschappelijk\" (6 vertoningen). Iemand zoekt op de wrijvingscijfers. De claims worden dus opgezocht.\n- Pagina's: homepage 347 vertoningen / 36 klikken; productpagina 23 / 2; over-ons 14; wat-zijn-gripsokken 9. Er zijn ook /en/-pagina's met vertoningen.\n\n### 4. Backlinks: van 0 naar 3 verwijzende domeinen\ncbinsights.com, findglocal.com en klantenervaringen.com, met elk 1 link. Het zijn bedrijvengidsen en reviewverzamelaars met weinig autoriteit. De backlinkactie zelf staat al in de backlog (vergelijkingslijstjes, zie [2026-12-07-backlinks-merchant](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-07-backlinks-merchant.md)).\n\n### 5. IndexNow staat al aan via Shopify, maar alleen voor producten\nDe kennisnotitie zei \"IndexNow nog niet ingesteld\". Dat klopt niet: Shopify meldt nieuwe en gewijzigde productpagina's automatisch via IndexNow (19 URL's sinds september, laatste op 23-11: gratis-actiepaar-performance-gripsokken-2-0-zwart). Blogs en pagina's staan er niet tussen. Bij de gemelde URL's zitten ook dubbele productversies (performance-grip-socks-2-0-wit-1, hi-grip-gripsokken-1). Dat sluit aan op de URL-wissel in [2026-11-30-seo-url-wissel-1-0-naar-2-0](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/SEO/2026-11-30-seo-url-wissel-1-0-naar-2-0.md). Een eigen IndexNow-key is dus niet meer nodig voor producten. Voor blogs blijft handmatig indienen via URL Submission een optie.\n\n## Wat niet lukte\n\nDe Bing-API-key staat niet op deze Mac (geen _prive/API-keys.md en geen ~/.config/claude-seo). De meting is daarom met de hand gedaan in het Bing Webmaster-dashboard via Chrome. Crawlfouten, Site Scan en Recommendations zijn niet bekeken.\n\n## Bronnen\n\n- Bing Webmaster Tools, Search Performance, AI Performance, Backlinks en IndexNow voor https://www.higrip.nl/, gelezen op 7-12-2026\n- Nulmeting: [Bing Webmaster Tools — GEO-aanvulling](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/SEO/Technisch/Bing%20Webmaster%20Tools%20%E2%80%94%20GEO-aanvulling.md)\n\n## Aantekeningen",
+   "bron": "los",
+   "bronbestand": "https://www.bing.com/webmasters/aiperformance?siteUrl=https://www.higrip.nl/",
+   "bronbestand_url": "https://www.bing.com/webmasters/aiperformance?siteUrl=https://www.higrip.nl/",
+   "categorie": "SEO",
+   "datum": "2026-12-07",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-11-30-seo-geo-sitemap-audit",
+    "2026-11-30-seo-url-wissel-1-0-naar-2-0",
+    "2026-12-07-backlinks-merchant"
+   ],
+   "id": "2026-12-07-bing-webmaster-meting",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "Citaties in Copilot en partners (7-9 t/m 5-12)",
+     "verschil": "",
+     "waarde": "404"
+    },
+    {
+     "label": "Citatieaandeel op de zoekvraag \"gripsokken\" (241 citaties)",
+     "verschil": "",
+     "waarde": "18,54%"
+    },
+    {
+     "label": "Bing-vertoningen per dag",
+     "verschil": "was 2,3 (nulmeting)",
+     "waarde": "9,5"
+    },
+    {
+     "label": "Verwijzende domeinen volgens Bing",
+     "verschil": "was 0",
+     "waarde": "3"
+    }
+   ],
+   "kerntitel": "Copilot citeert higrip.nl 404 keer in drie maanden, bijna altijd de homepage",
+   "prioriteit": "P2",
+   "routine": "",
+   "samenvatting": "Copilot citeerde higrip.nl in drie maanden 404 keer. Op de zoekvraag gripsokken heeft HÏ Grip 18,5% van alle citaties, maar 349 van de 404 citaties gaan naar de homepage en maar 13 naar de productpagina. Het Bing-zoekverkeer ligt per dag ongeveer vier keer hoger dan in de nulmeting, Bing ziet nu 3 verwijzende domeinen en IndexNow blijkt al via Shopify te lopen, maar alleen voor productpagina's.",
+   "status": "nieuw",
+   "titel": "Bing Webmaster: tweede meting na de nulmeting van september",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-07-bing-webmaster-meting.md",
+   "vervangt": [],
+   "wat_niet_lukte": "De Bing-API-key staat niet op deze Mac (geen _prive/API-keys.md en geen ~/.config/claude-seo). De meting is daarom met de hand gedaan in het Bing Webmaster-dashboard via Chrome. Crawlfouten, Site Scan en Recommendations zijn niet bekeken."
+  },
+  {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
      "id": "2026-12-07-backlinks-merchant#91c624c5",
      "prioriteit": "P2",
      "prioriteit_effectief": "P2",
@@ -2738,7 +2820,8 @@ window.HI_RESEARCH = {
    "deadline": "",
    "gerelateerd": [
     "2026-11-02-backlinks-merchant",
-    "2026-12-07-seo-conversietest-run-11"
+    "2026-12-07-seo-conversietest-run-11",
+    "2026-12-07-bing-webmaster-meting"
    ],
    "id": "2026-12-07-backlinks-merchant",
    "kansen": [],
@@ -7572,7 +7655,8 @@ window.HI_RESEARCH = {
     "2026-11-16-seo-gsc-nulmeting-gripsokken",
     "2026-11-30-seo-geo-sitemap-audit",
     "2026-12-01-seo-blauwdruk-productpaginas",
-    "2026-12-03-seo-striking-distance"
+    "2026-12-03-seo-striking-distance",
+    "2026-12-07-bing-webmaster-meting"
    ],
    "id": "2026-11-30-seo-url-wissel-1-0-naar-2-0",
    "kansen": [],
@@ -7822,7 +7906,8 @@ window.HI_RESEARCH = {
     "2026-11-16-seo-plan-nummer-1-gripsokken",
     "2026-11-30-regressiecheck",
     "2026-11-30-growth-radar-seo-technisch",
-    "2026-11-30-seo-url-wissel-1-0-naar-2-0"
+    "2026-11-30-seo-url-wissel-1-0-naar-2-0",
+    "2026-12-07-bing-webmaster-meting"
    ],
    "id": "2026-11-30-seo-geo-sitemap-audit",
    "kansen": [
@@ -21372,8 +21457,8 @@ window.HI_RESEARCH = {
  "stats": {
   "open_per_prioriteit": {
    "P1": 216,
-   "P2": 260,
-   "P3": 87
+   "P2": 262,
+   "P3": 88
   },
   "per_categorie": {
    "B2B": 2,
@@ -21381,7 +21466,7 @@ window.HI_RESEARCH = {
    "Compliance": 2,
    "Merk": 1,
    "Product": 2,
-   "SEO": 23,
+   "SEO": 24,
    "Social": 64,
    "Techniek": 25
   },
@@ -21442,12 +21527,12 @@ window.HI_RESEARCH = {
     "week": "2026-W49"
    },
    {
-    "aantal": 7,
+    "aantal": 8,
     "start": "2026-12-07",
     "week": "2026-W50"
    }
   ],
-  "totaal_notities": 149
+  "totaal_notities": 150
  },
  "vault_branch": "HÏ-Grip-Vault-obsidian"
 };

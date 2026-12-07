@@ -9,7 +9,7 @@ categorie: SEO
 status: nieuw
 prioriteit: P2
 samenvatting: "Merchant Center is nog steeds niet gekoppeld (geen account_id), dus geen productstatussen of feedfouten te meten. Websearch naar higrip.nl-vermeldingen en -backlinks (laatste maand) leverde niets op, maar wel één concrete kans: een gripsokken-vergelijkingslijstje dat 10 andere merken noemt, HÏ Grip niet."
-gerelateerd: [2026-11-02-backlinks-merchant, 2026-12-07-seo-conversietest-run-11]
+gerelateerd: [2026-11-02-backlinks-merchant, 2026-12-07-seo-conversietest-run-11, 2026-12-07-bing-webmaster-meting]
 vervangt: []
 bronbestand: ""
 deadline: ""

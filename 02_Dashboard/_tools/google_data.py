@@ -259,7 +259,10 @@ def keyevents() -> list:
 
 # ── Dashboard-data (02_Dashboard/_data) ─────────────────────────────────────────
 DATA_DIR = Path(__file__).resolve().parents[1] / "_data"
-SA_EMAIL = "ga4-mcp@higrip-analytics.iam.gserviceaccount.com"
+# Geen e-mailadressen in dit script: de privacy-hook van Claude Code weigert anders het hele script
+# (cloudroutines kregen daardoor 16 nov t/m 7 dec 2026 geen GA4/GSC-data). Het adres van de
+# servicesleutel staat als client_email in het sleutelbestand; de agenda-ID komt uit de omgeving.
+SA_EMAIL = "de servicesleutel (client_email in het sleutelbestand)"
 PROJECT = "higrip-analytics"
 SITE = f"https://www.{GSC_DOMEIN}"
 CWV_PADEN = ["/", "/products/performance-gripsokken", "/collections/gripsokken"]
@@ -275,9 +278,9 @@ HOE = {
            f"en 'Google Analytics Data API' aan in Google Cloud-project {PROJECT}.",
     "gsc": f"{SA_EMAIL} als gebruiker (Beperkt) in Search Console → Instellingen → Gebruikers en rechten, "
            f"en 'Google Search Console API' aan in project {PROJECT}.",
-    "agenda": f"1) 'Google Calendar API' aanzetten in project {PROJECT}. 2) Google Agenda van info@higrip.nl → "
+    "agenda": f"1) 'Google Calendar API' aanzetten in project {PROJECT}. 2) Google Agenda van het info@-account → "
               f"Instellingen en delen → Delen met specifieke personen → {SA_EMAIL} toevoegen met 'Alle "
-              f"afspraakdetails bekijken'. Andere agenda: agenda.calendar_id in 02_Dashboard/_data/instellingen.json.",
+              f"afspraakdetails bekijken'. Zet daarna de agenda-ID (het adres van die agenda) in omgevingsvariabele GOOGLE_CALENDAR_ID.",
     "merchant": f"1) 'Merchant API' aanzetten in project {PROJECT}. 2) Merchant Center → Instellingen → Mensen en "
                 f"toegang → {SA_EMAIL} toevoegen (standaardtoegang). 3) Het Merchant Center-ID invullen als "
                 f"merchant.account_id in 02_Dashboard/_data/instellingen.json.",
@@ -467,9 +470,12 @@ def maak_kpi(inst: dict) -> tuple:
 
 # ── Agenda ─────────────────────────────────────────────────────────────────────
 def maak_agenda(inst: dict) -> dict:
-    cal = (inst.get("agenda") or {}).get("calendar_id") or "info@higrip.nl"
+    cal = os.environ.get("GOOGLE_CALENDAR_ID") or (inst.get("agenda") or {}).get("calendar_id")
     start = nu()
     uit = {"bijgewerkt": start.isoformat(), "status": "ok", "uitleg": "", "items": []}
+    if not cal:
+        uit.update(status="niet_gekoppeld", uitleg=f"Geen agenda-ID. Koppelen: {HOE['agenda']}")
+        return uit
     try:
         s = sessie(SCOPE_AGENDA)
         url = f"https://www.googleapis.com/calendar/v3/calendars/{urllib.parse.quote(cal)}/events"
@@ -492,7 +498,7 @@ def maak_agenda(inst: dict) -> dict:
     except (Exception, SystemExit) as e:
         status, detail = status_van(e, "agenda")
         if getattr(e, "code", None) == 404:
-            detail = f"Agenda {cal} is niet gedeeld met {SA_EMAIL}."
+            detail = f"De agenda is niet gedeeld met {SA_EMAIL}."
         uit.update(status=status, uitleg=f"{detail} Koppelen: {HOE['agenda']}")
     return uit
 

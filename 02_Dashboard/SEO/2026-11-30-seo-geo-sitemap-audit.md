@@ -6,8 +6,8 @@ datum: 2026-11-30
 bron: los
 routine: ""
 categorie: SEO
-status: nieuw
-prioriteit: P1
+status: bekeken
+prioriteit: P3
 samenvatting: "De technische basis van higrip.nl is sterk (alle 83 sitemap-URL's geven 200, robots.txt en structured data in orde), maar HÏ Grip komt niet voor in AI-antwoorden op 'beste gripsokken', de mobiele laadtijd is 4-6 s en het .com-domein heeft nog geen Duitse of Franse versie. Acht fixes staan klaar in testthema 205822394695 (niet live)."
 gerelateerd: [2026-11-16-seo-plan-nummer-1-gripsokken, 2026-11-30-regressiecheck, 2026-11-30-growth-radar-seo-technisch, 2026-11-30-seo-url-wissel-1-0-naar-2-0]
 vervangt: []
@@ -31,14 +31,17 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 
 ## Acties
 
-- [ ] P1 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de gewijzigde bestanden live overnemen (let op: `templates/index.json` niet kopiëren maar de alt-tekst van de teamorder-foto in de editor van live zetten, anders gaan live aanpassingen aan de homepage verloren); het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
+> Besluit Lars 7-12-2026: nu nog geen prioriteit, in de toekomst wel belangrijk (o.a. voor higripsportswear.com). Alle open acties op P3.
+
+
+- [ ] P3 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de gewijzigde bestanden live overnemen (let op: `templates/index.json` niet kopiëren maar de alt-tekst van de teamorder-foto in de editor van live zetten, anders gaan live aanpassingen aan de homepage verloren); het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
 - [x] P1 · Na het einde van Black Friday de homepage-H1 terugzetten naar een zoekwoordkop ("Performance gripsokken voor voetbal, tennis, padel en rugby"); actiekoppen voortaan als H2
-- [ ] P2 · Productfoto's van de 2.0-productpagina uit de thema-assets naar Shopify Bestanden zetten en laden met image_url en srcset (PageSpeed: 429 KB besparing, LCP 6,4 s)
-- [ ] P2 · Actie-hero's een vaste minimale hoogte geven zodat de homepage niet verspringt (CLS 0,449 door `.pdh__copy`)
-- [ ] P2 · Engelse vertaling invullen voor `/en/blogs/hi-grip/welke-maat-gripsokken`, `/en/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen` en `/en/pages/early-access-bedankt` (nu Nederlandse titel)
-- [ ] P2 · Besluit: welke talen krijgt higripsportswear.com vóór de overstap (voorstel: Engels compleet, dan Duits en Frans); nu staat hreflang `nl-DE`, `nl-FR` enz. op Nederlandse tekst
+- [ ] P3 · Productfoto's van de 2.0-productpagina uit de thema-assets naar Shopify Bestanden zetten en laden met image_url en srcset (PageSpeed: 429 KB besparing, LCP 6,4 s)
+- [ ] P3 · Actie-hero's een vaste minimale hoogte geven zodat de homepage niet verspringt (CLS 0,449 door `.pdh__copy`)
+- [ ] P3 · Engelse vertaling invullen voor `/en/blogs/hi-grip/welke-maat-gripsokken`, `/en/blogs/hi-grip/waarom-glijdt-je-voet-in-je-schoen` en `/en/pages/early-access-bedankt` (nu Nederlandse titel)
+- [ ] P3 · Besluit: welke talen krijgt higripsportswear.com vóór de overstap (voorstel: Engels compleet, dan Duits en Frans); nu staat hreflang `nl-DE`, `nl-FR` enz. op Nederlandse tekst
 - [x] P2 · Polen en Roemenië gelijktrekken: wel in de .com-markt, niet in de verzendlanden van 6 november
-- [ ] P2 · Voorstel voor opname in vergelijkingslijsten "beste gripsokken" (debeterewereld.nl e.d.) laten schrijven door de Partnership Agent; versturen doet een mens
+- [ ] P3 · Voorstel voor opname in vergelijkingslijsten "beste gripsokken" (debeterewereld.nl e.d.) laten schrijven door de Partnership Agent; versturen doet een mens
 - [ ] P3 · Korte feitelijke merkpagina maken die AI-assistenten kunnen citeren (wie, product, maten, prijzen, bron 95% meer grip); `/llms.txt` is nu alleen Shopify's winkelagent-tekst
 
 ## Kansen

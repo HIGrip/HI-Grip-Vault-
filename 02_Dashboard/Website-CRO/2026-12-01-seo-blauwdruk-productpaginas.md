@@ -6,7 +6,7 @@ datum: 2026-12-01
 bron: los
 routine: ""
 categorie: SEO
-status: nieuw
+status: in-uitvoering
 prioriteit: P1
 samenvatting: "Google (Mueller) adviseert een stabiele URL voor het huidige model en een eigen versie-URL voor het vorige; Google's variantrichtlijn vraagt één pagina per product met een voorselecterende URL per kleur. Voor HÏ Grip: 2.0 als één product op /products/performance-gripsokken, 1.0 met eigen canonical op -1-0, een modelkiezer op beide pagina's en per pagina één hoofdzoekwoord. Concept, niets live."
 gerelateerd: [2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-11-16-seo-plan-nummer-1-gripsokken, 2026-12-03-seo-striking-distance]
@@ -24,7 +24,7 @@ Vraag: hoe richten de beste partijen modelopvolging en kleurvarianten in, en hoe
 
 ## Acties
 
-- [ ] P1 · Besluit: blauwdruk vaststellen (2.0 één product op /products/performance-gripsokken, 1.0 op -1-0 met eigen canonical, modelkiezer)
+- [x] P1 · Besluit: blauwdruk vaststellen (2.0 één product op /products/performance-gripsokken, 1.0 op -1-0 met eigen canonical, modelkiezer) (besluit Lars 7-12-2026: doen). De nieuwe 2.0-productpagina staat al live op de twee aparte URL's -2-0-zwart en -2-0-wit; de blauwdruk gaat over het samenvoegen op de hoofd-URL
 - [ ] P1 · Werkthema: modelkiezer en kleurwissel met ?variant= in de URL bouwen in hi-pdp-buy (Website Agent, niet live)
 - [ ] P1 · Werkthema: hi-product-schema variesBy color+size en color/size per variant uit de opties halen
 - [ ] P2 · /pages/gripsokken-2-0 en /pages/gripsokken-2-1 uit de sitemap halen of doorsturen

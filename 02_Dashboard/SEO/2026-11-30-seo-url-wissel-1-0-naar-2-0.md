@@ -6,7 +6,7 @@ datum: 2026-11-30
 bron: los
 routine: ""
 categorie: SEO
-status: nieuw
+status: in-uitvoering
 prioriteit: P1
 samenvatting: "De zoekkracht van 1.0 (positie 6,4 op gripsokken) zit nog op de oude URL hi-grip-gripsokken-1; Google heeft /products/performance-gripsokken zelf nog niet geïndexeerd. Door 2.0 als één product met kleurvarianten die URL te geven en 1.0 tot de voorraad op is naar performance-gripsokken-1-0 te verhuizen, erft 2.0 die kracht met één verhuizing. Concept, niets live."
 gerelateerd: [2026-11-16-seo-plan-nummer-1-gripsokken, 2026-11-16-seo-gsc-nulmeting-gripsokken, 2026-11-30-seo-geo-sitemap-audit, 2026-12-01-seo-blauwdruk-productpaginas, 2026-12-03-seo-striking-distance]
@@ -33,8 +33,8 @@ Conclusie: ja. Geef 2.0 de versieloze URL `/products/performance-gripsokken`, ve
 
 ## Acties
 
-- [ ] P1 · Besluit: 2.0 als één product met optie Kleur op /products/performance-gripsokken, 1.0 naar /products/performance-gripsokken-1-0 (stappenplan 06_Website_Agent/SEO)
-- [ ] P1 · Besluit: redirectdoel van hi-grip-gripsokken-1 en hi-grip-gripsokken wordt 2.0 (niet 1.0)
+- [x] P1 · Besluit: 2.0 als één product met optie Kleur op /products/performance-gripsokken, 1.0 naar /products/performance-gripsokken-1-0 (stappenplan 06_Website_Agent/SEO) (besluit Lars 7-12-2026: doen)
+- [x] P1 · Besluit: redirectdoel van hi-grip-gripsokken-1 en hi-grip-gripsokken wordt 2.0 (niet 1.0) (besluit Lars 7-12-2026: doen)
 - [x] P1 · Nagaan of bundel-app en Verdubbel-actie (gratis-actiepaar-performance-gripsokken) op handle of op product-ID werken
 - [ ] P1 · Live ads op /products/performance-gripsokken?ad= laten toetsen door de Ads Agent: mogen ze na de wissel op 2.0 landen
 - [ ] P2 · Search Console Links-export maken voor hi-grip-gripsokken-1, hi-grip-gripsokken en performance-gripsokken

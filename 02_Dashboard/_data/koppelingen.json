@@ -7,7 +7,7 @@
    "soort": "servicesleutel",
    "status": "ok",
    "detail": "1343 sessies in 12 weken",
-   "hoe_koppelen": "ga4-mcp@higrip-analytics.iam.gserviceaccount.com als Viewer op GA4-property 476032345 (Beheer → Toegangsbeheer voor property) en 'Google Analytics Data API' aan in Google Cloud-project higrip-analytics."
+   "hoe_koppelen": "de servicesleutel (client_email in het sleutelbestand) als Viewer op GA4-property 476032345 (Beheer → Toegangsbeheer voor property) en 'Google Analytics Data API' aan in Google Cloud-project higrip-analytics."
   },
   {
    "id": "gsc",
@@ -15,7 +15,7 @@
    "soort": "servicesleutel",
    "status": "ok",
    "detail": "https://www.higrip.nl/, data t/m 2026-11-10",
-   "hoe_koppelen": "ga4-mcp@higrip-analytics.iam.gserviceaccount.com als gebruiker (Beperkt) in Search Console → Instellingen → Gebruikers en rechten, en 'Google Search Console API' aan in project higrip-analytics."
+   "hoe_koppelen": "de servicesleutel (client_email in het sleutelbestand) als gebruiker (Beperkt) in Search Console → Instellingen → Gebruikers en rechten, en 'Google Search Console API' aan in project higrip-analytics."
   },
   {
    "id": "agenda",
@@ -23,7 +23,7 @@
    "soort": "servicesleutel",
    "status": "niet_gekoppeld",
    "detail": "Google Calendar API staat uit in Google Cloud-project higrip-analytics.",
-   "hoe_koppelen": "1) 'Google Calendar API' aanzetten in project higrip-analytics. 2) Google Agenda van info@higrip.nl → Instellingen en delen → Delen met specifieke personen → ga4-mcp@higrip-analytics.iam.gserviceaccount.com toevoegen met 'Alle afspraakdetails bekijken'. Andere agenda: agenda.calendar_id in 02_Dashboard/_data/instellingen.json."
+   "hoe_koppelen": "1) 'Google Calendar API' aanzetten in project higrip-analytics. 2) Google Agenda van het info@-account → Instellingen en delen → Delen met specifieke personen → de servicesleutel (client_email in het sleutelbestand) toevoegen met 'Alle afspraakdetails bekijken'. Zet daarna de agenda-ID (het adres van die agenda) in omgevingsvariabele GOOGLE_CALENDAR_ID."
   },
   {
    "id": "merchant",
@@ -31,7 +31,7 @@
    "soort": "servicesleutel",
    "status": "niet_gekoppeld",
    "detail": "Geen merchant.account_id in 02_Dashboard/_data/instellingen.json.",
-   "hoe_koppelen": "1) 'Merchant API' aanzetten in project higrip-analytics. 2) Merchant Center → Instellingen → Mensen en toegang → ga4-mcp@higrip-analytics.iam.gserviceaccount.com toevoegen (standaardtoegang). 3) Het Merchant Center-ID invullen als merchant.account_id in 02_Dashboard/_data/instellingen.json."
+   "hoe_koppelen": "1) 'Merchant API' aanzetten in project higrip-analytics. 2) Merchant Center → Instellingen → Mensen en toegang → de servicesleutel (client_email in het sleutelbestand) toevoegen (standaardtoegang). 3) Het Merchant Center-ID invullen als merchant.account_id in 02_Dashboard/_data/instellingen.json."
   },
   {
    "id": "pagespeed",

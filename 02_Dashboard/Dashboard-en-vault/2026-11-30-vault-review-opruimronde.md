@@ -6,7 +6,7 @@ datum: 2026-11-30
 bron: los
 routine: ""
 categorie: Techniek
-status: nieuw
+status: in-uitvoering
 prioriteit: P1
 samenvatting: "De vault telt 464 notities (561 .md inclusief .claude) en 7.837 bestanden (685 MB); de grootste winst zit in tool-output uit git halen, de vervallen Partnership Agent overal opruimen, contactgegevens van derden verwijderen en vijf te grote logs splitsen. Er is niets opgeruimd: opruimen gebeurt pas na akkoord van Lars, in kleine commits per soort."
 gerelateerd: [2026-11-30-vault-review-opruimronde-bijlage, 2026-12-02-automatiseringsplan-handwerk, 2026-12-03-dashboard-controle-gedaan-verlopen-dubbel]
@@ -28,7 +28,7 @@ Volledige ronde over 00 t/m 09, 03_Denzel, `.claude/agents`, `.claude/skills` en
 - **55** · Wezen volgens vault_nav.py
 
 ## Acties
-- [ ] P1 · Besluit: akkoord op het opruimvoorstel in deze notitie en de bijlage, of per soort aanpassen
+- [x] P1 · Besluit: akkoord op het opruimvoorstel in deze notitie en de bijlage, of per soort aanpassen (besluit Lars 7-12-2026: akkoord op het hele voorstel; uitvoeren volgens de aanbevelingen in de bijlage)
 - [ ] P1 · Besluit: wat gebeurt met 05_Partnership_Agent (kennismap zonder agent, B2B-submap onder Denzel of archief), inclusief de 3 Partnership-agentbestanden en skill in .claude en stap 2b in het Denzel-weekoverzicht
 - [ ] P1 · Besluit: output/, graphify-out/ en .playwright-mcp/ uit git en in .gitignore; welke Drive-map voor de eindproducten
 - [ ] P1 · Contactgegevens van derden (ook van minderjarige spelers) uit Agent Werk & Kwaliteit Overzicht en de twee notities Voorbeelden Gevonden Organisaties halen; alleen organisatienamen en totalen

@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P3
 samenvatting: "Google heeft een datalogbug bevestigd in het Search Console-rapport 'Prestaties in generatieve AI-functies' voor 9-11 november 2026, die impressies in die dagen kunstmatig liet dalen; wie dit rapport voor higrip.nl bekijkt, moet die periode niet als een echte terugval lezen. De novemberkernupdate (10-~24 nov, al bekend sinds 16 november) en de overige sporen leverden geen nieuwe, bronbare ontwikkeling met een concrete koppeling aan higrip.nl op."
-gerelateerd: [2026-11-16-growth-radar-seo-technisch, 2026-11-30-growth-radar-seo-technisch]
+gerelateerd: [2026-11-16-growth-radar-seo-technisch, 2026-11-30-growth-radar-seo-technisch, 2026-12-07-growth-radar-seo-technisch]
 vervangt: []
 bronbestand: ""
 deadline: ""

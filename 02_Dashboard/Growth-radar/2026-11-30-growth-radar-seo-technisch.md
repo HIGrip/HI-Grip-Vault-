@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P3
 samenvatting: "Google's novemberkernupdate is volgens het officiële Search Status Dashboard afgerond (10-24 november 2026, 13 dagen en 20 uur), maar op dezelfde dag (24 november) begon al een nieuwe decemberkernupdate die nog in rollout is. De twee openstaande positieval-punten (NL-homepage en de voetbalpagina) die wachtten op het einde van de novemberupdate voor een conclusie, moeten daarom nog even blijven wachten."
-gerelateerd: [2026-11-30-seo-geo-sitemap-audit, 2026-11-23-growth-radar-seo-technisch, 2026-11-16-growth-radar-seo-technisch]
+gerelateerd: [2026-11-30-seo-geo-sitemap-audit, 2026-11-23-growth-radar-seo-technisch, 2026-11-16-growth-radar-seo-technisch, 2026-12-07-growth-radar-seo-technisch]
 vervangt: []
 bronbestand: ""
 deadline: ""

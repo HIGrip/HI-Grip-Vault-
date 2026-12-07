@@ -10,43 +10,60 @@ status: ontwerpvoorstel, niet live
 Opdracht Timo (4-12): een nieuwe cookiebanner die meer bezoekers op Akkoord laat tikken, binnen de AVG maar tot het randje. Ontwerp: artifact https://claude.ai/artifact/VMeBiRrfJKMYc9Y5TXqsFz (nu en nieuw, telefoon en desktop, schakelaar Randje/Veilig). Achtergrond en meetcijfers: [[2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner]].
 
 ## Instellingen in Shopify (Instellingen, Privacy van klanten, Cookiebanner)
-- Titel: `We gebruiken cookies`
-- Hoofdtekst: `Zo maken we de site beter en zie je ads die passen bij wat je bekijkt. We plaatsen ze pas als jij akkoord geeft.`
+- Titel: `Cookies voor een betere ervaring`
+- Hoofdtekst: `Zo werkt de site beter voor jou en zie je ads die passen bij wat je bekijkt.`
 - Label link privacybeleid: `Privacybeleid` (URL blijft)
-- Knoppen: Accepteren `Akkoord`, Weigeren `Weigeren`, Voorkeuren beheren `Voorkeuren`
+- Knoppen: Accepteren `Accepteren`, Weigeren `Weigeren`, Voorkeuren beheren `Voorkeuren`
 - Kleuren (Aangepast): achtergrond `#0A0A0A`, tekst `#FFFFFF`, knop `#CCFF00`, tekst op knop `#0A0A0A`
 - Positie: maakt niet uit; de CSS zet de banner onderaan (telefoon) en linksonder (desktop).
 
 ## CSS (in het thema, eerst het werkthema)
-De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site): banner 206 px hoog op 390 x 844 en op 375 x 667 (nu 410 px), 214 px op desktop 1280 x 800; Weigeren en Akkoord elk 52 px hoog en even breed; Voorkeuren 44 px aanraakvlak.
+De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site): banner 221 px hoog op 390 x 844 en op 375 x 667 (nu 410 px), 245 px op 360 px breed (kop op twee regels), 194 px op desktop 1280 x 800. Accepteren 52 px hoog over de volle breedte (desktop 50 px, rechts); Voorkeuren en Weigeren elk 44 px aanraakvlak.
 
 ```css
-/* HÏ Grip cookiebanner (Shopify Customer Privacy), voorstel 04-12-2026 */
-#shopify-pc__banner.shopify-pc__banner__dialog{top:auto;bottom:12px;left:12px;right:12px;width:auto;min-width:0;max-width:none;transform:none;padding:20px;border-radius:20px;background:#0A0A0A;border:1px solid #1A1A1A;box-shadow:0 0 0 100vmax rgba(10,10,10,.6),0 18px 48px rgba(0,0,0,.45);font-family:Poppins,sans-serif}
-@media (min-width:750px){#shopify-pc__banner.shopify-pc__banner__dialog{left:32px;bottom:32px;right:auto;width:420px;padding:24px}}
-#shopify-pc__banner .shopify-pc__banner__wrapper{display:block;position:relative}
+/* HÏ Grip cookiebanner (Shopify Customer Privacy), voorstel 07-12-2026 */
+#shopify-pc__banner.shopify-pc__banner__dialog{top:auto;bottom:12px;left:12px;right:12px;width:auto;min-width:0;max-width:none;transform:none;padding:20px 20px 12px;border-radius:20px;background:#0A0A0A;border:1px solid #1A1A1A;box-shadow:0 0 0 100vmax rgba(10,10,10,.6),0 18px 48px rgba(0,0,0,.45);font-family:Poppins,sans-serif}
+#shopify-pc__banner .shopify-pc__banner__wrapper{display:block}
 #shopify-pc__banner .shopify-pc__banner__body{margin:0}
-#shopify-pc__banner h2{margin:0 0 6px;padding:0 86px 0 0;font-size:20px;line-height:1.25;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
-#shopify-pc__banner p{font-size:14px;line-height:1.5;letter-spacing:-.02em;color:#909194}
+#shopify-pc__banner h2{margin:0 0 6px;padding:0;font-size:18px;line-height:1.3;text-wrap:balance;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
+#shopify-pc__banner p{margin:0;font-size:14px;line-height:1.5;letter-spacing:-.02em;color:#909194}
 #shopify-pc__banner p a{color:#fff;text-underline-offset:3px}
-#shopify-pc__banner .shopify-pc__banner__btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-#shopify-pc__banner button{margin:0;height:52px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1;padding:0 12px}
-#shopify-pc__banner #shopify-pc__banner__btn-decline{order:1;background:transparent;border:1.5px solid #909194;color:#fff}
-#shopify-pc__banner #shopify-pc__banner__btn-accept{order:2;background:#CCFF00;border:0;color:#0A0A0A;display:flex;align-items:center;justify-content:center;gap:8px}
+#shopify-pc__banner .shopify-pc__banner__btns{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-top:16px}
+#shopify-pc__banner button{margin:0;min-width:0;width:auto;box-shadow:none;font-family:inherit;line-height:1;border-radius:999px;letter-spacing:-.01em}
+#shopify-pc__banner #shopify-pc__banner__btn-accept{order:0;grid-column:1/-1;height:52px;padding:0 16px;background:#CCFF00;border:0;color:#0A0A0A;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}
 #shopify-pc__banner #shopify-pc__banner__btn-accept::after{content:"";width:8px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 12'%3E%3Cpath d='M1.5 1.5 6 6l-4.5 4.5' stroke='%230A0A0A' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat}
-#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{position:absolute;top:-9px;right:-8px;height:44px;padding:0 8px;background:transparent;border:0;font-size:13px;font-weight:500;color:#909194;text-underline-offset:3px}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{order:1}
+#shopify-pc__banner #shopify-pc__banner__btn-decline{order:2}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs,#shopify-pc__banner #shopify-pc__banner__btn-decline{height:44px;padding:0 8px;background:transparent;border:0;color:#909194;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+@media (min-width:750px){
+#shopify-pc__banner.shopify-pc__banner__dialog{left:32px;bottom:32px;right:auto;width:440px;padding:24px}
+#shopify-pc__banner h2{font-size:20px}
+#shopify-pc__banner .shopify-pc__banner__btns{grid-template-columns:auto auto 1fr;align-items:center;gap:0 4px;margin-top:20px}
+#shopify-pc__banner #shopify-pc__banner__btn-accept{order:3;grid-column:auto;height:50px;margin-left:12px}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs,#shopify-pc__banner #shopify-pc__banner__btn-decline{padding:0 6px}
+}
 ```
 
 ## Randje-keuzes (bewust)
-- Akkoord gevuld in volt met chevron, Weigeren even groot maar omlijnd. Dit is de grens: de Autoriteit Persoonsgegevens en de Europese toezichthouders noemen een minder opvallende weigerknop als probleem. Weigeren blijft in de eerste laag, even groot, leesbaar en één tik.
+- Versie 7-12: Accepteren is de enige knop (volt, volle breedte op de telefoon, rechts op desktop); Voorkeuren en Weigeren zijn tekstlinks in Titanium (6,3:1). Dit gaat verder dan de versie van 4-12 (Weigeren als even grote omlijnde knop). Weigeren blijft in de eerste laag, leesbaar en één tik, maar is duidelijk minder opvallend: precies wat de Autoriteit Persoonsgegevens als probleem noemt. Dit is het randje.
 - Donkere laag over de pagina zolang er geen keuze is; de pagina blijft klikbaar. Meer bezoekers maken een keuze, en wie niets kiest wordt ook niet gemeten.
 - Partners (Shopify, Meta, Google) niet meer in de eerste laag; wel in het voorkeurenscherm en het privacybeleid.
-- Schakelaar Veilig in het artifact: beide knoppen volt, zonder donkere laag.
+- Schakelaar Veilig in het artifact: Weigeren en Accepteren als even grote knoppen naast elkaar, Voorkeuren als tekstlink, zonder donkere laag.
 
 ## Kop en stijl (4-12, na feedback Timo)
 De eerste kop ("Voor de aftrap.") was te geforceerd. Nu een gewone vraag die de knoppen beantwoorden, in Poppins Bold zonder hoofdletters of cursief; het label COOKIES en de volt streepjes zijn weg, Zelf kiezen staat rechts naast de kop.
 
 Update 7-12: ook "Mogen we cookies gebruiken?" vond Timo te apart. Nu de standaardkop `We gebruiken cookies` (20 px, past op één regel tot 375 px breed) en het standaardlabel `Voorkeuren` in plaats van Zelf kiezen.
+
+## Referenties (7-12): StockX, Cloudpillo, Hang Eleven
+Timo deelde de banners van deze drie webshops (telefoon en laptop). Wat ze gemeen hebben en wat we overnemen:
+- **Kop met voordeel voor de bezoeker.** StockX: "Gegevens verbeteren je ervaring". Cloudpillo: de site "is het beste met cookies". Hang Eleven: "to ensure you get the best experience". Overgenomen: `Cookies voor een betere ervaring`.
+- **Eén knop die eruit springt.** Accepteren is overal gevuld of de enige echte knop (wit op zwart, oranje, zwart kader); het alternatief is omlijnd, lichtgrijs of alleen tekst. Overgenomen: volt knop, rest tekstlinks.
+- **Geen Weigeren in de eerste laag.** Alle drie tonen alleen Accepteren en een tweede keuze met een positieve naam (Personaliseer je ervaring, Meer informatie, Preferences). Dit is de sterkste hefboom, maar in Nederland niet toegestaan: de AP eist dat weigeren in de eerste laag net zo makkelijk is. Niet overgenomen; Weigeren blijft als tekstlink.
+- **Groot doel voor de duim.** Op de telefoon is Accepteren bij Cloudpillo en Hang Eleven een knop over de volle breedte. Overgenomen.
+- **Kort.** Hang Eleven gebruikt één zin. Overgenomen: één zin plus Privacybeleid; de zin "We plaatsen ze pas als jij akkoord geeft" is eruit, omdat die vooral aan weigeren doet denken.
+- **Eigen merk.** Elke banner ziet eruit als de winkel zelf (Cloudpillo serif en oranje, Hang Eleven strak zwart-wit, StockX donker). Bij ons: zwart, volt, Poppins.
+- Niet overgenomen: de grap van Cloudpillo ("Koekje erbij?"). Timo vond eerdere speelse koppen te apart.
 
 ## QA-toets (4-12, website-qa-agent)
 Uitkomst: escaleren, met twee besluiten voor Team HÏ Grip. Verwerkt in deze versie en in het artifact:
@@ -56,9 +73,9 @@ Uitkomst: escaleren, met twee besluiten voor Team HÏ Grip. Verwerkt in deze ver
 
 Open voor Team HÏ Grip:
 1. Mag een CTA gevuld zijn met volt? Zo ja, pas de regel aan in [[Design Elementen]] en CLAUDE.md §4. Zo nee, dan wordt Akkoord zwart op wit en daalt het verschil met Weigeren.
-2. Is het ongelijke gewicht (Akkoord gevuld, Weigeren omlijnd) en de eerste laag zonder partnernamen acceptabel? Dit is een juridische afweging; zet Veilig in het artifact als je geen risico wilt.
+2. Is het ongelijke gewicht (Accepteren als knop, Weigeren als tekstlink, versie 7-12) en de eerste laag zonder partnernamen acceptabel? Dit is een juridische afweging; zet Veilig in het artifact als je geen risico wilt.
 
-Niet getoetst: het voorkeurenscherm (Zelf kiezen), toetsenbord en schermlezer, andere taalversies, een echte telefoon met de Instagram-browser.
+Niet getoetst: het voorkeurenscherm (Voorkeuren), toetsenbord en schermlezer, andere taalversies, een echte telefoon met de Instagram-browser.
 
 ## Live zetten (nog niet gedaan)
 1. Akkoord van Team HÏ Grip op het ontwerp.

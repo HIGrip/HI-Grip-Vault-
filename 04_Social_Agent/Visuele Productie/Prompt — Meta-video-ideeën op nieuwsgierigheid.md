@@ -8,7 +8,7 @@ doel: video-ideeën voor Meta Ads die blijven hangen door nieuwsgierigheid
 
 # Prompt — Meta-video-ideeën op nieuwsgierigheid
 
-**Gebruik.** Plak het blok hieronder in Claude (Claude Code in deze vault, of `/content-agent`). Vul alleen de drie velden onder "Deze ronde" in. Feiten en merkregels haalt de prompt zelf uit de vault, dus zet hier nooit prijzen of claims in.
+**Gebruik.** Plak het blok hieronder in Claude Code (in deze vault, of `/content-agent`) of in Hermes. Vul alleen de drie velden onder "Deze ronde" in. Feiten en merkregels haalt de prompt zelf uit de vault, dus zet hier nooit prijzen of claims in.
 
 ```text
 <rol>
@@ -16,12 +16,13 @@ Je bent creative strategist voor Meta Ads bij HÏ Grip (altijd met trema op de �
 </rol>
 
 <lees_eerst>
-Lees vóór je iets verzint deze vaultbestanden en gebruik ze als enige bron:
+De vault staat in C:\Users\lars\Documents\ObsidianVault (in Claude Code is dat de werkmap). Lees vóór je iets verzint deze bestanden en gebruik ze als enige bron:
 1. 00_Brand_Core/Feiten & Actuele Staat.md (claims, sportersaantal, kernsporten, lopend aanbod). Gebruik alleen claims die hier staan, met de formuleringsregel voor grip-claims.
 2. 00_Brand_Core/Brand Voice & Tone of Voice.md (stem, slogans, productnamen).
 3. 04_Social_Agent/Visuele Productie/Ads Bouwboek — bewezen elementen.md (wat bij ons werkt en waarom).
 4. Zoek in 04_Social_Agent/Visuele Productie/ naar bestaande video-ideeën en ads van de laatste 6 weken, zodat je geen idee herhaalt.
 Staat iets niet in de vault? Zet [CHECK] in plaats van te gokken.
+Kun je de vault niet openen? Zeg dat in je eerste regel en ga door zonder claims, cijfers, prijzen of aanbod: zet op die plekken [CHECK]. Verzin ze nooit.
 </lees_eerst>
 
 <het_belangrijkste>
@@ -99,6 +100,6 @@ Noem onder de lijst kort welke ideeën je hebt vervangen en waarom (max 3 regels
 </eigen_controle>
 ```
 
-🎯 Target: Claude (Claude Code in de vault of `/content-agent`). 💡 De prompt maakt blijven kijken het hoofddoel, bouwt elk idee rond één open lus met een late, eerlijke ontknoping en haalt feiten en merkregels uit de vault in plaats van ze in de prompt te zetten.
+🎯 Target: Claude Code (in de vault of `/content-agent`) en Hermes. 💡 De prompt maakt blijven kijken het hoofddoel, bouwt elk idee rond één open lus met een late, eerlijke ontknoping en haalt feiten en merkregels uit de vault in plaats van ze in de prompt te zetten.
 
 > Map: [[04 Social Agent — Index]]

@@ -15,6 +15,8 @@ deadline: ""
 ---
 # Beachhead rugby — markt, regels, concurrentie en de 10 kernvragen
 
+> **Prijspeil sep-2026.** De bedragen in dit onderzoek (adviesprijs € 17,99) zijn van september 2026. Actuele prijzen: [[Feiten & Actuele Staat]] (webshop € 17,95, adviesprijs retail € 19,95).
+
 ## In het kort
 
 Sinds 16 september is rugby één van de drie beachhead-sporten, maar in [[Beachhead Strategie]] stonden alle tien rugby-antwoorden nog op *nog invullen*. Dit onderzoek vult ze met publieke bronnen (Rugby Nederland-jaarverslag 2025-2026, World Rugby Law 4 en Regulation 12, het VWW 2026-2027, de Nederlandse rugbywinkels) en de productwaarheid uit [[Performance Grip Socks 2.0]]. De ingevulde tabel staat in §7 en is overgenomen in Beachhead Strategie.md.

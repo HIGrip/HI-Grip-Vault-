@@ -27,7 +27,7 @@ Zie ook: [[Brand Identity Overview]] · [[Brand Voice & Tone of Voice]] · [[Log
 | Productnaam | Performance Grip Socks 2.0 | One-pagers B2B, productpagina's |
 | Kleuren | Zwart, Wit (2 kleuren) | One-pagers 2.0, [[Strategische Keuzes]] |
 | Maatvoering | 35–38 · 39–42 · **43–47** | EAN-lijst + Shopify-productpagina's. **Bevestigd door Lars 15 sep 2026.** ⚠️ De one-pagers 2.0 zeggen 43–46 — dat is fout, corrigeren. ([[Strategische Keuzes]] is al gecorrigeerd.) |
-| Klantenaantal | **3000+ sporters** | **Bevestigd door Lars 15 sep 2026.** ⚠️ Site zegt on-page 2.000+, meta descriptions 1.500+ — beide bijwerken. |
+| Klantenaantal | **3500+ sporters** | Besluit Lars 11-10-2026 (was 3000+, 15 sep 2026). Actuele waarde en uitzonderingen: [[Feiten & Actuele Staat]]. |
 | Adviesprijs retail | **€ 19,95** incl. btw (€ 16,49 excl.) | Besluit 29-10-2026, vervangt € 17,95 van 2-10-2026. Webshop blijft € 17,95. ⚠️ De one-pagers 2.0 noemen € 17,99 — corrigeren. |
 | Coolmax-aandeel | 30% | One-pagers 2.0 |
 | Compressie | 15–20 mmHg | Productbeschrijving, [[Stand van Zaken — Werkdossier 2026-09-04]] |
@@ -96,20 +96,9 @@ Artikelcodes: **PGSW201 / PGSW202 / PGSW203** (wit 35–38 / 39–42 / 43–47) 
 Van elk B2B-drukwerk bestaat een variant **met** en **zonder** prijzen — dat patroon staat al
 in de 1.0-brochures. Besluit Lars 15 sep 2026: de 2.0-retailbrochure gaat **mét** prijzen.
 
-### Verzending & retour (webshop, consument) — vastgesteld door Lars 25 sep 2026
+### Verzending & retour (webshop, consument)
 
-| Onderwerp | Waarde |
-|---|---|
-| Verzendkosten | **€ 4,50** |
-| Gratis verzending | vanaf **€ 35** |
-| Verzendtijd | **binnen 1 werkdag verzonden** |
-| Retourtermijn | **30 dagen** |
-
-Dit vervangt alle afwijkende waarden op de site (€ 4,25 · drempel € 30 · "vóór 16:00 dezelfde dag" · "vóór 22:00 vandaag" · 14 dagen), zie [[2026-09-23-seo-conversietest-run-1]].
-Gelijktrekken op: productpagina + FAQ-blok, homepage- en productmeta's, algemene voorwaarden, verzend- en retourbeleid, en daarna pas `shippingDetails` / `hasMerchantReturnPolicy` in het Product-schema.
-
-> [!warning] Retourbeleid — niet alleen de termijn aanpassen
-> Het huidige retourbeleid zegt ook "alleen ongeopend" en "25% herbevoorradingskosten". Die voorwaarden botsen met het herroepingsrecht (zie [[Compliance To-Do Lijst]] §4.2) — schrappen of juridisch laten toetsen bij het omzetten naar 30 dagen.
+Verzendkosten, gratis-verzenddrempel, verzendtijd, retourtermijn en de open punten in het retourbeleid staan alleen in [[Feiten & Actuele Staat]] (sectie Verzending en retour). Neem ze daar over, niet hier.
 
 ---
 
@@ -190,7 +179,7 @@ wisselen maar twee dingen: de accentkleur en drie tekstblokken.
 |---|---|---|
 | Maat **43–46** | Beide 2.0-one-pagers ([[Strategische Keuzes]] al gecorrigeerd) | **43–47** |
 | Adviesprijs **€ 17,99** | Statbalk van alle 2.0-one-pagers | **€ 19,95** (besluit 29-10-2026) |
-| Klantenaantal 2.000+ / 1.500+ | Site on-page / meta descriptions | **3000+** |
+| Klantenaantal 2.000+ / 1.500+ / 3000+ | Site on-page / meta descriptions | **3500+** (zie [[Feiten & Actuele Staat]]) |
 | "Extra **beschermag** op hiel" | Beide 2.0-one-pagers, kaart "Geen blaren" | "bescherming" |
 | "**ADMEND** VERMOGEN" | Infographic 2.0 | "ADEMEND" |
 | Coolmax-tekst gedupliceerd bij *Special cushioning* | Infographic 2.0 | Werkomschrijving in §2 |
@@ -257,7 +246,7 @@ De site noemt daarnaast **Hogeschool Rotterdam** in "vertrouwd door".
 | | Vraag | Status |
 |---|---|---|
 | V1 | 6 of 7 features? | ✅ **7** (Lars, 15 sep). Omschrijving *special cushioning* nog te bevestigen — zie §2 |
-| V2 | Klantenaantal | ✅ **3000+** (Lars, 15 sep). Site + meta's nog bijwerken |
+| V2 | Klantenaantal | ✅ **3500+** (besluit Lars 11-10-2026, was 3000+). Site + meta's nog bijwerken |
 | V3 | Maatvoering | ✅ **43–47** (Lars, 15 sep). One-pagers nog corrigeren |
 | V4 | Bewijs 95% / 1,17 | ✅ Gevonden en vastgelegd in §3 |
 | V5 | **Personalisatie-opties** | ⚠️ Deels: MOQ 150, prijzen en verpakkingen (paper wrap / header card) staan in de finance-sheet. Hoogtes, logo-technieken, stofcombinaties, kleuren-op-maat en levertijd **niet** — Lars vult die als placeholders in de brochure in (besluit 15 sep) |

@@ -27,3 +27,8 @@ _prive/
 
 # Browserlogs van de Playwright-MCP (sessieruis, geen inhoud)
 .playwright-mcp/
+
+# Tool-output en caches: niet in git (opruimronde 30-11, akkoord Lars 7-12-2026).
+# Bevat deels contactgegevens van derden (AVG). Eindproducten horen op Drive.
+output/
+graphify-out/

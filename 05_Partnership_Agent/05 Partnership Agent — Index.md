@@ -1,14 +1,14 @@
 ---
 type: index
 gebied: partnership-agent
-bijgewerkt: 2026-10-01
+bijgewerkt: 2026-12-07
 ---
 
 # 05 Partnership Agent — Index
 
-> Kennisbank voor B2B-klanten (Lijn A), samenwerkingen en events (Lijn B) en influencers. Alles in deze map bouwt voort op de Brand Core: [[Feiten & Actuele Staat]].
-
-Terug naar [[Home]].
+> **Kennismap zonder agent.** De Partnership Agent is vervallen op 20-11-2026 (besluit Lars). Deze map bewaart de vakkennis over B2B-klanten (Lijn A), samenwerkingen en events (Lijn B) en influencers. Er is geen agent die hier zelf zoekt of beoordeelt: Denzel legt B2B-, event- en influencerkansen voor aan Team HÏ Grip, en die beslist. Feiten (prijzen, claims) alleen uit [[Feiten & Actuele Staat]].
+>
+> Lege databases, de oude strategie van de agent en de back-up van het zoekscript staan in `_archief/` (opruimronde 30-11, akkoord Lars 7-12-2026). Geen persoonsgegevens van derden in deze map (AVG): contacten horen in Bigin of de eigen sheet.
 
 ## Alle notities in deze map (automatisch)
 

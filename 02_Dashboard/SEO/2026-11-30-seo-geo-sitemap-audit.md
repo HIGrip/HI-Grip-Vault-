@@ -33,7 +33,6 @@ Volledige audit op verzoek van Timo: alle sitemap-URL's van www.higrip.nl en www
 
 > Besluit Lars 7-12-2026: nu nog geen prioriteit, in de toekomst wel belangrijk (o.a. voor higripsportswear.com). Alle open acties op P3.
 
-
 - [ ] P3 · Besluit: testthema `205822394695` (SEO-audit fixes 30-11-2026) beoordelen en de gewijzigde bestanden live overnemen (let op: `templates/index.json` niet kopiëren maar de alt-tekst van de teamorder-foto in de editor van live zetten, anders gaan live aanpassingen aan de homepage verloren); het lost de open backlogpunten over `/blogs/intern`, lege meta descriptions en het dubbele productschema op de 2.0-pagina's op
 - [x] P1 · Na het einde van Black Friday de homepage-H1 terugzetten naar een zoekwoordkop ("Performance gripsokken voor voetbal, tennis, padel en rugby"); actiekoppen voortaan als H2
 - [ ] P3 · Productfoto's van de 2.0-productpagina uit de thema-assets naar Shopify Bestanden zetten en laden met image_url en srcset (PageSpeed: 429 KB besparing, LCP 6,4 s)

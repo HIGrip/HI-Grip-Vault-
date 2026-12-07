@@ -74,12 +74,12 @@ Kanttekening: GA4 telt alleen wie cookies accepteert. Voor bestellingen zag GA4 
 
 ## 3. Verwachting december (zonder ads)
 
-| Agent | Sessies per dag (laag / midden / hoog) | Webshopbestellingen december (laag / midden / hoog) |
-|---|---|---|
-| Ads | 12 / 18 / 30 | 4 / 9 / 16 |
-| Social | 12 / 20 / 35 | 3 / 8 / 18 |
-| Website | 10 / 15 / 25 | 3 / 8 / 15 |
-| Operations | 10 / 15 / 25 | 3 / 8 / 15 |
+| Agent      | Sessies per dag (laag / midden / hoog) | Webshopbestellingen december (laag / midden / hoog) |
+| ---------- | -------------------------------------- | --------------------------------------------------- |
+| Ads        | 12 / 18 / 30                           | 4 / 9 / 16                                          |
+| Social     | 12 / 20 / 35                           | 3 / 8 / 18                                          |
+| Website    | 10 / 15 / 25                           | 3 / 8 / 15                                          |
+| Operations | 10 / 15 / 25                           | 3 / 8 / 15                                          |
 
 Gemengd per model (Monte-Carlo, 200.000 trekkingen; Opus, Sonnet en GPT-6 Astra elk één stem, geen gemeten prognose): midden ongeveer **19 sessies per dag** en **9 bestellingen in december**. Kans op 8 of meer: ongeveer 2 op 3. Kans op 11 of meer (een hele maand zo goed als de PD-week alleen): ongeveer 1 op 4. De cijfer-QA kwam met een eigen simulatie op iets hogere kansen (0,71 en 0,30): beschouw de kansen als grove orde. Hoog vraagt volgens Ads en Social minstens één mailing en een werkend 2+1-aanbod; het 2+1-aanbod voor december staat in Feiten als besluit, maar is nog niet live gecontroleerd.
 

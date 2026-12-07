@@ -104,6 +104,7 @@ Bron: besluit van Lars van 25 sep 2026, vastgelegd in [[Performance Grip Socks 2
 | Meer grip | 95% meer grip | Afgeleid: 1,17 ÷ 0,60 = 1,95. Zelfde bron. **Alleen met de formuleringsregel hieronder** |
 | Reviewscore | **4,6 ★** (Trustpilot, 21 reviews op 5 nov; 19 op 27 okt) | Het cijfer voor drukwerk, pitch en ads (besluit Lars 2-10-2026). Altijd met bron "Trustpilot"; nooit als schema-rating. De reviews op higrip.nl zelf staan op 4,5 / 5 (15 sep): noem dat cijfer niet als merkscore. |
 | Vertrouwd door | 10+ organisaties | Niet geteld; voorzichtig gebruiken |
+| Oorsprong | "Van projectgroep naar 3500+ sporters"; opgericht op Hogeschool Rotterdam (dec 2024) | Live op /pages/over-ons (hero-tijdlijn), gelezen 2026-12-07. Mag als "Gestart als projectgroep". |
 | Oranje | "Gedragen door spelers van Oranje" | Bevestigd door Team HÏ Grip 27-11-2026: spelers van Rugby Nederland dragen HÏ Grip. Schrijf "spelers van Oranje" zonder te noemen welk team. |
 
 > [!danger] Formuleringsregel voor grip-claims (verplicht in elke uiting)
@@ -142,6 +143,7 @@ Bron: besluit van Lars van 25 sep 2026, vastgelegd in [[Performance Grip Socks 2
 
 ## Wijzigingslog
 
+- 2026-12-07 — Claim "Oorsprong" (projectgroep, Hogeschool Rotterdam) toegevoegd uit de live Over ons-pagina, voor het Over ons-videoscript.
 - 2026-12-04 — Teamlink toegevoegd aan sectie Teamorder (nieuw, live op /pages/teamorder; mag in ads en DM's). Akkoord Timo.
 - 2026-12-04 — Teamorder-staffel van 10 naar 5 stappen (5, 10, 15, 25, 50 paar, elke stap €0,50), begin €13,95 en bodem €11,95 gelijk. Kortingscodes TEAM10/15/25 aangepast, TEAM20/30/35/40/45 verlopen. Besluit Timo, live gezet en getest.
 - 2026-11-30 — Nieuwe export *MERK & STRATEGIE* (35 pagina's) in `00_Brand_Core/` gezet en Brand Core gelijkgetrokken: rugby 100+ clubs, trigger en entry point weer open, nieuwe distinctive brand assets, social-accounts per sport als doel 2031, designprincipes. Sportersaantal blijft 3500+ (Canva noemt nog 3000+); teamrollen blijven zoals hierboven.

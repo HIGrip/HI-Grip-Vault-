@@ -1,7 +1,7 @@
 ---
 type: kennis
 gebied: agent-infrastructuur
-bijgewerkt: 2026-11-30
+bijgewerkt: 2026-12-07
 ---
 
 # Agent Werk & Kwaliteit Overzicht
@@ -131,6 +131,15 @@ bijgewerkt: 2026-11-30
 | Actie | Datum | Status | Toelichting |
 |---|---|---|---|
 | Vault-opruimronde 30-11 (maker Denzel + 7 read-only subagents); QA Operations t_6ebbe5c4 | 2026-11-30 | ✅ verwerkt | Verdict **CORRIGEER** (15 steekproeven, 13 OK; klein, geen escalatie). 1 correctieronde, verwerkt in commit 8b50911b. Drie leerregels vastgelegd in [[Leerregels per Agent]] (sectie Denzel): geen 'niets gewijzigd' bij script-/buildwijzigingen; CLAUDE.md/Brand Core/feitenbestand/kwaliteitslog-splitsing altijd als 'Besluit:'; tegenspraak pas melden na eigen lezing. Bron: Operations-QA t_6ebbe5c4 op 02_Dashboard/2026-11-30-vault-review-opruimronde.md. Geen sterren gegeven. |
+
+### Registratie 07-12-2026 — weekoverzicht, omzetterugval na Performance Days, GA4 4e week geblokkeerd
+
+| Actie | Datum | Status | Toelichting |
+|---|---|---|---|
+| Weekoverzicht [[2026-12-07-weekoverzicht]]: omzet valt terug op 3 bestellingen/€115,75 (30 nov-6 dec) na de piekweek van de Performance Days | 2026-12-07 | gedaan | Omzet/bestellingen via de Shopify-connector (MCP `graphql_query`/ShopifyQL, alleen totalen + testorder-check). GA4 voor de 4e week op rij niet opgehaald, dit keer al vooraf geweigerd door een sandbox/privacyregel (zie [[Feedback & Iteratie Log]]) — niet verzonnen, geen workaround geprobeerd. |
+| Controle: vangnet tegen notitieverlies (besluit 30-11) staat inmiddels in `acties.py` (notities met open P1/P2-acties worden VASTGEHOUDEN, niet verwijderd) | 2026-12-07 | bevestigd | Positieve correctie op de 30-11-registratie hierboven, die nog meldde dat het script niet was aangepast — dat is tussentijds (rond 2-12, vault-review-onderhoudsbeurt) alsnog gedaan. Het bijbehorende inhoudelijke opruimvoorstel (119 bevindingen, [[2026-11-30-vault-review-opruimronde]]) staat nog open bij Lars. |
+| Partnership: geen zoekactie nodig (beide lijsten 7 dagen oud, laatste echte zoekactie 30-11, alles al beoordeeld) | 2026-12-07 | gedaan | Laatst-toegevoegde-datum gecontroleerd volgens de leerregel van 26-10 (niet de `bijgewerkt`-datum). |
+| Content-voorstel: geen nieuw voorstel, stapelrem houdt stand (voorstel 30-11 pas 1 week open) | 2026-12-07 | gedaan | Bij de check bleek dat de "Besluit: content-voorstel beoordelen"-actie van 30-11 nooit als checkbox was vastgelegd (alleen in Vooruitblik) — proceshiaat, zie nieuwe entry in [[Feedback & Iteratie Log]]. |
 
 ### Registratie 09-11-2026 — ads-keten voetbal en rugby (8 statics, live deze week)
 

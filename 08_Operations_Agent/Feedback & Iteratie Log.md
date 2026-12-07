@@ -1,12 +1,24 @@
 ---
 type: kennis
 gebied: agent-infrastructuur
-bijgewerkt: 2026-11-30
+bijgewerkt: 2026-12-07
 ---
 
 # Feedback & Iteratie Log
 
 > Bevindingen uit het bouwen/gebruiken van sub-agents — vastgelegd per iteratie, zodat de volgende sub-agent niet dezelfde uitzoek-omweg hoeft te maken. Zie [[Stappenplan — Verdere Bouw]] voor de fasering.
+
+---
+
+## 2026-12-07 — De stapelrem voor het content-voorstel werkt alleen als de beoordelingsactie zelf een checkbox is
+
+**Wat er gebeurde:** het weekoverzicht van 30 november beschreef het toen nog onbeoordeelde content-voorstel (5 ideeën) uitgebreid in de tekst en zette "Content-voorstel 30-11 beoordelen" in de sectie Vooruitblik, maar nam de bijbehorende beslissing nergens op als `- [ ] P2 · Besluit: …` in de sectie `## Acties` van die notitie. Bij de stapelrem-check van deze week (7 december) bleek dat daardoor geen enkele tool (`acties.py open`, de dashboardregistratie, `CONTROLE.json`) dat besluit kon vinden: het bestaat wel inhoudelijk, maar is voor het systeem onzichtbaar. De letterlijke instructie van de routine ("staat er een `- [ ] P2 · Besluit: content-voorstel week … beoordelen` die nog niet afgevinkt is?") zou dus ten onrechte "nee" opleveren, terwijl het voorstel wel degelijk nog openstaat.
+
+**Waarom dit gebeurde:** Vooruitblik is bedoeld als vrije, beschrijvende sectie; Acties is de enige sectie die `acties.py` en het dashboard uitlezen. Een besluit dat alleen in Vooruitblik staat, bestaat voor de rest van het systeem niet — hetzelfde onderliggende patroon als de notitie-opruiming van 29-11 (een beslissing die alleen in lopende tekst staat, niet in een gestructureerd veld, is onvindbaar voor elk automatisch proces).
+
+**Les:** een "Besluit: … beoordelen"-regel voor het content-voorstel (of elke andere nieuwe beslissing van de week) moet **altijd** ook als `- [ ] P?`-checkbox in `## Acties` staan, nooit alleen in Vooruitblik of in de lopende tekst. Dit geldt voor elke routine die een eigen stapelrem of vergelijkbare "staat dit al ergens als openstaande actie?"-check doet: zoek niet alleen op een checkbox-patroon, maar lees bij twijfel ook de vorige notitie's lopende tekst (In het kort, Content-voorstel, Vooruitblik) om een inhoudelijk nog openstaand punt niet per ongeluk als "niet gevonden, dus kennelijk afgehandeld" te interpreteren.
+
+**How to apply:** de Denzel-weekoverzicht-routine (stap 2c, Content-voorstel) zet de beoordelingsvraag voor een nieuw voorstel altijd ook als checkbox-actie in `## Acties` van diezelfde notitie, niet alleen in Vooruitblik. Bij de stapelrem-check zelf: als geen checkbox gevonden wordt maar de vorige notitie's tekst een voorstel beschrijft dat nog niet bevestigd beoordeeld is, geldt dat voorstel als nog open — niet als "kennelijk al afgehandeld".
 
 ---
 

@@ -60,3 +60,9 @@ Format: `JJJJ-MM-DD | thema | onderwerp | notitie-id`
 2026-11-30 | website | Geen nieuwe regressiecheck/Search Console/conversietest sinds 23-11; kant-en-klare noindex-fix voor early-access-pagina's uitgeschreven | 2026-11-30-weekoverzicht
 2026-11-30 | partnerships | Nieuwe zoekronde: B2B 3 nieuwe kandidaten (2 outreach-klaar, rugby), Events 0 nieuwe kandidaten | 2026-11-30-weekoverzicht
 2026-11-30 | content | Nieuw content-voorstel week 30-11 (5 ideeën); voorstel van 2-11 definitief verloren bij de notitie-opruiming vóór beoordeling, stapelrem daardoor niet van toepassing | 2026-11-30-weekoverzicht | 2026-11-23-weekoverzicht
+2026-12-07 | omzet | Terugval na de Performance Days-piek: 3 bestellingen/€115,75 (30 nov-6 dec, Shopify), tegen 11/€348,72 de week ervoor | 2026-12-07-weekoverzicht
+2026-12-07 | systeem | GA4 nu 4 weken op rij geblokkeerd, dit keer al vooraf geweigerd door een (vermoedelijk foutpositieve) sandbox/privacyregel op de servicesleutel-login, niet door een scriptfout | 2026-12-07-weekoverzicht
+2026-12-07 | koers | Vangnet tegen notitieverlies (besluit 30-11) staat inmiddels gebouwd in `acties.py` (open P1/P2-acties worden vastgehouden, niet verwijderd) — het bijbehorende inhoudelijke opruimvoorstel (119 bevindingen) wacht nog op Lars | 2026-12-07-weekoverzicht
+2026-12-07 | partnerships | Beide kandidatenlijsten 7 dagen oud (laatste echte zoekactie 30-11), alles al beoordeeld — geen zoekactie nodig | 2026-12-07-weekoverzicht
+2026-12-07 | content | Voorstel van 30-11 pas 1 week open — stapelrem houdt stand; ontdekt dat die beoordelingsactie nooit als checkbox was vastgelegd (proceshiaat, zie Feedback & Iteratie Log) | 2026-12-07-weekoverzicht
+2026-12-07 | AI | Geen nieuwe kwalificerende AI-vondst deze week (drie gerichte zoekopdrachten); Google UCP-checkout en Shopify Agentic Storefronts bleken bij brondatumcontrole ouder dan deze week | 2026-12-07-weekoverzicht

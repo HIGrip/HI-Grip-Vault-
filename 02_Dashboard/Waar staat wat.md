@@ -38,16 +38,16 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 Zoek gericht; lees dit niet in zijn geheel.
 
 - Ads: 46 notities
-- B2B-en-leveranciers: 2 notities
-- Dashboard-en-vault: 2 notities
+- B2B-en-leveranciers: 3 notities
+- Dashboard-en-vault: 5 notities
 - Growth-radar: 21 notities
-- Onderzoek: 12 notities
-- Onderzoeksnotities (datum-id in de bestandsnaam): 25 notities
+- Onderzoek: 25 notities
+- Onderzoeksnotities (datum-id in de bestandsnaam): 2 notities
 - Routines: 16 notities
-- SEO: 18 notities
+- SEO: 19 notities
 - Social-en-video: 1 notities
-- Website-CRO: 6 notities
-- Website-techniek: 7 notities
+- Website-CRO: 10 notities
+- Website-techniek: 6 notities
 - Weekoverzichten: 5 notities
 - _backlog: 2 notities
 - _build: 1 notities

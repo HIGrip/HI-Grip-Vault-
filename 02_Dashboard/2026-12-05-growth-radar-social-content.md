@@ -16,7 +16,7 @@ deadline: ""
 ---
 # Growth Radar — social content en platformalgoritmes (geen kwalificerende vondst)
 
-> Map: [[Growth-radar]]
+> Map: [[Waar staat wat]]
 
 ## In het kort
 Geen relevante ontwikkelingen vandaag binnen de dagfocus TikTok, Instagram, Reels, creators en sportformats.

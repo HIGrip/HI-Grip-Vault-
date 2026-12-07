@@ -43,7 +43,12 @@ Opgesteld door Denzel op 07-12-2026 als bundeling van vier onafhankelijke sparoo
 Wat dit zegt:
 1. **Het grootste deel van het PD-verkeer was gekocht.** Paid Social gaf 377 van de 617 sessies (61%). Na 2 december (alle ads uit) valt dat weg.
 2. **De direct-piek van 3-4 december is geen publiek.** Op 4 december om 12 uur kwamen 90 sessies binnen met schermformaat 800x600, onder andere uit datacenters (San Jose, Santa Clara, Salt Lake City samen 30; 27 zonder stad); op 3 en 4 december nog 31 uit Weihai (China) op 1600x1600. Ze landen op pagina's als de algemene voorwaarden en het verzendbeleid: een crawlerpatroon. Na aftrek van die 121 sessies blijft over 3-6 december ongeveer 25 per dag over (3 dec 39, 4 dec 32); daar kan nog ander botverkeer in zitten. Op de schone dagen 5 en 6 december waren het er 11 en 19, ongeveer 15 per dag. Het echte niveau ligt dus rond de 15 tot 25 per dag.
-3. **Geen blijvend effect op zoeken.** Organic Search per week: 42, 42, 54, 40, 62, 54. De actie trok geen nieuwe zoekers.
+3. **Zoeken: bezoek vlak, zichtbaarheid wel gegroeid** (Search Console, aangevuld 07-12 op opmerking van Lars; data t/m 05-12). In GA4 bleef Organic Search per week vlak: 42, 42, 54, 40, 62, 54 sessies. Maar Google laat HÏ Grip vaker en hoger zien:
+   - "gripsokken voetbal": gemiddelde positie 23 tot 32 (pagina 3-4) eind oktober/begin november, nu 10,9 (rand pagina 1/2) met 209 vertoningen in de week na de actie (daarvoor 0 tot 4 per week).
+   - "gripsokken": staat al sinds oktober op pagina 1 (positie 6 tot 7); vertoningen 214 per week eind oktober, 1.362 tijdens de PD-week, 516 in de week erna.
+   - Klikken uit Google per week: 38, 47, 57, 52, 52, 68. De week na de actie is de beste tot nu toe.
+   - Let op: "higrip" (merknaam) zakte van positie 1 tot 2,5 naar 7,1 (32 vertoningen); klein aantal, wel nagaan wat er boven staat.
+   Dit is de enige blijvende tractie die we zien. Of de actie de oorzaak is of het SEO-werk aan de voetbalpagina's, is uit deze cijfers niet te scheiden.
 4. **Nieuwe bezoekers zijn niet vastgehouden.** Terugkerende sessies halveerden van 94 naar 48, en in de week erna legden terugkerende bezoekers 1 keer iets in de wagen (PD-week: 81).
 5. **Bestellingen na de actie.** Shopify: 3 bestellingen (€115,75) in 30 nov-6 dec. Eén daarvan (#1074) viel nog op 30-11, de laatste actiedag. Echt na de actie dus maximaal 2 in 6 dagen.
 
@@ -87,7 +92,7 @@ Let op: Website en Operations draaiden op hetzelfde model en kwamen op exact dez
 
 ## 4. Mijn eigen terugblik (Denzel)
 
-De Performance Days waren een geslaagde verkoopactie naar het eigen publiek en een mislukte acquisitieactie. Het aanbod (x2) was sterk genoeg: wie HÏ Grip al kende, kocht via de mail op de eerste dag. Maar het doel was nieuwe klanten, en daarvoor moest Meta het werk doen. Daar ging het mis op drie punten die vooraf te zien waren: de poorten uit het eigen plan waren niet groen, de Black Friday-campagne stuurde op paginaweergaven in plaats van verkoop, en er was geen stopmoment en geen vervolg. Het verkeer na de actie laat zien waar we echt staan: 15 tot 25 bezoekers per dag, zonder groei uit zoeken. Mijn cijfer: 5 voor de uitvoering van de actie zelf, 3 voor het doel nieuwe klanten. Voor de volgende actie zou ik eerst de maillijst laten groeien en ads pas inzetten als meting en stopregels kloppen.
+De Performance Days waren een geslaagde verkoopactie naar het eigen publiek en een mislukte acquisitieactie. Het aanbod (x2) was sterk genoeg: wie HÏ Grip al kende, kocht via de mail op de eerste dag. Maar het doel was nieuwe klanten, en daarvoor moest Meta het werk doen. Daar ging het mis op drie punten die vooraf te zien waren: de poorten uit het eigen plan waren niet groen, de Black Friday-campagne stuurde op paginaweergaven in plaats van verkoop, en er was geen stopmoment en geen vervolg. Het verkeer na de actie laat zien waar we echt staan: 15 tot 25 bezoekers per dag, met in bezoek nog geen groei uit zoeken, al laat Google ons wel vaker en hoger zien. Mijn cijfer: 5 voor de uitvoering van de actie zelf, 3 voor het doel nieuwe klanten. Voor de volgende actie zou ik eerst de maillijst laten groeien en ads pas inzetten als meting en stopregels kloppen.
 
 ## 5. Waar de agents het oneens zijn
 - **Wat 'na de actie' is.** Ads: 30-11 was nog actiedag, dus het echte niveau is maximaal 2 bestellingen in 6 dagen. Denzel deelt dat.
@@ -107,6 +112,7 @@ De Performance Days waren een geslaagde verkoopactie naar het eigen publiek en e
 - [ ] P2 · Website Agent: 2+1-aanbod live controleren en de uitkomst als voorstel aan Lars geven voor Feiten (Brand Core wijzigt alleen met zijn akkoord; staat nu als 'nog niet live gecontroleerd')
 - [ ] P2 · Website Agent: botfilter voor GA4-rapporten (schermformaat 800x600, datacentersteden) vastleggen, zodat weekoverzichten de piek van 3-4 december niet als groei lezen
 - [ ] P2 · Operations: de vijf lessen hierboven als vaste actie-checklist vastleggen vóór de volgende campagne (teamorder of 2+1)
+- [ ] P2 · Website Agent: nagaan waarom 'higrip' (merknaam) in Google zakte van positie 1-2,5 naar 7,1 en wat erboven staat
 - [ ] P3 · Mens met Shopify-toegang (lokaal geen koppeling): aantal echt nieuwe klanten in de PD-week tellen (eerste betaalde bestelling); GA4 geeft alleen 3 nieuw tegen 4 terugkerend, wat geen klantentelling is
 
 ## Controle en wat niet is gecontroleerd

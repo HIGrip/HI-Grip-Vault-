@@ -43,6 +43,7 @@ Nevenvondst: de banner staat maar in 11 landen aan. In Spanje, Ierland, Scandina
 - [x] P1 · Besluit: in Shopify (Instellingen, Klantprivacy, Cookiebanner) de regio's uitbreiden naar de hele EER plus het VK en Zwitserland; nu staat de banner alleen aan in NL, BE, DE, FR, AT, IT, LU, PL, PT, RO en GB, en vuren pixel en GA4 elders in de EU zonder toestemming (AVG-risico)
 - [ ] P2 · Audience Network uitzetten in alle advertentiesets: 79 linkklikken gaven 12 landingspaginaweergaven, vooral in de BE-campagne (75 klikken, 11 weergaven)
 - [ ] P2 · Website Agent: een kortere bannertekst in de HÏ Grip-stem voorstellen, met Accepteren en Afwijzen even groot en in zwart/wit in plaats van limoen (huisstijl: geen knop gevuld met accentkleur); effect meten als GA4-aankopen gedeeld door Shopify-orders (nu 57%)
+- [ ] P2 · Vanaf 15-12 het effect van de nieuwe cookiebanner (live 07-12) meten, alleen Nederland, 30-11 t/m 06-12 tegen 08-12 t/m 14-12: Meta landingspaginaweergaven per linkklik (was circa 55%) en GA4-aankopen gedeeld door Shopify-orders (was 57%)
 
 ## Bevindingen
 
@@ -121,6 +122,7 @@ Vanaf 03-12 staan alle campagnes op pauze; deze periode dekt alles wat recent li
   - Geen meetbaar verschil. Eerste inhoud (FCP): standaard 1,06 tot 1,17 s, nieuw 1,03 tot 1,06 s. Grootste inhoud (LCP): standaard 3,98 tot 4,05 s, nieuw 3,92 tot 3,95 s. Dat valt binnen de ruis. CLS blijft 0,0007: de banner duwt niets opzij.
   - De LCP blijft de hero-foto. De bannertekst is in beide versies even kandidaat (rond 3,1 s), maar de foto is vijf keer groter.
   - Wel een echt effect van meer Accepteren: na Accepteren laden GA4 (Google Tag Manager, 157 KB script) en de Meta-pixel. Dat gebeurt ook bij de standaardbanner; meer akkoord betekent dat meer bezoekers dat extra script laden. Zonder keuze laadt geen van beide (opnieuw bevestigd).
+- **Update 07-12, rond 13:20: nieuwe banner live** (op opdracht van Timo). CSS als snippet in het live thema, teksten en kleuren in Admin; ontwerp, terugdraaien en controle staan in [[2026-12-04 Cookiebanner ontwerp en CSS]]. Meetvenster: 30-11 t/m 06-12 tegen 08-12 t/m 14-12, alleen Nederland.
 
 ## Wat niet lukte
 Een direct bewijs dat Shopify bezoekers zonder keuze niet telt, is er nog niet. Het testbezoek met utm_campaign "cookietest-claude-0412-geen-keuze" (04-12, 16:08, zonder keuze) stond na 30 minuten nog niet in ShopifyQL: de sessiedata was in die tijd niet bijgewerkt (84 sessies vandaag, steeds hetzelfde). Verschijnt het later wel, dan telt Shopify ook bezoekers zonder keuze en klopt bevinding 3 niet helemaal. Er zijn drie testbezoeken gedaan vanuit headless Chrome (16:07 en 16:08); die kunnen in de statistieken van 04-12 staan. Een test op een echte telefoon in de app is niet gedaan. De Meta-koppeling geeft geen paginaweergaven per regio en geen websitelink per advertentie. De Shopify-koppeling van de small-business-plugin vroeg om opnieuw inloggen; de andere Shopify-koppeling werkte wel. Stap B (dashboard-sync) en publicatie van het dashboard zijn overgeslagen: dit account heeft op het dashboard alleen reageerrechten (andere organisatie).

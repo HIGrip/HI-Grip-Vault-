@@ -27,6 +27,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-11-02]]
 - [[2026-11-16]]
 - [[2026-11-30]]
+- [[2026-12-07]]
 
 ### Vault-controle
 - [[2026-11-19]]

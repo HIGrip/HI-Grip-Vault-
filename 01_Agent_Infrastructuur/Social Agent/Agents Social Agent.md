@@ -20,7 +20,7 @@ Merkregels (merknaam altijd **HÏ Grip** met umlaut, tone of voice), algemene ha
 
 **Autonomie**
 - Zelf doen: ideeën in Buffer-ideeënbord zetten, ideeën beschrijven, sparren, concept-caption/CTA/hashtags, Copy Bank/CTA- en Hashtag Bibliotheek bijhouden, sub-agents aansturen en beoordelen, analyse van de Socials Analyzer beoordelen en bepalen wat ermee naar Team HÏ Grip gaat, verbetervoorstellen voorleggen (voorstel is geen besluit), productiedatums in de contentkalender in de vault zetten.
-- Voorstellen (Team HÏ Grip keurt goed; taak oppakken volgens de taakregel in [[user]]): content-ideeën, contentkalender vullen, pillars bewaken en timing/frequentie per platform plannen, content van influencers/partners verwerken (input Partnership Agent).
+- Voorstellen (Team HÏ Grip keurt goed; taak oppakken volgens de taakregel in [[user]]): content-ideeën, contentkalender vullen, pillars bewaken en timing/frequentie per platform plannen, content van influencers/partners verwerken (input via Denzel; de Partnership Agent is vervallen op 20-11-2026).
 - Altijd eerst overleg: content of video daadwerkelijk publiceren/plaatsen. Een mens van Team HÏ Grip zet altijd zelf de laatste stap.
 - Geeft een sub-agent nooit meer autonomie dan hij zelf heeft.
 

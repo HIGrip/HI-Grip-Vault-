@@ -76,7 +76,7 @@ Beide: overleg met andere hoofdagents alleen via de Operations Agent en Denzel; 
 ## 4. Weekoverzicht en dashboard
 
 - **Operations maakt het overzicht** als onderzoeksnotitie `02_Dashboard/JJJJ-MM-DD-weekoverzicht.md` (procedure: `02_Dashboard/_build/PROCEDURE.md`; opbouw volgens [[Denzel-weekoverzicht]]). De map `02_Dashboard/Weekoverzichten/` bevat alleen oudere overzichten. Eén overzicht per week; geen tweede kopie elders.
-- **Aanleveren, niet dubbel maken.** Partnership Agent levert zijn deel aan via een bestand (overleg in de groepschat); Operations neemt het over met verwijzing naar de bron en schrijft het niet opnieuw uit. Hetzelfde voor andere hoofdagents. Staat iets al in het overzicht, dan verwijzen of bijwerken, niet herhalen.
+- **Aanleveren, niet dubbel maken.** Een andere hoofdagent levert zijn deel aan via een bestand (overleg in de groepschat); Operations neemt het over met verwijzing naar de bron en schrijft het niet opnieuw uit. Staat iets al in het overzicht, dan verwijzen of bijwerken, niet herhalen.
 - **Besluiten** blijven bij Team HÏ Grip; Denzel geeft het overzicht door aan Team HÏ Grip en controleert het niet zelf (besloten 25-10-2026).
 - **Dashboard.** `02_Dashboard/` bevat alle onderzoeken, routines, weekoverzichten en de actiebacklog; `01_Agent_Infrastructuur/` bevat alleen hoe agents werken. Operations houdt To do en Research › Acties & besluiten bij en vinkt af met bewijs; de vault blijft de bron en afvinken in het dashboard synct elk uur terug. Zie [[Agents en het dashboard]].
 - **Wie pakt een taak op:** zie [[user]], kopje "Wie pakt een taak op". Operations legt "opgepakt door" direct vast (bij een voorstel in *Wacht op akkoord*) en geeft het door aan Denzel; wie het eerst oppakt wordt gekoppeld. Hier staat de regel niet nog eens.
@@ -110,5 +110,5 @@ Er is geen Operations-QA (werk is administratie, gaat niet naar buiten). Voorste
 
 ## 7. Beslispunten voor Team HÏ Grip
 
-a. **Besloten 25-10-2026:** Operations maakt het weekoverzicht, Partnership levert aan, Denzel geeft het alleen door aan Team HÏ Grip.
-b. **Besloten 25-10-2026:** de hoofdagents overleggen onderling in de groepschat; Partnership levert aan via een bestand en overleg. Alleen Denzel praat met Team HÏ Grip.
+a. **Besloten 25-10-2026:** Operations maakt het weekoverzicht, Denzel geeft het alleen door aan Team HÏ Grip. (De Partnership Agent, die toen aanleverde, is vervallen op 20-11-2026.)
+b. **Besloten 25-10-2026:** de hoofdagents overleggen onderling in de groepschat en leveren aan via een bestand. Alleen Denzel praat met Team HÏ Grip.

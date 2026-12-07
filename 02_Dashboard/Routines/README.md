@@ -23,7 +23,7 @@ bijgewerkt: 2026-10-01
 | **SEO, module A: regressiecheck** (maandag) | **De enige technische controle van de site:** status, titels, H1, canonicals, schema, redirects, sitemap, theme check | Verbeteringen bouwen, trends zoeken, bestaande backlogpunten opnieuw controleren of afvinken |
 | **SEO, module C: conversietest** (maandag) | Meten → verbeteringen bouwen als concept in Shopify → testen of eerdere verbeteringen werken | Technische regressies zoeken |
 | **SEO, module B: Search Console & rankings** (maandag) | Posities, klikken, vertoningen, zoektermen, stijgers/dalers per pagina | Site-techniek |
-| **Denzel-weekoverzicht** (maandag) | Samenvatten wat alle routines vonden, B2B en partnerships, GA4-weekrapport, besluiten voor Lars | Een eigen SEO- of site-check, kansen herhalen |
+| **Denzel-weekoverzicht** (maandag) | Samenvatten wat alle routines vonden, B2B- en eventkansen signaleren (geen eigen zoekactie), GA4-weekrapport, besluiten voor Lars | Een eigen SEO- of site-check, kansen herhalen |
 | **Verbanden & kansen** (zaterdag; 1e zaterdag = maandeditie) | Verbanden tussen notities die geen routine los ziet → kansen met bewijs; opgepakte kansen naar de backlog; maandeditie met 3–5 strategische stappen. **Vervangt de maandelijkse strategiesynthese** | Nieuw webonderzoek, samenvatten per routine |
 | **Klantstem** (1e en 15e) | Reviews en gesprekken over HÏ Grip en concurrenten → top 5 klachten en wensen in klanttaal → copy, FAQ, product | Prijzen en ads van concurrenten, productkansen doorrekenen |
 | **Website-UX** (4e en 18e) | higrip.nl op mobiel + voorbeelden van buiten + CWV → één ontwerpvoorstel met code-snippet per run | Bouwen in een thema, techniek, SEO-teksten |

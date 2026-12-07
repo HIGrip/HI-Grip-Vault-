@@ -45,8 +45,8 @@ Regels: niets versturen of publiceren, niets naar het live Shopify-thema, geen t
 
 ## Bekende aandachtspunten
 
-- Er bestaat nog geen `Agents Partnership Agent.md`; de Partnership-sub-agents wijzen naar de index van `05_Partnership_Agent`.
-- Design, Ads en Partnership hebben nog geen QA-agent.
+- De Partnership Agent is vervallen op 20-11-2026. De skill `partnership-agent` en de agents `b2b-klanten-agent`, `influencer-creator-agent` en `partnerships-events-agent` gaan naar een archief (opruimronde 30-11); tot dat gebeurd is staan ze nog in de lijst hierboven.
+- Design en Ads hebben nog geen QA-agent.
 - Hermes (v0.22.5) heeft v0.23.3 beschikbaar; dat staat los van deze installatie.
 
 > Map: [[03 Denzel — Index]]

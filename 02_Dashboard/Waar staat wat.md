@@ -41,7 +41,7 @@ Zoek gericht; lees dit niet in zijn geheel.
 - B2B-en-leveranciers: 3 notities
 - Dashboard-en-vault: 5 notities
 - Growth-radar: 21 notities
-- Onderzoek: 25 notities
+- Onderzoek: 26 notities
 - Onderzoeksnotities (datum-id in de bestandsnaam): 6 notities
 - Routines: 16 notities
 - SEO: 19 notities

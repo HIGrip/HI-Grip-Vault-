@@ -53,6 +53,9 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 }
 ```
 
+## Page speed (7-12)
+Gemeten op de live homepage met en zonder deze CSS, met mobiele vertraging: geen meetbaar verschil in FCP, LCP of CLS. Het script van Shopify blijft hetzelfde; de CSS voegt 1,3 KB (gecomprimeerd) toe, zonder extra verzoek. De LCP blijft de hero-foto. Details en cijfers in de onderzoeksnotitie hierboven.
+
 ## Randje-keuzes (bewust)
 - Versie 7-12 (laatste): op verzoek van Timo zoals Cloudpillo. Twee knoppen, Voorkeuren (Carbon) en Accepteren (volt, groter); Weigeren klein als link. Op de telefoon is de pop-up groter, met Accepteren onderaan onder de duim.
 - Eerdere versie 7-12: Accepteren is de enige knop (volt, volle breedte op de telefoon, rechts op desktop); Voorkeuren en Weigeren zijn tekstlinks in Titanium (6,3:1). Dit gaat verder dan de versie van 4-12 (Weigeren als even grote omlijnde knop). Weigeren blijft in de eerste laag, leesbaar en één tik, maar is duidelijk minder opvallend: precies wat de Autoriteit Persoonsgegevens als probleem noemt. Dit is het randje.

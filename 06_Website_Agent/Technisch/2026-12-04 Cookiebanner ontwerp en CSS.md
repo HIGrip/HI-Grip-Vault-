@@ -1,7 +1,7 @@
 ---
 type: kennis
 gebied: website-agent
-bijgewerkt: 2026-12-04
+bijgewerkt: 2026-12-07
 status: ontwerpvoorstel, niet live
 ---
 
@@ -10,15 +10,15 @@ status: ontwerpvoorstel, niet live
 Opdracht Timo (4-12): een nieuwe cookiebanner die meer bezoekers op Akkoord laat tikken, binnen de AVG maar tot het randje. Ontwerp: artifact https://claude.ai/artifact/VMeBiRrfJKMYc9Y5TXqsFz (nu en nieuw, telefoon en desktop, schakelaar Randje/Veilig). Achtergrond en meetcijfers: [[2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner]].
 
 ## Instellingen in Shopify (Instellingen, Privacy van klanten, Cookiebanner)
-- Titel: `Mogen we cookies gebruiken?`
+- Titel: `We gebruiken cookies`
 - Hoofdtekst: `Zo maken we de site beter en zie je ads die passen bij wat je bekijkt. We plaatsen ze pas als jij akkoord geeft.`
 - Label link privacybeleid: `Privacybeleid` (URL blijft)
-- Knoppen: Accepteren `Akkoord`, Weigeren `Weigeren`, Voorkeuren beheren `Zelf kiezen`
+- Knoppen: Accepteren `Akkoord`, Weigeren `Weigeren`, Voorkeuren beheren `Voorkeuren`
 - Kleuren (Aangepast): achtergrond `#0A0A0A`, tekst `#FFFFFF`, knop `#CCFF00`, tekst op knop `#0A0A0A`
 - Positie: maakt niet uit; de CSS zet de banner onderaan (telefoon) en linksonder (desktop).
 
 ## CSS (in het thema, eerst het werkthema)
-De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site): banner 236 px hoog op 390 x 844 en op 375 x 667 (nu 410 px), 244 px op desktop 1280 x 800; Weigeren en Akkoord elk 52 px hoog en even breed; Zelf kiezen 44 px aanraakvlak.
+De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site): banner 206 px hoog op 390 x 844 en op 375 x 667 (nu 410 px), 214 px op desktop 1280 x 800; Weigeren en Akkoord elk 52 px hoog en even breed; Voorkeuren 44 px aanraakvlak.
 
 ```css
 /* HÏ Grip cookiebanner (Shopify Customer Privacy), voorstel 04-12-2026 */
@@ -26,7 +26,7 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 @media (min-width:750px){#shopify-pc__banner.shopify-pc__banner__dialog{left:32px;bottom:32px;right:auto;width:420px;padding:24px}}
 #shopify-pc__banner .shopify-pc__banner__wrapper{display:block;position:relative}
 #shopify-pc__banner .shopify-pc__banner__body{margin:0}
-#shopify-pc__banner h2{margin:0 0 8px;padding:0 96px 0 0;font-size:22px;line-height:1.2;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
+#shopify-pc__banner h2{margin:0 0 6px;padding:0 86px 0 0;font-size:20px;line-height:1.25;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
 #shopify-pc__banner p{font-size:14px;line-height:1.5;letter-spacing:-.02em;color:#909194}
 #shopify-pc__banner p a{color:#fff;text-underline-offset:3px}
 #shopify-pc__banner .shopify-pc__banner__btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
@@ -45,6 +45,8 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 
 ## Kop en stijl (4-12, na feedback Timo)
 De eerste kop ("Voor de aftrap.") was te geforceerd. Nu een gewone vraag die de knoppen beantwoorden, in Poppins Bold zonder hoofdletters of cursief; het label COOKIES en de volt streepjes zijn weg, Zelf kiezen staat rechts naast de kop.
+
+Update 7-12: ook "Mogen we cookies gebruiken?" vond Timo te apart. Nu de standaardkop `We gebruiken cookies` (20 px, past op één regel tot 375 px breed) en het standaardlabel `Voorkeuren` in plaats van Zelf kiezen.
 
 ## QA-toets (4-12, website-qa-agent)
 Uitkomst: escaleren, met twee besluiten voor Team HÏ Grip. Verwerkt in deze versie en in het artifact:

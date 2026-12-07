@@ -11,14 +11,14 @@ Opdracht Timo (4-12): een nieuwe cookiebanner die meer bezoekers op Akkoord laat
 
 ## Instellingen in Shopify (Instellingen, Privacy van klanten, Cookiebanner)
 - Titel: `Cookies voor een betere ervaring`
-- Hoofdtekst: `Zo werkt de site beter voor jou en zie je ads die passen bij wat je bekijkt.`
-- Label link privacybeleid: `Privacybeleid` (URL blijft)
+- Hoofdtekst: `Zo werkt de site beter voor jou en zie je ads die passen bij wat je bekijkt. Meer info hierover vind je in ons` (de CSS zet de punt achter de link)
+- Label link privacybeleid: `privacybeleid` (kleine letter, loopt door in de zin; URL blijft)
 - Knoppen: Accepteren `Accepteren`, Weigeren `Weigeren`, Voorkeuren beheren `Voorkeuren`
 - Kleuren (Aangepast): achtergrond `#0A0A0A`, tekst `#FFFFFF`, knop `#CCFF00`, tekst op knop `#0A0A0A`
 - Positie: maakt niet uit; de CSS zet de banner onderaan op de telefoon (binnen bereik van de duim) en midden in beeld op laptop en groter.
 
 ## CSS (in het thema, eerst het werkthema)
-De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site). Telefoon (390 x 844): pop-up van 351 px hoog onderaan, kop 24 px, Voorkeuren (Carbon, 52 px) boven Accepteren (volt, 56 px, onder de duim), Weigeren als kleine link (13 px, 44 px aanraakvlak) eronder; op 375 x 667 374 px hoog. Laptop (1280 x 800): pop-up van 520 x 314 px midden in beeld, Voorkeuren en Accepteren naast elkaar, Weigeren als kleine link eronder. Huidige banner: 410 px.
+De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site). Telefoon (390 x 844 en 375 x 667): pop-up van 374 px hoog onderaan, kop 24 px, Voorkeuren (Carbon, 52 px) boven Accepteren (volt, 56 px, onder de duim), Weigeren als kleine link (13 px, 44 px aanraakvlak) eronder. Laptop (1280 x 800 en 1440 x 900): pop-up van 580 x 356 px midden in beeld, kop 34 px, Voorkeuren en Accepteren (56 px) naast elkaar, Weigeren als kleine link eronder. Huidige banner: 410 px. Op verzoek van Timo is de tekst langer en de pop-up groter, zodat er minder pagina overblijft om op te klikken.
 
 ```css
 /* HÏ Grip cookiebanner (Shopify Customer Privacy), voorstel 07-12-2026 */
@@ -29,6 +29,7 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 #shopify-pc__banner h2{margin:0 0 10px;padding:0;font-size:24px;line-height:1.25;text-wrap:balance;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
 #shopify-pc__banner p{margin:0;font-size:15px;line-height:1.5;letter-spacing:-.02em;color:#909194}
 #shopify-pc__banner p a{color:#fff;text-underline-offset:3px}
+#shopify-pc__banner p::after{content:"."}
 #shopify-pc__banner .shopify-pc__banner__btns{display:grid;grid-template-columns:1fr;gap:10px;margin-top:24px}
 #shopify-pc__banner button{margin:0;min-width:0;width:auto;box-shadow:none;font-family:inherit;line-height:1;border-radius:999px;letter-spacing:-.01em}
 #shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{order:1;height:52px;padding:0 16px;background:#1A1A1A;border:0;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
@@ -38,10 +39,12 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 #shopify-pc__banner #shopify-pc__banner__btn-decline{order:3;justify-self:center;height:44px;padding:0 12px;background:transparent;border:0;color:#909194;font-size:13px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
 /* laptop en groter: midden in beeld */
 @media (min-width:750px){
-#shopify-pc__banner.shopify-pc__banner__dialog{top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:520px;padding:40px 40px 16px}
-#shopify-pc__banner h2{margin:0 0 12px;font-size:28px;line-height:1.2}
-#shopify-pc__banner .shopify-pc__banner__btns{grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:28px}
-#shopify-pc__banner #shopify-pc__banner__btn-accept{height:52px;font-size:15px}
+#shopify-pc__banner.shopify-pc__banner__dialog{top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:580px;padding:52px 52px 20px;border-radius:28px}
+#shopify-pc__banner h2{margin:0 0 14px;font-size:34px;line-height:1.15}
+#shopify-pc__banner p{font-size:16px}
+#shopify-pc__banner .shopify-pc__banner__btns{grid-template-columns:1fr 1fr;gap:10px 12px;margin-top:32px}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{height:56px;font-size:16px}
+#shopify-pc__banner #shopify-pc__banner__btn-accept{height:56px;font-size:16px}
 #shopify-pc__banner #shopify-pc__banner__btn-decline{grid-column:1/-1}
 }
 ```

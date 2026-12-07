@@ -15,7 +15,7 @@
 | Geheugen van de routines | `02_Dashboard/_geheugen/`. De regels staan in `_geheugen/README.md`. |
 | Research Dashboard | https://claude.ai/artifact/JEmxjrviuoSPGWHvGyJszS (bron: `02_Dashboard/`) |
 | Agent-systeem: hoe elke hoofdagent werkt (`Agents <naam>.md`) | `01_Agent_Infrastructuur/` (Denzel: `03_Denzel/`) |
-| Vakkennis per agent | `04_Social_Agent/`, `05_Partnership_Agent/`, `06_Website_Agent/`, `07_Design_Agent/`; feedback, leerregels, kwaliteit en compliance: `08_Operations_Agent/` |
+| Vakkennis per agent | `04_Social_Agent/`, `06_Website_Agent/`, `07_Design_Agent/`, `09_Ads_Agent/`; feedback, leerregels, kwaliteit en compliance: `08_Operations_Agent/`. `05_Partnership_Agent/` is een kennismap zonder agent (Partnership vervallen 20-11-2026) |
 | Routine-prompts | `02_Dashboard/Routines/` |
 
 De vault is de bron van waarheid. Spreekt iets anders (een geheugenbestand, een oud document, je eigen kennis) de vault tegen, dan wint de vault. Spreekt de live site de vault tegen, meld dat dan en werk de vault bij.

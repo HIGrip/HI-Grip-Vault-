@@ -82,6 +82,11 @@ beheer: Stafchef (03_Denzel)
 - **Presenteer aannames over de agenda van de founders (bv. tentamens) niet als risico zonder ze als aanname te labelen.** Reden: Lars: het was niet relevant. (2026-12-04, correctie Lars, sparronde teamorder-campagne)
 - **Zet in elke sparkaart: "geen terminal of Python nodig".** Reden: een kanban-worker op een Codex-model (Design) blokkeerde op een Python-commando dat goedkeuring nodig had. (2026-12-04, sparronde teamorder-campagne t_7563e6ce, t_f74bc4e8, t_5072db2e, t_ceb3e282, t_0f880171)
 - **Een Word-oplevering zet Lars zelf op de Drive; zeg bij elke oplevering welke oude Drive-versie het vervangt.** Reden: Lars las nog de oude versie van 25 pagina's. (2026-12-04, correctie Lars, teamorder-campagne v2)
+- **Leid een 'basisniveau zonder X' alleen af uit schone dagen en noem die dagen; reken na botaftrek de rest expliciet uit.** Reden: '~15 per dag' over 3-6 dec, terwijl na aftrek ~25 overbleef. (2026-12-07, bron: QA-toets PD-terugblik)
+- **Toon elk afgeleid cijfer per bestelling met teller en noemer uit hetzelfde venster.** Reden: €90 per bestelling op 13 orders stond naast een orderwaarde van 11 orders. (2026-12-07, bron: QA-toets PD-terugblik)
+- **Weeg bij een sparronde met meerdere modellen gelijk per model, niet per agent, wanneer twee agents hetzelfde model draaien.** Reden: Website en Operations draaiden op GPT-6 Astra en gaven identieke schattingen. (2026-12-07, bron: QA-toets PD-terugblik)
+- **Een periode 'na de actie' begint de dag na het einde; label de actiedag en dagen met lopende ads apart.** Reden: anders loopt het actie-effect door in de nameting. (2026-12-07, bron: QA-toets PD-terugblik)
+- **Zet in kaartbody's voor gpt-6-astra-kaarten (Website- en Operations-workers) expliciet 'geen sub-agent, geen rekentool'.** Reden: beide workers probeerden ondanks 'geen terminal nodig' een rekentool en blokkeerden. (2026-12-07, bron: QA-toets PD-terugblik)
 
 ### Stafchef
 - **Afvinken alleen in het dashboard, en alleen met bewijs.** Een link naar bestand, commit of pagina. Nooit rechtstreeks in de actiebacklog. (2026-10-12, Lars)
@@ -200,6 +205,7 @@ beheer: Stafchef (03_Denzel)
 - **Hashtags eerst uit de Hashtag Bibliotheek.** Nederlands, je/jij; hype-adviezen uit generieke skills overrulen nooit de merkstem. (2026-09-17)
 - **Geen gedachtestreepjes of andere typische AI-leestekens.** Gewone punten en komma's. (2026-10-12, Lars)
 - **Copy claimt geen sociaal bewijs dat er niet is ("veel teams bestellen samen" bij nul teamorders) en geen leverbelofte buiten [[Feiten & Actuele Staat]] ("vrijdag binnen").** Reden: QA Denzel op plan v1 teamorder-campagne. (2026-12-04, bron: kaarten t_f843c67b, t_19e7154d; QA Denzel 2x CORRIGEER)
+- **Social Agent: toon delingen altijd met teller en noemer.** Reden: €1,86 per Black Friday-klik was fout; juist €263,33 / 629 = €0,42. (2026-12-07, bron: QA-toets PD-terugblik)
 
 ### Video & Visuele Productie Agent
 Video-editing is verhuisd naar de Design Agent (besluit Lars 2-12-2026); regels staan daar.
@@ -236,5 +242,6 @@ Video-editing is verhuisd naar de Design Agent (besluit Lars 2-12-2026); regels 
 - **Een analyseperiode loopt standaard tot en met vandaag.** De lopende dag staat apart gelabeld als 'onvolledige dag, peil <tijd>' en telt niet mee in de kopcijfers; nooit stil afkappen op gisteren (zelfde regel als bij Denzel). Reden: Lars: 'waarom lees je het niet tot en met 25'. (2026-11-25, correctie Lars)
 - **Een ads-analyse bevat altijd de GA4-herkomst als tweede bron.** GA4 levert Website (Denzel haalt de export op); de Ads Agent neemt die sectie ongewijzigd op en noemt waar Meta en GA4 elkaar tegenspreken. Reden: Lars: 'doe het samen met website'. (2026-11-25, correctie Lars)
 - **Een succesgrens per bestelling ligt nooit boven de marge per bestelling; geldt ook voor elk ander plan met een succesgrens.** Reden: v1 teamorder-campagne had €100 per teamorder bij €91 marge (adsbudget max €450, besluit Lars 04-12-2026). (2026-12-04, QA Denzel, bron: kaarten t_f843c67b, t_19e7154d; QA Denzel 2x CORRIGEER)
+- **Toon percentage-afleidingen met formule.** Reden: '73% onecht' was fout; juist (80 − 30) / 80 = 62,5%. (2026-12-07, bron: QA-toets PD-terugblik)
 
 > Map: [[08 Operations Agent — Index]]

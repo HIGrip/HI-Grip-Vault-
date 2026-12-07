@@ -2,7 +2,7 @@
 type: kennis
 gebied: website-agent
 bijgewerkt: 2026-12-07
-status: goedgekeurd door Timo (7-12), in werkthema, niet live
+status: live sinds 7-12 (op opdracht van Timo)
 ---
 
 # Cookiebanner: ontwerp en CSS (4-12-2026)
@@ -101,10 +101,9 @@ Niet getoetst: schermlezer, andere taalversies, een echte telefoon met de Instag
 ## Live zetten
 1. ~~Akkoord op het ontwerp~~: Timo, 7-12.
 2. ~~CSS in het werkthema, preview controleren~~: 7-12, zie CSS hierboven.
-3. **Een mens** zet het live, in één keer, zodat oude tekst en nieuw ontwerp niet lang samen staan:
-   - Code bewerken van het live thema (rol live; nu `205814956359`, eerst de themalijst checken): nieuwe snippet `hi-cookiebanner-css` met de inhoud van de snippet in het werkthema, en in `layout/theme.liquid` in de head één regel `{%- render 'hi-cookiebanner-css' -%}`. Niet de hele `theme.liquid` van het werkthema kopiëren: live heeft nieuwere wijzigingen (zoals `hi-inline-css`).
-   - Direct daarna in Shopify Admin (Instellingen, Privacy van klanten, Cookiebanner) de teksten en kleuren uit het begin van deze notitie invullen. Die gaan meteen live.
-4. Meten: 7 dagen voor en na, alleen Nederland: Meta landingspaginaweergaven per linkklik (nu circa 55%) en GA4-aankopen gedeeld door Shopify-orders (nu 57%).
+3. ~~Live zetten~~: 7-12 rond 13:20, op opdracht van Timo in chat ("zet hem maar live"). In live thema `205814956359` (rol MAIN) via de code-editor van de admin: nieuwe `snippets/hi-cookiebanner-css.liquid` (md5 `fe0fe261b97f1ec8f1f5d4e98b4c6a88`, gelijk aan het werkthema) en in `layout/theme.liquid` regel 46 `{%- render 'hi-cookiebanner-css' -%}` direct na `hi-inline-css` (bestand 12.863 naar 12.904 bytes). Daarna in Admin de teksten en kleuren hierboven ingevuld; de URL van het privacybeleid is ongewijzigd. Gecontroleerd in een schone browser: nieuwe teksten en opmaak op telefoon en laptop, Weigeren sluit de banner, Voorkeuren opent het voorkeurenscherm (dat houdt de standaardopmaak van Shopify). De MCP kon niet publiceren: zijn kopie van het live thema loopt 29 bestanden achter (`changed_on_shopify`).
+   - Terugdraaien: regel 46 uit `theme.liquid` halen. Oude teksten: titel `Cookietoestemming`, hoofdtekst "Wij en onze partners, waaronder Shopify, gebruiken cookies en andere technologieën om jouw ervaring te personaliseren, advertenties te tonen en analyses uit te voeren. We zullen deze cookies of technologieën pas voor deze doeleinden gebruiken nadat je hiermee hebt ingestemd. Bekijk voor meer informatie ons", label `Privacybeleid`, knop `Voorkeuren beheren`; kleuren `#000000` / `#ffffff` / `#ccff00` / `#000000`.
+4. Meten op of na 15-12: 30-11 t/m 6-12 tegen 8-12 t/m 14-12, alleen Nederland: Meta landingspaginaweergaven per linkklik (nu circa 55%) en GA4-aankopen gedeeld door Shopify-orders (nu 57%).
 
 ## Gebogen regel
 [[Design Elementen]] (CTA nooit gevuld met een accentkleur) is hier niet gevolgd: Timo gaf op 4-12 aan dat limoen knoppen binnen de huisstijl vallen, en het Canva-document noemt de regel niet. Besluit over de regel zelf ligt bij Team HÏ Grip.

@@ -31,14 +31,14 @@ Opgesteld door Denzel op 07-12-2026 als bundeling van vier onafhankelijke sparoo
 
 ## 1. Het verkeer na de actie (GA4, vers opgehaald 07-12 08:48)
 
-| Periode | Sessies per dag | Betrokken | Actieve tijd per sessie | Winkelwagens | Aankopen GA4 |
-|---|---|---|---|---|---|
-| 9-15 nov (vrijwel geen ads) | 19,3 | 52% | 36 s | 18 | 3 |
-| 16-22 nov (ads vanaf ~20-11) | 43,7 | 41% | 21 s | 12 | 0 |
-| 23-29 nov (Performance Days) | 88,1 | 44% | 21 s | 132 | 7 |
-| 30 nov-6 dec (week erna, incl. actiedag 30-11 en ads t/m 02-12) | 73,6 | 36% | 14 s | 13 | 1 |
-| 3-6 dec (alle ads uit) | 55,5 ruw, ~25 na aftrek bekende bots, ~15 op 5-6 dec | 33% | 13 s | 5 | 0 |
-| 7 dec (onvolledige dag, peil 08:48) | 3 sessies | | | 0 | 0 |
+| Periode                                                         | Sessies per dag                                      | Betrokken | Actieve tijd per sessie | Winkelwagens | Aankopen GA4 |
+| --------------------------------------------------------------- | ---------------------------------------------------- | --------- | ----------------------- | ------------ | ------------ |
+| 9-15 nov (vrijwel geen ads)                                     | 19,3                                                 | 52%       | 36 s                    | 18           | 3            |
+| 16-22 nov (ads vanaf ~20-11)                                    | 43,7                                                 | 41%       | 21 s                    | 12           | 0            |
+| 23-29 nov (Performance Days)                                    | 88,1                                                 | 44%       | 21 s                    | 132          | 7            |
+| 30 nov-6 dec (week erna, incl. actiedag 30-11 en ads t/m 02-12) | 73,6                                                 | 36%       | 14 s                    | 13           | 1            |
+| 3-6 dec (alle ads uit)                                          | 55,5 ruw, ~25 na aftrek bekende bots, ~15 op 5-6 dec | 33%       | 13 s                    | 5            | 0            |
+| 7 dec (onvolledige dag, peil 08:48)                             | 3 sessies                                            |           |                         | 0            | 0            |
 
 Wat dit zegt:
 1. **Het grootste deel van het PD-verkeer was gekocht.** Paid Social gaf 377 van de 617 sessies (61%). Na 2 december (alle ads uit) valt dat weg.

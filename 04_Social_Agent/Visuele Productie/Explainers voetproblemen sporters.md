@@ -30,7 +30,7 @@ status: voorraad voor de ochtendroutine
 | E3 | Smalle voeten, losse hiel | Smalle voeten? Gebruik dat laatste vetergaatje | alle | verwijderd 2026-12-04 |
 | E4 | Te brede of te smalle schoen | Haal nu je inlegzool eruit | voetbal, rugby, padel | gebruikt 2026-12-05 |
 | E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | gebruikt 2026-12-06 |
-| E6 | Hielpijn bij jeugdspelers | Je kind heeft hielpijn na rugby | rugby, voetbal (ouders) | wacht op bronnen |
+| E6 | Hielpijn bij jeugdspelers | Je kind loopt mank na de training | rugby, voetbal (ouders) | gebruikt 2026-12-07 |
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
 
 Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: GRIP (zie [[2026-12-15 Productexplainer 2.0 vier reels]]).
@@ -133,9 +133,12 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 **Bronregel in beeld:** Thuisarts.nl (NHG) en NVDV
 **Extra regel:** noem geen sokmateriaal. Thuisarts en NVDV raden katoenen sokken aan; onze sok is een mix. Maak hier geen productvideo van.
 
-## E6 · Hielpijn bij jeugdspelers (niet gebruiken)
+## E6 · Hielpijn bij jeugdspelers (ziekte van Sever)
 
-Past bij de ouderfase (februari tot maart, zie [[2026-11-30 Campagneplan december tot maart]]). Wacht tot een betrouwbare bron zelf gelezen is (bijvoorbeeld Thuisarts of een kinderfysiotherapiebron). Gezondheid van kinderen: boodschap alleen "laat ernaar kijken".
+**Status:** gebruikt 2026-12-07 als `JE KIND LOOPT MANK NA DE TRAINING? | REEL | 5 MRT` (Upfront-stijl, script en productieblok, Buffer-ID 6b167e6fc8b7800680413e72). Past bij de ouderfase van de athlete-campagne (zie [[2026-11-30 Campagneplan december tot maart]]). Gezondheid van kinderen: boodschap alleen "laat ernaar kijken", geen behandeladvies in beeld.
+**Kern:** in een groeispurt groeit het onderbeenbot sneller dan de achillespees; die trekt aan de zachtere groeischijf van het hielbeen. Rennen, springen en noppen geven extra druk. Vooral 8 tot 12 jaar, meestal na 2 tot 3 jaar over zonder blijvende klachten.
+**Bronnen (zelf gelezen 7-12-2026):** Wiegerinck e.a., Huisarts en Wetenschap 2012, samenvatting: niet-traumatische hielpijn bij kinderen is meestal de ziekte van Sever (henw.org/artikelen/hielpijn-bij-kinderen). Wiegerinck e.a., Eur J Pediatr 2014, abstract: 34 Nederlandse huisartspraktijken, 16.383 dossiers van 6 tot 17 jaar, 3,7 per 1000, in werkelijkheid waarschijnlijk hoger (pubmed.ncbi.nlm.nih.gov/24297670). healthdirect (Australische overheid, herzien aug 2024): leeftijd, mechanisme, noppen als risico, herstel (healthdirect.gov.au/conditions/joint-and-muscle-diseases/severs-disease). Thuisarts heeft geen eigen pagina over de ziekte van Sever (gezocht 7-12-2026).
+**Eerlijk gripsokblok:** nee, geen onderzoek naar gripsokken en de ziekte van Sever; "dit is groei, geen sokprobleem".
 
 ## E7 · Hete of brandende voeten op kunstgras (niet gebruiken)
 

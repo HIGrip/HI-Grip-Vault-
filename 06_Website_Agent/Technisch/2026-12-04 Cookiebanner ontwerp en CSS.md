@@ -15,14 +15,14 @@ Opdracht Timo (4-12): een nieuwe cookiebanner die meer bezoekers op Akkoord laat
 - Label link privacybeleid: `Privacybeleid` (URL blijft)
 - Knoppen: Accepteren `Accepteren`, Weigeren `Weigeren`, Voorkeuren beheren `Voorkeuren`
 - Kleuren (Aangepast): achtergrond `#0A0A0A`, tekst `#FFFFFF`, knop `#CCFF00`, tekst op knop `#0A0A0A`
-- Positie: maakt niet uit; de CSS zet de banner onderaan (telefoon) en linksonder (desktop).
+- Positie: maakt niet uit; de CSS zet de banner onderaan op de telefoon (binnen bereik van de duim) en midden in beeld op laptop en groter.
 
 ## CSS (in het thema, eerst het werkthema)
-De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site): banner 221 px hoog op 390 x 844 en op 375 x 667 (nu 410 px), 245 px op 360 px breed (kop op twee regels), 194 px op desktop 1280 x 800. Accepteren 52 px hoog over de volle breedte (desktop 50 px, rechts); Voorkeuren en Weigeren elk 44 px aanraakvlak.
+De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, geen shadow DOM), dus thema-CSS kan hem restylen. Getest door de CSS in een schone browser op de live homepage te injecteren (niets aangepast op de site): banner 221 px hoog op 390 x 844 en op 375 x 667 (nu 410 px), 245 px op 360 px breed (kop op twee regels), op laptop (1280 x 800 en 1440 x 900) een pop-up van 520 x 322 px midden in beeld. Telefoon: Accepteren 52 px hoog over de volle breedte, Voorkeuren en Weigeren als tekstlinks (44 px aanraakvlak). Laptop: Voorkeuren (Carbon) en Accepteren (volt) als even grote knoppen naast elkaar, Weigeren als tekstlink eronder.
 
 ```css
 /* HÏ Grip cookiebanner (Shopify Customer Privacy), voorstel 07-12-2026 */
-#shopify-pc__banner.shopify-pc__banner__dialog{top:auto;bottom:12px;left:12px;right:12px;width:auto;min-width:0;max-width:none;transform:none;padding:20px 20px 12px;border-radius:20px;background:#0A0A0A;border:1px solid #1A1A1A;box-shadow:0 0 0 100vmax rgba(10,10,10,.6),0 18px 48px rgba(0,0,0,.45);font-family:Poppins,sans-serif}
+#shopify-pc__banner.shopify-pc__banner__dialog{top:auto;bottom:12px;left:12px;right:12px;width:auto;min-width:0;max-width:none;transform:none;padding:22px 20px 12px;border-radius:20px;background:#0A0A0A;border:1px solid #1A1A1A;box-shadow:0 0 0 100vmax rgba(10,10,10,.6),0 18px 48px rgba(0,0,0,.45);font-family:Poppins,sans-serif;text-align:center}
 #shopify-pc__banner .shopify-pc__banner__wrapper{display:block}
 #shopify-pc__banner .shopify-pc__banner__body{margin:0}
 #shopify-pc__banner h2{margin:0 0 6px;padding:0;font-size:18px;line-height:1.3;text-wrap:balance;font-weight:700;font-style:normal;letter-spacing:-.02em;text-transform:none;color:#fff}
@@ -35,12 +35,15 @@ De banner van Shopify staat gewoon in de pagina (`section#shopify-pc__banner`, g
 #shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{order:1}
 #shopify-pc__banner #shopify-pc__banner__btn-decline{order:2}
 #shopify-pc__banner #shopify-pc__banner__btn-manage-prefs,#shopify-pc__banner #shopify-pc__banner__btn-decline{height:44px;padding:0 8px;background:transparent;border:0;color:#909194;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+/* laptop en groter: midden in beeld, zoals een pop-up */
 @media (min-width:750px){
-#shopify-pc__banner.shopify-pc__banner__dialog{left:32px;bottom:32px;right:auto;width:440px;padding:24px}
-#shopify-pc__banner h2{font-size:20px}
-#shopify-pc__banner .shopify-pc__banner__btns{grid-template-columns:auto auto 1fr;align-items:center;gap:0 4px;margin-top:20px}
-#shopify-pc__banner #shopify-pc__banner__btn-accept{order:3;grid-column:auto;height:50px;margin-left:12px}
-#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs,#shopify-pc__banner #shopify-pc__banner__btn-decline{padding:0 6px}
+#shopify-pc__banner.shopify-pc__banner__dialog{top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:520px;padding:40px 40px 24px;border-radius:24px}
+#shopify-pc__banner h2{margin:0 0 12px;font-size:28px;line-height:1.2}
+#shopify-pc__banner p{font-size:15px}
+#shopify-pc__banner .shopify-pc__banner__btns{gap:8px 12px;margin-top:28px}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{order:1;height:52px;padding:0 16px;background:#1A1A1A;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+#shopify-pc__banner #shopify-pc__banner__btn-accept{order:2;grid-column:auto}
+#shopify-pc__banner #shopify-pc__banner__btn-decline{order:3;grid-column:1/-1;justify-self:center}
 }
 ```
 
@@ -63,6 +66,7 @@ Timo deelde de banners van deze drie webshops (telefoon en laptop). Wat ze gemee
 - **Groot doel voor de duim.** Op de telefoon is Accepteren bij Cloudpillo en Hang Eleven een knop over de volle breedte. Overgenomen.
 - **Kort.** Hang Eleven gebruikt één zin. Overgenomen: één zin plus Privacybeleid; de zin "We plaatsen ze pas als jij akkoord geeft" is eruit, omdat die vooral aan weigeren doet denken.
 - **Eigen merk.** Elke banner ziet eruit als de winkel zelf (Cloudpillo serif en oranje, Hang Eleven strak zwart-wit, StockX donker). Bij ons: zwart, volt, Poppins.
+- **Midden in beeld op laptop.** Cloudpillo toont de banner als pop-up in het midden met een donkere laag erachter, gecentreerde tekst en twee knoppen naast elkaar. Overgenomen op 7-12 op verzoek van Timo; op de telefoon blijft hij onderaan.
 - Niet overgenomen: de grap van Cloudpillo ("Koekje erbij?"). Timo vond eerdere speelse koppen te apart.
 
 ## QA-toets (4-12, website-qa-agent)

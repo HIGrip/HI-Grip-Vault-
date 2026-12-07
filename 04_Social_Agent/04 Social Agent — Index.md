@@ -41,6 +41,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[Ads Bouwboek — bewezen elementen]]
 - [[Creatieve brief — Grip-demo rugby (2026-11)]]
 - [[Explainers voetproblemen sporters]]
+- [[Prompt — Meta-video-ideeën op nieuwsgierigheid]]
 - [[TikTok-referenties e-mail en copy (19-11-2026)]]
 
 ### Visuele Productie/Campagne-ads-2026-11-15

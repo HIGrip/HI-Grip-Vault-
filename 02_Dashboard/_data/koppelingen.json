@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "2026-11-13T04:15:23+01:00",
+ "bijgewerkt": "2026-12-08T04:04:04+01:00",
  "bronnen": [
   {
    "id": "ga4",
    "naam": "Google Analytics 4",
    "soort": "servicesleutel",
    "status": "ok",
-   "detail": "1343 sessies in 12 weken",
+   "detail": "2578 sessies in 12 weken",
    "hoe_koppelen": "de servicesleutel (client_email in het sleutelbestand) als Viewer op GA4-property 476032345 (Beheer → Toegangsbeheer voor property) en 'Google Analytics Data API' aan in Google Cloud-project higrip-analytics."
   },
   {
@@ -14,7 +14,7 @@
    "naam": "Search Console",
    "soort": "servicesleutel",
    "status": "ok",
-   "detail": "https://www.higrip.nl/, data t/m 2026-11-10",
+   "detail": "https://www.higrip.nl/, data t/m 2026-12-05",
    "hoe_koppelen": "de servicesleutel (client_email in het sleutelbestand) als gebruiker (Beperkt) in Search Console → Instellingen → Gebruikers en rechten, en 'Google Search Console API' aan in project higrip-analytics."
   },
   {
@@ -22,7 +22,7 @@
    "naam": "Google Agenda",
    "soort": "servicesleutel",
    "status": "niet_gekoppeld",
-   "detail": "Google Calendar API staat uit in Google Cloud-project higrip-analytics.",
+   "detail": "Geen agenda-ID.",
    "hoe_koppelen": "1) 'Google Calendar API' aanzetten in project higrip-analytics. 2) Google Agenda van het info@-account → Instellingen en delen → Delen met specifieke personen → de servicesleutel (client_email in het sleutelbestand) toevoegen met 'Alle afspraakdetails bekijken'. Zet daarna de agenda-ID (het adres van die agenda) in omgevingsvariabele GOOGLE_CALENDAR_ID."
   },
   {
@@ -53,8 +53,8 @@
    "id": "shopify",
    "naam": "Shopify",
    "soort": "connector",
-   "status": "ok",
-   "detail": "shopify.json door de Actiecontrole bijgewerkt op 2026-11-12",
+   "status": "onbekend",
+   "detail": "shopify.json door de Actiecontrole bijgewerkt op 2026-12-04",
    "hoe_koppelen": "claude.ai op info@ → Instellingen → Connectors → Shopify koppelen"
   },
   {

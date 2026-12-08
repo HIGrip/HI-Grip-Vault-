@@ -5057,6 +5057,12 @@
   "wat_claude_doet": "de 6 genoemde routinedocumenten gelijktrekken",
   "wat_jij_doet": "resultaat controleren"
  },
+ "2026-11-30-vault-review-opruimronde#1e7821d2": {
+  "beoordeeld": "2026-12-08",
+  "claude": "deels",
+  "wat_claude_doet": "conceptwijzigingen voor de Partnership-verwijzingen voorbereiden",
+  "wat_jij_doet": "akkoord geven (CLAUDE.md: alleen met akkoord van Lars te wijzigen)"
+ },
  "2026-11-30-vault-review-opruimronde#2c0172ee": {
   "beoordeeld": "2026-12-01",
   "claude": "nee",
@@ -5807,6 +5813,12 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "Podcast/magazine zelf vragen"
  },
+ "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#1589f20c": {
+  "beoordeeld": "2026-12-08",
+  "claude": "ja",
+  "wat_claude_doet": "vanaf 15-12 de GA4-vergelijking opstellen en vastleggen",
+  "wat_jij_doet": "beoordelen"
+ },
  "2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner#18174a06": {
   "beoordeeld": "2026-12-05",
   "claude": "nee",
@@ -5872,6 +5884,12 @@
   "claude": "deels",
   "wat_claude_doet": "Conceptprijstekst voor beide ads",
   "wat_jij_doet": "Ad-creative aanpassen in Ads Manager"
+ },
+ "2026-12-04-teamorder-ads-voorstel-meta-inrichting#b06f157e": {
+  "beoordeeld": "2026-12-08",
+  "claude": "ja",
+  "wat_claude_doet": "Ads Agent en Design Agent beoordelen de teamorder-ads opnieuw (Ads Agent heeft een eigen alleen-lezen Meta Ads-koppeling)",
+  "wat_jij_doet": "akkoord geven op de beoordeling"
  },
  "2026-12-04-teamorder-ads-voorstel-meta-inrichting#b9ae1e7d": {
   "beoordeeld": "2026-12-05",
@@ -5939,6 +5957,66 @@
   "wat_claude_doet": "niets",
   "wat_jij_doet": "Tigo verwijdert de oude top-5-versies zelf in Buffer"
  },
+ "2026-12-07-bing-webmaster-meting#00fd4543": {
+  "beoordeeld": "2026-12-08",
+  "claude": "deels",
+  "wat_claude_doet": "een vast meetproces voor Bing AI Performance vastleggen in de vault",
+  "wat_jij_doet": "de maandelijkse meting zelf uitvoeren in Bing Webmaster (geen connector beschikbaar)"
+ },
+ "2026-12-07-bing-webmaster-meting#c7558239": {
+  "beoordeeld": "2026-12-08",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "URL's handmatig indienen via URL Submission in Bing Webmaster"
+ },
+ "2026-12-07-bing-webmaster-meting#cb681d01": {
+  "beoordeeld": "2026-12-08",
+  "claude": "ja",
+  "wat_claude_doet": "conceptteksten voor duidelijke antwoordzinnen op de productpagina opstellen (testthema)",
+  "wat_jij_doet": "beoordelen en live zetten"
+ },
+ "2026-12-07-chatgpt-ads-zoekvraag#f6d2fb4e": {
+  "beoordeeld": "2026-12-08",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit nemen: ChatGPT-advertenties wel/niet starten"
+ },
+ "2026-12-07-terugblik-performance-days-verkeer-na-actie#900a9432": {
+  "beoordeeld": "2026-12-08",
+  "claude": "ja",
+  "wat_claude_doet": "GSC-onderzoek naar de positieval van 'higrip' doen en de bevindingen vastleggen",
+  "wat_jij_doet": "controleren"
+ },
+ "2026-12-07-terugblik-performance-days-verkeer-na-actie#9b1587f8": {
+  "beoordeeld": "2026-12-08",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit nemen: wel/geen 2+1-mailing in december"
+ },
+ "2026-12-07-terugblik-performance-days-verkeer-na-actie#9fdee3ab": {
+  "beoordeeld": "2026-12-08",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "zelf tellen in Shopify Admin (lokale toegang, geen koppeling vanuit deze routine)"
+ },
+ "2026-12-07-terugblik-performance-days-verkeer-na-actie#ba3355fb": {
+  "beoordeeld": "2026-12-08",
+  "claude": "ja",
+  "wat_claude_doet": "botfilter-definitie (schermformaat 800x600, datacentersteden) vastleggen in de vault",
+  "wat_jij_doet": "controleren en laten toepassen in weekoverzichten"
+ },
+ "2026-12-07-terugblik-performance-days-verkeer-na-actie#e06715f3": {
+  "beoordeeld": "2026-12-08",
+  "claude": "ja",
+  "wat_claude_doet": "de vijf lessen als vaste actie-checklist vastleggen in de vault",
+  "wat_jij_doet": "controleren"
+ },
+ "2026-12-07-terugblik-performance-days-verkeer-na-actie#f1497619": {
+  "beoordeeld": "2026-12-08",
+  "claude": "deels",
+  "wat_claude_doet": "live-check van het 2+1-aanbod en een conceptvoorstel voor Feiten opstellen in de vault",
+  "wat_jij_doet": "voorstel beoordelen, eventueel 2+1 live zetten/laten zetten"
+ },
  "backlog#01dc4258": {
   "beoordeeld": "2026-09-26",
   "claude": "nee",
@@ -6004,6 +6082,12 @@
   "claude": "deels",
   "wat_claude_doet": "onderzoek naar de Shopify Fall '26 Edition-wijzigingen en een catalogus-check in Shopify, voorstel voor het agent-kennisbestand in de vault",
   "wat_jij_doet": "beoordelen en het kennisbestand definitief bijwerken, besluiten over eventuele catalogusacties"
+ },
+ "backlog#39806379": {
+  "beoordeeld": "2026-12-08",
+  "claude": "deels",
+  "wat_claude_doet": "concept-outreachtekst voor opname in vergelijkingslijstjes opstellen in de vault",
+  "wat_jij_doet": "beoordelen, eventueel aanpassen en zelf versturen"
  },
  "backlog#3f65e547": {
   "beoordeeld": "2026-10-15",
@@ -6280,5 +6364,11 @@
   "claude": "deels",
   "wat_claude_doet": "Vergelijkt live schema met het testthema, zet ontbrekende WebSite/ItemList/FAQPage-snippets en de voetbaltemplate klaar in het testthema en levert een preview-link.",
   "wat_jij_doet": "Testthema controleren en live publiceren."
+ },
+ "backlog#fe875b81": {
+  "beoordeeld": "2026-12-08",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "Besluit nemen: Waardebalk-blok publiceren of loslaten"
  }
 }

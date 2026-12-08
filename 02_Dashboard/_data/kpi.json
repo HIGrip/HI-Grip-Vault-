@@ -1,65 +1,9 @@
 {
- "bijgewerkt": "2026-11-13T04:15:20+01:00",
+ "bijgewerkt": "2026-12-08T04:04:02+01:00",
  "status": "ok",
  "fouten": {},
- "gsc_laatste_dag": "2026-11-10",
+ "gsc_laatste_dag": "2026-12-05",
  "weken": [
-  {
-   "week": "2026-W35",
-   "start": "2026-08-24",
-   "sessies": 4,
-   "sessies_nl": 0,
-   "gebruikers": 4,
-   "aankopen": 0,
-   "omzet": 0.0,
-   "conversie": 0.0,
-   "gsc_klikken": 15,
-   "gsc_vertoningen": 841,
-   "gsc_ctr": 1.78,
-   "gsc_positie": 11.4
-  },
-  {
-   "week": "2026-W36",
-   "start": "2026-08-31",
-   "sessies": 61,
-   "sessies_nl": 52,
-   "gebruikers": 47,
-   "aankopen": 0,
-   "omzet": 0.0,
-   "conversie": 0.0,
-   "gsc_klikken": 37,
-   "gsc_vertoningen": 953,
-   "gsc_ctr": 3.88,
-   "gsc_positie": 11.5
-  },
-  {
-   "week": "2026-W37",
-   "start": "2026-09-07",
-   "sessies": 87,
-   "sessies_nl": 67,
-   "gebruikers": 75,
-   "aankopen": 0,
-   "omzet": 0.0,
-   "conversie": 0.0,
-   "gsc_klikken": 48,
-   "gsc_vertoningen": 1050,
-   "gsc_ctr": 4.57,
-   "gsc_positie": 9.3
-  },
-  {
-   "week": "2026-W38",
-   "start": "2026-09-14",
-   "sessies": 123,
-   "sessies_nl": 52,
-   "gebruikers": 98,
-   "aankopen": 2,
-   "omzet": 26.25,
-   "conversie": 1.63,
-   "gsc_klikken": 37,
-   "gsc_vertoningen": 1065,
-   "gsc_ctr": 3.47,
-   "gsc_positie": 8.6
-  },
   {
    "week": "2026-W39",
    "start": "2026-09-21",
@@ -161,42 +105,78 @@
   {
    "week": "2026-W46",
    "start": "2026-11-09",
-   "sessies": 99,
-   "sessies_nl": 63,
-   "gebruikers": 77,
-   "aankopen": 2,
-   "omzet": 68.21,
-   "conversie": 2.02,
-   "gsc_klikken": 28,
-   "gsc_vertoningen": 534,
-   "gsc_ctr": 5.24,
+   "sessies": 135,
+   "sessies_nl": 81,
+   "gebruikers": 104,
+   "aankopen": 3,
+   "omzet": 86.16,
+   "conversie": 2.22,
+   "gsc_klikken": 57,
+   "gsc_vertoningen": 2302,
+   "gsc_ctr": 2.48,
    "gsc_positie": 7.1
+  },
+  {
+   "week": "2026-W47",
+   "start": "2026-11-16",
+   "sessies": 306,
+   "sessies_nl": 182,
+   "gebruikers": 249,
+   "aankopen": 0,
+   "omzet": 0.0,
+   "conversie": 0.0,
+   "gsc_klikken": 52,
+   "gsc_vertoningen": 2952,
+   "gsc_ctr": 1.76,
+   "gsc_positie": 7.8
+  },
+  {
+   "week": "2026-W48",
+   "start": "2026-11-23",
+   "sessies": 617,
+   "sessies_nl": 363,
+   "gebruikers": 510,
+   "aankopen": 7,
+   "omzet": 213.76,
+   "conversie": 1.13,
+   "gsc_klikken": 52,
+   "gsc_vertoningen": 4273,
+   "gsc_ctr": 1.22,
+   "gsc_positie": 8.2
+  },
+  {
+   "week": "2026-W49",
+   "start": "2026-11-30",
+   "sessies": 515,
+   "sessies_nl": 176,
+   "gebruikers": 467,
+   "aankopen": 1,
+   "omzet": 44.95,
+   "conversie": 0.19,
+   "gsc_klikken": 68,
+   "gsc_vertoningen": 2849,
+   "gsc_ctr": 2.39,
+   "gsc_positie": 8.8
+  },
+  {
+   "week": "2026-W50",
+   "start": "2026-12-07",
+   "sessies": 36,
+   "sessies_nl": 18,
+   "gebruikers": 32,
+   "aankopen": 0,
+   "omzet": 0.0,
+   "conversie": 0.0,
+   "gsc_klikken": 0,
+   "gsc_vertoningen": 0,
+   "gsc_ctr": 0.0,
+   "gsc_positie": null
   }
  ],
  "kernwoorden": [
   {
    "term": "gripsokken",
    "weken": [
-    {
-     "week": "2026-W35",
-     "positie": 8.8,
-     "vertoningen": 42
-    },
-    {
-     "week": "2026-W36",
-     "positie": 9.9,
-     "vertoningen": 54
-    },
-    {
-     "week": "2026-W37",
-     "positie": 5.8,
-     "vertoningen": 53
-    },
-    {
-     "week": "2026-W38",
-     "positie": 7.1,
-     "vertoningen": 77
-    },
     {
      "week": "2026-W39",
      "positie": 5.9,
@@ -234,34 +214,34 @@
     },
     {
      "week": "2026-W46",
-     "positie": 4.7,
-     "vertoningen": 143
+     "positie": 6.4,
+     "vertoningen": 853
+    },
+    {
+     "week": "2026-W47",
+     "positie": 6.2,
+     "vertoningen": 915
+    },
+    {
+     "week": "2026-W48",
+     "positie": 7.0,
+     "vertoningen": 1362
+    },
+    {
+     "week": "2026-W49",
+     "positie": 6.2,
+     "vertoningen": 516
+    },
+    {
+     "week": "2026-W50",
+     "positie": null,
+     "vertoningen": 0
     }
    ]
   },
   {
    "term": "gripsokken kopen",
    "weken": [
-    {
-     "week": "2026-W35",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W36",
-     "positie": 18.0,
-     "vertoningen": 1
-    },
-    {
-     "week": "2026-W37",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W38",
-     "positie": 10.0,
-     "vertoningen": 3
-    },
     {
      "week": "2026-W39",
      "positie": 14.0,
@@ -299,34 +279,34 @@
     },
     {
      "week": "2026-W46",
-     "positie": 10.7,
+     "positie": 9.5,
+     "vertoningen": 4
+    },
+    {
+     "week": "2026-W47",
+     "positie": 7.0,
+     "vertoningen": 2
+    },
+    {
+     "week": "2026-W48",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W49",
+     "positie": 13.0,
      "vertoningen": 3
+    },
+    {
+     "week": "2026-W50",
+     "positie": null,
+     "vertoningen": 0
     }
    ]
   },
   {
    "term": "wat zijn gripsokken",
    "weken": [
-    {
-     "week": "2026-W35",
-     "positie": 9.8,
-     "vertoningen": 13
-    },
-    {
-     "week": "2026-W36",
-     "positie": 14.0,
-     "vertoningen": 13
-    },
-    {
-     "week": "2026-W37",
-     "positie": 9.0,
-     "vertoningen": 11
-    },
-    {
-     "week": "2026-W38",
-     "positie": 8.6,
-     "vertoningen": 12
-    },
     {
      "week": "2026-W39",
      "positie": 9.3,
@@ -364,34 +344,34 @@
     },
     {
      "week": "2026-W46",
-     "positie": 10.5,
-     "vertoningen": 2
+     "positie": 10.3,
+     "vertoningen": 11
+    },
+    {
+     "week": "2026-W47",
+     "positie": 5.5,
+     "vertoningen": 10
+    },
+    {
+     "week": "2026-W48",
+     "positie": 3.8,
+     "vertoningen": 18
+    },
+    {
+     "week": "2026-W49",
+     "positie": 2.1,
+     "vertoningen": 16
+    },
+    {
+     "week": "2026-W50",
+     "positie": null,
+     "vertoningen": 0
     }
    ]
   },
   {
    "term": "waarom glijdt mijn voet in mijn padelschoen",
    "weken": [
-    {
-     "week": "2026-W35",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W36",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W37",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W38",
-     "positie": null,
-     "vertoningen": 0
-    },
     {
      "week": "2026-W39",
      "positie": null,
@@ -429,6 +409,26 @@
     },
     {
      "week": "2026-W46",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W47",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W48",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W49",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W50",
      "positie": null,
      "vertoningen": 0
     }
@@ -438,26 +438,6 @@
    "term": "tapedesign alternatief",
    "weken": [
     {
-     "week": "2026-W35",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W36",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W37",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
-     "week": "2026-W38",
-     "positie": null,
-     "vertoningen": 0
-    },
-    {
      "week": "2026-W39",
      "positie": null,
      "vertoningen": 0
@@ -494,6 +474,26 @@
     },
     {
      "week": "2026-W46",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W47",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W48",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W49",
+     "positie": null,
+     "vertoningen": 0
+    },
+    {
+     "week": "2026-W50",
      "positie": null,
      "vertoningen": 0
     }

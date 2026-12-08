@@ -49,6 +49,8 @@
 
 - 2026-12-07 | **Niets over voetschimmel**, ook niet in een nieuwe hook of opbouw. E5 is geschrapt. | Tigo: "ik hoef niks over voetschimmel", na twee versies van de schimmel-explainer
 
+- 2026-12-08 | **Een explainer moet catchy, informatief en boeiend zijn.** Een nette uitleg met een rij cijfers is niet genoeg. Open met een verhaal of een verrassend feit (een mens, een moment), leg uit WAAROM het gebeurt met iets wat je in beeld ziet gebeuren, en zet halverwege en vlak voor het slot een nieuwe haak. Lukt dat niet, dan geen explainer. | Tigo vond WAAROM BREKEN VOETBALLERS DAT ENE BOTJE? te simpel, niet catchy en niet informatief of boeiend genoeg
+
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
 Toets 1, merk: presteren of doorzetten, door de founders te brengen, kernsport, merkregels, geen claims buiten het feitenbestand. Toets 2, haalbaarheid en kijkplezier: zonder budget, binnen een uur, veilig, en spanning, humor, falen of echte informatie (leerregels van 26-11).
@@ -211,3 +213,5 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-12-07 | explainer | rugby, voetbal (jeugd) | JE KIND HEEFT HIELPIJN NA RUGBY? | REEL | 25 FEB | open, dubbel | DUBBEL met de ochtendversie JE KIND LOOPT MANK NA DE TRAINING? (6b167e6fc8b7800680413e72), die ik bij het maken niet zag; Tigo kiest er één. Explainer E6 (ziekte van Sever) als vervanger, voor ouders in de athlete-campagne; Upfront-stijl met zelfgemaakt hielmodel; cijfers Wiegerinck 2014 (34 Nederlandse huisartspraktijken, 16.383 dossiers, 3,7 op 1.000) en Fares 2023 (28 studies, 1.362 gevallen); eerlijk: geen sok lost dit op, laat het checken (Buffer-ID 6b167ece0b5e85ee628ae448)
 2026-12-08 | controle | rugby, voetbal (jeugd) | JE KIND LOOPT MANK NA DE TRAINING? | REEL | 5 MRT | verdwenen | niet meer in de ideeënlijst, de hielpijnversie van 25 FEB staat er nog; geen reden gegeven (Buffer-ID 6b167e6fc8b7800680413e72)
 2026-12-08 | explainer | voetbal | WAAROM BREKEN VOETBALLERS DAT ENE BOTJE? | REEL | 11 MRT | open | nieuwe explainer E8 (vijfde middenvoetsbeentje) in Upfront-stijl met script en productieblok; cijfers uit twee UEFA-registraties van Ekstrand (abstracts zelf gelezen); eerlijk gripsokblok: niet onderzocht; bewust geen tweede idee: december plant Tigo zelf, januari heeft al veel uitlegvideo's, geen trendzoektocht gedaan (Buffer-ID 6b17b9b7a65c70241806dc1b)
+2026-12-08 | feedback | voetbal | WAAROM BREKEN VOETBALLERS DAT ENE BOTJE? | REEL | 11 MRT | aanpassen | Tigo: niet goed genoeg, simpel, niet catchy en niet informatief en boeiend genoeg (Buffer-ID 6b17b9b7a65c70241806dc1b)
+2026-12-08 | explainer | voetbal | DEZE DOKTER BRAK ZIJN VOET OP DE DANSVLOER | REEL | 11 MRT | open | versie 2 van E8: verhaal van de arts uit 1902 als hook, bloedtoevoer zichtbaar gemaakt als mechanisme, nieuwe haak voor het slot; ongeveer 60 s; versie 1 (6b17b9b7a65c70241806dc1b) mag weg (Buffer-ID 6b17c28222a0db9a25038d48)

@@ -1,0 +1,28 @@
+# Cloudflare Worker voor de ledenpas-inschrijving.
+# Alleen nodig bij uitrollen met de Wrangler-CLI. Via het Cloudflare-dashboard zet je dezelfde
+# waarden onder Settings > Variables and Secrets.
+
+name = "higrip-ledenpas"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+SHOP = "raqds3-tb.myshopify.com"   # het vaste myshopify-domein van de winkel (gecontroleerd op 8-12-2026)
+CODE_PREFIX = "HIGRIP-"            # besluit 2: codeformaat
+CODE_LENGTE = "4"
+PERCENTAGE = "15"
+ALLEEN_NIEUWE_KLANTEN = "false"    # besluit 3: "true" weigert wie al eerder bestelde
+COMBINEER_PRODUCTKORTING = "false" # besluit 4: "true" laat de code samengaan met productkortingen
+COMBINEER_VERZENDKORTING = "false"
+KOPPEL_AAN_KLANT = "false"         # "true": de code werkt alleen voor het mailadres dat hem kreeg
+
+# Geheimen staan niet in dit bestand. Zet ze als Secret:
+#   SHOPIFY_CLIENT_ID
+#   SHOPIFY_CLIENT_SECRET
+
+# Rem op misbruik: 5 inschrijvingen per minuut per bezoeker. Controleer de schrijfwijze
+# in de Cloudflare-documentatie (Workers > Rate Limiting) voordat je uitrolt.
+[[ratelimits]]
+name = "RATE_LIMIT"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }

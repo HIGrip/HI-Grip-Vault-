@@ -1,0 +1,20 @@
+# Shopify-app "HÏ Grip Ledenpas" (alleen voor de eigen winkel, aangemaakt in het Dev Dashboard).
+# Alleen nodig bij uitrollen met de Shopify-CLI. In het Dev Dashboard vul je dezelfde waarden
+# in bij een nieuwe versie van de app.
+
+name = "HI Grip Ledenpas"
+client_id = "VUL_IN_UIT_DEV_DASHBOARD"
+application_url = "https://higrip-ledenpas.VUL_IN.workers.dev"
+embedded = false
+
+[access_scopes]
+# klanten zoeken, aanmaken en toestemming zetten; kortingscodes aanmaken. Verder niets.
+scopes = "read_customers,write_customers,write_discounts"
+
+[app_proxy]
+url = "https://higrip-ledenpas.VUL_IN.workers.dev"
+prefix = "apps"
+subpath = "ledenpas"
+
+[webhooks]
+api_version = "2026-10"

@@ -112,7 +112,7 @@ Hogere prijzen vanaf 360 paar geven onderhandelruimte: de oude prijs wordt de co
 - Anker: noem eerst de adviesprijs € 19,95 en de marge per paar, daarna pas de inkoopprijs.
 - "KORRHAUS is goedkoper": vergelijk het totaal met setup, verpakking en verzending, en het product zelf. Bij 500 paar is HÏ Grip lager.
 - "Hidalgo is veel goedkoper": dat is een bedrukte promotiesok; verkoop op 30% Coolmax, 15–20 mmHg compressie en het grippatroon.
-- Niet toezeggen: geld terug bij defecten, sample met logo, levertijd korter dan 6 weken.
+- Niet toezeggen: geld terug bij defecten, levertijd korter dan 6 weken. Een sample met logo kan sinds 8-12-2026 wel, tegen €80 tot €100 meerprijs (zie Performance Grip Socks 2.0).
 ## Wat niet lukte
 Kostprijs staat niet in de vault, dus geen eigen marge berekend. Skor gaf een blokkade (429), PLTÉ en PilatesGoods tonen nauwelijks staffels. De PDF kon niet als beeld worden gelezen; de cijfers komen uit de Google Sheet waar hij uit komt. De dashboardsync (stap B) is niet gedraaid.
 ## Bronnen

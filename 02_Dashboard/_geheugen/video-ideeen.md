@@ -50,6 +50,7 @@
 - 2026-12-07 | **Niets over voetschimmel**, ook niet in een nieuwe hook of opbouw. E5 is geschrapt. | Tigo: "ik hoef niks over voetschimmel", na twee versies van de schimmel-explainer
 
 - 2026-12-08 | **Een explainer moet catchy, informatief en boeiend zijn.** Een nette uitleg met een rij cijfers is niet genoeg. Open met een verhaal of een verrassend feit (een mens, een moment), leg uit WAAROM het gebeurt met iets wat je in beeld ziet gebeuren, en zet halverwege en vlak voor het slot een nieuwe haak. Lukt dat niet, dan geen explainer. | Tigo vond WAAROM BREKEN VOETBALLERS DAT ENE BOTJE? te simpel, niet catchy en niet informatief of boeiend genoeg
+- 2026-12-08 | **In elke video blijft de kijker nieuwsgierig en wordt hij telkens opnieuw gehookt.** Geldt voor elk type idee, niet alleen explainers. Ongeveer elke 8 tot 12 seconden een open vraag of belofte die het volgende blok echt beantwoordt, met een zichtbare wissel in beeld. Schrijf de re-hooks apart uit in het blok PRODUCTIE. | Tigo, 8-12-2026
 
 ## Voorraad (uitgewerkt 26-11-2026, twee keer getoetst)
 
@@ -215,3 +216,4 @@ HYROX Utrecht, Jaarbeurs, 26 t/m 30 nov 2026: de grootste doorzetters van Nederl
 2026-12-08 | explainer | voetbal | WAAROM BREKEN VOETBALLERS DAT ENE BOTJE? | REEL | 11 MRT | open | nieuwe explainer E8 (vijfde middenvoetsbeentje) in Upfront-stijl met script en productieblok; cijfers uit twee UEFA-registraties van Ekstrand (abstracts zelf gelezen); eerlijk gripsokblok: niet onderzocht; bewust geen tweede idee: december plant Tigo zelf, januari heeft al veel uitlegvideo's, geen trendzoektocht gedaan (Buffer-ID 6b17b9b7a65c70241806dc1b)
 2026-12-08 | feedback | voetbal | WAAROM BREKEN VOETBALLERS DAT ENE BOTJE? | REEL | 11 MRT | aanpassen | Tigo: niet goed genoeg, simpel, niet catchy en niet informatief en boeiend genoeg (Buffer-ID 6b17b9b7a65c70241806dc1b)
 2026-12-08 | explainer | voetbal | DEZE DOKTER BRAK ZIJN VOET OP DE DANSVLOER | REEL | 11 MRT | open | versie 2 van E8: verhaal van de arts uit 1902 als hook, bloedtoevoer zichtbaar gemaakt als mechanisme, nieuwe haak voor het slot; ongeveer 60 s; versie 1 (6b17b9b7a65c70241806dc1b) mag weg (Buffer-ID 6b17c28222a0db9a25038d48)
+2026-12-08 | explainer | voetbal | DOKTER BREEKT VOET OP DE DANSVLOER. EN DAN? | REEL | 11 MRT | open | versie 3 van E8 met vijf uitgeschreven re-hooks na Tigo's regel; versies 1 en 2 (6b17b9b7a65c70241806dc1b en 6b17c28222a0db9a25038d48) mogen weg (Buffer-ID 6b17c2cd48c7e4a420fd9cd8)

@@ -153,6 +153,7 @@ Wel een herkenbare klacht om te toetsen, maar we vonden geen bruikbare bron. Eer
 **Bronnen (abstracts zelf gelezen 8-12-2026):** Ekstrand en van Dijk, Br J Sports Med 2013: 64 Europese topteams 2001 tot 2012, 67 breuken op 13.754 blessures, 45% vooraf klachten, 33% herhaalbreuk, 54% type stressfractuur, 74 tot 80 dagen uit (pubmed.ncbi.nlm.nih.gov/23467966). Ekstrand en Torstveit 2012: 2.379 profs, 78% van de stressfracturen in dit botje (pubmed.ncbi.nlm.nih.gov/20807388). Alleen mannelijke profvoetballers. Klachten en advies: AAOS OrthoInfo, stress fractures of the foot and ankle.
 **Eerlijk gripsokblok:** nee, niet onderzocht.
 **Versie 2 (8-12-2026, na feedback "niet catchy genoeg"):** `DEZE DOKTER BRAK ZIJN VOET OP DE DANSVLOER | REEL | 11 MRT` (Buffer-ID 6b17c28222a0db9a25038d48). Hook: Robert Jones brak dit botje zelf bij het dansen (Ann Surg 1902; citaat op litfl.com/jones-fracture). Mechanisme: weinig bloed op die plek, Jonesbreuk tot 15 tot 30% niet vastgegroeid (StatPearls, ncbi.nlm.nih.gov/books/NBK544369). Versie 1 vervalt.
+**Versie 3 (8-12-2026):** `DOKTER BREEKT VOET OP DE DANSVLOER. EN DAN? | REEL | 11 MRT` (Buffer-ID 6b17c2cd48c7e4a420fd9cd8), met vijf re-hooks. Vervangt versie 1 en 2.
 
 ## Ad-versies (20 tot 25 s, Meta)
 

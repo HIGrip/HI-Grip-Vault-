@@ -9,7 +9,7 @@ categorie: SEO
 status: in-uitvoering
 prioriteit: P1
 samenvatting: "Google (Mueller) adviseert een stabiele URL voor het huidige model en een eigen versie-URL voor het vorige; Google's variantrichtlijn vraagt één pagina per product met een voorselecterende URL per kleur. Voor HÏ Grip: 2.0 als één product op /products/performance-gripsokken, 1.0 met eigen canonical op -1-0, een modelkiezer op beide pagina's en per pagina één hoofdzoekwoord. Concept, niets live."
-gerelateerd: [2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-11-16-seo-plan-nummer-1-gripsokken, 2026-12-03-seo-striking-distance]
+gerelateerd: [2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-11-16-seo-plan-nummer-1-gripsokken, 2026-12-03-seo-striking-distance, 2026-12-08-pdp-secties-concurrentie-onderzoek]
 vervangt: []
 bronbestand: "06_Website_Agent/SEO/SEO-blauwdruk productpagina's 1.0 en 2.0 (01-12-2026).md"
 deadline: ""

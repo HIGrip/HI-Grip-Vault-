@@ -9,7 +9,7 @@ categorie: CRO
 status: nieuw
 prioriteit: P1
 samenvatting: "De huidige 2.0-productpagina bevat 47 fouten (claims zonder bron, u-vorm, oude reviews, verouderde beleidslinks) en 89% van de bezoekers haakt af tussen productweergave en winkelwagen. Prototype v2.0 lost dit op met een koopblok met packs en maat in één blik, bewijs met bron, echte reviews, sporttabs, een 360-anatomie, een maatvinder en volledig schema zonder aggregateRating."
-gerelateerd: [2026-11-23-funnel-ga4-verkeersbronnen, 2026-11-24-landingspaginas-live-ads-message-match]
+gerelateerd: [2026-11-23-funnel-ga4-verkeersbronnen, 2026-11-24-landingspaginas-live-ads-message-match, 2026-12-08-pdp-secties-concurrentie-onderzoek]
 vervangt: []
 bronbestand: "https://claude.ai/artifact/J45n42xLo4RJbfhnbNDDRo"
 deadline: ""

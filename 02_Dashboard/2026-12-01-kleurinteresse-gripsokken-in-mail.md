@@ -16,6 +16,8 @@ deadline: ""
 ---
 # Interesse in gekleurde gripsokken in de mail van info@
 
+> Map: [[Waar staat wat]]
+
 ## In het kort
 Tigo vroeg of in eerder mailcontact potentiële klanten interesse toonden in gripsokken in geel, groen, rood, blauw, paars of oranje. Twee clubs vroegen daar zelf om: VVSB (paars) en HSV De Zuidvogels (rood). Beide staan nu op nee. HÏ Grip noemde zelf oranje bij Rugby Nederland.
 

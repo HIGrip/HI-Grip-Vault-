@@ -8,8 +8,6 @@ voor: homepage sectie hp-08 Over ons (videoveld) en hero /pages/over-ons
 
 # Over ons highlightvideo: script
 
-> Map: [[04 Social Agent — Index]]
-
 Bronnen: [[2026-12-04-homepage-funnel-plan]] (sectie 7, hp-08), [[Brand Identity Overview]], [[Feiten & Actuele Staat]], [[Edittechnieken video (bibliotheek)]], [[Edit-presets video (ChatCut)]], [[Fotokeuze]], [[Mediabibliotheek HiGripMedia]]. Live tekst van /pages/over-ons gelezen op 7-12-2026.
 
 ## 1. Kern
@@ -133,3 +131,5 @@ Live zetten gebeurt alleen na een expliciete opdracht van wie daarover beslist. 
 1. **Jeugdspelers in de rugbybeelden van de shoot:** de avondbeelden en de kleedkamer bij de rugbyclub tonen vooral kinderen. Is er toestemming van de ouders voor gebruik op de website? Zo niet, dan gebruiken we alleen shots waarin ze niet herkenbaar zijn (benen, sok, van achteren).
 2. **Mees Voets-wedstrijdbeelden:** daar staat het scorebord van de uitzending in beeld, en het is onduidelijk of we die beelden op de site mogen gebruiken. Mag het (bijgesneden, zonder scorebord)? Zo niet, dan wordt S9 een rugbycontact uit RC EEMLAND. De Oranje-claim koppelen we bewust niet aan deze beelden: het feitenbestand noemt geen team.
 3. **Toestemming en muziek** (zolang de toestemming openstaat, gaat de preview niet naar Tigo): hebben de spelers van RC EEMLAND, RC DELFT en de voetbaltraining toestemming gegeven om in beeld te zijn op de website? En welk nummer heeft een zakelijke licentie voor de montage-tel (alleen nodig als we later ook een reel met geluid maken)?
+
+> Map: [[04 Social Agent — Index]]

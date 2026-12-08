@@ -15,6 +15,9 @@ bronbestand: "https://docs.google.com/spreadsheets/d/1_lZzfqVMiwo0oBbfuTxCelBIAe
 deadline: ""
 ---
 # B2B-prijzen: vergelijking, concurrenten en onderhandelopties
+
+> Map: [[Waar staat wat]]
+
 ## In het kort
 Alle bedragen zijn per paar en ex btw, tenzij anders vermeld. De staffel is voor winkels ruim (53 tot 69% marge bij adviesprijs € 19,95), maar rammelt op opbouw en is bij eigen logo moeilijk te verkopen door het minimum van 150 per maat en kleur. De kostprijs staat niet in de vault, dus de voorstellen hieronder hebben nog geen gecontroleerde bodemprijs.
 ## Kerncijfers

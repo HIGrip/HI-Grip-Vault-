@@ -7,8 +7,6 @@ bijgewerkt: 2026-12-07
 
 # Ideeënbank video-ads
 
-> Map: [[04 Social Agent — Index]]
-
 Ideeën die Team HÏ Grip wil bewaren om later uit te werken. Nog geen script, geen opname, geen ad. Pas uitwerken als iemand van het team erom vraagt.
 
 ## Feedback bij het bewaren
@@ -33,3 +31,5 @@ Ideeën die Team HÏ Grip wil bewaren om later uit te werken. Nog geen script, g
 - Beeld: mogelijk deels op de gedeelde Drive (`Content - HÏ Grip/Sporten/VOETBAL/TRAINING DRILL 17-8/`, 22 clips, en `TRAINING DRILL 24-8/`, 2 clips; nog niet gescout). Een echt doelpunt met echte viering moet waarschijnlijk nieuw geschoten worden, bijvoorbeeld bij een partijtje op de training. Toestemming van club en spelers nodig.
 - Risico: een gespeelde viering prikt de kijker door. Alleen echte inzet filmen.
 - Uitbouwen bij uitwerken: hetzelfde mechanisme werkt ook voor rugby (try) en tennis/padel (winnende slag), maar per video één sport.
+
+> Map: [[04 Social Agent — Index]]

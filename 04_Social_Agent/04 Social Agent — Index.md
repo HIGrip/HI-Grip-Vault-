@@ -37,10 +37,13 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 ### Visuele Productie
 - [[2026-12-04 Reel rugby verdient meer aandacht]]
+- [[2026-12-07 Meta-video-ideeën ronde 2]]
+- [[2026-12-07 Over ons highlightvideo script]]
 - [[2026-12-15 Productexplainer 2.0 vier reels]]
 - [[Ads Bouwboek — bewezen elementen]]
 - [[Creatieve brief — Grip-demo rugby (2026-11)]]
 - [[Explainers voetproblemen sporters]]
+- [[Ideeënbank video-ads]]
 - [[Prompt — Meta-video-ideeën op nieuwsgierigheid]]
 - [[TikTok-referenties e-mail en copy (19-11-2026)]]
 

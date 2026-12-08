@@ -9,7 +9,7 @@ categorie: Product
 status: nieuw
 prioriteit: P2
 samenvatting: "KORRHAUS (NL) verkoopt gepersonaliseerde pilatesgripsokken vanaf 20 paar (€ 8,45 ex btw bij 40 paar, sok inbegrepen) en zet daarmee de prijs waar een HÏ Grip-sok plus borduring onder moet blijven. Borduurservice Nederland (Friesland) is de enige studio die zowel eigen textiel aanneemt als sokken expliciet borduurt; LBS Borduurstudio (Gorinchem), Stix Textiel (Foxhol) en Borduurservice België (Kalmthout) nemen aangeleverde kleding aan vanaf 1 stuk, maar noemen sokken niet. Geen enkele partij publiceert een prijs voor borduren op aangeleverde sokken, dus de vergelijking moet via een offerteaanvraag met proefborduring op een echte 2.0; de bekende sokkenwebshops (La Vie Divine, Sockdesign, GiftsDirect, Proskary) borduren alleen op hun eigen sokken. Alternatieven op eigen sokken zijn DTF-transfer, siliconen transfer en een gepersonaliseerde verpakking; ingebreid kan pas vanaf 150 per maat en kleur."
-gerelateerd: [2026-11-01-leveranciersscan-gripsokken]
+gerelateerd: [2026-11-01-leveranciersscan-gripsokken, 2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties]
 vervangt: []
 bronbestand: ""
 deadline: ""

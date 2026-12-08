@@ -19,7 +19,7 @@ Vaste editstijl per content pillar voor de Video & Visuele Productie Agent als h
 | Zwarte balken | Altijd: zwarte balk boven en onder het beeld. |
 | Kleur en look | Cinematic stijl. Eerst witbalans en belichting gelijktrekken, dan één look voor de hele video; huid blijft natuurlijk. |
 | Overgangen | Zoom- en whip-overgangen, maar alleen waar tijd, plek of idee verandert of op een echt impactmoment; verder een cut op de tel (2-12-2026, zie [[Edittechnieken video (bibliotheek)]]). |
-| Geluidseffecten | Overal veel (whoosh, boom, hit), bij alle pilaren. **Alleen uit de eigen Drive-map, nooit uit de ChatCut-bibliotheek of door ChatCut gegenereerd** (Lars, 02-12-2026, zie [[Geluidseffecten Bibliotheek]]). |
+| Geluidseffecten | Overal veel (whoosh, boom, hit), bij alle pilaren. **Alleen uit de eigen Drive-map, nooit uit de ChatCut-bibliotheek of door ChatCut gegenereerd** (Lars, 02-12-2026, zie [[Geluidseffecten Bibliotheek]]). **Standaard eerst het HÏ Grip SFX-pack** (12 effecten, Tigo 07-12-2026), met plaatsing per effect in [[Geluidseffecten Bibliotheek]]. |
 | Ondertitels: stijl | Groot en opvallend, ALLES HOOFDLETTERS, wit met zwarte rand of schaduw, Poppins Bold of ExtraBold. |
 | Ondertitels: per keer | 2 tot 4 woorden. |
 | Ondertitels: highlight | Het gesproken woord licht op in Volt (#CCFF00, zie [[Logo & Kleurenpalet]]), altijd, ook bij video's over één sport. |

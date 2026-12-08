@@ -239,7 +239,8 @@ De meting onderscheidt dus goed en slecht. Let op: het tempo kwam in de snelle m
 - [ ] P1 · Team HÏ Grip vult Soundtracks FX volgens deze lijst en zet memes apart
 - [ ] P1 · Agent maakt de muziek- en SFX-catalogus met datakaart per bestand
 - [ ] P1 · Team stuurt TikToks over edittechnieken; agent maakt per techniek een kaart in [[Edittechnieken video (bibliotheek)]]
-- [ ] P1 · Team vult `Soundtracks   FX/SFX/` met losse, schone effecten (whoosh, glitch, riser, impact, logo-sting), één bestand per effect. ChatCut-effecten zijn niet meer toegestaan (Lars, 02-12-2026) en in de map staan nu alleen Tension Riser # 5, een TV-glitch-meme en een TikTok-opname (`SFX’s.mp4`) waar iemand doorheen praat
+- [x] 07-12-2026 · HÏ Grip SFX-pack (12 effecten: snap, boom, UI-tap, bass drops, typ-reeks, kick, blip, ka-ching, whoosh-klap, swoosh, rad-ticks) in `Soundtracks   FX/SFX/` en standaard gemaakt in [[Geluidseffecten Bibliotheek]]
+- [ ] P1 · Team vult `Soundtracks   FX/SFX/` verder aan met losse, schone effecten (whoosh, glitch, riser, impact, logo-sting), één bestand per effect. ChatCut-effecten zijn niet meer toegestaan (Lars, 02-12-2026) en in de map staan nu alleen Tension Riser # 5, een TV-glitch-meme en een TikTok-opname (`SFX’s.mp4`) waar iemand doorheen praat
 - [ ] P2 · Grip-geluid, karton, tennis en padel, net en fluit opnemen of aanleveren
 - [ ] P2 · Team wijst per contenttype één eigen video aan die goed werkte (nu open bij performance, announcement, milestone)
 

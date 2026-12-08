@@ -32,6 +32,7 @@ status: voorraad voor de ochtendroutine
 | E5 | Voetschimmel | Wat je na de training vergeet | voetbal, rugby | verwijderd 2026-12-07 |
 | E6 | Hielpijn bij jeugdspelers | Je kind loopt mank na de training | rugby, voetbal (ouders) | gebruikt 2026-12-07 |
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
+| E8 | Breuk in het vijfde middenvoetsbeentje | Waarom breken voetballers dat ene botje? | voetbal | gebruikt 2026-12-08 |
 
 Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: GRIP (zie [[2026-12-15 Productexplainer 2.0 vier reels]]).
 
@@ -144,6 +145,13 @@ Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: G
 ## E7 · Hete of brandende voeten op kunstgras (niet gebruiken)
 
 Wel een herkenbare klacht om te toetsen, maar we vonden geen bruikbare bron. Eerst onderzoeken of bij sporters navragen.
+
+## E8 · Breuk in het vijfde middenvoetsbeentje
+
+**Status:** gebruikt 2026-12-08 als `WAAROM BREKEN VOETBALLERS DAT ENE BOTJE? | REEL | 11 MRT` (script en productieblok in Buffer, ID 6b17b9b7a65c70241806dc1b).
+**Kern:** vaak een vermoeidheidsbreuk door steeds dezelfde belasting; klachten vooraf komen veel voor. Boodschap: niet doorlopen op botpijn, laat ernaar kijken.
+**Bronnen (abstracts zelf gelezen 8-12-2026):** Ekstrand en van Dijk, Br J Sports Med 2013: 64 Europese topteams 2001 tot 2012, 67 breuken op 13.754 blessures, 45% vooraf klachten, 33% herhaalbreuk, 54% type stressfractuur, 74 tot 80 dagen uit (pubmed.ncbi.nlm.nih.gov/23467966). Ekstrand en Torstveit 2012: 2.379 profs, 78% van de stressfracturen in dit botje (pubmed.ncbi.nlm.nih.gov/20807388). Alleen mannelijke profvoetballers. Klachten en advies: AAOS OrthoInfo, stress fractures of the foot and ankle.
+**Eerlijk gripsokblok:** nee, niet onderzocht.
 
 ## Ad-versies (20 tot 25 s, Meta)
 

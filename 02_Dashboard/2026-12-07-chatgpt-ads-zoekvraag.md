@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P3
 samenvatting: "ChatGPT-advertenties leveren voor HÏ Grip nu waarschijnlijk geen winst op: een klik mag op eigen cijfers hooguit €0,79 kosten en het ingevulde bod is €2,60. De vraag naar gripsokken in ChatGPT is bovendien klein en niet te meten, dus een test van €65 geeft geen antwoord."
-gerelateerd: [2026-11-25-growth-radar-ai-search]
+gerelateerd: [2026-11-25-growth-radar-ai-search, 2026-12-09-growth-radar-ai-search]
 vervangt: []
 bronbestand: ""
 deadline: ""

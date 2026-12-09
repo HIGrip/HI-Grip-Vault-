@@ -9,7 +9,7 @@ categorie: SEO
 status: nieuw
 prioriteit: P3
 samenvatting: "Geen van de vandaag gecontroleerde AI-search-sporen (ChatGPT Shopping NL/EU, Universal Cart/UCP in Europa, Perplexity Merchant Program Europa, AEO/GEO-citatieonderzoek, novemberwijzigingen aan AI Mode/AI Overviews) haalde de drempel van een primaire bron met een aanwijsbaar gevolg voor higrip.nl. Alle vijf sporen staan ongewijzigd ten opzichte van 18 november."
-gerelateerd: [2026-11-18-growth-radar-ai-search, 2026-12-07-chatgpt-ads-zoekvraag]
+gerelateerd: [2026-11-18-growth-radar-ai-search, 2026-12-07-chatgpt-ads-zoekvraag, 2026-12-09-growth-radar-ai-search]
 vervangt: []
 bronbestand: ""
 deadline: ""

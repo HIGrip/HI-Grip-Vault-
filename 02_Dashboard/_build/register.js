@@ -1183,7 +1183,7 @@ window.HI_RESEARCH = {
    "dubbel": 26,
    "gedaan": 42,
    "handmatig": 453,
-   "ongecontroleerd": 19,
+   "ongecontroleerd": 28,
    "open": 88
   },
   "vandaag_gedaan": [],
@@ -2326,9 +2326,37 @@ window.HI_RESEARCH = {
    "toegepast": 0
   }
  },
- "gebouwd": "2026-12-08T03:36:33+00:00",
- "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 46 notities\n- B2B-en-leveranciers: 3 notities\n- Dashboard-en-vault: 5 notities\n- Growth-radar: 21 notities\n- Onderzoek: 26 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 6 notities\n- Routines: 16 notities\n- SEO: 19 notities\n- Social-en-video: 1 notities\n- Website-CRO: 10 notities\n- Website-techniek: 6 notities\n- Weekoverzichten: 5 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
+ "gebouwd": "2026-12-09T03:38:19+00:00",
+ "kaart_md": "# Waar staat wat — onderzoek, routines en werkbestanden\n\n> Map: [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md)\n\n> Kaart van alle plekken waar HÏ Grip-onderzoek, routines en werkbestanden leven. De vault is de bron van waarheid; het dashboard toont wat hier staat. Bijgewerkt 2026-10-02.\n\n| Wat                                                                            | Waar                                                                                                                                                                                                                          | Bijgewerkt                           | Hoe kom je erbij                                                                                                                            |\n| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Onderzoeksnotities** (één bestand per onderzoek, vast formaat; root = inbox, themamappen: Weekoverzichten, Growth-radar, Ads, SEO, Website-CRO, Website-techniek, B2B-en-leveranciers, Strategie-en-concurrentie, Social-en-video, Dashboard-en-vault)               | `02_Dashboard\\` in de vault                                                                                                                                                                                                   | bij elk onderzoek (routine of los)   | Obsidian, of het dashboard (feed + detailpaneel)                                                                                            |\n| **Dashboard**                                                                  | HÏ Grip Research Dashboard (artifact, gepind in de sidebar)                                                                                                                                                                   | na elke build/publish                | link in [Home](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/Home.md) en `CLAUDE.md` §15; bewerken alleen met interact-rechten                                                                   |\n| **Register + buildscript**                                                     | `02_Dashboard\\_build\\` (`build_register.py`, `register.js`, `PROCEDURE.md`)                                                                                                                                                   | bij elke build                       | `python 02_Dashboard\\_build\\build_register.py`                                                                                              |\n| **Dashboard-bron (HTML)**                                                      | `02_Dashboard\\_dashboard\\index.html`                                                                                                                                                                                          | bij elke wijziging aan de pagina     | publish volgens `PROCEDURE.md`                                                                                                              |\n| **Actiebacklog** (één backlog voor alle routines, P1/P2/P3)                    | `02_Dashboard\\_backlog\\ACTIEBACKLOG.md` + `AFGEROND.md` (sinds 25-09 in de vault)                                                                                                                                             | door de routines                     | Obsidian, of de pagina Acties in het dashboard                                                                                              |\n| **Geheugen van de routines** (anti-herhaling)                                  | `02_Dashboard\\_geheugen\\<routine>.md`; de regel staat in `_geheugen\\README.md`                                                                                                                                                | aan het eind van elke run            | Obsidian                                                                                                                                    |\n| **Feiten** (prijzen, handles, URL's, ID's, claims)                             | [Feiten & Actuele Staat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/00_Brand_Core/Feiten%20%26%20Actuele%20Staat.md) (`00_Brand_Core\\`)                                                                                                                                                                                 | bij elke wijziging of live afwijking | Obsidian; routines lezen dit als eerste                                                                                                     |\n| **Gedeelde Claude-instructies**                                                | `CLAUDE.md` in de hoofdmap van de vault                                                                                                                                                                                       | bij merk- of werkafspraak            | laadt automatisch bij elke Claude die in de vault werkt                                                                                     |\n| **Routine-prompts + rolverdeling**                                             | `01_Agent_Infrastructuur\\Routines\\` (`README.md` = rolverdeling en status)                                                                                                                                                    | bij wijziging van een routine        | Obsidian; de routines op info@ verwijzen hiernaar                                                                                           |\n| **Growth-radar-dagrapporten (archief)**                                        | `<gebruikersmap>\\.claude\\research\\growth-radar\\rapporten\\` (tot 25-09)                                                                                                                                                          | —                                    | nieuwe rapporten staan alleen als notitie in `02_Dashboard\\`                                                                                |\n| **Geplande lokale routines**                                                   | `<gebruikersmap>\\.claude\\scheduled-tasks\\`                                                                                                                                                                                      | —                                    | **staan sinds 25-09 uit**; alle routines draaien als cloudroutine op info@ (status en tijden: `01_Agent_Infrastructuur\\Routines\\README.md`) |\n| **Denzel-weekoverzicht** (cloud-routine, maandag; tijd in de Routines-README)  | claude.ai routine `trig_01D9XwMiVvuq1FWr7CLoYTmN`; beschrijving in [Denzel Weekoverzicht — Routine](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Weekoverzichten/Denzel%20Weekoverzicht%20%E2%80%94%20Routine.md); output tot 14-09 in `01_Agent_Infrastructuur\\Beheer\\Weekoverzicht\\`, daarna `02_Dashboard\\JJJJ-MM-DD-weekoverzicht.md` | wekelijks                            | claude.ai → Routines (account info@higrip.nl)                                                                                               |\n| **Skills / commands** (`/shopify-seo`, `/research-nieuw`, `/research-sync`, …) | `<gebruikersmap>\\.claude\\commands\\*.md`                                                                                                                                                                                         | bij wijziging                        | typ `/naam` in Claude Code                                                                                                                  |\n| **Claude-geheugen** (werkafspraken, projectcontext)                            | `<gebruikersmap>\\.claude\\memory\\` (`MEMORY.md` = index)                                                                                                                                                                         | bij nieuwe afspraak                  | wordt automatisch geladen; `project_higrip.md` = webshopcontext, `project_higrip_seo.md` = audit sep 2026                                   |\n| **Merkregels voor Claude**                                                     | `<gebruikersmap>\\.claude\\CLAUDE.md`                                                                                                                                                                                             | bij merkbesluit                      | wordt automatisch geladen in elke sessie                                                                                                    |\n| **Plannen**                                                                    | `<gebruikersmap>\\.claude\\plans\\`                                                                                                                                                                                                | per project                          | bestanden; `research-dashboard.md` = dit systeem                                                                                            |\n| **Projectmappen**                                                              | `<gebruikersmap>\\.claude\\projects\\higrip-padel\\`, `higrip-redesign\\`, `higrip-skisokken\\`                                                                                                                                       | per project                          | bestanden (Liquid/CSS-werk, geen onderzoek)                                                                                                 |\n| **Shopify-thema (werkkopie)**                                                  | thema-ID's en lokale werkmappen staan alleen in [Technische Procedures](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Technische%20Procedures.md)                                                                                                                                                     | bij themawerk                        | Shopify CLI — eerst `shopify theme list`, nooit naar live zonder opdracht van Lars                                                          |\n| **Website-analyse in de vault**                                                | `06_Website_Agent\\Analyse\\` ([Stand van Zaken — Werkdossier 2026-09-04](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Stand%20van%20Zaken%20%E2%80%94%20Werkdossier%202026-09-04.md), [Analytics & KPI Dashboard](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Analytics%20%26%20KPI%20Dashboard.md), [Conversie Optimalisatie Checklist](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Analyse/Conversie%20Optimalisatie%20Checklist.md))                                                                              | bij audit                            | Obsidian                                                                                                                                    |\n| **Doorgevoerde themawijzigingen**                                              | [Update Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/06_Website_Agent/Technisch/Update%20Log.md) (`06_Website_Agent\\Technisch\\`)                                                                                                                                                                                | bij elke push                        | Obsidian                                                                                                                                    |\n| **Procesleerpunten agents**                                                    | [Feedback & Iteratie Log](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Feedback%20%26%20Iteratie%20Log.md) (`01_Agent_Infrastructuur\\Beheer\\`)                                                                                                                                                               | per iteratie                         | Obsidian                                                                                                                                    |\n| **Compliance**                                                                 | [Compliance To-Do Lijst](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/08_Operations_Agent/Compliance%20To-Do%20Lijst.md) (`00_Brand_Core\\Compliance\\`) + notitie `2026-09-07-compliance-todo`                                                                                                                               | 2026-09-14                           | Obsidian / dashboard                                                                                                                        |\n| **Archief (oud werk)**                                                         | `<gebruikersmap>\\.claude\\archief\\` met `README.md`                                                                                                                                                                              | 2026-09-17                           | bestanden; KNVB-scraper en oude landingsprojecten                                                                                           |\n| **KNVB-clubdata (B2B-outreach)**                                               | `<gebruikersmap>\\.claude\\archief\\knvb-scraper\\` (`knvb_clubs_v7.xlsx` = deliverable)                                                                                                                                            | 2026-06-23                           | zie `memory\\project_knvb_scraper.md`                                                                                                        |\n\n## Alle notities in deze map (automatisch)\n\nAutomatisch (`vault_nav.py`), niet met de hand bewerken.\n\nZoek gericht; lees dit niet in zijn geheel.\n\n- Ads: 46 notities\n- B2B-en-leveranciers: 3 notities\n- Dashboard-en-vault: 5 notities\n- Growth-radar: 21 notities\n- Onderzoek: 26 notities\n- Onderzoeksnotities (datum-id in de bestandsnaam): 11 notities\n- Routines: 16 notities\n- SEO: 19 notities\n- Social-en-video: 1 notities\n- Website-CRO: 10 notities\n- Website-techniek: 6 notities\n- Weekoverzichten: 5 notities\n- _backlog: 2 notities\n- _build: 1 notities\n- _geheugen: 14 notities\n- _uitvoer: 4 notities\n",
  "notities": [
+  {
+   "acties": [],
+   "body_md": "# Growth Radar — AI-search, 9 december 2026\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nGeen relevante ontwikkelingen vandaag binnen de dagfocus (AI Overviews/AI Mode, ChatGPT/Perplexity/Gemini, AEO/GEO, agentic shopping). Alle zes zoeksporen bleven op dezelfde stand als de laatste AI-search-run (25 november): geen Nederlandse of Europese datum, of geen toegestane primaire bron.\n\n## Acties\nGeen nieuwe acties en geen bestaand backlogpunt om vandaag bij te werken.\n\n## Wat niet lukte\nGeen toegangsproblemen. De volgende sporen zijn gecontroleerd en vielen af op de harde filter:\n- **ChatGPT Shopping NL/EU:** OpenAI's eigen aankondigingen gaan nog steeds alleen over ChatGPT **Ads** (sinds 18 augustus 2026 ook in Nederland), niet over de Shopping-functie zelf. Geen vondst van een Nederlandse of Europese Shopping-lancering — ongewijzigd t.o.v. eerdere runs.\n- **Universal Cart/UCP Europa:** blijft VS-only. Een Nederlandstalige bron bevestigt expliciet dat Universal Cart in Nederland (en Vlaanderen) nog niet werkt en dat Google zelf geen datum noemt (Google Wallet-hulppagina: \"currently only available in the United States\"); die bron staat niet op de toegestane lijst, dus niet overgenomen als vondst, wel als bevestiging dat de stand ongewijzigd is t.o.v. 18 november (UK/Canada genoemd, Nederland niet).\n- **Perplexity Merchant Program Europa:** secundaire bronnen melden een \"aangekondigde\" uitbreiding van Store Sync naar Duitsland, maar dat is — net als op 11, 18 en 25 november — niet terug te voeren op een toegestane bron of op Perplexity's eigen nieuwsberichten met een datum. Geen actie.\n- **AEO/GEO-citatieonderzoek:** de enige concrete cijfers (Ahrefs: nog maar 38% van AI Overview-citaties rankt ook in de top 10, tegen 76% in het onderzoek van juli 2025) komen uit een Ahrefs-publicatie van **24 april 2026** — acht maanden oud, dus geen nieuws, en Ahrefs noemt de twee onderzoeken zelf niet rechtstreeks vergelijkbaar door een verbeterde citatiedetectie.\n- **Google AI Overviews/AI Mode:** Search Engine Roundtable meldt op 3 december 2026 een documentatie-update: de \"aggregator\"- en \"supplier\"-functies (structured data voor e-commerce) zijn nu ook zichtbaar in AI Mode en AI Overviews, inclusief voor gebruikers in de EER. Geen kwalificerende vondst: het artikel legt niet uit wat het verschil tussen \"aggregator\" en \"supplier\" voor een site concreet betekent, en Google's eigen documentatiepagina over dit onderwerp was niet (meer) te vinden op het verwachte pad — te vaag om nu al te koppelen aan higrip.nl of aan een bestaand backlogpunt. Blijft een kandidaat om bij een volgende run met een directe Google-bron te verifiëren.\n- **Shopify agentic commerce:** de enige \"nieuwe\" vondst — een Winter '26 Edition met Agentic Storefronts in ChatGPT/Perplexity/Copilot — bleek bij navraag te dateren van **10 december 2025**, dus niet 2026 (zelfde verwarring als al op 3 december vastgelegd). De Fall '26 Edition (28 oktober 2026, al bekend sinds backlogpunt 28) is de laatste echte stand.\n\nDashboard-sync (stap B): alle 7 collecties leeg, niets te importeren.\n\n## Bronnen\nGeen bron voldeed aan de toegestane lijst met een concrete, nieuwe en voor higrip.nl relevante decemberontwikkeling; zie \"Wat niet lukte\" voor wat gecontroleerd is. Gebruikte bronnen ter verificatie: [OpenAI — ChatGPT Ads expands across Europe](https://openai.com/index/chatgpt-ads-expands-across-europe), [Search Engine Land — Google Search: Universal Cart expands UCP and AP2](https://searchengineland.com/google-search-universal-cart-expands-ucp-and-ap2-477989), [Search Engine Roundtable — Google aggregator & supplier features in AI Mode/AI Overviews](https://seroundtable.com/google-aggregator-supplier-ai-search-42682.html), [Ahrefs — How stable are AI citations](https://ahrefs.com/blog/how-stable-are-ai-citations/), [Shopify — Fall '26 Edition](https://www.shopify.com/news/fall-26-edition-merchant).\n\n## Aantekeningen",
+   "bron": "routine",
+   "bronbestand": "",
+   "bronbestand_url": null,
+   "categorie": "SEO",
+   "datum": "2026-12-09",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-11-25-growth-radar-ai-search",
+    "2026-11-18-growth-radar-ai-search",
+    "2026-11-11-growth-radar-ai-search",
+    "2026-12-07-chatgpt-ads-zoekvraag"
+   ],
+   "id": "2026-12-09-growth-radar-ai-search",
+   "kansen": [],
+   "kerncijfers": [],
+   "kerntitel": "Geen kwalificerende vondst voor ChatGPT Shopping, Universal Cart en AI Overviews",
+   "prioriteit": "P3",
+   "routine": "growth-radar",
+   "samenvatting": "Geen relevante ontwikkelingen vandaag: ChatGPT Shopping NL/EU, Universal Cart/UCP Europa, Perplexity Merchant Program Europa, AEO/GEO-citatieonderzoek en Google AI Overviews/AI Mode leverden niets op dat de harde filter doorstond. Het dashboard had geen wensen om te synchroniseren.",
+   "status": "nieuw",
+   "titel": "Growth Radar — AI-search, 9 december 2026",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-09-growth-radar-ai-search.md",
+   "vervangt": [],
+   "wat_niet_lukte": "Geen toegangsproblemen. De volgende sporen zijn gecontroleerd en vielen af op de harde filter:\n- **ChatGPT Shopping NL/EU:** OpenAI's eigen aankondigingen gaan nog steeds alleen over ChatGPT **Ads** (sinds 18 augustus 2026 ook in Nederland), niet over de Shopping-functie zelf. Geen vondst van een Nederlandse of Europese Shopping-lancering — ongewijzigd t.o.v. eerdere runs.\n- **Universal Cart/UCP…"
+  },
   {
    "acties": [],
    "body_md": "# Growth Radar — SEO content & keywords, 8 december 2026\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nGeen relevante ontwikkelingen vandaag binnen de dagfocus (long-tails, sport-landingspagina's, SERP-features). Alle zes zoeksporen vielen af op de harde filter uit stap 4 van de routine: geen toegestane bron, geen datum in de huidige maand, of geen concrete koppeling aan higrip.nl. De nieuwste concurrentienotitie (2026-10-11-concurrentie-seo-per-merk) is gelezen; er is geen nieuwere `*-concurrentie.md` sinds die run (de notitie zelf is inmiddels buiten de bewaartermijn opgeruimd, alleen het geheugenpunt resteert) — niet herhaald.\n\n## Acties\nGeen nieuwe acties en geen bestaand backlogpunt om vandaag bij te werken.\n\n## Wat niet lukte\nGeen toegangsproblemen. De volgende sporen zijn gecontroleerd en vielen af op de harde filter:\n- **SERP-features / Google-nieuws:** Search Engine Land en Search Engine Roundtable leverden geen decemberpublicatie over SERP-features op; de zoekresultaten waren generieke, ongedateerde zero-click-gidsen (Ahrefs, Similarweb, Semrush e.a.) met onderling tegenstrijdige cijfers (ergens tussen 57% en 60%) — zelfde patroon als op 27 okt, 3, 17 en 24 nov en 1 dec. Eén mogelijk relevante lead — een \"Google releases new search ranking transparency hub\"-vermelding — is alleen via een secundaire blog (ppc.land) gevonden, gaat over rankingprincipes/transparantie (UK CMA-deadline), niet over content of keywords, en is daarom niet opgenomen.\n- **Google Search Central over long-tail content:** geen nieuwe eigen pagina met een decemberdatum. De enige vondst (een bredere \"main content\"-definitie, interactieve tools/UGC) loopt wederom alleen via secundaire LinkedIn-samenvattingen met niet-verifieerbare datums — dezelfde, herhaaldelijk afgewezen vondst als sinds eind oktober.\n- **Ahrefs/Semrush long-tail-onderzoek:** Ahrefs' eigen gids blijft ongewijzigd (laatst bijgewerkt mei 2026); de cijfers over het aantal zoekwoorden met >100k volume/maand in de VS-database blijven tegenstrijdig tussen secundaire overnames (circa 18.000 vs. 31.000) — zelfde patroon als op 6, 20 en 27 okt en 3, 10 en 17 nov en 1 dec. Geen Semrush-studie gevonden, alleen een ongecontroleerde vendor-observatie over long-tail-clusters.\n- **Sport-landingspagina-cases:** alleen ongedateerde of duidelijk verouderde (overwegend 2024) agency-case studies (Escalade Sports, Hedgehog Digital, Outrank/Spennymoor, Macron/scandiweb, Outerbox, Matchbox, Sports Direct/Journey Further) zonder Emerce/Twinkle/Marketingfacts-bevestiging of NL-koppeling.\n- **Marketingfacts/Emerce/Twinkle/Thuiswinkel:** geen enkel artikel gevonden over SEO-content, keywords of sport-landingspagina's met een decemberdatum; de enige Emerce-treffers waren ongedateerd of over keywordtools in het algemeen.\n- **Categorie- vs. productpagina-keywordintentie:** geen nieuwe vondst gezocht vandaag — de Kevin Indig/Growth Memo-bevinding van 10 nov staat al verwerkt in backlogpunt 18 (recent nog aangevuld op 3 dec met de striking-distance-cijfers voor \"grip socks\"/\"grip sokken\").\n\n## Bronnen\nGeen bron voldeed aan de toegestane lijst met een decemberdatum; zie \"Wat niet lukte\" voor wat gecontroleerd is.\n\n## Aantekeningen",
@@ -2696,7 +2724,8 @@ window.HI_RESEARCH = {
    "datum": "2026-12-07",
    "deadline": "",
    "gerelateerd": [
-    "2026-11-25-growth-radar-ai-search"
+    "2026-11-25-growth-radar-ai-search",
+    "2026-12-09-growth-radar-ai-search"
    ],
    "id": "2026-12-07-chatgpt-ads-zoekvraag",
    "kansen": [],
@@ -4365,6 +4394,126 @@ window.HI_RESEARCH = {
    "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Onderzoek/2026-12-03-blauwe-teen-cijfers-geverifieerd.md",
    "vervangt": [],
    "wat_niet_lukte": "Een prevalentie van blauwe nagels bij voetballers, tennissers, padelspelers of rugbyers in een grote groep is niet gevonden, ook niet via Europe PMC. Het marathonoverzicht van Mailler en Adams (BJSM, 2004) staat op PubMed Central alleen als PDF-scan en is niet gelezen. De zoekpagina van PubMed vroeg om een captcha; daarna is gezocht via de officiële PubMed-API."
+  },
+  {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties#686c4f46",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Besluit: regel invoeren dat een klant nooit meer betaalt dan het totaal van de eerstvolgende staffel",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties#dfe1d482",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Besluit: 1.0 met eigen logo boven de standaard clubprijs zetten (voorstel € 7,50 tot € 6,20)",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties#ce3781e9",
+     "prioriteit": "P1",
+     "prioriteit_effectief": "P1",
+     "tekst": "Timo: bodemprijs per staffel berekenen uit de landed kostprijs, verpakking en verzending, als grens voor onderhandelingen",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties#d89e8b3d",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Besluit: logo-optie onder 150 paar aanbieden (verpakking met logo of borduren vanaf 40 paar)",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": true,
+     "controle": null,
+     "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties#33c4161f",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Besluit: 2.0 met logo bij 150 stuks verlagen van € 8,70 naar circa € 8,20 en verpakking in de prijs opnemen",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties#f43ce4e7",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Timo: B2B-sheet opschonen (rij 499 bij 2.0, adviesprijs € 19,95 in de winstkolom, verpakking en verzending bij logo-orders eenduidig)",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties#ebc2a288",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Website zakelijk en teamorder: vermelden dat 150 stuks per maat en kleur geldt en adviesprijs € 19,95 tonen",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# B2B-prijzen: vergelijking, concurrenten en onderhandelopties\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nAlle bedragen zijn per paar en ex btw, tenzij anders vermeld. De staffel is voor winkels ruim (53 tot 69% marge bij adviesprijs € 19,95), maar rammelt op opbouw en is bij eigen logo moeilijk te verkopen door het minimum van 150 per maat en kleur. De kostprijs staat niet in de vault, dus de voorstellen hieronder hebben nog geen gecontroleerde bodemprijs.\n## Kerncijfers\n- **€ 494** · 499 paar 2.0 retail is duurder dan 500 paar · vanaf 419 paar\n- **52,7%** · Winkelmarge 2.0 bij 6–59 paar en adviesprijs € 19,95\n- **20** · Minimum paar met logo bij KORRHAUS · HÏ Grip 150 per maat en kleur\n## Acties\n- [ ] P1 · Besluit: regel invoeren dat een klant nooit meer betaalt dan het totaal van de eerstvolgende staffel\n- [ ] P1 · Besluit: 1.0 met eigen logo boven de standaard clubprijs zetten (voorstel € 7,50 tot € 6,20)\n- [ ] P1 · Timo: bodemprijs per staffel berekenen uit de landed kostprijs, verpakking en verzending, als grens voor onderhandelingen\n- [ ] P2 · Besluit: logo-optie onder 150 paar aanbieden (verpakking met logo of borduren vanaf 40 paar)\n- [ ] P2 · Besluit: 2.0 met logo bij 150 stuks verlagen van € 8,70 naar circa € 8,20 en verpakking in de prijs opnemen\n- [ ] P2 · Timo: B2B-sheet opschonen (rij 499 bij 2.0, adviesprijs € 19,95 in de winstkolom, verpakking en verzending bij logo-orders eenduidig)\n- [ ] P2 · Website zakelijk en teamorder: vermelden dat 150 stuks per maat en kleur geldt en adviesprijs € 19,95 tonen\n## Bevindingen\n### Omslagpunten: meer kopen is goedkoper\n| Staffel | Duurder dan de volgende staffel | Verschil bij de bovengrens | Prijsstap |\n|---|---|---|---|\n| 2.0 retail | 57–59 · 114–119 · 227–239 · 333–359 · 419–499 | € 16 · € 41 · € 89 · € 173 · € 494 | 5,1% tot 16,4% |\n| 2.0 club | 57–59 · 113–119 · 224–239 · 334–359 · 468–499 | € 22 · € 52 · € 113 · € 173 · € 194 | 6,1% tot 7,5% |\n| 2.0 logo | 178–199 · 281–299 · 373–399 · 471–499 | € 191 · € 142 · € 193 · € 193 | 6,0% tot 11,5% |\n| 1.0 retail | tot 395–499 | € 619 | tot 21% |\n| 1.0 club | tot 266–300 | € 234 | tot 11,8% |\n\nBij 2.0 retail en club ontbreekt 499 paar (staffel loopt 360–498, dan 500+).\n### 1.0 tegen 2.0\n| Aantal | Retail 1.0 | Retail 2.0 | Club 1.0 | Club 2.0 |\n|---|---|---|---|---|\n| 25 | € 7,20 | € 7,80 | € 7,40 | € 8,20 |\n| 100 | € 6,50 | € 7,40 | € 7,00 | € 7,70 |\n| 300 | € 6,20 | € 6,60 | € 6,80 | € 6,70 |\n| 500 | € 4,70 | € 5,10 | € 5,70 | € 5,80 |\n\n- Bij 300 paar is de 2.0 voor clubs goedkoper dan de 1.0.\n- 1.0 met logo (€ 6,50 · 6,20 · 5,80 · 5,30 · 5,20 bij 150 tot 500+) ligt vanaf 150 onder de standaard clubprijs (€ 6,80 bij 101–300; € 6,00 bij 301–499; € 5,70 bij 500+).\n- Clubopslag op retail wisselt: 2.0 van € 0,10 tot € 0,70; 1.0 van € 0,05 tot € 1,00.\n- Logo-opslag 2.0 tegenover standaard club: 150 € 1,50 (21%), daarboven € 0,50 (7 tot 9%).\n### Winkelmarge als verkoopargument\n| 2.0 retail | 6 | 60 | 120 | 240 | 360 | 500 |\n|---|---|---|---|---|---|---|\n| Inkoop | € 7,80 | € 7,40 | € 7,00 | € 6,60 | € 6,10 | € 5,10 |\n| Marge per paar bij € 19,95 | € 8,69 | € 9,09 | € 9,49 | € 9,89 | € 10,39 | € 11,39 |\n| Marge | 52,7% | 55,1% | 57,5% | 60,0% | 63,0% | 69,1% |\n| Marge bij webshopprijs € 17,95 | 47,4% | 50,1% | 52,8% | 55,5% | 58,9% | 65,6% |\n\n- 1.0 bij € 14,95: 41,7% (10 paar) tot 62,0% (500+). Op de 2.0 verdient een winkel bij instap € 8,69 tegen € 5,16 op de 1.0.\n- Eigen webshop als risico: 5-pack 2.0 is € 11,56 ex btw per paar (winkelmarge bij die prijs 32,5%). Met Verdubbel je order (afgelopen 30-11) kwam het op € 5,78, onder de B2B-instapprijs van € 7,80.\n- De winstkolom in de sheet rekent met € 17,99 en € 14,99; de vastgestelde adviesprijs 2.0 is € 19,95.\n### Teamorder op de site (live gelezen 3-12, incl. btw omgerekend)\n| Paar | 2.0 incl. | 2.0 ex | 1.0 incl. | 1.0 ex |\n|---|---|---|---|---|\n| 5 | € 13,95 | € 11,53 | € 10,95 | € 9,05 |\n| 50 | € 11,95 | € 9,88 | € 8,95 | € 7,40 |\n\nDe zakelijke clubprijs (€ 8,20 bij 6–59) ligt daar 17 tot 29% onder. Een club die dit merkt, vraagt bij 20 paar de zakelijke prijs. Leg vast wie de zakelijke staffel krijgt.\n### Concurrenten (gelezen 3-12-2026)\n| Aanbieder | 25–40 | 50 | 100 | 150 | 250 | 500 | Logo, minimum, extra |\n|---|---|---|---|---|---|---|---|\n| HÏ Grip 2.0 club, zonder logo | € 8,20 | € 8,20 | € 7,70 | € 7,20 | € 6,70 | € 5,80 | verpakking en verzending inbegrepen |\n| HÏ Grip 2.0 met logo | niet | niet | niet | € 8,70 | € 7,70 | € 6,30 | 150 per maat en kleur, 6–8 weken (lucht) |\n| KORRHAUS logo | € 10,45 / € 8,45 | € 8,45 | € 7,50 | € 7,50 | € 6,75 | € 6,50 | vanaf 20 per ontwerp, € 25 logo + € 25 bedrukte verpakking, verzending apart, 6–8 weken |\n| Sokkies antislip, ingeweven | niet | € 8,99 | € 6,99 | € 6,99 | € 5,99 | € 5,49 | vanaf 50, 30 per maatgroep, geen setup, circa 4 weken |\n| Hidalgo antislip PA094, bedrukt | € 6,91 (25) | € 5,62 | € 4,95 | € 4,95 | € 4,48 | € 4,32 | vanaf 25, promotiesok, 3–14 dagen |\n\n- Rekenvoorbeeld 40 paar met logo: KORRHAUS € 388 (€ 9,70 per paar, zonder verzending). HÏ Grip kan dit niet leveren.\n- 150 paar met logo: KORRHAUS € 1.175; HÏ Grip 2.0 € 1.305, mogelijk plus verpakking en levering.\n- 500 paar met logo: KORRHAUS € 3.300; HÏ Grip 2.0 € 3.150. Hier is HÏ Grip goedkoper.\n- USD ter indicatie: GripSocks vanaf $ 6 bij 300 per ontwerp en maat; Sock Club $ 11,73 bij 120–239.\n- Winkelschap incl. btw (voetbalshop.nl, uit een samenvatting, indicatief): Stanno € 12,50–14,99 · Robey € 12,99–15,00 · JAKO € 14,99 · adidas € 14,99–21,99 · FitSockr en Puma € 19,99 · Tapedesign € 29,99.\n- Inkoopprijzen die merken als FitSockr, Tapedesign of Stanno aan winkels rekenen, zijn niet openbaar gevonden.\n### Voorstel nieuwe staffel (nog niet getoetst aan kostprijs)\n| 2.0 | 6–59 | 60–119 | 120–239 | 240–359 | 360–499 | 500–999 | 1000+ |\n|---|---|---|---|---|---|---|---|\n| Retail | € 7,80 | € 7,40 | € 7,00 | € 6,60 | € 6,20 | € 5,80 | € 5,30 |\n| Club | € 8,20 | € 7,70 | € 7,30 | € 6,90 | € 6,50 | € 6,10 | € 5,60 |\n\n| Met logo | 150–199 | 200–299 | 300–399 | 400–499 | 500+ |\n|---|---|---|---|---|---|\n| 2.0 | € 8,20 | € 7,60 | € 7,10 | € 6,70 | € 6,30 |\n| 1.0 | € 7,50 | € 7,20 | € 6,90 | € 6,50 | € 6,20 |\n\nHogere prijzen vanaf 360 paar geven onderhandelruimte: de oude prijs wordt de concessie bij een jaarafspraak. Omslagpunten blijven bestaan in elke staffel; de regel \"nooit meer dan de volgende staffel\" vangt ze op.\n### Onderhandelladder: nooit iets geven zonder iets terug\n| Stap | Wij geven | Klant geeft |\n|---|---|---|\n| 1 | Drie opties naast elkaar (standaard, met logo, groter volume) | keuze in plaats van ja of nee |\n| 2 | Gratis verpakking met logo (waarde € 0,18–0,35 per stuk per onderdeel) | akkoord binnen 14 dagen |\n| 3 | Prijs van de volgende staffel | jaarvolume op papier, verschil nafactureren als het niet gehaald wordt |\n| 4 | Gespreide levering of nabestellen tegen dezelfde prijs | minimale nabestelling binnen 6 maanden |\n| 5 | Maximaal 3% korting (voorstel) | 100% vooraf in plaats van 50/50, of zichtbaarheid met toestemming |\n\n- Anker: noem eerst de adviesprijs € 19,95 en de marge per paar, daarna pas de inkoopprijs.\n- \"KORRHAUS is goedkoper\": vergelijk het totaal met setup, verpakking en verzending, en het product zelf. Bij 500 paar is HÏ Grip lager.\n- \"Hidalgo is veel goedkoper\": dat is een bedrukte promotiesok; verkoop op 30% Coolmax, 15–20 mmHg compressie en het grippatroon.\n- Niet toezeggen: geld terug bij defecten, levertijd korter dan 6 weken. Een sample met logo kan sinds 8-12-2026 wel, tegen €80 tot €100 meerprijs (zie Performance Grip Socks 2.0).\n## Wat niet lukte\nKostprijs staat niet in de vault, dus geen eigen marge berekend. Skor gaf een blokkade (429), PLTÉ en PilatesGoods tonen nauwelijks staffels. De PDF kon niet als beeld worden gelezen; de cijfers komen uit de Google Sheet waar hij uit komt. De dashboardsync (stap B) is niet gedraaid.\n## Bronnen\n- Google Sheet Standaard B2B Prijzen - HÏ Grip (gelezen 3-12-2026)\n- https://higrip.nl/pages/teamorder\n- https://korrhaus.nl/en/apps/wholesale/sock-designer\n- https://sokkies.com/nl/collectie/antislipsokken/\n- https://hidalgo.nl/en/printed-sports-socks/\n- https://gripsocks.com/\n- https://custom.sockclub.com/products/custom-grip-socks\n- https://voetbalshop.nl/en/football-clothing/socks/grip-socks.html\n## Aantekeningen",
+   "bron": "los",
+   "bronbestand": "https://docs.google.com/spreadsheets/d/1_lZzfqVMiwo0oBbfuTxCelBIAelhP3PhqwdP2uRHf1s",
+   "bronbestand_url": "https://docs.google.com/spreadsheets/d/1_lZzfqVMiwo0oBbfuTxCelBIAelhP3PhqwdP2uRHf1s",
+   "categorie": "B2B",
+   "datum": "2026-12-03",
+   "deadline": "",
+   "gerelateerd": [
+    "2026-12-01-borduurpartners-gripsokken-personaliseren",
+    "2026-11-01-leveranciersscan-gripsokken"
+   ],
+   "id": "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties",
+   "kansen": [],
+   "kerncijfers": [
+    {
+     "label": "499 paar 2.0 retail is duurder dan 500 paar",
+     "verschil": "vanaf 419 paar",
+     "waarde": "€ 494"
+    },
+    {
+     "label": "Winkelmarge 2.0 bij 6–59 paar en adviesprijs € 19,95",
+     "verschil": "",
+     "waarde": "52,7%"
+    },
+    {
+     "label": "Minimum paar met logo bij KORRHAUS",
+     "verschil": "HÏ Grip 150 per maat en kleur",
+     "waarde": "20"
+    }
+   ],
+   "kerntitel": "Gat in logo-orders onder 150 paar en grote orders goedkoper dan kleinere",
+   "prioriteit": "P1",
+   "routine": "",
+   "samenvatting": "De B2B-staffel heeft omslagpunten waarbij meer paar in totaal goedkoper is (2.0 retail: 499 paar kost € 494 meer dan 500) en de 1.0 met logo is deels goedkoper dan zonder logo. Tegenover KORRHAUS, Sokkies en Hidalgo zit het grootste gat bij eigen logo onder 150 paar.",
+   "status": "nieuw",
+   "titel": "B2B-prijzen: vergelijking, concurrenten en onderhandelopties",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties.md",
+   "vervangt": [],
+   "wat_niet_lukte": "Kostprijs staat niet in de vault, dus geen eigen marge berekend. Skor gaf een blokkade (429), PLTÉ en PilatesGoods tonen nauwelijks staffels. De PDF kon niet als beeld worden gelezen; de cijfers komen uit de Google Sheet waar hij uit komt. De dashboardsync (stap B) is niet gedraaid."
   },
   {
    "acties": [
@@ -6600,6 +6749,52 @@ window.HI_RESEARCH = {
    "wat_niet_lukte": "België - Nederland (7-3-2026): opstelling niet gevonden, dus niet te koppelen. Georgië - Nederland 2026: geen leesbaar rugnummer van Mees in de highlights. Eén Ziggo-video (Nederland - Zwitserland 2025) gaf een botcontrole bij het downloaden. Niet alle 133 Dukes-momenten zijn in beeld gecontroleerd; die zijn gevonden via het commentaar."
   },
   {
+   "acties": [
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-01-kleurinteresse-gripsokken-in-mail#e31d6e56",
+     "prioriteit": "P2",
+     "prioriteit_effectief": "P2",
+     "tekst": "Kleureninventarisatie-sheet aanvullen met per club de bron (mail, gesprek of clubkleur) en de stand, want bij SVS, Lyra en Spirit is geen kleurvraag in de mail gevonden",
+     "uitvoerbaar": null
+    },
+    {
+     "afgevinkt": false,
+     "beheer": null,
+     "besluit": false,
+     "controle": null,
+     "id": "2026-12-01-kleurinteresse-gripsokken-in-mail#4e384458",
+     "prioriteit": "P3",
+     "prioriteit_effectief": "P3",
+     "tekst": "Bijlage \"Punten HiGrip x deRugbySpecialist\" in de mail van 27 november nalezen op een kleurwens",
+     "uitvoerbaar": null
+    }
+   ],
+   "body_md": "# Interesse in gekleurde gripsokken in de mail van info@\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nTigo vroeg of in eerder mailcontact potentiële klanten interesse toonden in gripsokken in geel, groen, rood, blauw, paars of oranje. Twee clubs vroegen daar zelf om: VVSB (paars) en HSV De Zuidvogels (rood). Beide staan nu op nee. HÏ Grip noemde zelf oranje bij Rugby Nederland.\n\n## Acties\n- [ ] P2 · Kleureninventarisatie-sheet aanvullen met per club de bron (mail, gesprek of clubkleur) en de stand, want bij SVS, Lyra en Spirit is geen kleurvraag in de mail gevonden\n- [ ] P3 · Bijlage \"Punten HiGrip x deRugbySpecialist\" in de mail van 27 november nalezen op een kleurwens\n\n## Bevindingen\n### VVSB: paars, klant vraagt zelf\n- 22 februari 2026: de club wil eerst nagaan of de kledingleverancier voetloze kousen in paars kan leveren (gaat over kousen).\n- 3 augustus 2026: de club vraagt of er paarse gripsokken zijn en wat ze kosten. Reden volgens de club: de KNVB schrijft voor wedstrijden gripsokken in dezelfde kleur als de voetloze sokken voor. Die regel is niet gecontroleerd.\n- 4 augustus 2026: HÏ Grip biedt een gepersonaliseerde paarse sok aan met ontwerpen en staffelprijzen, advies 150 paar of meer.\n- 21 september 2026: de club blijft voorlopig bij witte gripsokken die spelers zelf kopen.\n\n### HSV De Zuidvogels: rood, klant vraagt zelf\n- 14 september 2026: de club meldt vraag naar gripsokken en rode sokken als standaard.\n- 16 september 2026: de club vindt het jammer dat er nog geen rood is en vraagt proefsokken. HÏ Grip biedt rood met clublogo aan vanaf 150 paar per maat.\n- 14 oktober 2026: afwijzing na een test door meerdere spelers: te strak en de antislip is onder de voet voelbaar. De kleur wordt niet als reden genoemd.\n\n### Rugby Nederland: oranje, alleen door HÏ Grip genoemd\nOp 26 oktober 2026 stelde HÏ Grip een eigen oranje gripsok voor. Op 29 oktober volgde een nee wegens budget: komend jaar geen ruimte, later misschien. Over de kleur reageerde de bond niet.\n\n### Kleursignalen zonder genoemde kleur\n- Sporthuis Olympia (23 september): scheidsrechters letten strenger op kleuren, dat wil de winkel afwachten. Ook het katoen en het grote aanbod spelen mee. In januari opnieuw contact.\n- Easy Sportline, RC Eemland en RC The Dukes: HÏ Grip bood eigen (club)kleuren aan; geen schriftelijke reactie op de kleur gevonden.\n- Mr Padel: kleur genoemd als optie; de reactie ging over marges.\n\n### Wat het kleurenbestand zegt\nHet bestand \"Kleuren inventarisatie B2B\" noemt SVS (blauw), Lyra (rood), Spirit (geel) en VVSB (paars). Groen en oranje zijn leeg. Alleen bij VVSB staat in de gelezen mail een kleurvraag. Bij SVS, Lyra en Spirit gaat de gelezen mail over bestellingen, facturen en administratie zonder kleur. De bron van die drie regels staat niet in het bestand.\n\n## Wat niet lukte\nBijlagen en afbeeldingen zijn niet geopend, ook geen facturen of ontwerpen. Brede zoekopdrachten zijn alleen op de eerste resultatenpagina bekeken, en niet alle uitgaande acquisitie en interne mail is gelezen. Citaten in lange threads zijn afgekapt, dus een antwoord tussen geciteerde tekst kan gemist zijn. Telefoon, WhatsApp en Instagram vallen buiten dit onderzoek.\n\n## Bronnen\n- Gmail info@higrip.nl, alleen gelezen op 1 december 2026\n- Google Drive: Kleuren inventarisatie B2B - HÏ Grip\n\n## Aantekeningen",
+   "bron": "los",
+   "bronbestand": "https://docs.google.com/spreadsheets/d/1OgiqwG2lEDdJJGt9E-QNSyjrMtzgbZNlBULrjC5Ov04/edit",
+   "bronbestand_url": "https://docs.google.com/spreadsheets/d/1OgiqwG2lEDdJJGt9E-QNSyjrMtzgbZNlBULrjC5Ov04/edit",
+   "categorie": "B2B",
+   "datum": "2026-12-01",
+   "deadline": "",
+   "gerelateerd": [],
+   "id": "2026-12-01-kleurinteresse-gripsokken-in-mail",
+   "kansen": [],
+   "kerncijfers": [],
+   "kerntitel": "Alleen VVSB (paars) en HSV De Zuidvogels (rood) vroegen zelf om een kleur",
+   "prioriteit": "P2",
+   "routine": "",
+   "samenvatting": "In de gelezen mail van info@higrip.nl vroegen alleen VVSB (paars) en HSV De Zuidvogels (rood) zelf om een van de zes kleuren, en beide hebben afgewezen. Voor geel, groen, blauw en oranje is geen klantvraag gevonden, wat niets zegt over telefoon, WhatsApp, Instagram of bijlagen.",
+   "status": "nieuw",
+   "titel": "Interesse in gekleurde gripsokken in de mail van info@",
+   "vault_url": "https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/2026-12-01-kleurinteresse-gripsokken-in-mail.md",
+   "vervangt": [],
+   "wat_niet_lukte": "Bijlagen en afbeeldingen zijn niet geopend, ook geen facturen of ontwerpen. Brede zoekopdrachten zijn alleen op de eerste resultatenpagina bekeken, en niet alle uitgaande acquisitie en interne mail is gelezen. Citaten in lange threads zijn afgekapt, dus een antwoord tussen geciteerde tekst kan gemist zijn. Telefoon, WhatsApp en Instagram vallen buiten dit onderzoek."
+  },
+  {
    "acties": [],
    "body_md": "# Growth Radar — SEO content & keywords, 1 december 2026\n\n> Map: [Waar staat wat](https://github.com/HIGrip/HI-Grip-Vault-/blob/H%C3%8F-Grip-Vault-obsidian/02_Dashboard/Waar%20staat%20wat.md)\n\n## In het kort\nGeen relevante ontwikkelingen vandaag binnen de dagfocus (long-tails, sport-landingspagina's, SERP-features). Alle zes zoeksporen vielen af op de harde filter uit stap 4 van de routine: geen toegestane bron, geen datum in de huidige maand, of geen concrete koppeling aan higrip.nl. De nieuwste concurrentienotitie (2026-10-11-concurrentie-seo-per-merk) is gelezen en niet herhaald — er is geen nieuwere `*-concurrentie.md` sinds die run.\n\n## Acties\nGeen nieuwe acties en geen bestaand backlogpunt om vandaag bij te werken.\n\n## Wat niet lukte\nGeen toegangsproblemen. De volgende sporen zijn gecontroleerd en vielen af op de harde filter:\n- **SERP-features / Google-nieuws:** geen Search Engine Land- of Search Engine Roundtable-publicatie met een decemberdatum gevonden over SERP-features; de zoekresultaten bestonden vrijwel volledig uit artikelen van vóór 2026.\n- **Google Search Central over long-tail content:** geen nieuwe eigen pagina met een novemberdatum. De enige vondst die opduikt (een \"main content\"-definitie, gedateerd begin oktober 2026) is dezelfde die op 27 oktober en herhaaldelijk daarna al is afgewezen omdat ze alleen via secundaire blogs met tegenstrijdige datums loopt, niet via Search Central zelf.\n- **Ahrefs long-tail-onderzoek:** Ahrefs' eigen gids is laatst bijgewerkt op 27 mei 2026 (dus geen nieuwe publicatie) en de cijfers lopen uiteen tussen secundaire overnames (circa 18.000 vs. circa 31.000 zoekwoorden met >100k zoekvolume/maand in de VS-database) — zelfde tegenstrijdige patroon als op 6, 20 en 27 oktober en 3, 10 en 17 november.\n- **Categorie- vs. productpagina-keywordintentie:** geen nieuwe data sinds de Kevin Indig/Growth Memo-vondst van 10 november (al verwerkt in backlogpunt 18). De nieuwe artikelen die opduiken (Darkroom, 1Digital, PCTechMag, GoFish Digital e.a.) staan niet op de toegestane bronnenlijst. Een schijnbaar passende Search Engine Land-kop (\"E-commerce category pages outperform product detail pages in SERPs\") bleek bij controle een SMX West-studie uit 2020 te zijn — te oud, niet opgenomen.\n- **Marketingfacts/Emerce/Twinkle/Thuiswinkel:** geen enkel artikel gevonden over SEO-content, keywords of sport-landingspagina's met een decembervondst.\n- **Sport-landingspagina-cases:** alleen ongedateerde of niet-Nederlandse vendor-case studies (ProfileTree/London Lions, een anonieme LinkedIn-case over een sportweddenschappen-netwerk, Searchlab/Nibo Stone — geen sportbedrijf) zonder Emerce/Twinkle/Marketingfacts-bevestiging.\n\n## Bronnen\nGeen bron voldeed aan de toegestane lijst met een decemberdatum; zie \"Wat niet lukte\" voor wat gecontroleerd is.\n\n## Aantekeningen",
    "bron": "routine",
@@ -6769,7 +6964,8 @@ window.HI_RESEARCH = {
    "datum": "2026-12-01",
    "deadline": "",
    "gerelateerd": [
-    "2026-11-01-leveranciersscan-gripsokken"
+    "2026-11-01-leveranciersscan-gripsokken",
+    "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties"
    ],
    "id": "2026-12-01-borduurpartners-gripsokken-personaliseren",
    "kansen": [],
@@ -10398,7 +10594,8 @@ window.HI_RESEARCH = {
    "deadline": "",
    "gerelateerd": [
     "2026-11-18-growth-radar-ai-search",
-    "2026-12-07-chatgpt-ads-zoekvraag"
+    "2026-12-07-chatgpt-ads-zoekvraag",
+    "2026-12-09-growth-radar-ai-search"
    ],
    "id": "2026-11-25-growth-radar-ai-search",
    "kansen": [],
@@ -11604,7 +11801,8 @@ window.HI_RESEARCH = {
    "deadline": "",
    "gerelateerd": [
     "2026-11-11-growth-radar-ai-search",
-    "2026-11-25-growth-radar-ai-search"
+    "2026-11-25-growth-radar-ai-search",
+    "2026-12-09-growth-radar-ai-search"
    ],
    "id": "2026-11-18-growth-radar-ai-search",
    "kansen": [],
@@ -13537,7 +13735,8 @@ window.HI_RESEARCH = {
    "datum": "2026-11-11",
    "deadline": "",
    "gerelateerd": [
-    "2026-11-18-growth-radar-ai-search"
+    "2026-11-18-growth-radar-ai-search",
+    "2026-12-09-growth-radar-ai-search"
    ],
    "id": "2026-11-11-growth-radar-ai-search",
    "kansen": [],
@@ -20493,7 +20692,8 @@ window.HI_RESEARCH = {
    "datum": "2026-11-01",
    "deadline": "",
    "gerelateerd": [
-    "2026-12-01-borduurpartners-gripsokken-personaliseren"
+    "2026-12-01-borduurpartners-gripsokken-personaliseren",
+    "2026-12-03-b2b-prijzen-vergelijking-en-onderhandelopties"
    ],
    "id": "2026-11-01-leveranciersscan-gripsokken",
    "kansen": [],
@@ -21484,17 +21684,17 @@ window.HI_RESEARCH = {
  ],
  "stats": {
   "open_per_prioriteit": {
-   "P1": 216,
-   "P2": 262,
-   "P3": 88
+   "P1": 219,
+   "P2": 267,
+   "P3": 89
   },
   "per_categorie": {
-   "B2B": 2,
+   "B2B": 4,
    "CRO": 30,
    "Compliance": 2,
    "Merk": 1,
    "Product": 2,
-   "SEO": 25,
+   "SEO": 26,
    "Social": 64,
    "Techniek": 25
   },
@@ -21550,17 +21750,17 @@ window.HI_RESEARCH = {
     "week": "2026-W48"
    },
    {
-    "aantal": 46,
+    "aantal": 48,
     "start": "2026-11-30",
     "week": "2026-W49"
    },
    {
-    "aantal": 9,
+    "aantal": 10,
     "start": "2026-12-07",
     "week": "2026-W50"
    }
   ],
-  "totaal_notities": 151
+  "totaal_notities": 154
  },
  "vault_branch": "HÏ-Grip-Vault-obsidian"
 };

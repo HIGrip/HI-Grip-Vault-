@@ -14,6 +14,19 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-09 — Survey (flitsinterview) terug met codegenerator (LIVE)
+
+Opdracht Timo ("zet het klaar op het livethema, dit moet echt werken").
+
+Probleem: het live thema van 1-12 (en al sinds het thema van 4-11) draaide een oude `hg-survey` zonder codegenerator. De surveymail stuurt alleen `?sport=` mee (geen code), dus na invullen kreeg de klant alleen een code als SendWILL-popup 379247 nog werkte. De Cloudflare Worker `higrip-codes` zelf werkte wel.
+
+Nieuw live thema `206420508999` "Kopie van Live Website 1-12-26" = kopie van live `205814956359` van 9-12 14:28 UTC plus vier bestanden uit de vault-versie (laatste stand van `output/survey-pagina`, git `9b952c29^`), md5 gecontroleerd:
+- `sections/hg-survey.liquid` (82f2d0fb…), `assets/hg-survey.js` (607a9858…), `assets/hg-survey.css` (11902690…): 5 vragen, stijl avond, codegenerator met Turnstile.
+- `templates/page.survey.json`: zoals de vault-versie, met `code_endpoint` `https://higrip-codes.higrip.workers.dev/code`, de Turnstile site key, en `team_image` `shopify://shop_images/fi39-team.jpg` (het asset `hg-survey-team.jpg` stond niet op het thema).
+- Voorvertoning en live gecontroleerd: pagina rendert zonder Liquid-fouten, endpoint en sleutel staan erin, Worker antwoordt op CORS (204).
+- Niet getest: een echte code ophalen (de botcheck moet een mens doorlopen).
+- Oud live `205814956359` staat nog als unpublished thema, ongewijzigd (terugval).
+
 ## 2026-12-04 — Homepage funnel in 13 secties (WERKTHEMA)
 
 Werkthema `206120517959` "Homepage funnel 04-12-2026", lokaal `Werk	heme-homepage-funnel` commit `f1913fa`. Nieuw: `snippets/hp-buy.liquid`, `assets/hp-funnel.css/js` en de secties `hp-15-social-proof`, `hp-16-koop-360`, `hp-17-instagram` en `hp-18-slot`. Aangepast: `hp-01` (videoveld), `hp-02` (koopsheet), `hp-08` (videoveld en Instagram-link) en `templates/index.json`. hp-04, hp-06 en hp-12 staan op disabled. De koop-test (4 add-to-carts, wit en zwart, pack 1/3/5) en de cartlade werken. Live is niet aangeraakt. Details: [[2026-12-04-homepage-funnel-plan]] (Stand bouw).

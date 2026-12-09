@@ -38,7 +38,7 @@ Alleen advies. Ads voert niets uit, maakt geen advertentiecontent en gebruikte g
 - [ ] P1 · Een mens: Events Manager-checklist (Website-notitie punt 4), testbestelling 3-pack 2.0 met prijs op checkout noteren, en in Ads Manager kijken of er al een campagne draait
 - [ ] P1 · Besluit: Performance Days: de 3-pack-ad pauzeren vanaf 27 nov 00:00 of vervangen door een PD-ad (door Social/Design); extra PD-budget is een apart besluit
 - [ ] P2 · Social/Design: situatie, klantwoord en vergelijking per sport volgens de richtlijnen hieronder; claims en rechten vóór donderdagavond naar QA
-- [ ] P2 · Website: landing "Geen doorglijden" en "Je voet staat vast" omzetten (staat al in de Website-notitie), voordat ad 4 ernaartoe stuurt
+- [x] P2 · Website: landing "Geen doorglijden" en "Je voet staat vast" omzetten (staat al in de Website-notitie), voordat ad 4 ernaartoe stuurt
 - [ ] P2 · Besluit: leeftijdsafbakening en optimalisatie-event (zie Plan, instellingen)
 
 ## Bevindingen

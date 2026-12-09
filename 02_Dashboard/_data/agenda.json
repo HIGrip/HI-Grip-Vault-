@@ -1,6 +1,6 @@
 {
- "bijgewerkt": "2026-11-13T04:15:20+01:00",
+ "bijgewerkt": "2026-12-09T04:04:41+01:00",
  "status": "niet_gekoppeld",
- "uitleg": "Google Calendar API staat uit in Google Cloud-project higrip-analytics. Koppelen: 1) 'Google Calendar API' aanzetten in project higrip-analytics. 2) Google Agenda van het info@-account → Instellingen en delen → Delen met specifieke personen → de servicesleutel (client_email in het sleutelbestand) toevoegen met 'Alle afspraakdetails bekijken'. Zet daarna de agenda-ID (het adres van die agenda) in omgevingsvariabele GOOGLE_CALENDAR_ID.",
+ "uitleg": "Geen agenda-ID. Koppelen: 1) 'Google Calendar API' aanzetten in project higrip-analytics. 2) Google Agenda van het info@-account → Instellingen en delen → Delen met specifieke personen → de servicesleutel (client_email in het sleutelbestand) toevoegen met 'Alle afspraakdetails bekijken'. Zet daarna de agenda-ID (het adres van die agenda) in omgevingsvariabele GOOGLE_CALENDAR_ID.",
  "items": []
 }

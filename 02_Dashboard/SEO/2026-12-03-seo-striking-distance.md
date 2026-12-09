@@ -35,7 +35,7 @@ Deze meting past dat toe op higrip.nl met onze eigen Search Console-koppeling (g
 
 - [ ] P1 · Homepage: in het werkthema een zichtbare link met linktekst "gripsokken" naar /products/performance-gripsokken zetten, zodat de homepage niet meer zelf voor "grip sokken" rankt (432 vert., positie 11,6)
 - [ ] P2 · Blauwdruk productpagina aanvullen met een eigen sectie voor "lange gripsokken", "sportsokken met grip" en maten heren/dames; deze termen ranken nu nog op de oude 1.0-URL
-- [ ] P2 · Blog "wat zijn gripsokken" als winnaar kiezen: in de blog "waarom HÏ Grip gripsokken" de definitie inkorten en linken met linktekst "wat zijn gripsokken"
+- [x] P2 · Blog "wat zijn gripsokken" als winnaar kiezen: in de blog "waarom HÏ Grip gripsokken" de definitie inkorten en linken met linktekst "wat zijn gripsokken"
 - [ ] P3 · Blog "waarom glijdt je voet in je schoen": tussenkoppen toevoegen voor "waarom draaien mijn sokken" en "sokken schuiven in schoenen"
 - [ ] P2 · Besluit: striking distance (positie 8 tot 20, 90 dagen, zoekterm × pagina) elk kwartaal als vaste module in de SEO-routine meten?
 

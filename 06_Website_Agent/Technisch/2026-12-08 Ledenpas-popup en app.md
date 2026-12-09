@@ -80,3 +80,5 @@ Geheimen, accounts en toestemmingen zet een mens. Een agent typt geen sleutels i
 - De editor heeft eigen CSS maar geen eigen HTML of JavaScript; de pas met omdraaien is daar niet te bouwen. De knop na inschrijven kan alleen sluiten of naar een vaste link.
 - Plan & Quota toont "popup subscription 10/30"; dat lijkt een maximum van 30 inschrijvingen per maand.
 - De huidige popup: 45 inschrijvers bij ruim 4.900 weergaven, 0 gebruikte codes.
+
+> Map: [[06 Website Agent — Index]]

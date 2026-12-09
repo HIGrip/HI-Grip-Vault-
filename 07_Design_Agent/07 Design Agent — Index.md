@@ -71,6 +71,9 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### Ontwerpbestanden/Early-access-opening-2026-11-23-v4
 - [[07_Design_Agent/Ontwerpbestanden/Early-access-opening-2026-11-23-v4/README|Early-access-opening-2026-11-23-v4/README]]
 
+### Ontwerpbestanden/Hilights-thumbnail-2026-12-06
+- [[07_Design_Agent/Ontwerpbestanden/Hilights-thumbnail-2026-12-06/README|Hilights-thumbnail-2026-12-06/README]]
+
 ### Ontwerpbestanden/Prijslijst-retail-2026
 - [[07_Design_Agent/Ontwerpbestanden/Prijslijst-retail-2026/ontwerpfilosofie|Prijslijst-retail-2026/ontwerpfilosofie]]
 

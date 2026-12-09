@@ -204,6 +204,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### Technisch
 - [[2026-12-04 Cookiebanner ontwerp en CSS]]
 - [[2026-12-04 Teamorder-kit en meet-events]]
+- [[2026-12-08 Ledenpas-popup en app]]
 - [[Sectieformat — standaard instellingen]]
 - [[Shopify App Stack]]
 - [[Sportlanding-systeem (21-9-2026)]]

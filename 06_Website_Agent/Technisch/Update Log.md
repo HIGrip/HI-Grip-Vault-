@@ -26,6 +26,11 @@ Werkthema **`206448394567` "Shop op collectie 09-12-2026"** (kopie van live `206
 - Links naar `/pages/collection` omgezet in hp-01, hp-04, hp-13 (footer), cart-drawer, index, vergelijkpagina, survey en FAQ. Er staan nu nul links naar `/pages/collection` in het thema.
 - Gecontroleerd in de preview (desktop en mobiel): H1 "Gripsokken", prijzen €14,95 en €17,95, canonical `/collections/gripsokken`, menu "Shop" naar de collectie.
 
+Ronde 2 (10-12, Timo: "vergelijkblok en gratis verzending/snel in huis zien er lelijk uit"), commits `d019ac4` en `d2695a7`:
+- Vergelijkblok: geen zwarte balk meer (`compare_bg` #ffffff, `compare_text` #000000 in `collection.json` en `page.shop.json`). Wit met 2 px zwarte lijn boven, kop schuin, vet en in hoofdletters (26 px, mobiel 22), zin in grafiet eronder en een zwarte pill met chevron.
+- Voordelen (`hi-shop-3`): lijn-iconen van 28 px, zwart en zonder gele bollen (Iconografie: line-art, geen vlakken). Titels niet meer in hoofdletters en geen tussenlijnen.
+- CSS onderaan `assets/hi-shop.css`, met `.hi-shop` ervoor (de oude regels hadden die prefix en wonnen anders).
+
 **Bij live zetten (alleen op go):** eerst `theme list`. De live-kopie is van 9-12, dus controleer of live sindsdien gewijzigd is. Dan publiceren. In de admin: pagina `collection` verbergen en een URL-omleiding maken `/pages/collection` → `/collections/gripsokken` (301). Daarna de live site controleren.
 
 ## 2026-12-09 — Survey (flitsinterview) terug met codegenerator (LIVE)

@@ -14,6 +14,20 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-10 — Shoppagina naar /collections/gripsokken (WERKTHEMA, nog niet live)
+
+Opdracht Timo (9-12): de shop en de collectie liepen door elkaar. "Shop" in het menu ging naar `/pages/collection` (template `page.shop`), met de Verdubbel-prijzen €7,48 en €8,98 nog als vaste tekst. Google indexeert `/collections/gripsokken`, maar die had een oude opzet ("3000+", "4.5 / 5", "vanaf €5,50 per paar", oude handles). Twee shoppagina's concurreerden in Google.
+
+Werkthema **`206448394567` "Shop op collectie 09-12-2026"** (kopie van live `206420508999`, commit `a845ff7`):
+- `templates/collection.json` = de vijf `hi-shop`-secties uit `page.shop.json` (intro, keuzehulp en reviewslider eruit). Geldt ook voor `/collections/all`, die noindex blijft en doorstuurt.
+- `sections/hi-shop-2.liquid`: de prijs komt nu uit het product (`all_products['performance-gripsokken']` en `['performance-gripsokken-2-0-zwart']`, `| money`), zonder doorgestreepte prijs. De vaste tekst is alleen nog een terugval. Geldt ook voor `page.shop`.
+- `sections/header.liquid`: de drie regels die `/collections/gripsokken` in het menu vervingen door `/pages/collection` zijn weg. Het menu in de admin wees al naar de collectie.
+- `layout/theme.liquid`: `/collections/all` stuurt nu door naar `/collections/gripsokken`.
+- Links naar `/pages/collection` omgezet in hp-01, hp-04, hp-13 (footer), cart-drawer, index, vergelijkpagina, survey en FAQ. Er staan nu nul links naar `/pages/collection` in het thema.
+- Gecontroleerd in de preview (desktop en mobiel): H1 "Gripsokken", prijzen €14,95 en €17,95, canonical `/collections/gripsokken`, menu "Shop" naar de collectie.
+
+**Bij live zetten (alleen op go):** eerst `theme list`. De live-kopie is van 9-12, dus controleer of live sindsdien gewijzigd is. Dan publiceren. In de admin: pagina `collection` verbergen en een URL-omleiding maken `/pages/collection` → `/collections/gripsokken` (301). Daarna de live site controleren.
+
 ## 2026-12-09 — Survey (flitsinterview) terug met codegenerator (LIVE)
 
 Opdracht Timo ("zet het klaar op het livethema, dit moet echt werken").

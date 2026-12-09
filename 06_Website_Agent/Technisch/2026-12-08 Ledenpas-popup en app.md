@@ -81,4 +81,19 @@ Geheimen, accounts en toestemmingen zet een mens. Een agent typt geen sleutels i
 - Plan & Quota toont "popup subscription 10/30"; dat lijkt een maximum van 30 inschrijvingen per maand.
 - De huidige popup: 45 inschrijvers bij ruim 4.900 weergaven, 0 gebruikte codes.
 
+## Test 2026-12-09 (werkthema, niet live)
+
+App `HI Grip Ledenpas` staat in het Dev Dashboard en is geïnstalleerd; Worker `higrip-ledenpas` draait op Cloudflare (account HÏ Grip) met app proxy `/apps/ledenpas`. Testmodus in het werkthema `205342998855` staat uit (themacommit 75f83f66); de popup zelf staat nog uit.
+
+- Route winkel naar Worker werkt; een verzoek zonder handtekening rechtstreeks op de Worker wordt geweigerd (401).
+- Fout mailadres geeft de juiste melding (400).
+- Nieuwe inschrijving maakt een klant (tag `ledenpas`, ingeschreven, single opt-in), een kortingscode (15%, 1 keer, alle producten, combineert met niets, geen einddatum) en het metafield `higrip.ledenpas_code`.
+- Hetzelfde adres opnieuw geeft dezelfde code terug.
+- Popup op laptop: stap 1, 2 en 3 doorlopen met echte code; de shopknop zet de code in de winkelwagen.
+- De toegang tot beschermde klantgegevens bleek geen blokkade: klant opzoeken en aanmaken werkt.
+
+Niet getest: telefoon stap 2 en 3, toetsenbord, `/en`, afrekenen met de code, de limiet van 5 per minuut, samenloop met de SendWILL-popup.
+
+Opruimen: één proefklant (tag `ledenpas`) en kortingscode `HIGRIP-NZ6G` staan in de winkel. Het lokveld tegen bots zit alleen in de popup, niet in de Worker.
+
 > Map: [[06 Website Agent — Index]]

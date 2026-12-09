@@ -27,7 +27,7 @@ export default {
     if (request.method !== 'POST') return antwoord(405, { melding: 'Alleen POST.' });
 
     const url = new URL(request.url);
-    if (!(await handtekeningKlopt(url, env.SHOPIFY_CLIENT_SECRET))) return antwoord(401, { melding: 'Niet toegestaan.' });
+    if (!(await handtekeningKlopt(url, (env.SHOPIFY_CLIENT_SECRET || '').trim()))) return antwoord(401, { melding: 'Niet toegestaan.' });
     if (url.searchParams.get('shop') !== env.SHOP) return antwoord(401, { melding: 'Niet toegestaan.' });
 
     const ip = (request.headers.get('X-Forwarded-For') || '').split(',')[0].trim() || 'onbekend';
@@ -177,7 +177,7 @@ async function maakKorting(klantId, env) {
     );
     const res = data.discountCodeBasicCreate;
     if (res.codeDiscountNode) return code;
-    const bestaatAl = res.userErrors.some((u) => u.code === 'TAKEN' || /taken|unique|uniek/i.test(u.message || ''));
+    const bestaatAl = res.userErrors.some((u) => u.code === 'TAKEN' || u.code === 'DUPLICATE' || /taken|unique|uniek/i.test(u.message || ''));
     if (!bestaatAl) throw fout('korting aanmaken (afgewezen)');
   }
   throw fout('korting aanmaken (geen vrije code)');
@@ -220,8 +220,9 @@ async function haalToken(env) {
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({
       grant_type: 'client_credentials',
-      client_id: env.SHOPIFY_CLIENT_ID,
-      client_secret: env.SHOPIFY_CLIENT_SECRET,
+      // trim: een geplakte sleutel heeft makkelijk een spatie of regeleinde te veel
+      client_id: (env.SHOPIFY_CLIENT_ID || '').trim(),
+      client_secret: (env.SHOPIFY_CLIENT_SECRET || '').trim(),
     }),
   });
   if (!r.ok) throw fout(`token (http ${r.status})`);

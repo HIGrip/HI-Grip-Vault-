@@ -26,6 +26,7 @@ Nieuw live thema `206420508999` "Kopie van Live Website 1-12-26" = kopie van liv
 - Voorvertoning en live gecontroleerd: pagina rendert zonder Liquid-fouten, endpoint en sleutel staan erin, Worker antwoordt op CORS (204).
 - Niet getest: een echte code ophalen (de botcheck moet een mens doorlopen).
 - Oud live `205814956359` staat nog als unpublished thema, ongewijzigd (terugval).
+- Getest door Timo: werkt. Daarna (zelfde dag, LIVE) vraag 2 verbeterd, omdat je op mobiel niet zag dat er onder de knoppenbalk meer opties staan. Zolang er opties onder de balk vallen: vervaging boven de balk en de knop "Scroll voor meer opties" met pijltje (tik = halve scherm omlaag) in plaats van de teller. Nieuwe sectie-instelling `more_label`. Bestanden: `sections/hg-survey.liquid` (ba24aba1…), `assets/hg-survey.js` (3ea3c7d0…, functie `moreCheck`), `assets/hg-survey.css` (6f2385fc…, blok onderaan). Getest op 375×812: hint aan bij start, uit met teller terug onderaan de opties.
 
 ## 2026-12-04 — Homepage funnel in 13 secties (WERKTHEMA)
 

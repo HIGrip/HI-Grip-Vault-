@@ -209,3 +209,30 @@ Tegenspraakcheck 10-12-2026 (taak t_ef8ec7dc). Zelf live hermeten (web_extract),
 Besluit: de x2-actie (HÏ Performance Days) is verlopen. Kies voor Lars: (a) actie bewust beëindigd laten en de homepage-FAQ-alinea over de actie plus het Early Access-blok in het werkthema herschrijven of verwijderen, of (b) actie verlengen of herhalen (dan nieuwe einddatum en tekst). Tot dat besluit staat er niets aangepast.
 
 Niet gecontroleerd: andere pagina's op "3000+" buiten collectie, index, PDP en over-ons (over-ons mag 3000+ behouden voor de tijdlijn). Live zetten van 1 en 3 doet Lars (preview: `?preview_theme_id=205342998855`).
+
+### Verlopen x2-actie en oude retourtekst opgeruimd (10-12-2026, taak t_62601d4d)
+
+Besluit Lars 10-12: "Actie is voorbij: tekst in het werkthema herschrijven/weghalen". Werkthema 205342998855 (unpublished, gecontroleerd met `shopify theme list`; live 206420508999 niet aangeraakt, niets in Admin). Gepusht met `--only` op drie bestanden, nooit `--publish`.
+
+| # | Onderdeel | Wat staat er nu | Bewijs |
+|---|---|---|---|
+| 1 | Homepage-FAQ "Wat kosten HÏ Grip gripsokken?" | Stond in de verse pull al zonder actie: "De Performance Gripsokken (1.0) kosten €14,95 per paar, €35,95 voor een 3-pack en €54,95 voor een 5-pack. De Performance Gripsokken 2.0 kosten €17,95 per paar, in zwart of wit." Prijzen kloppen met Feiten. Niets gewijzigd. | Preview-tekst gelezen op 390 px |
+| 2 | Early Access-blok `templates/index.json` (`hp_early_access`) | Sectie en instellingen blijven bestaan, `"disabled": true` gezet. Uit de `order` halen kan niet: Shopify weigert dat ("Section id must exist in order"). Terugzetten voor een volgende actie: `disabled` weghalen. | Push gelukt; preview-homepage bevat geen 1+1, 3+3, 5+5, Performance Days, Early Access of "25 nov" |
+| 3a | `templates/page.json` | Oude policytekst (14 dagen, ongeopend, 25%, u-vorm) vervangen door de tekst uit [[Retourbeleid gelijktrekken (10-12-2026)]] §2: 30 dagen, geen herbevoorradingskosten, je-vorm | Verse pull en grep |
+| 3b | `templates/product.product-gratis-verzending.json` r.346 | "binnen 14 dagen" nu "binnen 30 dagen na ontvangst" (u-vorm van dat blok behouden) | Verse pull en grep |
+| 4 | Collectiebeschrijving in Admin | Staat niet in het thema; op de plaklijst gezet (zie onder) | Live JSON gelezen: laatste zin "Al 3000+ sporters gingen je voor." |
+
+**Plaklijst voor Lars (Admin, mag nu, direct live):** Collectie Gripsokken, beschrijving, laatste alinea vervangen door:
+`<p>Kies je pack of kleur en profiteer van gratis verzending vanaf €35. Al 3500+ sporters gingen je voor.</p>`
+(Alleen "3000+" wordt "3500+", Feiten r.102. Rest van de beschrijving ongewijzigd.) Ook in de wisseldag-lijst in sectie 5 gezet.
+
+**Grep op verse pull (alle JSON en Liquid) en wat mag blijven:**
+- `x2` en `x1`: SVG-coördinaten in `gripsocks2-hero`, `gripsocks2-photo`, `hi-preorder-promo`, `list-filter`. Geen actie.
+- `14 dagen` in `page.retourbeleid.json` ("geld terug binnen 14 dagen na je retourmelding", Feiten) en `legal-terms-group.json` (wettelijk herroepingsrecht): mag blijven. In `page.json` nu ook de terugbetaaltermijn van 14 dagen, gelijk aan de retourpagina.
+- `ongeopend`, `25%` herbevoorrading: nul treffers.
+- `index.json` r.270: de tekst "tot en met 25 november" staat nog in de instellingen van de uitgeschakelde sectie `hp_early_access`; wordt niet gerenderd.
+- Standaardwaarden in `sections/hg-early-access*.liquid` en `blocks/ai_gen_block_a6fa021.liquid` ("1+1, 3+3, 5+5", "verdubbeld"): schema-defaults van niet gebruikte of uitgeschakelde secties. Het block `ai_gen_block_a6fa021` staat in geen template.
+
+**Niet opgelost, besluit voor Lars:** de pagina `/pages/early-access` (template `page.early-access.json`, live bereikbaar met HTTP 200; ook zo in de preview) toont nog "Verdubbel je order", "1+1, 3+3 of 5+5 gratis" en "tot 25 nov". `/pages/early-access-bedankt` noemt dezelfde actie. Buiten de opdracht gelaten. Opties: (a) pagina's uit het thema herschrijven naar "actie voorbij", (b) in Admin onzichtbaar maken en na 301 naar de homepage sturen (mensenwerk), (c) laten staan voor een volgende actie. Check eerst of mailflows of ads nog naar deze URL linken.
+
+**Controle en wat niet:** JSON van de drie templates geldig (parse) en Shopify gaf op de laatste push "pushed successfully". Preview 390 px: homepage (FAQ-tekst en geen early-access-blok) gecontroleerd via tekst; screenshot gemaakt, niet door een mens bekeken. De nieuwe retourtekst in `page.json` is niet gerenderd: ik kon geen live pagina vinden die dit standaardtemplate gebruikt (tien `/pages/...` geprobeerd); controle is dus op de pull en JSON. Mobiel na laatste wijziging: alleen homepage. Onafhankelijke toets (Website-QA) niet ingezet. Gevolg voor regelnummers: in `templates/index.json` schuift alles na regel 241 één regel op (nu +1, bv. de knop `cta_label` van r.494 naar r.495); controleer dat bij de wisseldag-diff.

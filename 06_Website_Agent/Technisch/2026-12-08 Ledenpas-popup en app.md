@@ -131,6 +131,12 @@ Getest met `HIGRIP-NZ6G` in de live winkelwagen (2.0 zwart, 3-pack):
 
 Nog te doen: de nieuwe `worker.js` in Cloudflare plakken. Claude in Chrome was op 10-12 niet verbonden.
 
-Welkomstmail: voorstel is dat de Worker de mail met de code zelf verstuurt via een maildienst. Shopify Messaging noemt klant-metafields niet bij de ondersteunde variabelen, dus onze code is daar waarschijnlijk niet in te vullen. Of SendWILL dat kan, is niet gevonden. De ontwerpen staan in `E-mail Marketing/emails/nieuwsbrief-bedankt/`.
+### Welkomstmail (2026-12-10)
+
+Wens Timo: code én knop in de mail. Alleen als dat niet kan: knop "Bekijk mijn pas" die de popup opent. SendWILL blijft voor de nieuwsbrieven; geen extra maildienst.
+
+Opzet: de Worker zet de code als klanttag `ledenpas-code:HIGRIP-XXXX` (in `worker.js` sinds 10-12, nog niet uitgerold). Een Shopify-automatisering stuurt daarna de mail en leest de code uit `customer.tags`. Die variabele staat in de lijst van Shopify Messaging; `customer.metafields` niet. Knop: `/discount/CODE?redirect=/collections/gripsokken`.
+
+Nog testen: of de automatisering op de tag kan starten, of de tag er bij verzenden al staat, en of SendWILL niet ook een welkomstmail met eigen code stuurt. Bestaande ontwerpen: `E-mail Marketing/emails/nieuwsbrief-bedankt/`.
 
 > Map: [[06 Website Agent — Index]]

@@ -139,6 +139,22 @@ async function schrijfIn(email, env) {
   );
   if (bewaard.metafieldsSet.userErrors.length) throw fout('code bewaren (afgewezen)');
 
+  // De welkomstmail leest de code uit deze tag: klanttags mogen in Shopify-mails, metafields niet.
+  // Mislukt dit, dan krijgt de bezoeker zijn code toch in de popup.
+  try {
+    const getagd = await gql(
+      env,
+      `mutation ($id: ID!, $tags: [String!]!) {
+        tagsAdd(id: $id, tags: $tags) { userErrors { message } }
+      }`,
+      { id: klant.id, tags: ['ledenpas', `ledenpas-code:${code}`] },
+      'code als tag'
+    );
+    if (getagd.tagsAdd.userErrors.length) throw fout('code als tag (afgewezen)');
+  } catch (e) {
+    console.error('ledenpas: tag voor de mail mislukt:', e && e.stap ? e.stap : 'onbekend');
+  }
+
   return code;
 }
 

@@ -147,5 +147,7 @@ Nog testen: of de automatisering op de tag kan starten, of de tag er bij verzend
 - **Shopify Messaging is niet geïnstalleerd.** Nodig voor de welkomstmail; installeren op akkoord van Timo.
 - **Afzender:** de drie DNS-records voor `mailert39` in Shopify kloppen. Twee records voor het reservedomein (`pdk1` en `pdk2` onder `_domainkey.mailery4p`) ontbreken; Shopify noemt dit "update aanbevolen".
 - DMARC staat op `p=reject`. Op het hoofddomein staat een los DKIM-record, vermoedelijk van Google en op de verkeerde plek; `google._domainkey` is leeg. Nog na te kijken in Google Admin.
+- **Shopify Messaging geïnstalleerd** op 10-12, akkoord Timo. Een eigen automatisering op een klanttag vraagt ook de app **Shopify Flow**; die is nog niet geïnstalleerd.
+- Let op: na de installatie staat de oude automatisering "Bedankmail bij klanttag early-access" op Actief ("laatst geactiveerd 2 minuten geleden"). De mail erin staat op Concept.
 
 > Map: [[06 Website Agent — Index]]

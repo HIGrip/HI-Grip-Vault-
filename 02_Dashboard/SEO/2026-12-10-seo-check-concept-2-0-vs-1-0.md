@@ -147,6 +147,7 @@ Op de wisseldag, in Shopify Admin (Lars), in het conceptproduct, daarna publicer
 - [ ] FAQ: twee nieuwe vragen en de aanpassing van `vraag_01` zitten in het werkthema van punt 4 (§6); live pas na akkoord.
 - [ ] 1.0: titel en meta uit pakket §1b plakken.
 - [ ] Collectie: titel uit §1c plakken (mag eerder).
+- [ ] Collectie Gripsokken, beschrijving (Admin, mag nu): laatste alinea wordt `<p>Kies je pack of kleur en profiteer van gratis verzending vanaf €35. Al 3500+ sporters gingen je voor.</p>` (nu 3000+; Feiten r.102).
 - [ ] 1.0 naar handle `-1-0`, 2.0 naar `performance-gripsokken`; redirects zo zetten dat elke oude URL in één stap landt. Werkthema en handles tegelijk live: de 1.0-links uit punt 1 bestaan pas zodra `-1-0` bestaat.
 - [ ] **Stap D, redirects voor de twee pagina's (besluit Lars 10-12; een mens maakt ze, ik niet):** `/pages/gripsokken-2-0` naar `/products/performance-gripsokken` en `/pages/gripsokken-2-1` naar `/products/performance-gripsokken`. Pas ná de handle-wissel, anders landt de redirect op de 1.0. Beide pagina's hebben nu inhoud (HTTP 200); een Shopify-redirect werkt normaal alleen op een URL die geen pagina meer is. Dus de pagina's eerst verbergen of verwijderen (door een mens) en daarna de redirect testen: `curl -sI` geeft 301 naar de eind-URL, dan 200. Daarna uit de sitemap: dat volgt vanzelf als de pagina's weg zijn. Interne links om om te zetten: geen gevonden (sectie 4).
 - [ ] Werkthema live: alleen na akkoord van Lars of Timo.

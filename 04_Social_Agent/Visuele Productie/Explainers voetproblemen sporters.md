@@ -33,6 +33,7 @@ status: voorraad voor de ochtendroutine
 | E6 | Hielpijn bij jeugdspelers | Je kind loopt mank na de training | rugby, voetbal (ouders) | gebruikt 2026-12-07 |
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
 | E8 | Breuk in het vijfde middenvoetsbeentje | Waarom breken voetballers dat ene botje? | voetbal | gebruikt 2026-12-08 |
+| E9 | Kunstgrasteen (turf toe) | Deze blessure is vernoemd naar kunstgras | voetbal, rugby | gebruikt 2026-12-10 |
 
 Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: GRIP (zie [[2026-12-15 Productexplainer 2.0 vier reels]]).
 
@@ -154,6 +155,17 @@ Wel een herkenbare klacht om te toetsen, maar we vonden geen bruikbare bron. Eer
 **Eerlijk gripsokblok:** nee, niet onderzocht.
 **Versie 2 (8-12-2026, na feedback "niet catchy genoeg"):** `DEZE DOKTER BRAK ZIJN VOET OP DE DANSVLOER | REEL | 11 MRT` (Buffer-ID 6b17c28222a0db9a25038d48). Hook: Robert Jones brak dit botje zelf bij het dansen (Ann Surg 1902; citaat op litfl.com/jones-fracture). Mechanisme: weinig bloed op die plek, Jonesbreuk tot 15 tot 30% niet vastgegroeid (StatPearls, ncbi.nlm.nih.gov/books/NBK544369). Versie 1 vervalt.
 **Versie 3 (8-12-2026):** `DOKTER BREEKT VOET OP DE DANSVLOER. EN DAN? | REEL | 11 MRT` (Buffer-ID 6b17c2cd48c7e4a420fd9cd8), met vijf re-hooks. Vervangt versie 1 en 2.
+
+## E9 · Kunstgrasteen (turf toe)
+
+**Status:** gebruikt 2026-12-10 als `DEZE BLESSURE IS VERNOEMD NAAR KUNSTGRAS | REEL | 25 FEB` (Upfront-stijl, script, productieblok en re-hooks in Buffer, ID 6b1a5da56c926d2a6db56a1b). Nieuw toegevoegd door de routine omdat de voorraad op was.
+**Kern:** een verstuiking van het gewricht onder de grote teen doordat de teen geforceerd naar achteren buigt; de naam komt uit 1976, van footballers op kunstgras met soepele voetbalachtige schoenen. Boodschap: check hoe ver je schoen bij de neus buigt, en laat pijn onder je grote teen nakijken.
+**Bronnen (abstracts zelf gelezen via Europe PMC, 10-12-2026; PubMed gaf een bot-check):**
+- Bowers en Martin, Med Sci Sports 1976 (europepmc.org/article/MED/957935): niet gezien bij stijve schoenen of op natuurgras, wel bij soepele schoenen op AstroTurf. Alleen verhaal en mechanisme, geen cijfer.
+- George e.a., Foot Ankle Int 2014 (europepmc.org/article/MED/24334272): NCAA Injury Surveillance System, 5 seizoenen universiteitsfootball (VS). 0,062 per 1.000 keer spelen of trainen; derde generatie kunstgras 0,087 tegen natuurgras 0,047; bijna 14 keer vaker in wedstrijden; gemiddeld 10,1 dagen uit; minder dan 2% operatie. Geldt voor Amerikaanse universiteitsfootballers: zo zeggen.
+- Gupta e.a., Curr Rev Musculoskelet Med 2023 (europepmc.org/article/MED/37789169): review, mechanisme (geforceerd naar achteren buigen van de grote teen), komt ook voor bij voetbal.
+- Context: Eredivisie vanaf 2025/26 zonder kunstgras (eredivisie.nl, 28 mei 2024).
+**Eerlijk gripsokblok:** een gripsok houdt je voet stiller in je schoen (Apps 2022 ja, Friedl 2023 nee); effect op de grote teen niet onderzocht.
 
 ## Ad-versies (20 tot 25 s, Meta)
 

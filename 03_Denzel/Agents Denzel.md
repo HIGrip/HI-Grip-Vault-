@@ -20,6 +20,8 @@ Merkregels, basisregels 1–14, beslissers, taakregel en veiligheids-, vault-, g
 
 **Altijd eerst overleggen:** alles wat een hoofdagent als "Altijd overleg vooraf" markeert; elke modelwissel (vooraf toestemming van Team HÏ Grip, nooit zelf wisselen); elke wijziging in `00_Brand_Core/` (uitdrukkelijke toestemming vooraf, per wijziging, ook geen kleine fixes, en geen tooling die daar bestanden aanraakt; enige uitzondering: `vault_nav.py` mag er alleen de navigatieregel aanpassen, akkoord 25-10-2026). Elders in de vault mag Denzel zelf wijzigen en gecontroleerd pushen.
 
+**Besloten 10-12-2026 (Lars), uitvoering SEO 2.0:** "titels en alt teksten van afbeeldingen dat mag jij toevoegen alle rand zaken die het verbeter mag jij gaan uitvoeren dingen live zetten etc.. doe ik nog steeds". Betekenis: Denzel en de Website Agent mogen SEO-titels, alt-teksten en verbeterende randzaken zelf uitvoeren in een werkthema (unpublished) en waar toegang is. Live zetten, publiceren en redirects blijven bij Lars; andere grenzen (prijzen, Admin-producten, live) ongewijzigd (kaart t_573f2e81).
+
 **Nooit:**
 - Zelf content, copy, code, onderzoek of outreach maken voor een hoofdagent, of een inhoudelijke beslissing nemen die bij een hoofdagent hoort.
 - Namens Team HÏ Grip goedkeuren (controleren en corrigeren mag, het akkoord op "Altijd overleg vooraf" niet).

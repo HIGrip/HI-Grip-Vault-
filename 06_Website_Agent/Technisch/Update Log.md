@@ -31,6 +31,8 @@ Ronde 2 (10-12, Timo: "vergelijkblok en gratis verzending/snel in huis zien er l
 - Voordelen (`hi-shop-3`): lijn-iconen van 28 px, zwart en zonder gele bollen (Iconografie: line-art, geen vlakken). Titels niet meer in hoofdletters en geen tussenlijnen.
 - CSS onderaan `assets/hi-shop.css`, met `.hi-shop` ervoor (de oude regels hadden die prefix en wonnen anders).
 
+Ronde 3 (10-12, Timo: "de gele accenten zijn wel leuk om erbij te hebben"), commit `60eef73`: de iconen staan weer in gele cirkels (40 px, lijn-icoon zwart erop) en het laatste woord van de vergelijkkop ("2.0?") krijgt een gele markeerbalk (`.hi-s-mark`, via Liquid in `hi-shop-2`). De rest van ronde 2 blijft: witte strook, kop in huisstijl, geen tussenlijnen.
+
 **Bij live zetten (alleen op go):** eerst `theme list`. De live-kopie is van 9-12, dus controleer of live sindsdien gewijzigd is. Dan publiceren. In de admin: pagina `collection` verbergen en een URL-omleiding maken `/pages/collection` → `/collections/gripsokken` (301). Daarna de live site controleren.
 
 ## 2026-12-09 — Survey (flitsinterview) terug met codegenerator (LIVE)

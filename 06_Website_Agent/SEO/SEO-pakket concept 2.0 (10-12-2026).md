@@ -54,7 +54,7 @@ Hoort bij [[2026-12-10-seo-check-concept-2-0-vs-1-0]]. Alles hieronder is concep
 
 ## 0. Stap 1 en stap 2: wat wanneer
 
-**Stap 1 is al gedaan: Lars heeft het conceptproduct in Admin zelf volledig ingevuld (10-12). §1 tot §3 hieronder zijn de stap-2-teksten, voor de wisseldag. Ze vervangen wat hij nu heeft ingevuld (producttitel, beschrijving, SEO-titel, meta).** Neem niets uit het huidige conceptproduct over.
+**Stap 1 is al gedaan: Lars heeft het conceptproduct in Admin zelf volledig ingevuld (10-12). §1 tot §3 hieronder zijn de stap-2-teksten, voor de wisseldag. Ze vervangen wat hij nu heeft ingevuld (beschrijving, SEO-titel, meta). De producttitel staat al goed: "Performance Gripsokken 2.0" (correctie Denzel 10-12).** Neem niets uit het huidige conceptproduct over.
 
 | Stap | Wat | SEO-tekst plakken? |
 |---|---|---|

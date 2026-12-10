@@ -139,4 +139,13 @@ Opzet: de Worker zet de code als klanttag `ledenpas-code:HIGRIP-XXXX` (in `worke
 
 Nog testen: of de automatisering op de tag kan starten, of de tag er bij verzenden al staat, en of SendWILL niet ook een welkomstmail met eigen code stuurt. Bestaande ontwerpen: `E-mail Marketing/emails/nieuwsbrief-bedankt/`.
 
+### Uitgerold en gecontroleerd (2026-12-10, avond)
+
+- De nieuwe `worker.js` draait in Cloudflare (versie `fd3ebe39`). Dit vervangt de eerdere opmerkingen "nog niet uitgerold". Getest met een proefadres van HÏ Grip: code `HIGRIP-J8U2`, opnieuw inschrijven geeft dezelfde code.
+- Cloudflare heeft geen `RATE_LIMIT`-binding; alleen de eenvoudige rem in de code werkt.
+- **SendWILL** kan de welkomstmail niet sturen: de welkomstflows starten alleen bij "Email subscription via popup" van SendWILL zelf en bij eigen flows kies je uit sjablonen. Actief zijn Welcome New Subscribers en Bedankt voor het aanmelden; die raken inschrijvers van de ledenpas dus niet.
+- **Shopify Messaging is niet geïnstalleerd.** Nodig voor de welkomstmail; installeren op akkoord van Timo.
+- **Afzender:** de drie DNS-records voor `mailert39` in Shopify kloppen. Twee records voor het reservedomein (`pdk1` en `pdk2` onder `_domainkey.mailery4p`) ontbreken; Shopify noemt dit "update aanbevolen".
+- DMARC staat op `p=reject`. Op het hoofddomein staat een los DKIM-record, vermoedelijk van Google en op de verkeerde plek; `google._domainkey` is leeg. Nog na te kijken in Google Admin.
+
 > Map: [[06 Website Agent — Index]]

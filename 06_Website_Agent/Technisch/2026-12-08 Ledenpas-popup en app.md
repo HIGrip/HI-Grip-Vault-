@@ -156,4 +156,28 @@ Nog testen: of de automatisering op de tag kan starten, of de tag er bij verzend
 - Workflow weer **uit**; de mail staat op Actief. Bij live gaan alleen de workflow inschakelen.
 - Op te ruimen: codes `HIGRIP-NZ6G`, `HIGRIP-J8U2`, `HIGRIP-9V9H` en drie proefklanten.
 
+### Testronde (2026-12-10, avond)
+
+Volgens Timo gaat de nieuwe homepage niet live; daarom wacht de popup daar niet meer op. Testthema: **`206497972551` "Ledenpas test 10-12-2026"**, kopie van live `206448394567`, popup erin en uit. Testlink: `https://www.higrip.nl/?preview_theme_id=206497972551&ledenpas=1`.
+
+| Test | Uitkomst |
+|---|---|
+| Drie stappen, laptop 1280 en telefoon 375 | Goed, geen zijwaarts scrollen |
+| `/en` met inschrijving | Goed, Engels |
+| Vanzelf verschijnen | Na 8,5 seconden; blijft weg na sluiten op de volgende pagina |
+| Foutmeldingen en storing van de app | Goed, daarna opnieuw inschrijven lukt |
+| Rem op misbruik | Zesde poging binnen een minuut geweigerd (429) |
+| Korting 2.0 zwart | 1 paar €15,26, 3-pack €38,21, 5-pack €59,46 |
+| Checkout 1.0 3-pack tot het betaalscherm | €30,56, verzending gratis via de bundel, niet betaald |
+| Twee passen in één bestelling | Winkelwagen accepteert beide, checkout weigert de pas van het andere mailadres |
+| Ander mailadres bij de checkout | Code vervalt; met het juiste adres komt hij terug |
+
+Hersteld in de sectie (in `205342998855` en `206497972551`): pas viel bij 800 tot 1060 px deels buiten beeld; kruisje viel onder 375 px over de zwarte pas.
+
+Niet getest: eenmalig gebruik (vraagt een echte bestelling), echt toestel, snelle betaalknoppen, samenloop met SendWILL, mail naar een gewoon Gmail-adres.
+
+Bijvangst: de 2.0-productpagina noemt €4,50 verzending, de checkout rekende €5,00 als basistarief voor Nederland (gezien bij 1.0; de verzendberekening gaf voor 2.0 hetzelfde).
+
+Restje: `assets/hi-ledenpas-src.txt` staat nog in `205342998855` (hulpbestand, mag weg).
+
 > Map: [[06 Website Agent — Index]]

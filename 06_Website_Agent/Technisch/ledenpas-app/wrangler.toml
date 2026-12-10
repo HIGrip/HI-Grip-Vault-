@@ -12,9 +12,6 @@ CODE_PREFIX = "HIGRIP-"            # besluit 2: codeformaat
 CODE_LENGTE = "4"
 PERCENTAGE = "15"
 ALLEEN_NIEUWE_KLANTEN = "false"    # besluit 3: "true" weigert wie al eerder bestelde
-COMBINEER_PRODUCTKORTING = "false" # besluit 4: "true" laat de code samengaan met productkortingen
-COMBINEER_VERZENDKORTING = "false"
-KOPPEL_AAN_KLANT = "false"         # "true": de code werkt alleen voor het mailadres dat hem kreeg
 
 # Geheimen staan niet in dit bestand. Zet ze als Secret:
 #   SHOPIFY_CLIENT_ID

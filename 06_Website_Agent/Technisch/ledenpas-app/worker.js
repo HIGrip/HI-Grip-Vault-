@@ -165,11 +165,13 @@ async function maakKorting(klantId, env) {
           usageLimit: 1,
           appliesOncePerCustomer: true,
           customerGets: { value: { percentage }, items: { all: true } },
-          context: env.KOPPEL_AAN_KLANT === 'true' ? { customers: { add: [klantId] } } : { all: 'ALL' },
+          // op naam: anders zijn codes van meerdere mailadressen in één bestelling te stapelen
+          context: { customers: { add: [klantId] } },
           combinesWith: {
-            orderDiscounts: false,
-            productDiscounts: env.COMBINEER_PRODUCTKORTING === 'true',
-            shippingDiscounts: env.COMBINEER_VERZENDKORTING === 'true',
+            // alle drie nodig: de bundelkorting van Section Store telt als product-, bestel- én verzendkorting
+            orderDiscounts: true,
+            productDiscounts: true,
+            shippingDiscounts: true,
           },
         },
       },

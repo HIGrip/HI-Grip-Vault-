@@ -36,7 +36,7 @@ Wat de Worker per inschrijving doet:
 1. Controleert de handtekening van de app proxy en het winkeldomein.
 2. Zoekt de klant op mailadres. Heeft die al een code, dan komt dezelfde code terug.
 3. Maakt de klant aan of zet de marketingtoestemming op ingeschreven (enkele opt-in).
-4. Maakt één korting met één code: 15% op alles, één keer te gebruiken, geen minimum, geen einddatum.
+4. Maakt één korting met één code: 15% op alles, één keer te gebruiken, geen minimum, geen einddatum, op naam van de klant en te combineren met bundels en andere kortingen (in de code sinds 10-12, nog niet uitgerold).
 5. Bewaart de code in het klant-metafield `higrip.ledenpas_code`. Er is geen eigen database.
 
 Keuzes en waarom:
@@ -71,7 +71,7 @@ Geheimen, accounts en toestemmingen zet een mens. Een agent typt geen sleutels i
 
 - [ ] P2 · Codeformaat bevestigen (nu `HIGRIP-` plus 4 tekens)
 - [ ] P2 · Bestaande klanten ook 15% of alleen nieuwe inschrijvers (nu: iedereen één keer)
-- [ ] P2 · Combineren met 2+1 gratis en andere productkortingen (nu: niet)
+- [x] P2 · Combineren met bundels: ja (besluit Timo 10-12-2026)
 - [ ] P2 · Welkomstmail met de code: pakt SendWILL nieuwe Shopify-inschrijvers op, of via Shopify Email
 - [ ] P3 · Klopt "elke drie weken een mail met tips" en krijgen leden echt early access (staat in de popuptekst)
 
@@ -95,5 +95,42 @@ App `HI Grip Ledenpas` staat in het Dev Dashboard en is geïnstalleerd; Worker `
 Niet getest: telefoon stap 2 en 3, toetsenbord, `/en`, afrekenen met de code, de limiet van 5 per minuut, samenloop met de SendWILL-popup.
 
 Opruimen: één proefklant (tag `ledenpas`) en kortingscode `HIGRIP-NZ6G` staan in de winkel. Het lokveld tegen bots zit alleen in de popup, niet in de Worker.
+
+### Telefoon en toetsenbord (2026-12-09, 375x812)
+
+- Stap 1, 2 en 3 werken; alles past binnen het scherm, geen zijwaarts scrollen.
+- Leeg versturen toont "Vul je mailadres in."; versturen met Enter werkt; Escape sluit de popup.
+- Na inschrijven staat `hlp-lid` in de browser, zodat de popup niet vanzelf terugkomt.
+- `/en`: de popup opent, maar alle tekst is Nederlands. Vertalen moet nog, of de popup op `/en` uitzetten.
+- Het kopieericoon op de pas is 23 px; te klein om makkelijk te raken. De tekstlink "Kopieer code" eronder is wel groot genoeg.
+- Na stap 3 ging de focus naar de cookiemelding. Dat speelde met `?ledenpas=1`, waarbij de popup over de melding heen ligt; opnieuw bekijken zonder melding.
+- In de preview dekt de Shopify-previewbalk de onderste 68 px af; dat is er voor bezoekers niet.
+
+Niet getest: echt toestel, schermlezer, afrekenen met de code, de limiet van 5 per minuut, samenloop met de SendWILL-popup.
+
+### Talen (2026-12-09)
+
+De winkel biedt twee talen: Nederlands (hoofdtaal) en Engels. Live thema is op deze datum `206420508999`; werkthema blijft `205342998855`.
+
+- **Ledenpas-popup:** tweetalig in het werkthema (themacommit 4419af36). Nederlands komt uit de sectie-instellingen en blijft in de editor aanpasbaar. Elke andere taal komt uit `locales/en.default.json`, sleutel `hi_ledenpas` (30 teksten, ook foutmeldingen en schermlezerlabels). Een Nederlandse tekst wijzigen in de editor wijzigt de Engelse dus niet mee.
+- Buiten het Nederlands toont de popup zijn eigen vertaalde foutmelding in plaats van de Nederlandse melding van de Worker.
+- De link naar het privacybeleid volgt nu de taal (`/en/policies/privacy-policy`).
+- Gecontroleerd in de preview: `/en` volledig Engels, geen ontbrekende vertalingen; `/` ongewijzigd Nederlands. Inschrijven op `/en` is niet opnieuw doorlopen.
+- **Cookiebanner:** is van Shopify zelf en staat al in beide talen. Nederlands heeft de eigen tekst ("Cookies voor een betere ervaring"), Engels de standaardtekst van Shopify ("Cookie consent"). Een eigen Engelse tekst zet je in de admin bij Instellingen, Klantprivacy, Cookiebanner; dat kan niet via het thema.
+
+## Combineren met bundels en vervolg (2026-12-10)
+
+Besluiten Timo: de 15% combineert met de bundels; de popup gaat na de nieuwe homepage naar een verse kopie van live (nooit `205342998855` publiceren); daarna SendWILL-popup uit en deze aan.
+
+Getest met `HIGRIP-NZ6G` in de live winkelwagen (2.0 zwart, 3-pack):
+- Alleen combineren met productkorting is niet genoeg: de code wordt geweigerd. De Section Store-korting telt als product-, bestel- en verzendkorting, dus alle drie moeten aan.
+- Met alle drie aan: €44,95 wordt €38,21.
+- Gevolg: de code stapelt ook met codes die zelf mogen combineren (met `MIKE10` erbij: €33,72).
+- Daarom staat de code voortaan op naam van de klant. De winkelwagen accepteert hem dan nog steeds; het afrekenen met een ander mailadres is nog niet getest.
+- Bijvangst: `JAYJAY15` wordt bij een 3-pack geweigerd. Andere codes zonder combineren met bestelkortingen hebben waarschijnlijk hetzelfde.
+
+Nog te doen: de nieuwe `worker.js` in Cloudflare plakken. Claude in Chrome was op 10-12 niet verbonden.
+
+Welkomstmail: voorstel is dat de Worker de mail met de code zelf verstuurt via een maildienst. Shopify Messaging noemt klant-metafields niet bij de ondersteunde variabelen, dus onze code is daar waarschijnlijk niet in te vullen. Of SendWILL dat kan, is niet gevonden. De ontwerpen staan in `E-mail Marketing/emails/nieuwsbrief-bedankt/`.
 
 > Map: [[06 Website Agent — Index]]

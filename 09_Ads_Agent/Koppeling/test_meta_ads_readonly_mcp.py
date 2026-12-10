@@ -32,7 +32,7 @@ byid = {o["id"]: o for o in out}
 check("initialize geeft serverInfo", byid[1]["result"]["serverInfo"]["name"] == "meta-ads-readonly")
 check("notificatie krijgt geen antwoord", len(out) == 4)
 names = [t["name"] for t in byid[2]["result"]["tools"]]
-check("7 tools, allemaal alleen-lezen namen", len(names) == 7 and all(n.startswith("meta_") for n in names), names)
+check("8 tools, allemaal alleen-lezen namen", len(names) == 8 and all(n.startswith("meta_") for n in names), names)
 check("geen schrijf/maak/verwijder-tool",
       not any(re.search(r"create|update|delete|pause|set_|post|write|launch|upload", n) for n in names), names)
 check("call zonder account/token = nette FOUT", byid[3]["result"]["isError"] and "META_" in byid[3]["result"]["content"][0]["text"])

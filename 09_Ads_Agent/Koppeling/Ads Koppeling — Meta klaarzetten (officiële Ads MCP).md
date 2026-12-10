@@ -42,3 +42,4 @@ Het adres komt uit meerdere gidsen die het eens zijn, niet uit de documentatie v
 - **Controleren.** Na elke beeldwijziging het voorbeeld van Meta nakijken. Instagram- en story-voorbeelden laden het beeld pas in de browser; die controleert een mens.
 - **Interesses.** De koppeling kan geen interesses opzoeken; die voegt een mens toe in Ads Manager. Nooit nummers gokken.
 - **Werkhouding.** Eerst alle routes binnen de koppeling proberen voordat werk naar een mens gaat (Timo, 10-12-2026).
+- **Interesses opzoeken (10-12-2026, akkoord Timo).** De leeskoppeling (`meta_ads_readonly_mcp.py`, versie 1.2.0) heeft een nieuwe tool, `meta_interest_search`: zoeken op naam, met als resultaat naam, nummer, pad en doelgroepgrootte. Alleen GET, 60/60 tests geslaagd. Daarna vul je de nummers in via de officiële koppeling. Let op: Meta kan interesses samenvoegen (bv. KNVB, 10-12) en meldt dat in `active_errors`.

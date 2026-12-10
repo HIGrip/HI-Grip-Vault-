@@ -347,6 +347,18 @@ def t_pixels(args):
     return finish(d, u)
 
 
+def t_interest_search(args):
+    q = str(args.get("q") or "").strip()
+    if not re.fullmatch(r"[0-9A-Za-zÀ-ÿ' &\-]{2,60}", q):
+        raise ToolError("q moet 2 tot 60 tekens zijn (letters, cijfers, spatie, - of &).")
+    locale = pick_one(args.get("locale"), ["nl_NL", "en_US"], "locale", "nl_NL")
+    d, u = http_get("search", {"type": "adinterest", "q": q, "locale": locale,
+                               "limit": clamp_limit(args.get("limit"), 25)})
+    rows = [{k: r.get(k) for k in ("id", "name", "audience_size_lower_bound", "audience_size_upper_bound", "path", "topic")}
+            for r in (d.get("data") or [])]
+    return {"data": rows, "meta_gebruik": u} if u else {"data": rows}
+
+
 PAGE = {"limit": {"type": "integer", "description": "Aantal rijen (1-100, standaard 25)."},
         "after": {"type": "string", "description": "Cursor 'volgende_after' uit een eerder antwoord."}}
 STATUS = {"effective_status": {"type": "array", "items": {"type": "string", "enum": EFFECTIVE_STATUS},
@@ -379,6 +391,10 @@ TOOLS = {
                             until={"type": "string", "description": "JJJJ-MM-DD"})}),
     "meta_pixels": (t_pixels, "Pixels van het account met laatst gevuurd moment. Kan extra rechten vragen; dan volgt een duidelijke foutmelding. Alleen lezen.",
                     {"type": "object", "properties": {"limit": PAGE["limit"]}}),
+    "meta_interest_search": (t_interest_search, "Zoek interesses voor targeting op naam (bv. 'voetbal') en krijg naam, nummer (id), pad en doelgroepgrootte terug. Alleen lezen; wijzigt niets.",
+                             {"type": "object", "properties": {"q": {"type": "string", "description": "Zoekwoord, 2-60 tekens."},
+                                                               "locale": {"type": "string", "enum": ["nl_NL", "en_US"]},
+                                                               "limit": PAGE["limit"]}, "required": ["q"]}),
 }
 
 
@@ -403,7 +419,7 @@ def handle(msg):
         pv = (msg.get("params") or {}).get("protocolVersion", "2024-11-05")
         return {"jsonrpc": "2.0", "id": mid, "result": {
             "protocolVersion": pv, "capabilities": {"tools": {}},
-            "serverInfo": {"name": "meta-ads-readonly", "version": "1.1.0"}}}
+            "serverInfo": {"name": "meta-ads-readonly", "version": "1.2.0"}}}
     if method == "ping":
         return {"jsonrpc": "2.0", "id": mid, "result": {}}
     if method == "tools/list":

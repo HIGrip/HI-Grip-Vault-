@@ -54,7 +54,7 @@
   #{{ sid }} {
     --hgzb-pt: {{ s.pt_m }}px; --hgzb-pb: {{ s.pb_m }}px; --hgzb-gut: {{ s.gut_m }}px;
     --hgzb-hs: {{ s.h_m }}px; --hgzb-ta: {{ s.align_m }}; --hgzb-bp: {{ s.pos_m }};
-    --hgzb-hmax: {{ s.hmax_m }}px; --hgzb-s1: {{ s.sp_btn_m }}px; --hgzb-s2: {{ s.sp_items_m }}px;
+    --hgzb-hmax: {{ s.hmax_m }}px; --hgzb-accd: {% if s.acc_inline_m %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_m }}px; --hgzb-s2: {{ s.sp_items_m }}px;
     --hgzb-ba: {{ s.btn_align_m }}; --hgzb-bw: {% if s.btn_full_m %}100%{% else %}auto{% endif %};
     --hgzb-ws: {{ s.word_m }}px; --hgzb-ws1: {{ s.word1_m }}px; --hgzb-ls: {{ s.label_size_m }}px;
     --hgzb-gap: {{ s.gap_m }}px; --hgzb-ch: {{ s.card_h_m }}px; --hgzb-ch1: {{ s.card1_h_m }}px; --hgzb-cpad: {{ s.cpad_m }}px;
@@ -68,7 +68,7 @@
   #{{ sid }} {
     --hgzb-pt: {{ s.pt_d }}px; --hgzb-pb: {{ s.pb_d }}px; --hgzb-gut: {{ s.gut_d }}px;
     --hgzb-hs: {{ s.h_d }}px; --hgzb-ta: {{ s.align_d }}; --hgzb-bp: {{ s.pos_d }};
-    --hgzb-hmax: {{ s.hmax_d }}px; --hgzb-s1: {{ s.sp_btn_d }}px; --hgzb-s2: {{ s.sp_items_d }}px;
+    --hgzb-hmax: {{ s.hmax_d }}px; --hgzb-accd: {% if s.acc_inline_d %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_d }}px; --hgzb-s2: {{ s.sp_items_d }}px;
     --hgzb-ba: {{ s.btn_align_d }}; --hgzb-bw: {% if s.btn_full_d %}100%{% else %}auto{% endif %};
     --hgzb-ws: {{ s.word_d }}px; --hgzb-ws1: {{ s.word1_d }}px; --hgzb-ls: {{ s.label_size_d }}px;
     --hgzb-gap: {{ s.gap_d }}px; --hgzb-bh: {{ s.bento_h_d }}px; --hgzb-ch: {{ s.card_h_d }}px; --hgzb-cols: {{ s.cols_d }}; --hgzb-cpad: {{ s.cpad_d }}px;
@@ -82,7 +82,7 @@
 #{{ sid }} .hgzb__in { max-width: var(--hgzb-max); margin: 0 auto; }
 #{{ sid }} .hgzb__head { display: flex; flex-direction: column; align-items: var(--hgzb-bp); text-align: var(--hgzb-ta); margin-bottom: var(--hgzb-s2); }
 #{{ sid }} .hgzb__h { margin: 0; max-width: var(--hgzb-hmax); font-size: var(--hgzb-hs); font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: -0.04em; line-height: 0.88; color: var(--hgzb-h); }
-#{{ sid }} .hgzb__acc { display: block; color: var(--hgzb-acc); }
+#{{ sid }} .hgzb__acc { display: var(--hgzb-accd, block); color: var(--hgzb-acc); }
 #{{ sid }} .hgzb__btnrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: var(--hgzb-ba); gap: 12px 24px; margin-top: var(--hgzb-s1); align-self: stretch; }
 #{{ sid }} .hgzb__btn { width: var(--hgzb-bw); justify-content: space-between; }
 #{{ sid }} .hgzb__link2 { font: 700 13px/1.3 var(--hp-type-family); letter-spacing: var(--hp-type-track-label); text-transform: uppercase; color: var(--hgzb-label); text-decoration: underline; text-underline-offset: 4px; }
@@ -145,9 +145,9 @@
           {%- endif -%}
           {%- if s.accent != blank -%}
             {%- if s.accent_m != blank -%}
-              <span class="hgzb__acc hgzb__only-d">{{ s.accent }}</span><span class="hgzb__acc hgzb__only-m">{{ s.accent_m }}</span>
+              {{ " " }}<span class="hgzb__acc hgzb__only-d">{{ s.accent }}</span><span class="hgzb__acc hgzb__only-m">{{ s.accent_m }}</span>
             {%- else -%}
-              <span class="hgzb__acc">{{ s.accent }}</span>
+              {{ " " }}<span class="hgzb__acc">{{ s.accent }}</span>
             {%- endif -%}
           {%- endif -%}
         </{{ tag }}>
@@ -229,6 +229,8 @@
     { "type": "textarea", "id": "heading", "label": "Kop", "default": "Jouw club.\nJouw schap.", "info": "Elke nieuwe regel is een nieuwe regel in de kop." },
     { "type": "text", "id": "accent", "label": "Tweede deel van de kop (andere kleur)", "default": "Jouw studio." },
     { "type": "textarea", "id": "heading_m", "label": "Kop telefoon", "info": "Leeg = dezelfde als laptop." },
+    { "type": "checkbox", "id": "acc_inline_m", "label": "Tweede deel op dezelfde regel (telefoon)", "default": false },
+    { "type": "checkbox", "id": "acc_inline_d", "label": "Tweede deel op dezelfde regel (laptop)", "default": true },
     { "type": "text", "id": "accent_m", "label": "Tweede deel telefoon", "info": "Leeg = dezelfde als laptop." },
     { "type": "select", "id": "heading_tag", "label": "Kopniveau", "default": "h2", "options": [
       { "value": "h1", "label": "H1" }, { "value": "h2", "label": "H2" }, { "value": "h3", "label": "H3" },
@@ -242,13 +244,13 @@
       { "value": "#FFFFFF", "label": "Wit" }, { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#909194", "label": "Titanium (grijs)" },
       { "value": "#CCFF00", "label": "Volt" }, { "value": "#EAE8E5", "label": "Gebroken wit" }, { "value": "#1A1A1A", "label": "Carbon" } ] },
     { "type": "range", "id": "h_m", "label": "Kopgrootte telefoon", "min": 24, "max": 80, "step": 1, "unit": "px", "default": 44 },
-    { "type": "range", "id": "h_d", "label": "Kopgrootte laptop", "min": 40, "max": 140, "step": 2, "unit": "px", "default": 88 },
+    { "type": "range", "id": "h_d", "label": "Kopgrootte laptop", "min": 40, "max": 140, "step": 2, "unit": "px", "default": 58 },
     { "type": "select", "id": "align_m", "label": "Tekstuitlijning telefoon", "default": "center", "options": [ { "value": "left", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "right", "label": "Rechts" } ] },
     { "type": "select", "id": "align_d", "label": "Tekstuitlijning laptop", "default": "center", "options": [ { "value": "left", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "right", "label": "Rechts" } ] },
     { "type": "select", "id": "pos_m", "label": "Positie tekstblok telefoon", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
     { "type": "select", "id": "pos_d", "label": "Positie tekstblok laptop", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
     { "type": "range", "id": "hmax_m", "label": "Maximale kopbreedte telefoon", "min": 200, "max": 800, "step": 10, "unit": "px", "default": 800 },
-    { "type": "range", "id": "hmax_d", "label": "Maximale kopbreedte laptop", "min": 400, "max": 1440, "step": 20, "unit": "px", "default": 1200 },
+    { "type": "range", "id": "hmax_d", "label": "Maximale kopbreedte laptop", "min": 400, "max": 1440, "step": 20, "unit": "px", "default": 1440 },
     { "type": "checkbox", "id": "head_m", "label": "Kop tonen op telefoon", "default": true },
     { "type": "checkbox", "id": "head_d", "label": "Kop tonen op laptop", "default": true },
 

@@ -233,3 +233,10 @@ Kostprijs €2,50 per paar, verzending €10 per teamorder (Timo 04-12). Omzet e
 - **Feiten en ads-kennis:** [[Feiten & Actuele Staat]], Ads Bouwboek, [[2026-11-29-meta-roas-3-plan]], [[2026-12-01-meta-rugby-voetbal-na-performance-days]], [[2026-12-02-meta-ads-winnaars-en-video-opzet]], [[2026-11-27-meta-ads-verblijftijd-productpagina]].
 
 ## Aantekeningen
+
+**10-12-2026, klaargezet als concept in Meta (akkoord Timo in chat, 10-12; plafond €150).** Eerste gebruik van de officiële Meta Ads MCP. Niets gepubliceerd.
+- Campagne `HG_TEAMORDER-VRAAGTEST_NL_2026-12-11` (120247965673210449), Verkeer, veiling. Set `NL_voetbal_18-44` (120247965677530449): €15 per dag, 11 t/m 20-12, NL 18 t/m 44, landingspaginaweergaven, plaatsingen volgens bevinding 3, Advantage+ doelgroep uit. Ads: `teamorder_chat_voetbal` (120247965908840449) en `teamorder_foto_voetbal` (120247965908830449). Meta meldt geen fouten.
+- Afwijkingen van bevinding 4: €15 in plaats van €12 (latere start), en zonder voetbalinteresses (de koppeling kan ze niet opzoeken).
+- Het concept heeft de schakelaars op aan: publiceren in Ads Manager zet het live. Status wijzigen is door Meta geweigerd (GUARDRAIL_BLOCKED): het slot werkt. `ads_activate_entity` blijft verboden.
+- Open vóór publiceren: herbeoordeling van de ads (besluit Lars 07-12) en de prijs €8,95 naast zwarte sokken in de chat-ad.
+- Beelden: de uploadfunctie van de MCP is voor dit account nog niet vrijgegeven. Route: tijdelijk in Shopify-bestanden, dan `ads_creative_upload_media` met de link van `originalSource` (5 minuten geldig, origineel), daarna uit Shopify verwijderd. Niet de gewone CDN-link: die maakt er JPEG van.

@@ -1,7 +1,7 @@
 ---
 id: 2026-12-10-seo-check-concept-2-0-vs-1-0
 titel: "SEO-check concept 2.0 tegen de 1.0-pagina op gripsokken, met plakklaar pakket"
-kerntitel: "Op elke factor die vóór de wissel te meten is, is 2.0 met het pakket minstens gelijk (nu 7 van 16 gewonnen, 1 verloren); factor 11, 14 en 15 pas na de wissel meetbaar. Samengevoegd: ±3.747 vertoningen, 9 klikken"
+kerntitel: "2.0 met pakket vóór de wissel minstens gelijk; drie factoren pas erna meetbaar"
 datum: 2026-12-10
 bron: los
 routine: ""
@@ -9,7 +9,10 @@ categorie: SEO
 status: nieuw
 prioriteit: P1
 samenvatting: "De 2.0-pagina is inhoudelijk al rijker dan de 1.0-pagina (meer tekst, FAQ met 10 vragen, FAQPage-schema), maar mist 'grip sokken', een titel en meta op de kernterm en een onderscheidende 1.0-titel. Het pakket maakt 2.0 op elke factor die vóór de wissel te meten is minstens gelijk (11, 14 en 15 zijn pas na de wissel meetbaar); nummer 1 is niet beloofd. Samengevoegd beeld: ±3.747 vertoningen en 9 klikken. Ronde 1: cijfers gelijkgetrokken met de Search Console-meting, bronnen van de 1.0 gecorrigeerd, stap 1 en stap 2 gescheiden. Ronde 2: collectietitel zonder "Gripsokken" vooraan, bindende volgorde van de themalinks bij de wissel. Concept, niets live."
-gerelateerd: [2026-12-03-seo-striking-distance, 2026-12-01-seo-blauwdruk-productpaginas, 2026-11-30-seo-url-wissel-1-0-naar-2-0]
+gerelateerd: [2026-12-03-seo-striking-distance, 2026-12-01-seo-blauwdruk-productpaginas, 2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-12-10-check-nieuwe-collectiepagina-gripsokken]
+vervangt: []
+bronbestand: ""
+deadline: ""
 ---
 # SEO-check concept 2.0 tegen 1.0 op "gripsokken" (10-12-2026)
 

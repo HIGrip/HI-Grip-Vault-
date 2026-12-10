@@ -1,7 +1,7 @@
 ---
 id: 2026-12-10-golive-homepage-stappenplan
 titel: "Stappenplan: nieuwe homepage live (11-12) en daarna de 2.0-wissel"
-kerntitel: "Publiceer het homepagethema 206120517959, niet het SEO-werkthema; zet eerst 4 survey-bestanden en de SEO-tekstfixes erin"
+kerntitel: "Publiceer homepagethema 206120517959, eerst survey-bestanden en SEO-tekst erin"
 datum: 2026-12-10
 bron: los
 routine: ""
@@ -9,7 +9,7 @@ categorie: Techniek
 status: nieuw
 prioriteit: P1
 samenvatting: "Morgen gaat het homepagethema 206120517959 live. Het mist 4 bestanden die sinds de kopie op live zijn veranderd (survey) en de SEO-tekstfixes van 10-12 uit werkthema 205342998855. Dat werkthema zelf nooit publiceren: het verschilt op 122 bestanden van live. Daarna volgen stap 1 (2.0 samenvoegen) en stap 2 (URL-wissel)."
-gerelateerd: [2026-12-10-seo-check-concept-2-0-vs-1-0, 2026-12-04-homepage-funnel-opzet, 2026-11-30-seo-url-wissel-1-0-naar-2-0]
+gerelateerd: [2026-12-10-seo-check-concept-2-0-vs-1-0, 2026-12-04-homepage-funnel-opzet, 2026-11-30-seo-url-wissel-1-0-naar-2-0, 2026-12-10-check-nieuwe-collectiepagina-gripsokken]
 vervangt: []
 bronbestand: ""
 deadline: "2026-12-11"

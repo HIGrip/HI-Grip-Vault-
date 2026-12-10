@@ -38,6 +38,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-11-10]]
 - [[2026-11-16-computerpaden-verwijderd]]
 - [[2026-11-24]]
+- [[2026-12-08]]
 
 ### _archief
 - [[Agent Werk & Kwaliteit Overzicht — archief tot 2026-11-01]]

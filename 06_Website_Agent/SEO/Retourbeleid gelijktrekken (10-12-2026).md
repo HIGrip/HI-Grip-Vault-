@@ -7,8 +7,6 @@ besluit: "Lars 10-12-2026: 'dit moet inderdaad gelijk worden getrokken dat mag j
 ---
 # Retourbeleid gelijktrekken (10-12-2026)
 
-> Map: [[06 Website Agent — Index]]
-
 > [!summary] Kern
 > `/policies/refund-policy` zegt nog 14 dagen, "ongeopend" en 25% herbevoorradingskosten. `/pages/retourbeleid` en [[Feiten & Actuele Staat]] (besluit Lars 25-09-2026) zeggen 30 dagen, zonder ongeopend-eis en zonder herbevoorradingskosten. Hieronder staat de plakklare tekst voor de policy, met een diff per alinea. Ik pas niets aan in Admin: plakken doet een mens (Lars of Timo). Let op: een policy in Shopify Admin heeft geen concept, plakken is direct live.
 
@@ -97,3 +95,5 @@ Bron: [[Compliance To-Do Lijst]] §4.2 (open, nog niet afgevinkt). Ik geef geen 
 | Juridische toets | ❌ | Niet gedaan en niet mijn rol; sectie 4 noemt alleen punten |
 | Onafhankelijke toets | ❌ | Website-QA en Website Copy niet ingezet |
 | Render van de policy in Admin | ❌ | Geen Admin-toegang; het veld accepteert HTML, maar hoe Shopify de koppen en lijst toont is niet gezien |
+
+> Map: [[06 Website Agent — Index]]

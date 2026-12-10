@@ -182,7 +182,9 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 - [[2026-09-23-seo-conversietest-run-1]]
 - [[Checklist samenvoegen 2.0 zwart en wit (08-12-2026)]]
 - [[GEO Plan (2026-09-21)]]
+- [[Retourbeleid gelijktrekken (10-12-2026)]]
 - [[SEO-blauwdruk productpagina's 1.0 en 2.0 (01-12-2026)]]
+- [[SEO-pakket concept 2.0 (10-12-2026)]]
 - [[Sportpagina Meta's (21-9-2026)]]
 - [[Stappenplan URL-wissel 2.0 (30-11-2026)]]
 

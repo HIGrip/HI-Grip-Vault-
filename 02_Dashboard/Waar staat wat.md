@@ -37,14 +37,14 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 
 Zoek gericht; lees dit niet in zijn geheel.
 
-- Ads: 46 notities
+- Ads: 48 notities
 - B2B-en-leveranciers: 3 notities
 - Dashboard-en-vault: 5 notities
 - Growth-radar: 21 notities
 - Onderzoek: 26 notities
-- Onderzoeksnotities (datum-id in de bestandsnaam): 11 notities
+- Onderzoeksnotities (datum-id in de bestandsnaam): 12 notities
 - Routines: 16 notities
-- SEO: 19 notities
+- SEO: 20 notities
 - Social-en-video: 1 notities
 - Website-CRO: 10 notities
 - Website-techniek: 6 notities

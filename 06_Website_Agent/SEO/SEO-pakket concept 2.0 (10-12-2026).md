@@ -6,8 +6,6 @@ onderzoek: 2026-12-10-seo-check-concept-2-0-vs-1-0
 ---
 # SEO-pakket concept 2.0 (10-12-2026)
 
-> Map: [[06 Website Agent — Index]]
-
 ## Wijzigingen na besluiten Lars 10-12 (nieuwste bovenaan)
 
 | Besluit Lars | Wat er nu staat | Plek |
@@ -285,3 +283,5 @@ Alles hieronder is niet toegepast. Dry-run: kopie van de werkthema-pull, `diff -
 
 Dry-run-uitkomst: 11 regels in 6 bestanden zouden wijzigen (index 2, page.shop 4, vier sportpagina's elk 2); verder niets.
 Let op bij nr. 4: na de samenvoeging zijn `product` en `product_alt` dezelfde handle (de aparte zwart- en wit-handle bestaat niet meer). Controleer in de preview dat de sportpagina het koopblok zonder €0,00 toont.
+
+> Map: [[06 Website Agent — Index]]

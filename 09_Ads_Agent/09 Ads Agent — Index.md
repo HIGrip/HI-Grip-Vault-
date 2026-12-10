@@ -50,6 +50,7 @@ Automatisch (`vault_nav.py`), niet met de hand bewerken.
 ### Koppeling
 - [[Ads Koppeling — Installatie (Hermes en Claude Code)]]
 - [[Ads Koppeling — Installatieprompt voor collega]]
+- [[Ads Koppeling — Meta klaarzetten (officiële Ads MCP)]]
 
 ### Profiel
 - [[Ads Koppeling — Meta alleen-lezen]]

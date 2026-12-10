@@ -6,8 +6,6 @@ status: toegevoegd op de Mac van Timo (08-12-2026), wacht op login; nog geen pro
 
 # Ads Koppeling — Meta klaarzetten (officiële Ads MCP)
 
-> Map: [[09 Ads Agent — Index]]
-
 Waarvoor: de Ads Agent zet campagnes, advertentiesets en advertenties klaar in status **uit**, wijzigt en verwijdert ze. Aanzetten doet altijd een mens. De regels staan in [[Agents Ads Agent]] (besluit Timo 08-12-2026). Lezen blijft daarnaast via [[Ads Koppeling — Meta alleen-lezen]].
 
 ## Waarom Meta's eigen koppeling en geen eigen programma
@@ -35,3 +33,5 @@ Het adres komt uit meerdere gidsen die het eens zijn, niet uit de documentatie v
 - **Klaarzetten:** de agent toont vooraf wat hij aanmaakt, zet alles in status uit, en meldt het met een link. Een mens controleert in Ads Manager en zet zelf aan.
 - **Wijzigen aan iets dat live staat:** alleen na overleg met en akkoord van Timo.
 - **Log:** elke schrijfactie komt in de bijbehorende notitie in `02_Dashboard/Ads/`, met wat er is gemaakt of gewijzigd en het ID.
+
+> Map: [[09 Ads Agent — Index]]

@@ -14,6 +14,15 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-10 — Shoppagina ronde 4: telefoonweergave (LIVE)
+
+Opdracht Timo: introtekst weg, voordelen naast elkaar op telefoon, vergelijkregel en knop netter. Commit `65e0e119` op `206448394567`, gepubliceerd met akkoord van Timo.
+- `hi-shop-1`: intro en teller alleen tonen als ze gevuld zijn; in `collection.json` leeggemaakt. Engelse vertalingen van die twee velden verwijderd.
+- `hi-shop-3`: onder 900 px drie kolommen naast elkaar, icoon boven de tekst, gecentreerd.
+- `hi-shop-2`: onder 640 px vergelijkvraag links en knop rechts op één regel; subregel verborgen.
+- Engels label 2.0 "Ultimate performance" werd op telefoon afgekapt, nu "Peak performance".
+- Gecontroleerd: screenshots nl desktop en mobiel, en mobiel.
+
 ## 2026-12-10 — Shoppagina: verbeterpunten (LIVE)
 
 Stand: Timo publiceerde `206448394567` "Shop op collectie 09-12-2026" (nu live, rol MAIN). De oude pagina `collection` is verborgen; 301's voor nl en en werken (getest). Opdracht Timo: "nu de andere punten fixen". Homepagethema en de 1.0/2.0-wissel blijven op zijn verzoek voor later.

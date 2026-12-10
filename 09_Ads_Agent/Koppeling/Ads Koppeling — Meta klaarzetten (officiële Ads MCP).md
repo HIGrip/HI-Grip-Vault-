@@ -35,3 +35,10 @@ Het adres komt uit meerdere gidsen die het eens zijn, niet uit de documentatie v
 - **Log:** elke schrijfactie komt in de bijbehorende notitie in `02_Dashboard/Ads/`, met wat er is gemaakt of gewijzigd en het ID.
 
 > Map: [[09 Ads Agent — Index]]
+
+## Geleerd bij de eerste klaarzetting (10-12-2026)
+- **Beelden uploaden.** De uploadfunctie (`ads_create_upload_url`) is nog niet vrijgegeven voor HÏ Grip ADS. Werkende route: tijdelijk in Shopify Files zetten, via `ads_creative_upload_media` de link van het origineel (`originalSource`, PNG) aan Meta geven, daarna uit Shopify verwijderen. Niet de gewone Shopify-CDN-link: die maakt er JPEG van.
+- **4:5 voor de feed en 9:16 voor stories en reels.** Niet via een los ontwerp (`ads_create_creative` met placement_customizations) dat aan de ad gekoppeld wordt: in een concept verdwijnen de beelden en toont Meta het sitelogo. Wel: de ad bijwerken met een eigen ontwerp in de ad zelf (`asset_feed_spec` met labels en `asset_customization_rules`).
+- **Controleren.** Na elke beeldwijziging het voorbeeld van Meta nakijken. Instagram- en story-voorbeelden laden het beeld pas in de browser; die controleert een mens.
+- **Interesses.** De koppeling kan geen interesses opzoeken; die voegt een mens toe in Ads Manager. Nooit nummers gokken.
+- **Werkhouding.** Eerst alle routes binnen de koppeling proberen voordat werk naar een mens gaat (Timo, 10-12-2026).

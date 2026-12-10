@@ -14,6 +14,8 @@ bijgewerkt: 2026-10-29
 
 > **Toegevoegd 2026-12-10, later (Admin API):** live is nu **`206448394567` "Shop op collectie 09-12-2026"**, gepubliceerd door Timo. `206420508999` is unpublished.
 >
+> **Toegevoegd 2026-12-10 (landkiezer, op opdracht van Timo):** nieuw werkthema **`206490763591` "werkthema van Shop op collectie 09-12-2026"** (unpublished, kopie van live `206448394567`). Bedoeld voor een duidelijkere land- en taalkiezer in de header; nog niets aangepast. Nu 20 thema's (maximum). Zie [[2026-12-10-landkiezer-taal-internationale-markt]].
+
 > **Toegevoegd 2026-12-10 middag (themalijst via Admin API, landkiezer):** live (rol MAIN) is nu **`206448394567` "Shop op collectie 09-12-2026"**; `206420508999` "Live website 9-12-26" is unpublished. Er staan 19 thema's (max 20, dus nog één kopie mogelijk). Algemeen werkthema blijft `206448230727` "werkthema 9-12-26". Protect live altijd op rol.
 
 > **Toegevoegd 2026-12-10 (`shopify theme list`, zakelijke sectie):** live is nu **`206420508999` "Live website 9-12-26"**. **Werkthema van de nieuwe homepage blijft `206120517959` "Homepage funnel 04-12-2026"** (lokale kopie met git: `<gebruikersmap>\Werk\theme-homepage-funnel`, secties hp-01 t/m hp-19). Daar staat de nieuwe zakelijke sectie `sections/hp-19-zakelijk-bento.liquid` (na hp_09; hp_10 uitgezet met `"disabled": true`). Let op: `206448230727` "werkthema 9-12-26" is níet het homepagethema; de sectie stond daar eerst per ongeluk en is daar weer van de homepage gehaald (sectiebestand `hp-15-zakelijk-bento.liquid` staat er nog, ongebruikt). Kies het thema op project, niet op datum. Protect live altijd op rol.

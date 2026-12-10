@@ -31,6 +31,10 @@ Het huidige overzicht is één tabel van tientallen lange rijen. Dat leest niema
 
 ## Stand
 
-*Nog leeg. Wordt gevuld zodra de splitsing is uitgevoerd (zie [[Agents Denzel]], punt 4).*
+*Splitsing nog niet uitgevoerd (zie [[Agents Denzel]], punt 4); het actuele log blijft [[Agent Werk & Kwaliteit Overzicht]].*
+
+| Agent / werk | Datum | Status | Sterren | Reden en bron |
+|---|---|---|---|---|
+| Website Agent, SEO-reeks concept 2.0 (t_672ac48d, t_92719a6e, t_c8b50932, t_751c5770) | 2026-12-10 | ⏳ Wacht op Lars: alleen live zetten werkthema 205342998855 en de wissel zelf | ★4,5 (Lars) | Geen reden opgegeven. Besluiten: refund-policy naar 30 dagen (team voert uit); /pages/gripsokken-2-0 en -2-1 uiteindelijk naar /products/performance-gripsokken; FAQ met prijzen blijft met wekelijkse tegenspraakcheck (maandag 08:00, Telegram). Bron: kaart t_7df6bec1; volledige rij in [[Agent Werk & Kwaliteit Overzicht]]. |
 
 > Map: [[03 Denzel — Index]]

@@ -12,6 +12,8 @@ bijgewerkt: 2026-10-29
 
 ## Harde regel — theme-ID's (nooit negeren)
 
+> **Toegevoegd 2026-12-10, later (Admin API):** live is nu **`206448394567` "Shop op collectie 09-12-2026"**, gepubliceerd door Timo. `206420508999` is unpublished.
+>
 > **Toegevoegd 2026-12-10 (`shopify theme list`, zakelijke sectie):** live is nu **`206420508999` "Live website 9-12-26"**. **Werkthema van de nieuwe homepage blijft `206120517959` "Homepage funnel 04-12-2026"** (lokale kopie met git: `<gebruikersmap>\Werk\theme-homepage-funnel`, secties hp-01 t/m hp-19). Daar staat de nieuwe zakelijke sectie `sections/hp-19-zakelijk-bento.liquid` (na hp_09; hp_10 uitgezet met `"disabled": true`). Let op: `206448230727` "werkthema 9-12-26" is níet het homepagethema; de sectie stond daar eerst per ongeluk en is daar weer van de homepage gehaald (sectiebestand `hp-15-zakelijk-bento.liquid` staat er nog, ongebruikt). Kies het thema op project, niet op datum. Protect live altijd op rol.
 >
 > **Toegevoegd 2026-12-09 (survey, op opdracht van Timo):** live is nu **`206420508999` "Kopie van Live Website 1-12-26"** (kopie van `205814956359` van 9-12 14:28 UTC, plus de survey met codegenerator). `205814956359` staat nog als unpublished thema, ongewijzigd. Werkende route als `theme_publish` op live weigert (`changed_on_shopify`) en de code-editor niet plakt: live dupliceren in de admin, wachten tot de kopie klaar is (±8 min), de bestanden met `theme_bash` in de kopie zetten (de MCP leest een nieuwe kopie vers in), checken dat live intussen niet veranderd is (`updatedAt`) en dan de kopie publiceren. Zie [[Update Log]].

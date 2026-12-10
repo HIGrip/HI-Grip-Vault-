@@ -14,6 +14,19 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-10 — Shoppagina: verbeterpunten (opgeslagen in live thema, nog NIET gepubliceerd)
+
+Stand: Timo publiceerde `206448394567` "Shop op collectie 09-12-2026" (nu live, rol MAIN). De oude pagina `collection` is verborgen; 301's voor nl en en werken (getest). Opdracht Timo: "nu de andere punten fixen". Homepagethema en de 1.0/2.0-wissel blijven op zijn verzoek voor later.
+
+Commit `f568e00c` op `206448394567`, wacht op `theme_publish` (akkoord Timo of Lars nodig):
+- `hi-shop-2`: mobiel fotovlak 4:5 met 34 px ruimte boven de sok, zodat het label niet meer over sok en logo valt.
+- `hi-shop-2` + `hi-shop.js`: hoverfoto's laden niet op schermen zonder muis; sokfoto's met srcset 450/600/900.
+- `hi-shop-2` en `hi-shop-4`: links houden Engelse bezoekers op /en.
+- 26 templates: `/collections/all` vervangen door `/collections/gripsokken`.
+- Gecontroleerd: screenshots desktop en mobiel; md5 van de overige wachtende bestanden is gelijk aan live, dus er wordt niets teruggedraaid.
+
+Direct live: collectiebeschrijving nl en en van 3000+ naar 3500+, plus het ontbrekende leesteken voor "95%". Open: Engelse teksten van de shoppagina (nu volledig Nederlands op /en).
+
 ## 2026-12-10 — Shoppagina naar /collections/gripsokken (WERKTHEMA, nog niet live)
 
 Opdracht Timo (9-12): de shop en de collectie liepen door elkaar. "Shop" in het menu ging naar `/pages/collection` (template `page.shop`), met de Verdubbel-prijzen €7,48 en €8,98 nog als vaste tekst. Google indexeert `/collections/gripsokken`, maar die had een oude opzet ("3000+", "4.5 / 5", "vanaf €5,50 per paar", oude handles). Twee shoppagina's concurreerden in Google.

@@ -23,7 +23,7 @@ Werkthema 206448394567. De keuze voor een echte collectie-URL is goed. Voor live
 - **220 KB** · Hoverfoto's, tegen 57 KB voor de twee zichtbare sokken
 ## Acties
 - [ ] P1 · Nieuwe shoppagina uit thema 206448394567 overzetten naar homepagethema 206120517959, want dat staat voor 11-12 gepland om live te gaan; niet los publiceren
-- [ ] P1 · Op livegang: pagina /pages/collection verbergen en 301 naar /collections/gripsokken (pagina staat nu nog gepubliceerd)
+- [x] P1 · Op livegang: pagina /pages/collection verbergen en 301 naar /collections/gripsokken (pagina staat nu nog gepubliceerd)
 - [ ] P1 · hi-shop-2: 1.0-kaart loskoppelen van handle performance-gripsokken vóór de 2.0-URL-wissel, anders toont die kaart prijs en link van de 2.0
 - [ ] P2 · hi-shop-2 mobiel: productlabel bedekt de bovenkant en het logo van de sok
 - [ ] P2 · hi-shop-2: hoverfoto's alleen laden op apparaten met hover, en srcset toevoegen

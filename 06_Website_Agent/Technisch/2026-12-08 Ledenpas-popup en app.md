@@ -180,4 +180,8 @@ Bijvangst: de 2.0-productpagina noemt €4,50 verzending, de checkout rekende �
 
 Restje: `assets/hi-ledenpas-src.txt` staat nog in `205342998855` (hulpbestand, mag weg).
 
+### Knop aan de zijkant (2026-12-10)
+
+Op verzoek van Timo, in plaats van een footerlink. Wie de popup wegklikt, ziet links een zwarte knop "15% korting" (Engels: "15% off") die de popup opnieuw opent. Blijft op volgende pagina's staan en verdwijnt na inschrijven. Op telefoon 24 px breed, zodat hij niet over de maatkeuze op de productpagina valt; op laptop 44 px. Instellingen: aan of uit, kant en tekst. Engelse tekst: `hi_ledenpas.lip_tekst`, alleen in thema `206497972551`. Getest in dat thema op telefoon en laptop.
+
 > Map: [[06 Website Agent — Index]]

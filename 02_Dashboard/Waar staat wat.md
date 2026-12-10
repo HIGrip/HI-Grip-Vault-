@@ -46,7 +46,7 @@ Zoek gericht; lees dit niet in zijn geheel.
 - Routines: 16 notities
 - SEO: 20 notities
 - Social-en-video: 1 notities
-- Website-CRO: 10 notities
+- Website-CRO: 11 notities
 - Website-techniek: 6 notities
 - Weekoverzichten: 5 notities
 - _backlog: 2 notities

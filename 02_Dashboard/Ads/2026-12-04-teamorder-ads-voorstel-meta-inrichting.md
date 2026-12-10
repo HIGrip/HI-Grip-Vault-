@@ -240,3 +240,5 @@ Kostprijs €2,50 per paar, verzending €10 per teamorder (Timo 04-12). Omzet e
 - Het concept heeft de schakelaars op aan: publiceren in Ads Manager zet het live. Status wijzigen is door Meta geweigerd (GUARDRAIL_BLOCKED): het slot werkt. `ads_activate_entity` blijft verboden.
 - Open vóór publiceren: herbeoordeling van de ads (besluit Lars 07-12) en de prijs €8,95 naast zwarte sokken in de chat-ad.
 - Beelden: de uploadfunctie van de MCP is voor dit account nog niet vrijgegeven. Route: tijdelijk in Shopify-bestanden, dan `ads_creative_upload_media` met de link van `originalSource` (5 minuten geldig, origineel), daarna uit Shopify verwijderd. Niet de gewone CDN-link: die maakt er JPEG van.
+- **Correctie 10-12 (beelden):** per-plaatsing-beelden (4:5 plus 9:16) raken in een MCP-concept kwijt; de ad toonde dan het sitelogo. Beide ads gebruiken nu alleen het 4:5-beeld, gecontroleerd in Meta's voorbeelden. De 9:16-beelden staan in de Mediabibliotheek.
+- **Besluit Timo 10-12 (beoordeling, vult bevinding 5 aan):** 0 keer gedeeld bij minder dan 150 landingspaginaweergaven telt als onbeslist, niet als "geen vraag".

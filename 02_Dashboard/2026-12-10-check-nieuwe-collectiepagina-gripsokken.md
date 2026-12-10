@@ -15,6 +15,9 @@ bronbestand: ""
 deadline: ""
 ---
 # Check nieuwe collectiepagina gripsokken (10-12-2026)
+
+> Map: [[Waar staat wat]]
+
 ## In het kort
 Werkthema 206448394567. De keuze voor een echte collectie-URL is goed. Voor live: oude pagina doorverwijzen, mobiel label, collectietekst. Voor de 2.0-wissel: productblokken aan de collectie koppelen.
 ## Kerncijfers

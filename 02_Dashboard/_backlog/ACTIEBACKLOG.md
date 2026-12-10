@@ -309,6 +309,7 @@ Zet een `x` tussen de haken als iets af is. De routine ruimt afgevinkte punten e
 **Wat:** Lars of Timo bevestigt of dit domein bewust en actueel is. Zo ja: vastleggen in [[Feiten & Actuele Staat]] (voorlopig al genoteerd met `[CHECK]`-status) en controleren of prijzen/voorraad daar kloppen. Zo nee: hreflang-tags opschonen en het domein uitzetten of op noindex zetten.
 **Gevonden op:** 23 november 2026 (regressiecheck)
 **Update 7 dec 2026 (besluit Lars):** naar P3. Nu nog geen prioriteit, in de toekomst wel belangrijk; hoort bij [[2026-11-30-seo-geo-sitemap-audit]], die ook op P3 staat.
+**Update 10 dec 2026 (Timo):** het domein is bewust in gebruik als markt EU (Engels, met Nederlands kiesbaar). Zie [[2026-12-10-landkiezer-taal-internationale-markt]]. Prijzen en voorraad daar zijn nog niet gecontroleerd.
 
 ### [ ] 23. Handmatige factcheck verplichten voor AI-gegenereerde teksten vóór publicatie (nieuw 13 okt 2026)
 **Waarom:** Google's Search Central-documentatie noemt het sinds 1 oktober 2026 "critical" om AI-gegenereerde content handmatig te factchecken op juistheid en betrouwbaarheid vóór publicatie — titels, meta descriptions, structured data en alt-tekst vallen daaronder. Reden: generatieve modellen voorspellen waarschijnlijke woordreeksen in plaats van feiten op te halen, en kunnen daardoor hallucineren. Geen nieuwe rankingfactor of penalty aangekondigd, wel een scherpere verwachting voor wie AI gebruikt bij het schrijven van content.

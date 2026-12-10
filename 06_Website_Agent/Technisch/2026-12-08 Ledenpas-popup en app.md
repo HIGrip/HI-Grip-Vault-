@@ -184,4 +184,23 @@ Restje: `assets/hi-ledenpas-src.txt` staat nog in `205342998855` (hulpbestand, m
 
 Op verzoek van Timo, in plaats van een footerlink. Wie de popup wegklikt, ziet links een zwarte knop "15% korting" (Engels: "15% off") die de popup opnieuw opent. Blijft op volgende pagina's staan en verdwijnt na inschrijven. Op telefoon 24 px breed, zodat hij niet over de maatkeuze op de productpagina valt; op laptop 44 px. Instellingen: aan of uit, kant en tekst. Engelse tekst: `hi_ledenpas.lip_tekst`, alleen in thema `206497972551`. Getest in dat thema op telefoon en laptop.
 
+### Snelheid en SEO (2026-12-10)
+
+PageSpeed Insights (Lighthouse 13.7), beide thema's via preview, popup in `206497972551` aanwezig maar automatisch tonen uit.
+
+| Pagina | Live `206448394567` | Met ledenpas `206497972551` |
+|---|---|---|
+| Home mobiel, twee metingen | 97 en 97, LCP 2,6 s | 94 en 95, LCP 3,0 en 2,9 s |
+| Product 2.0 mobiel, één meting | 96, LCP 2,8 s | 99, LCP 2,2 s |
+| Home en product laptop | 100 | 100 |
+| SEO | 100 | 100 |
+| Toegankelijkheid mobiel | 100 | 100 |
+
+- Gewicht: 6,5 kB extra per pagina (gecomprimeerd), ongeveer 9% meer HTML op home. Geen los script of stylesheet.
+- Popup automatisch open: één lokale meting op mobiel. Geen lange taken rond het openen, LCP bleef de hero-foto, CLS 0,0002.
+- SendWILL in diezelfde lokale metingen: 174 tot 240 kB. Alleen de popup uitzetten haalt dat mogelijk niet weg; de app embed wordt misschien ook door de mails bij verlaten winkelwagens gebruikt. Niet uitgezocht.
+- SEO: canonical van `?ledenpas=1` wijst naar de schone URL, titel en H1 ongewijzigd, popuptekst staat in een `<template>`. Op telefoon beslaat de popup 41% van het scherm, met de pas erbij 50%.
+- Toegankelijkheid laptop wisselde: 96 bij home met ledenpas en 97 bij product live. Bij home kwam het door de aankondigingsbalk, niet door de popup.
+- De eigen metingen zijn afgebroken: Cloudflare gaf het meetprogramma een controlepagina (403). Een gewone browser had er geen last van.
+
 > Map: [[06 Website Agent — Index]]

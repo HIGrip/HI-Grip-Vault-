@@ -48,14 +48,13 @@
   --hgzb-bg: {{ s.bg }}; --hgzb-h: {{ s.h_c }}; --hgzb-acc: {{ s.acc_c }}; --hgzb-word: {{ s.word_c }}; --hgzb-label: {{ s.label_c }};
   --hgzb-max: {{ maxw }}; --hgzb-r: {{ rad }};
   --hgzb-glow: {% if s.glow == 'geen' %}none{% else %}linear-gradient({{ gdir }}, rgba({{ gcol }},{{ ga }}), rgba({{ gcol }},0) {{ gstop }}){% endif %};
-  --hp-btn-k: {% if s.btn_size == 'groot' %}1.15{% else %}1{% endif %};
 }
 @media (max-width: 768px) {
   #{{ sid }} {
     --hgzb-pt: {{ s.pt_m }}px; --hgzb-pb: {{ s.pb_m }}px; --hgzb-gut: {{ s.gut_m }}px;
     --hgzb-hs: {{ s.h_m }}px; --hgzb-ta: {{ s.align_m }}; --hgzb-bp: {{ s.pos_m }};
     --hgzb-hmax: {{ s.hmax_m }}px; --hgzb-accd: {% if s.acc_inline_m %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_m }}px; --hgzb-s2: {{ s.sp_items_m }}px;
-    --hgzb-ba: {{ s.btn_align_m }}; --hgzb-bw: {% if s.btn_full_m %}100%{% else %}auto{% endif %};
+    --hgzb-ba: {{ s.btn_align_m }}; --hp-btn-k: {% if s.btn_size_m == 'groot' %}1.15{% else %}1{% endif %}; --hgzb-chev: {% if s.btn_size_m == 'groot' %}48px{% else %}40px{% endif %}; --hgzb-bw: {% if s.btn_full_m %}100%{% else %}auto{% endif %};
     --hgzb-ws: {{ s.word_m }}px; --hgzb-ws1: {{ s.word1_m }}px; --hgzb-ls: {{ s.label_size_m }}px;
     --hgzb-gap: {{ s.gap_m }}px; --hgzb-ch: {{ s.card_h_m }}px; --hgzb-ch1: {{ s.card1_h_m }}px; --hgzb-cpad: {{ s.cpad_m }}px;
   }
@@ -69,7 +68,7 @@
     --hgzb-pt: {{ s.pt_d }}px; --hgzb-pb: {{ s.pb_d }}px; --hgzb-gut: {{ s.gut_d }}px;
     --hgzb-hs: {{ s.h_d }}px; --hgzb-ta: {{ s.align_d }}; --hgzb-bp: {{ s.pos_d }};
     --hgzb-hmax: {{ s.hmax_d }}px; --hgzb-accd: {% if s.acc_inline_d %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_d }}px; --hgzb-s2: {{ s.sp_items_d }}px;
-    --hgzb-ba: {{ s.btn_align_d }}; --hgzb-bw: {% if s.btn_full_d %}100%{% else %}auto{% endif %};
+    --hgzb-ba: {{ s.btn_align_d }}; --hp-btn-k: {% if s.btn_size_d == 'groot' %}1.15{% else %}1{% endif %}; --hgzb-chev: {% if s.btn_size_d == 'groot' %}48px{% else %}40px{% endif %}; --hgzb-bw: {% if s.btn_full_d %}100%{% else %}auto{% endif %};
     --hgzb-ws: {{ s.word_d }}px; --hgzb-ws1: {{ s.word1_d }}px; --hgzb-ls: {{ s.label_size_d }}px;
     --hgzb-gap: {{ s.gap_d }}px; --hgzb-bh: {{ s.bento_h_d }}px; --hgzb-ch: {{ s.card_h_d }}px; --hgzb-cols: {{ s.cols_d }}; --hgzb-cpad: {{ s.cpad_d }}px;
   }
@@ -85,6 +84,10 @@
 #{{ sid }} .hgzb__acc { display: var(--hgzb-accd, block); color: var(--hgzb-acc); }
 #{{ sid }} .hgzb__btnrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: var(--hgzb-ba); gap: 12px 24px; margin-top: var(--hgzb-s1); align-self: stretch; }
 #{{ sid }} .hgzb__btn { width: var(--hgzb-bw); justify-content: space-between; }
+#{{ sid }} .hgzb__btn .hp-pill__chev { width: var(--hgzb-chev, 40px); height: var(--hgzb-chev, 40px); }
+{%- if s.fit_d %}
+@media (min-width: 769px) { #{{ sid }} .hgzb__h[data-fit] { white-space: nowrap; } }
+{%- endif %}
 #{{ sid }} .hgzb__link2 { font: 700 13px/1.3 var(--hp-type-family); letter-spacing: var(--hp-type-track-label); text-transform: uppercase; color: var(--hgzb-label); text-decoration: underline; text-underline-offset: 4px; }
 #{{ sid }} .hgzb__grid { display: grid; gap: var(--hgzb-gap); }
 #{{ sid }} .hgzb__card { position: relative; display: block; overflow: hidden; border-radius: var(--hgzb-r); background: #141414; color: var(--hgzb-word); text-decoration: none; isolation: isolate; }
@@ -137,7 +140,7 @@
   <div class="hgzb__in">
     <div class="hgzb__head">
       {%- if s.heading != blank or s.accent != blank -%}
-        <{{ tag }} class="hgzb__h">
+        <{{ tag }} class="hgzb__h"{% if s.fit_d %} data-fit{% endif %}>
           {%- if s.heading_m != blank -%}
             <span class="hgzb__only-d">{{ s.heading | newline_to_br }}</span><span class="hgzb__only-m">{{ s.heading_m | newline_to_br }}</span>
           {%- else -%}
@@ -219,6 +222,26 @@
 </script>
 {%- endif -%}
 
+{%- if s.fit_d -%}
+<script>
+  (function () {
+    var el = document.getElementById('{{ sid }}'); if (!el) return;
+    var h = el.querySelector('.hgzb__h[data-fit]'); if (!h) return;
+    var mq = window.matchMedia('(min-width: 769px)');
+    function fit() {
+      h.style.fontSize = '';
+      if (!mq.matches) return;
+      var avail = h.parentElement.clientWidth, w = h.scrollWidth;
+      if (w > avail) h.style.fontSize = (parseFloat(getComputedStyle(h).fontSize) * avail / w * 0.98) + 'px';
+    }
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    window.addEventListener('resize', fit, { passive: true });
+    if (window.Shopify && Shopify.designMode) document.addEventListener('shopify:section:load', fit);
+  })();
+</script>
+{%- endif -%}
+
 {% schema %}
 {
   "name": "Zakelijk bento",
@@ -231,6 +254,7 @@
     { "type": "textarea", "id": "heading_m", "label": "Kop telefoon", "info": "Leeg = dezelfde als laptop." },
     { "type": "checkbox", "id": "acc_inline_m", "label": "Tweede deel op dezelfde regel (telefoon)", "default": false },
     { "type": "checkbox", "id": "acc_inline_d", "label": "Tweede deel op dezelfde regel (laptop)", "default": true },
+    { "type": "checkbox", "id": "fit_d", "label": "Kop krimpt mee zodat hij op één regel blijft (laptop)", "default": true, "info": "Op een smaller scherm wordt de kop kleiner in plaats van af te breken." },
     { "type": "text", "id": "accent_m", "label": "Tweede deel telefoon", "info": "Leeg = dezelfde als laptop." },
     { "type": "select", "id": "heading_tag", "label": "Kopniveau", "default": "h2", "options": [
       { "value": "h1", "label": "H1" }, { "value": "h2", "label": "H2" }, { "value": "h3", "label": "H3" },
@@ -243,8 +267,8 @@
     { "type": "select", "id": "acc_c", "label": "Kleur tweede deel kop", "default": "#CCFF00", "options": [
       { "value": "#FFFFFF", "label": "Wit" }, { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#909194", "label": "Titanium (grijs)" },
       { "value": "#CCFF00", "label": "Volt" }, { "value": "#EAE8E5", "label": "Gebroken wit" }, { "value": "#1A1A1A", "label": "Carbon" } ] },
-    { "type": "range", "id": "h_m", "label": "Kopgrootte telefoon", "min": 24, "max": 80, "step": 1, "unit": "px", "default": 44 },
-    { "type": "range", "id": "h_d", "label": "Kopgrootte laptop", "min": 40, "max": 140, "step": 2, "unit": "px", "default": 58 },
+    { "type": "range", "id": "h_m", "label": "Kopgrootte telefoon", "min": 24, "max": 80, "step": 1, "unit": "px", "default": 48 },
+    { "type": "range", "id": "h_d", "label": "Kopgrootte laptop", "min": 40, "max": 140, "step": 2, "unit": "px", "default": 62 },
     { "type": "select", "id": "align_m", "label": "Tekstuitlijning telefoon", "default": "center", "options": [ { "value": "left", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "right", "label": "Rechts" } ] },
     { "type": "select", "id": "align_d", "label": "Tekstuitlijning laptop", "default": "center", "options": [ { "value": "left", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "right", "label": "Rechts" } ] },
     { "type": "select", "id": "pos_m", "label": "Positie tekstblok telefoon", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
@@ -260,10 +284,11 @@
     { "type": "text", "id": "btn_label_m", "label": "Knoptekst telefoon", "info": "Leeg = dezelfde als laptop." },
     { "type": "url", "id": "btn_link", "label": "Knoplink" },
     { "type": "select", "id": "btn_style", "label": "Knopstijl", "default": "licht", "options": [ { "value": "licht", "label": "Zwart op wit (witte knop)" }, { "value": "donker", "label": "Wit op zwart (zwarte knop)" } ] },
-    { "type": "select", "id": "btn_size", "label": "Knopgrootte", "default": "normaal", "options": [ { "value": "normaal", "label": "Normaal" }, { "value": "groot", "label": "Groot" } ] },
+    { "type": "select", "id": "btn_size_m", "label": "Knopgrootte telefoon", "default": "groot", "options": [ { "value": "normaal", "label": "Normaal" }, { "value": "groot", "label": "Groot" } ] },
+    { "type": "select", "id": "btn_size_d", "label": "Knopgrootte laptop", "default": "groot", "options": [ { "value": "normaal", "label": "Normaal" }, { "value": "groot", "label": "Groot" } ] },
     { "type": "select", "id": "btn_align_m", "label": "Knopuitlijning telefoon", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
     { "type": "select", "id": "btn_align_d", "label": "Knopuitlijning laptop", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
-    { "type": "checkbox", "id": "btn_full_m", "label": "Volle breedte op telefoon", "default": false },
+    { "type": "checkbox", "id": "btn_full_m", "label": "Volle breedte op telefoon", "default": true },
     { "type": "checkbox", "id": "btn_full_d", "label": "Volle breedte op laptop", "default": false },
     { "type": "checkbox", "id": "btn_m", "label": "Knop tonen op telefoon", "default": true },
     { "type": "checkbox", "id": "btn_d", "label": "Knop tonen op laptop", "default": true },

@@ -149,5 +149,8 @@ Nog testen: of de automatisering op de tag kan starten, of de tag er bij verzend
 - DMARC staat op `p=reject`. Op het hoofddomein staat een los DKIM-record, vermoedelijk van Google en op de verkeerde plek; `google._domainkey` is leeg. Nog na te kijken in Google Admin.
 - **Shopify Messaging geïnstalleerd** op 10-12, akkoord Timo. Een eigen automatisering op een klanttag vraagt ook de app **Shopify Flow**; die is nog niet geïnstalleerd.
 - Let op: na de installatie staat de oude automatisering "Bedankmail bij klanttag early-access" op Actief ("laatst geactiveerd 2 minuten geleden"). De mail erin staat op Concept.
+- **Shopify Flow geïnstalleerd** (akkoord Timo) en de oude "Bedankmail bij klanttag early-access" uitgezet. Alle oude workflows staan op Inactief. Dit vervangt de twee punten hierboven.
+- **Workflow "Welkomstmail ledenpas"** staat klaar en is **niet ingeschakeld**: klanttag toegevoegd, tag begint met `ledenpas-code:`, dan de mail "Je code van HÏ Grip". Bron van de mail: `E-mail Marketing/emails/ledenpas-welkom/mail.liquid`. Zonder code in de tag valt de mail terug op de knop "Bekijk mijn pas" (`?ledenpas=1`); die werkt pas als de popup in het live thema staat.
+- Nog testen: de workflow kort aanzetten en een proefinschrijving doen met een eigen adres. Nog niet gezien: de mail met echte code, aankomsttijd en map in Gmail.
 
 > Map: [[06 Website Agent — Index]]

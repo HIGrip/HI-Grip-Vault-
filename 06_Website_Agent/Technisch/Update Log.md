@@ -14,6 +14,17 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-10 — Shoppagina ronde 5 en 6: tikken, infoblok, Trustpilot-strook (LIVE)
+
+Feedback Timo: foto's tikken werkte slecht, kop "Gripsokken kopen bij HÏ Grip" brak lelijk af, infoblok en Trustpilot-strook matig (oude beige kleur, slecht uitgelijnd), maattekst bij de 1.0 weg. Alles gepubliceerd met akkoord van Timo (commits `173ccbcc`, `d2fe9a0f`, `0817ad50`).
+- Oorzaak tikprobleem: op touch maakte de eerste tik de (lege) hoverfoto zichtbaar in plaats van de link te volgen. Fix: in `hi-shop.css` onder `@media (hover: none)` hover-effecten uit en `img.hi-s-alt` verborgen.
+- `hi-shop-4`: opgebouwd als cijferregel (+95%, bron Apps et al. 2022), korte lead (f6) en twee keuzerijen 1.0/2.0 met pijlknop; nieuwe velden `stat_big`, `stat_txt`, `p10_t/d`, `p20_t/d`. Oude velden f7 t/m f15 bestaan nog maar worden niet meer getoond. Kop: vaste spatie tussen HÏ en Grip.
+- `hi-shop-5`: nieuwe opmaak `hi-s-tp`, wit met lijn, twee gelijke blokken met scheidingslijn; sectie-achtergrond op #ffffff.
+- `hi-shop-2`: maattekst 1.0 (f25) leeg en verborgen; knoppen onderaan uitgelijnd (`hi-s-card__body` flex, voet `margin-top:auto`). Losse "r" in de CSS (sed-fout ronde 4) verwijderd.
+- Engels bijgewerkt via `translationsRegister` (f6 en de nieuwe velden; f25 verwijderd).
+- Les: de sandbox-`sed` zet `\r` in een vervanging om naar de letter r; gebruik `$(printf '\r')`. En `sed '1,/\*\//d'` op `collection.json` maakte het bestand leeg, omdat de sandboxversie geen commentaarkop heeft; hersteld vóór de commit.
+- Gecontroleerd: screenshots nl desktop en mobiel, en mobiel. Tikken op echte telefoon niet getest.
+
 ## 2026-12-10 — Shoppagina ronde 4: telefoonweergave (LIVE)
 
 Opdracht Timo: introtekst weg, voordelen naast elkaar op telefoon, vergelijkregel en knop netter. Commit `65e0e119` op `206448394567`, gepubliceerd met akkoord van Timo.

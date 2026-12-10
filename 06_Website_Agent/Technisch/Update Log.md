@@ -14,6 +14,10 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-10 — Productpagina 2.0: flits maatadvies weg (LIVE)
+
+Melding Timo: bij doorklikken naar de productpagina flitste kort een maatschema. Oorzaak: het paneel `#hiPdpSizeDr` in `hi-pdp-buy` stond alleen met `transform` buiten beeld; tijdens laden was het even zichtbaar. Fix: inline `<style>` vóór de scrim, `.hi-pdp .drawer` krijgt `visibility:hidden` (met vertraagde visibility-transitie) en pas `visible` met `.on`. Commit `e1d680b5`, gepubliceerd met akkoord van Timo. Flits zelf niet te testen met screenshots; 1.0-pagina (Horizon-template) niet aangepast.
+
 ## 2026-12-10 — Shoppagina ronde 5 en 6: tikken, infoblok, Trustpilot-strook (LIVE)
 
 Feedback Timo: foto's tikken werkte slecht, kop "Gripsokken kopen bij HÏ Grip" brak lelijk af, infoblok en Trustpilot-strook matig (oude beige kleur, slecht uitgelijnd), maattekst bij de 1.0 weg. Alles gepubliceerd met akkoord van Timo (commits `173ccbcc`, `d2fe9a0f`, `0817ad50`).

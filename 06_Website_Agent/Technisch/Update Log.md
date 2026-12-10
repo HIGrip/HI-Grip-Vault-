@@ -25,7 +25,7 @@ Commit `f568e00c` op `206448394567`, gepubliceerd op 10-12 met akkoord van Timo 
 - 26 templates: `/collections/all` vervangen door `/collections/gripsokken`.
 - Gecontroleerd: screenshots desktop en mobiel; md5 van de overige wachtende bestanden is gelijk aan live, dus er wordt niets teruggedraaid.
 
-Direct live: collectiebeschrijving nl en en van 3000+ naar 3500+, plus het ontbrekende leesteken voor "95%". Open: Engelse teksten van de shoppagina (nu volledig Nederlands op /en).
+Direct live: collectiebeschrijving nl en en van 3000+ naar 3500+, plus het ontbrekende leesteken voor "95%". Engelse teksten van de shoppagina staan sinds 10-12 live (akkoord Timo): 52 velden via `translationsRegister`. Ze hangen aan thema `206448394567` (`OnlineStoreThemeJsonTemplate/collection`); controleer bij overzetten naar een ander thema of ze meekomen en registreer ze anders opnieuw.
 
 ## 2026-12-10 — Shoppagina naar /collections/gripsokken (WERKTHEMA, nog niet live)
 

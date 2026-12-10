@@ -15,6 +15,15 @@ gerelateerd: [2026-12-03-seo-striking-distance, 2026-12-01-seo-blauwdruk-product
 
 > Map: [[Waar staat wat]]
 
+## Wijzigingen na besluiten Lars 10-12 (nieuwste bovenaan)
+
+| Besluit Lars | Wat er nu staat |
+|---|---|
+| Retour gelijktrekken ("dat mag jij doen") | Concepttekst plus diff in [[Retourbeleid gelijktrekken (10-12-2026)]]. Plakken is nu stap A in sectie 5 (voorwaarde voor "30 dagen retour" in de beschrijving). In sectie 4 en in BESLISSING VOOR JOU bijgewerkt |
+| `/pages/gripsokken-2-0` en `-2-1` worden redirects naar `/products/performance-gripsokken` | Sectie 4 (live bevindingen) en sectie 5 stap D (redirects, door een mens). Pakket §4b |
+| `vraag_06` met prijzen blijft staan | Geen open besluit meer; wekelijkse tegenspraakcheck (Denzel) vangt een prijswijziging op. Uit BESLISSING VOOR JOU gehaald |
+| Lars heeft het conceptproduct zelf ingevuld (stap 1) | Sectie 5 en pakket §0: §1 tot §3 van het pakket zijn de stap-2-teksten en vervangen wat Lars nu heeft ingevuld |
+
 ## Wijzigingen ronde 1 (correctie 1 na QA CORRIGEER)
 
 Per herstelpunt: wat er nu staat en op welke regel van deze notitie (P = regel in het pakket).
@@ -106,21 +115,24 @@ Wat ik eerlijk kan zeggen: het pakket verwijdert wat nu remt. Het zegt niets ove
 - Prijzen en verzending op de 1.0-pagina kloppen met Feiten: "GRATIS VERZENDING BOVEN DE €35", 1-pack €14,95, 3-pack €35,95, 5-pack €54,95 (live gecontroleerd door Denzel, 10-12). De eerdere melding van €30 en €13,49 was een oude kopie en is verwijderd.
 - De 1.0-pagina zegt "Wetenschappelijk aangetoond verhogen gripsokken de wrijvingscoëfficiënt van 0,60 naar 1,17, dus 95% meer grip" met de bronnen Apps et al. 2020 en 2022 en Friedl et al. 2023, en in de FAQ "wetenschappelijk bewezen effectiever". Feiten wil de bron en het voorbehoud dat het onderzoek over gripsokken in het algemeen gaat, en Friedl 2023 is gemengd bewijs. Bij het verhuizen naar `-1-0` aanpassen. Besluit voor Team HÏ Grip: ja of nee.
 - Collectie `/collections/gripsokken` (10-12): HTTP 200, canonical naar zichzelf, 0 links naar `/products/performance-gripsokken`, titel gebruikt dezelfde woorden als de 2.0. Uitwerking in pakket §1c (aparte titel) en §4 (link nr. 1).
-- Pagina's `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` staan in de sitemap en concurreren met de productpagina (blauwdruk §4). Een mens moet beslissen of ze doorgestuurd of uit de sitemap gehaald worden.
+- Pagina's `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1`: **besloten door Lars (10-12): beide worden redirects naar `/products/performance-gripsokken`**, want 2.0 wordt het standaardmodel en alles wijst uiteindelijk naar die URL. Live gelezen op 10-12: beide HTTP 200 zonder redirect, canonical naar zichzelf, geen robots-meta en geen `x-robots-tag` (dus indexeerbaar), beide staan in `sitemap_pages_1.xml`, titels `Gripsokken 2.0-` en `Gripsokken 2.0.` plus het merk, H1 van beide `Performance Gripsokken 2.0 Wit`, en elk linkt vanaf de pagina zelf naar `-2-0-wit`, `-2-0-zwart` en (2x) de kale handle `/products/performance-gripsokken`, die nu de 1.0 is. Wie linkt ernaar: in de 37 URL's uit de sitemap (producten, collectie, pagina's, blogs, artikelen, inclusief menu en footer) 0 links naar de twee pagina's behalve van de pagina's zelf; in een verse pull van werkthema 205342998855 geen enkele `/pages/gripsokken-2-0` of `-2-1` in thema, templates of secties. Dus er zijn geen interne links in de klaarstaande diffs om om te zetten. Niet gecontroleerd: links in Admin-blogteksten buiten de sitemap-crawl, in e-mails (SendWILL), advertenties, Merchant-feed en van externe sites. Uitvoering: sectie 5 stap D.
 - De redirectketen `hi-grip-gripsokken-1`, `hi-grip-gripsokken` en `performance-gripsokken` (twee schakels) moet bij de wissel in één stap naar het eindpunt (checklist 8-12, blok C).
-- Retour: `/policies/refund-policy` zegt nog 14 dagen met 25% kosten, `/pages/retourbeleid`, de FAQ en de USP's op de site zeggen 30 dagen. Daarom staat "30 dagen retour" niet in de productbeschrijving, titel of meta.
+- Retour: `/policies/refund-policy` zegt nog 14 dagen met 25% kosten, `/pages/retourbeleid`, de FAQ en de USP's op de site zeggen 30 dagen. Lars besloot op 10-12 dat dit gelijkgetrokken wordt en dat ik dat voorbereid: concepttekst en diff in [[Retourbeleid gelijktrekken (10-12-2026)]]. "30 dagen retour" staat in de productbeschrijving (pakket §3) onder de voorwaarde dat de policy eerst is geplakt (sectie 5, stap A); in titel en meta blijft het uit. Juridische aandachtspunten (Compliance §4.2) staan als risico in dat bestand, niet als oplossing. Niet aangepast maar genoemd: de oude tekst staat ook in `templates/page.json` en `templates/product.product-gratis-verzending.json` (gebruik niet vastgesteld).
 - Links naar de oude 1.0-URL (homepage "Shop 1.0", `/pages/collection`) wijzen na de wissel naar de 2.0 als niemand ze omzet. `wissel.py` neemt ze niet mee (gelezen). Ze gaan in het werkthema naar `-1-0` vóór het livegaan en vóór de tweede `wissel.py`-run; zie sectie 5 en pakket §4. De lege winkelwagen heeft in de pull geen vaste 1.0-link.
 - SEO en Copy zijn het eens over de lijn (kernterm vooraan), maar de tekst van beschrijving en FAQ is door mij geschreven; Website Copy en Website-QA hebben hem nog niet gezien.
 
 ## 5. Moment van de wissel
 
-**Stap 1, samenvoegen** (Lars, in Shopify Admin, op conceptproduct `performance-gripsokken-2-0`; geen SEO-tekst):
+**Stap 1, samenvoegen: al gedaan door Lars.** Hij heeft het conceptproduct `performance-gripsokken-2-0` in Admin zelf volledig ingevuld (10-12). Dit blok blijft staan als controle, niet als te doen:
 - [ ] Titel en beschrijving gelijk aan de huidige 2.0-pagina laten (checklist blok B).
 - [ ] Controleren dat de handle op `performance-gripsokken-2-0` staat en de opties Kleur en Maat heten.
 - [ ] Voorraad per variant echt tellen, niet negatief (checklist 8-12, A).
 - [ ] Alt per Admin-foto plakken (pakket §5, laatste tabel).
 
-**Stap 2, URL-wissel** (volgorde uit het stappenplan en de checklist; ik zet niets live). De volgorde van de themalinks is bindend, anders breken links:
+**Stap 2, URL-wissel** (volgorde uit het stappenplan en de checklist; ik zet niets live). **De teksten uit §1 tot §3 van het pakket zijn de stap-2-teksten: je plakt ze op de wisseldag en ze vervangen wat Lars nu in het conceptproduct heeft ingevuld (titel, beschrijving, SEO-titel en meta).** Neem dus niets over uit het huidige conceptproduct. De volgorde van de themalinks is bindend, anders breken links:
+
+**Stap A, vooraf, voorwaarde voor "30 dagen retour" in de beschrijving (Lars of Timo, Admin, direct live):**
+- [ ] Retourpolicy plakken uit [[Retourbeleid gelijktrekken (10-12-2026)]] sectie 2 en de controle uit sectie 5 van dat bestand doen. Lars gaf op 10-12 het besluit dat ik dit voorbereid; plakken blijft mensenwerk en is direct live. Gebeurt dit niet vóór de wisseldag, plak dan de beschrijving zonder retourzin (pakket §3, variant zonder).
 
 Voor het livegaan, in het werkthema (Website Agent, op een pull, nooit op live):
 1. [ ] De 1.0-links omzetten naar `/products/performance-gripsokken-1-0`: `templates/index.json` regel 105 (en regel 100), `templates/page.shop.json` (regel 58 tot 60, 189), en de overige kale-handle-plekken uit pakket §4 die de 1.0 bedoelen. Lege winkelwagen: `snippets/cart-drawer.liquid` regel 35 tot 58 heeft geen vaste link, alleen controleren. Reden: `wissel.py` (gelezen) neemt de 1.0-links niet mee en kan ze niet onderscheiden van 2.0-links zodra die de kale handle krijgen.
@@ -130,12 +142,13 @@ Voor het livegaan, in het werkthema (Website Agent, op een pull, nooit op live):
 5. [ ] Werkthema laten beoordelen via de preview; live pas na akkoord van Lars of Timo.
 
 Op de wisseldag, in Shopify Admin (Lars), in het conceptproduct, daarna publiceren:
-- [ ] Producttitel plakken (pakket §2) en beschrijving (§3).
+- [ ] Producttitel plakken (pakket §2) en beschrijving (§3, variant met "30 dagen retour" alleen als stap A klaar is). Vervangt wat Lars in stap 1 invulde.
 - [ ] SEO-titel en meta plakken en de tellers controleren (§1a, 60 en 142 tekens). Dit is besloten door Lars ("nog beter bij de wissel"), dus uitvoering, geen vraag.
 - [ ] FAQ: twee nieuwe vragen en de aanpassing van `vraag_01` zitten in het werkthema van punt 4 (§6); live pas na akkoord.
 - [ ] 1.0: titel en meta uit pakket §1b plakken.
 - [ ] Collectie: titel uit §1c plakken (mag eerder).
 - [ ] 1.0 naar handle `-1-0`, 2.0 naar `performance-gripsokken`; redirects zo zetten dat elke oude URL in één stap landt. Werkthema en handles tegelijk live: de 1.0-links uit punt 1 bestaan pas zodra `-1-0` bestaat.
+- [ ] **Stap D, redirects voor de twee pagina's (besluit Lars 10-12; een mens maakt ze, ik niet):** `/pages/gripsokken-2-0` naar `/products/performance-gripsokken` en `/pages/gripsokken-2-1` naar `/products/performance-gripsokken`. Pas ná de handle-wissel, anders landt de redirect op de 1.0. Beide pagina's hebben nu inhoud (HTTP 200); een Shopify-redirect werkt normaal alleen op een URL die geen pagina meer is. Dus de pagina's eerst verbergen of verwijderen (door een mens) en daarna de redirect testen: `curl -sI` geeft 301 naar de eind-URL, dan 200. Daarna uit de sitemap: dat volgt vanzelf als de pagina's weg zijn. Interne links om om te zetten: geen gevonden (sectie 4).
 - [ ] Werkthema live: alleen na akkoord van Lars of Timo.
 - [ ] Controleren: één 301, daarna 200, ook `/en/`; koopblok toont geen €0,00; checkout per kleur en maat.
 
@@ -176,7 +189,9 @@ Drempel uit de blauwdruk: na 4 weken positie "gripsokken" niet slechter dan 7,0 
 Niet gecontroleerd: de eigenlijke Admin-velden (geen login), render op 390 en 1280 px (er is niets gebouwd), het verschil tussen mijn pagina-lezing en de meting van Denzel, het werkelijke aantal links per pagina, en of de lokale pull van het werkthema gelijk is aan werkthema 205342998855 op dit moment. `wissel.py` is gelezen (niet gedraaid): het neemt de 1.0-links niet mee.
 Wat een expert zou toevoegen: een backlinkplan, een title-A/B-test met de SEO-routine na week 4, en een check op de Google Merchant-feed met de nieuwe URL.
 
-BESLISSING VOOR JOU: (1) `/pages/gripsokken-2-0` en `-2-1` doorsturen of uit de sitemap halen; (2) 1.0-tekst "95% meer grip" aanpassen bij de verhuizing naar `-1-0`; (3) de retourpagina `/policies/refund-policy` (14 dagen) gelijktrekken met 30 dagen, zodat "30 dagen retour" in de beschrijving kan; (4) `vraag_06` met prijzen laten staan of de prijzen eruit halen.
+BESLISSING VOOR JOU: (1) 1.0-tekst "95% meer grip" aanpassen bij de verhuizing naar `-1-0`, ja of nee; (2) akkoord op de concepttekst van de retourpolicy en wie hem plakt (direct live), met de juridische aandachtspunten uit [[Retourbeleid gelijktrekken (10-12-2026)]] sectie 4.
+
+Besloten door Lars op 10-12 en daarom geen vraag meer: gelijktrekken retour, redirects van `/pages/gripsokken-2-0` en `-2-1`, `vraag_06` met prijzen laten staan (wekelijkse tegenspraakcheck).
 
 Geen vraag meer: titel en meta op de wisseldag is al besloten door Lars ("nog beter bij de wissel"); de Oranje-claim in de meta is mijn aanbeveling met terugval (pakket §1a), tenzij Lars bezwaar heeft.
 BEOORDEEL: ★ 1 tot 5 na lezing.

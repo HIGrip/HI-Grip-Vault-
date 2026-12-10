@@ -1,0 +1,392 @@
+{%- comment -%}
+  hp-15 · Zakelijk bento (homepage). Titel gecentreerd met knop eronder, daaronder een bento met kaarten
+  (clubs, winkels, studio's). Gebouwd volgens 06_Website_Agent/Technisch/Sectieformat — standaard instellingen.md:
+  elke instelling die het uiterlijk bepaalt bestaat voor telefoon (_m) en laptop (_d); kleuren uit het merkpalet.
+  Ontwerp: artifact "Zakelijke sectie homepage", variant 6 (10-12-2026).
+{%- endcomment -%}
+{%- render 'hp-base' -%}
+{%- liquid
+  assign s = section.settings
+  assign sid = 'hgzb-' | append: section.id
+  assign tag = s.heading_tag | default: 'h2'
+  case s.width
+    when 'smal'
+      assign maxw = '1100px'
+    when 'vol'
+      assign maxw = 'none'
+    else
+      assign maxw = '1440px'
+  endcase
+  case s.radius
+    when 'geen'
+      assign rad = '0px'
+    when 'klein'
+      assign rad = '12px'
+    else
+      assign rad = '24px'
+  endcase
+  case s.glow_dir
+    when 'boven'
+      assign gdir = 'to bottom'
+      assign gstop = '60%'
+    when 'overal'
+      assign gdir = 'to top'
+      assign gstop = '200%'
+    else
+      assign gdir = 'to top'
+      assign gstop = '60%'
+  endcase
+  assign ga = s.glow_a | times: 1.0 | divided_by: 100
+  if s.glow == 'wit'
+    assign gcol = '255,255,255'
+  else
+    assign gcol = '0,0,0'
+  endif
+-%}
+<style>
+#{{ sid }} {
+  --hgzb-bg: {{ s.bg }}; --hgzb-h: {{ s.h_c }}; --hgzb-acc: {{ s.acc_c }}; --hgzb-word: {{ s.word_c }}; --hgzb-label: {{ s.label_c }};
+  --hgzb-max: {{ maxw }}; --hgzb-r: {{ rad }};
+  --hgzb-glow: {% if s.glow == 'geen' %}none{% else %}linear-gradient({{ gdir }}, rgba({{ gcol }},{{ ga }}), rgba({{ gcol }},0) {{ gstop }}){% endif %};
+}
+@media (max-width: 768px) {
+  #{{ sid }} {
+    --hgzb-pt: {{ s.pt_m }}px; --hgzb-pb: {{ s.pb_m }}px; --hgzb-gut: {{ s.gut_m }}px;
+    --hgzb-hs: {{ s.h_m }}px; --hgzb-ta: {{ s.align_m }}; --hgzb-bp: {{ s.pos_m }};
+    --hgzb-hmax: {{ s.hmax_m }}px; --hgzb-accd: {% if s.acc_inline_m %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_m }}px; --hgzb-s2: {{ s.sp_items_m }}px;
+    --hgzb-ba: {{ s.btn_align_m }}; --hp-btn-k: {% if s.btn_size_m == 'groot' %}1.15{% else %}1{% endif %}; --hgzb-chev: {% if s.btn_size_m == 'groot' %}48px{% else %}40px{% endif %}; --hgzb-bw: {% if s.btn_full_m %}100%{% else %}auto{% endif %};
+    --hgzb-ws: {{ s.word_m }}px; --hgzb-ta: {{ s.txt_pos_m }}; --hgzb-tj: {% if s.txt_pos_m == 'right' %}flex-end{% else %}flex-start{% endif %}; --hgzb-ws1: {{ s.word1_m }}px; --hgzb-ls: {{ s.label_size_m }}px;
+    --hgzb-gap: {{ s.gap_m }}px; --hgzb-ch: {{ s.card_h_m }}px; --hgzb-ch1: {{ s.card1_h_m }}px; --hgzb-cpad: {{ s.cpad_m }}px;
+  }
+  #{{ sid }} .hgzb__only-d { display: none !important; }
+  {%- unless s.show_m %} #{{ sid }} { display: none; }{% endunless %}
+  {%- unless s.head_m %} #{{ sid }} .hgzb__h { display: none; }{% endunless %}
+  {%- unless s.btn_m %} #{{ sid }} .hgzb__btnrow { display: none; }{% endunless %}
+}
+@media (min-width: 769px) {
+  #{{ sid }} {
+    --hgzb-pt: {{ s.pt_d }}px; --hgzb-pb: {{ s.pb_d }}px; --hgzb-gut: {{ s.gut_d }}px;
+    --hgzb-hs: {{ s.h_d }}px; --hgzb-ta: {{ s.align_d }}; --hgzb-bp: {{ s.pos_d }};
+    --hgzb-hmax: {{ s.hmax_d }}px; --hgzb-accd: {% if s.acc_inline_d %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_d }}px; --hgzb-s2: {{ s.sp_items_d }}px;
+    --hgzb-ba: {{ s.btn_align_d }}; --hp-btn-k: {% if s.btn_size_d == 'groot' %}1.15{% else %}1{% endif %}; --hgzb-chev: {% if s.btn_size_d == 'groot' %}48px{% else %}40px{% endif %}; --hgzb-bw: {% if s.btn_full_d %}100%{% else %}auto{% endif %};
+    --hgzb-ws: {{ s.word_d }}px; --hgzb-ta: {{ s.txt_pos_d }}; --hgzb-tj: {% if s.txt_pos_d == 'right' %}flex-end{% else %}flex-start{% endif %}; --hgzb-ws1: {{ s.word1_d }}px; --hgzb-ls: {{ s.label_size_d }}px;
+    --hgzb-gap: {{ s.gap_d }}px; --hgzb-bh: {{ s.bento_h_d }}px; --hgzb-ch: {{ s.card_h_d }}px; --hgzb-cols: {{ s.cols_d }}; --hgzb-cpad: {{ s.cpad_d }}px;
+  }
+  #{{ sid }} .hgzb__only-m { display: none !important; }
+  {%- unless s.show_d %} #{{ sid }} { display: none; }{% endunless %}
+  {%- unless s.head_d %} #{{ sid }} .hgzb__h { display: none; }{% endunless %}
+  {%- unless s.btn_d %} #{{ sid }} .hgzb__btnrow { display: none; }{% endunless %}
+}
+#{{ sid }} { background: var(--hgzb-bg); padding: var(--hgzb-pt) var(--hgzb-gut) var(--hgzb-pb); font-family: var(--hp-type-family, 'Poppins', sans-serif); }
+#{{ sid }} .hgzb__in { max-width: var(--hgzb-max); margin: 0 auto; }
+#{{ sid }} .hgzb__head { display: flex; flex-direction: column; align-items: var(--hgzb-bp); text-align: var(--hgzb-ta); margin-bottom: var(--hgzb-s2); }
+#{{ sid }} .hgzb__h { margin: 0; max-width: var(--hgzb-hmax); font-size: var(--hgzb-hs); font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: -0.04em; line-height: 0.88; color: var(--hgzb-h); }
+#{{ sid }} .hgzb__acc { display: var(--hgzb-accd, block); color: var(--hgzb-acc); }
+#{{ sid }} .hgzb__btnrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: var(--hgzb-ba); gap: 12px 24px; margin-top: var(--hgzb-s1); align-self: stretch; }
+#{{ sid }} .hgzb__btn { width: var(--hgzb-bw); justify-content: space-between; }
+#{{ sid }} .hgzb__btn .hp-pill__chev { width: var(--hgzb-chev, 40px); height: var(--hgzb-chev, 40px); }
+{%- if s.fit_d %}
+@media (min-width: 769px) { #{{ sid }} .hgzb__h[data-fit] { white-space: nowrap; } }
+{%- endif %}
+#{{ sid }} .hgzb__link2 { font: 700 13px/1.3 var(--hp-type-family); letter-spacing: var(--hp-type-track-label); text-transform: uppercase; color: var(--hgzb-label); text-decoration: underline; text-underline-offset: 4px; }
+#{{ sid }} .hgzb__grid { display: grid; gap: var(--hgzb-gap); }
+#{{ sid }} .hgzb__card { position: relative; display: block; overflow: hidden; border-radius: var(--hgzb-r); background: #141414; color: var(--hgzb-word); text-decoration: none; isolation: isolate; }
+#{{ sid }} .hgzb__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--fx) var(--fy); transition: transform 600ms var(--hp-ease, ease); }
+#{{ sid }} .hgzb__card::after { content: ''; position: absolute; inset: 0; background: var(--hgzb-glow); pointer-events: none; }
+#{{ sid }} .hgzb__body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: var(--hgzb-cpad); text-align: var(--hgzb-ta, left); }
+#{{ sid }} .hgzb__word { display: block; font-size: var(--hgzb-ws); font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: -0.04em; line-height: 0.9; color: var(--hgzb-word); overflow-wrap: anywhere; }
+#{{ sid }} .hgzb__label { display: flex; align-items: center; gap: 10px; margin-top: 14px; justify-content: var(--hgzb-tj, flex-start); font-size: var(--hgzb-ls); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.3; color: var(--hgzb-label); }
+#{{ sid }} .hgzb__chev { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #FFFFFF; color: #0A0A0A; transition: transform 160ms var(--hp-ease, ease); }
+#{{ sid }} .hgzb__chev svg { width: 12px; height: 12px; }
+{%- if s.hover_zoom %}
+#{{ sid }} .hgzb__card:hover .hgzb__img { transform: scale(1.04); }
+{%- endif %}
+#{{ sid }} .hgzb__card:hover .hgzb__chev { transform: translateX(3px); }
+#{{ sid }} .hgzb__card:focus-visible { outline: 2px solid #CCFF00; outline-offset: 3px; }
+@media (max-width: 768px) {
+  #{{ sid }} .hgzb__grid--stapel { grid-template-columns: 1fr; }
+  #{{ sid }} .hgzb__grid--stapel .hgzb__card { min-height: var(--hgzb-ch); }
+  #{{ sid }} .hgzb__grid--stapel .hgzb__card:first-child { min-height: var(--hgzb-ch1); }
+  #{{ sid }} .hgzb__grid--swipe { grid-auto-flow: column; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(var(--hgzb-gut) * -1); padding: 0 var(--hgzb-gut); scrollbar-width: none; }
+  #{{ sid }} .hgzb__grid--swipe::-webkit-scrollbar { display: none; }
+  #{{ sid }} .hgzb__grid--swipe .hgzb__card { min-height: var(--hgzb-ch); scroll-snap-align: center; }
+  #{{ sid }} .hgzb__card:first-child .hgzb__word { font-size: var(--hgzb-ws1); }
+}
+@media (min-width: 769px) {
+  #{{ sid }} .hgzb__grid--bento { grid-template-columns: 1.15fr 1fr 1fr; grid-auto-rows: calc((var(--hgzb-bh) - var(--hgzb-gap)) / 2); }
+  #{{ sid }} .hgzb__grid--bento .hgzb__card:first-child { grid-row: span 2; }
+  #{{ sid }} .hgzb__grid--bento .hgzb__card:first-child .hgzb__word { font-size: var(--hgzb-ws1); }
+  #{{ sid }} .hgzb__grid--bento .hgzb__card:not(:first-child) { grid-column: span 2; }
+  #{{ sid }} .hgzb__grid--rij { grid-template-columns: repeat(var(--hgzb-cols), minmax(0, 1fr)); grid-auto-rows: var(--hgzb-ch); }
+}
+{%- if s.anim_m or s.anim_d %}
+@media (prefers-reduced-motion: no-preference) {
+  {%- if s.anim_m %}
+  @media (max-width: 768px) { html.hp-motion #{{ sid }} .hgzb__fx { opacity: 0; transform: translateY(32px){% if s.anim_fx == 'zoom' %} scale(.96){% endif %}; transition: opacity 900ms var(--hp-ease, ease), transform 900ms var(--hp-ease, ease); } }
+  {%- endif %}
+  {%- if s.anim_d %}
+  @media (min-width: 769px) { html.hp-motion #{{ sid }} .hgzb__fx { opacity: 0; transform: translateY(32px){% if s.anim_fx == 'zoom' %} scale(.96){% endif %}; transition: opacity 900ms var(--hp-ease, ease), transform 900ms var(--hp-ease, ease); } }
+  {%- endif %}
+  html.hp-motion #{{ sid }}.is-in .hgzb__fx { opacity: 1; transform: none; }
+  html.hp-motion #{{ sid }}.is-in .hgzb__fx:nth-child(2) { transition-delay: 120ms; }
+  html.hp-motion #{{ sid }}.is-in .hgzb__fx:nth-child(3) { transition-delay: 240ms; }
+  html.hp-motion #{{ sid }}.is-in .hgzb__fx:nth-child(4) { transition-delay: 360ms; }
+}
+{%- endif %}
+</style>
+
+<section id="{{ sid }}" class="hgzb"{% if s.anchor != blank %} data-anchor="{{ s.anchor | handle }}"{% endif %}>
+  {%- if s.anchor != blank -%}<span id="{{ s.anchor | handle }}" style="position:relative;top:-80px;display:block"></span>{%- endif -%}
+  <div class="hgzb__in">
+    <div class="hgzb__head">
+      {%- if s.heading != blank or s.accent != blank -%}
+        <{{ tag }} class="hgzb__h"{% if s.fit_d %} data-fit{% endif %}>
+          {%- if s.heading_m != blank -%}
+            <span class="hgzb__only-d">{{ s.heading | newline_to_br }}</span><span class="hgzb__only-m">{{ s.heading_m | newline_to_br }}</span>
+          {%- else -%}
+            {{ s.heading | newline_to_br }}
+          {%- endif -%}
+          {%- if s.accent != blank -%}
+            {%- if s.accent_m != blank -%}
+              {{ " " }}<span class="hgzb__acc hgzb__only-d">{{ s.accent }}</span><span class="hgzb__acc hgzb__only-m">{{ s.accent_m }}</span>
+            {%- else -%}
+              {{ " " }}<span class="hgzb__acc">{{ s.accent }}</span>
+            {%- endif -%}
+          {%- endif -%}
+        </{{ tag }}>
+      {%- endif -%}
+      {%- if s.btn_show and s.btn_label != blank -%}
+        <div class="hgzb__btnrow">
+          <a class="hp-pill{% if s.btn_style == 'licht' %} hp-pill--light{% endif %} hgzb__btn" href="{{ s.btn_link | default: '/pages/zakelijk' }}">
+            {%- if s.btn_label_m != blank -%}<span class="hgzb__only-d">{{ s.btn_label }}</span><span class="hgzb__only-m">{{ s.btn_label_m }}</span>{%- else -%}{{ s.btn_label }}{%- endif -%}
+            <span class="hp-pill__chev" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M5 2.5 9.5 7 5 11.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+          </a>
+          {%- if s.link2_label != blank and s.link2_url != blank -%}<a class="hgzb__link2" href="{{ s.link2_url }}">{{ s.link2_label }}</a>{%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    {%- if section.blocks.size > 0 -%}
+      <div class="hgzb__grid hgzb__grid--{{ s.layout_d }} hgzb__grid--{{ s.layout_m }}">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign b = block.settings
+            assign vis = ''
+            unless b.show_m
+              assign vis = vis | append: ' hgzb__only-d'
+            endunless
+            unless b.show_d
+              assign vis = vis | append: ' hgzb__only-m'
+            endunless
+            if forloop.first
+              assign sz = '(min-width: 769px) 36vw, 92vw'
+            else
+              assign sz = '(min-width: 769px) 62vw, 92vw'
+            endif
+          -%}
+          {%- unless b.show_m == false and b.show_d == false -%}
+          <a class="hgzb__card hgzb__fx{{ vis }}" href="{{ b.link | default: '#' }}" {{ block.shopify_attributes }}>
+            {%- if b.image_m != blank -%}
+              {%- capture st -%}--fx:{{ b.fx_d }}%;--fy:{{ b.fy_d }}%{%- endcapture -%}
+              {%- render 'hp-img', image: b.image, class: 'hgzb__img hgzb__only-d', sizes: sz, widths: '600,900,1200,1600,2000', alt: b.alt, style: st -%}
+              {%- capture st -%}--fx:{{ b.fx_m }}%;--fy:{{ b.fy_m }}%{%- endcapture -%}
+              {%- render 'hp-img', image: b.image_m, class: 'hgzb__img hgzb__only-m', sizes: '92vw', widths: '400,600,800,1000', alt: b.alt, style: st -%}
+            {%- elsif b.image != blank -%}
+              {%- capture st -%}--fx:{{ b.fx_d }}%;--fy:{{ b.fy_d }}%{%- endcapture -%}
+              {%- render 'hp-img', image: b.image, class: 'hgzb__img hgzb__only-d', sizes: sz, widths: '600,900,1200,1600,2000', alt: b.alt, style: st -%}
+              {%- capture st -%}--fx:{{ b.fx_m }}%;--fy:{{ b.fy_m }}%{%- endcapture -%}
+              {%- render 'hp-img', image: b.image, class: 'hgzb__img hgzb__only-m', sizes: '92vw', widths: '400,600,800,1000', alt: b.alt, style: st -%}
+            {%- endif -%}
+            <span class="hgzb__body">
+              {%- if b.word != blank -%}<span class="hgzb__word">{{ b.word }}</span>{%- endif -%}
+              {%- if b.label != blank -%}<span class="hgzb__label"><span>{{ b.label }}</span>{%- if s.chev -%}<span class="hgzb__chev" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M5 2.5 9.5 7 5 11.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>{%- endif -%}</span>{%- endif -%}
+            </span>
+          </a>
+          {%- endunless -%}
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{%- if s.anim_m or s.anim_d -%}
+<script>
+  (function () {
+    var el = document.getElementById('{{ sid }}');
+    if (!el) return;
+    if (!('IntersectionObserver' in window)) { el.classList.add('is-in'); return; }
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { el.classList.add('is-in'); io.disconnect(); } }); }, { threshold: 0.15 });
+    io.observe(el);
+    if (window.Shopify && Shopify.designMode) el.classList.add('is-in');
+  })();
+</script>
+{%- endif -%}
+
+{%- if s.fit_d -%}
+<script>
+  (function () {
+    var el = document.getElementById('{{ sid }}'); if (!el) return;
+    var h = el.querySelector('.hgzb__h[data-fit]'); if (!h) return;
+    var mq = window.matchMedia('(min-width: 769px)');
+    function fit() {
+      h.style.fontSize = '';
+      if (!mq.matches) return;
+      var avail = h.parentElement.clientWidth, w = h.scrollWidth;
+      if (w > avail) h.style.fontSize = (parseFloat(getComputedStyle(h).fontSize) * avail / w * 0.98) + 'px';
+    }
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    window.addEventListener('resize', fit, { passive: true });
+    if (window.Shopify && Shopify.designMode) document.addEventListener('shopify:section:load', fit);
+  })();
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Zakelijk bento",
+  "tag": "div",
+  "class": "hgzb-section",
+  "settings": [
+    { "type": "header", "content": "Inhoud: kop" },
+    { "type": "textarea", "id": "heading", "label": "Kop", "default": "Jouw club.\nJouw schap.", "info": "Elke nieuwe regel is een nieuwe regel in de kop." },
+    { "type": "text", "id": "accent", "label": "Tweede deel van de kop (andere kleur)", "default": "Jouw studio." },
+    { "type": "textarea", "id": "heading_m", "label": "Kop telefoon", "info": "Leeg = dezelfde als laptop." },
+    { "type": "checkbox", "id": "acc_inline_m", "label": "Tweede deel op dezelfde regel (telefoon)", "default": false },
+    { "type": "checkbox", "id": "acc_inline_d", "label": "Tweede deel op dezelfde regel (laptop)", "default": true },
+    { "type": "checkbox", "id": "fit_d", "label": "Kop krimpt mee zodat hij op één regel blijft (laptop)", "default": true, "info": "Op een smaller scherm wordt de kop kleiner in plaats van af te breken." },
+    { "type": "text", "id": "accent_m", "label": "Tweede deel telefoon", "info": "Leeg = dezelfde als laptop." },
+    { "type": "select", "id": "heading_tag", "label": "Kopniveau", "default": "h2", "options": [
+      { "value": "h1", "label": "H1" }, { "value": "h2", "label": "H2" }, { "value": "h3", "label": "H3" },
+      { "value": "h4", "label": "H4" }, { "value": "h5", "label": "H5" }, { "value": "h6", "label": "H6" }, { "value": "p", "label": "Gewone tekst" } ] },
+
+    { "type": "header", "content": "Tekst" },
+    { "type": "select", "id": "h_c", "label": "Kleur kop", "default": "#FFFFFF", "options": [
+      { "value": "#FFFFFF", "label": "Wit" }, { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#909194", "label": "Titanium (grijs)" },
+      { "value": "#CCFF00", "label": "Volt" }, { "value": "#EAE8E5", "label": "Gebroken wit" }, { "value": "#1A1A1A", "label": "Carbon" } ] },
+    { "type": "select", "id": "acc_c", "label": "Kleur tweede deel kop", "default": "#CCFF00", "options": [
+      { "value": "#FFFFFF", "label": "Wit" }, { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#909194", "label": "Titanium (grijs)" },
+      { "value": "#CCFF00", "label": "Volt" }, { "value": "#EAE8E5", "label": "Gebroken wit" }, { "value": "#1A1A1A", "label": "Carbon" } ] },
+    { "type": "range", "id": "h_m", "label": "Kopgrootte telefoon", "min": 24, "max": 80, "step": 1, "unit": "px", "default": 48 },
+    { "type": "range", "id": "h_d", "label": "Kopgrootte laptop", "min": 40, "max": 140, "step": 2, "unit": "px", "default": 62 },
+    { "type": "select", "id": "align_m", "label": "Tekstuitlijning telefoon", "default": "center", "options": [ { "value": "left", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "right", "label": "Rechts" } ] },
+    { "type": "select", "id": "align_d", "label": "Tekstuitlijning laptop", "default": "center", "options": [ { "value": "left", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "right", "label": "Rechts" } ] },
+    { "type": "select", "id": "pos_m", "label": "Positie tekstblok telefoon", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
+    { "type": "select", "id": "pos_d", "label": "Positie tekstblok laptop", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
+    { "type": "range", "id": "hmax_m", "label": "Maximale kopbreedte telefoon", "min": 200, "max": 800, "step": 10, "unit": "px", "default": 800 },
+    { "type": "range", "id": "hmax_d", "label": "Maximale kopbreedte laptop", "min": 400, "max": 1440, "step": 20, "unit": "px", "default": 1440 },
+    { "type": "checkbox", "id": "head_m", "label": "Kop tonen op telefoon", "default": true },
+    { "type": "checkbox", "id": "head_d", "label": "Kop tonen op laptop", "default": true },
+
+    { "type": "header", "content": "Knop" },
+    { "type": "checkbox", "id": "btn_show", "label": "Knop tonen", "default": true },
+    { "type": "text", "id": "btn_label", "label": "Knoptekst", "default": "Vraag een gratis sample" },
+    { "type": "text", "id": "btn_label_m", "label": "Knoptekst telefoon", "info": "Leeg = dezelfde als laptop." },
+    { "type": "url", "id": "btn_link", "label": "Knoplink" },
+    { "type": "select", "id": "btn_style", "label": "Knopstijl", "default": "licht", "options": [ { "value": "licht", "label": "Zwart op wit (witte knop)" }, { "value": "donker", "label": "Wit op zwart (zwarte knop)" } ] },
+    { "type": "select", "id": "btn_size_m", "label": "Knopgrootte telefoon", "default": "groot", "options": [ { "value": "normaal", "label": "Normaal" }, { "value": "groot", "label": "Groot" } ] },
+    { "type": "select", "id": "btn_size_d", "label": "Knopgrootte laptop", "default": "groot", "options": [ { "value": "normaal", "label": "Normaal" }, { "value": "groot", "label": "Groot" } ] },
+    { "type": "select", "id": "btn_align_m", "label": "Knopuitlijning telefoon", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
+    { "type": "select", "id": "btn_align_d", "label": "Knopuitlijning laptop", "default": "center", "options": [ { "value": "flex-start", "label": "Links" }, { "value": "center", "label": "Midden" }, { "value": "flex-end", "label": "Rechts" } ] },
+    { "type": "checkbox", "id": "btn_full_m", "label": "Volle breedte op telefoon", "default": true },
+    { "type": "checkbox", "id": "btn_full_d", "label": "Volle breedte op laptop", "default": false },
+    { "type": "checkbox", "id": "btn_m", "label": "Knop tonen op telefoon", "default": true },
+    { "type": "checkbox", "id": "btn_d", "label": "Knop tonen op laptop", "default": true },
+    { "type": "text", "id": "link2_label", "label": "Tweede link: tekst" },
+    { "type": "url", "id": "link2_url", "label": "Tweede link: url" },
+
+    { "type": "header", "content": "Items (kaarten)" },
+    { "type": "paragraph", "content": "Elke kaart is een blok: toevoegen, verwijderen en verslepen. In de bento wordt de eerste kaart de grote kaart links." },
+    { "type": "select", "id": "layout_d", "label": "Indeling laptop", "default": "bento", "options": [ { "value": "bento", "label": "Bento (grote kaart links)" }, { "value": "rij", "label": "Naast elkaar" } ] },
+    { "type": "select", "id": "layout_m", "label": "Indeling telefoon", "default": "stapel", "options": [ { "value": "stapel", "label": "Onder elkaar" }, { "value": "swipe", "label": "Swipe-carrousel" } ] },
+    { "type": "range", "id": "cols_d", "label": "Aantal per rij laptop (bij naast elkaar)", "min": 2, "max": 6, "step": 1, "default": 3 },
+    { "type": "range", "id": "bento_h_d", "label": "Hoogte bento laptop", "min": 400, "max": 1000, "step": 10, "unit": "px", "default": 700 },
+    { "type": "range", "id": "card_h_d", "label": "Kaarthoogte laptop (bij naast elkaar)", "min": 240, "max": 800, "step": 10, "unit": "px", "default": 440 },
+    { "type": "range", "id": "card1_h_m", "label": "Hoogte eerste kaart telefoon", "min": 240, "max": 700, "step": 10, "unit": "px", "default": 520 },
+    { "type": "range", "id": "card_h_m", "label": "Hoogte overige kaarten telefoon", "min": 200, "max": 700, "step": 10, "unit": "px", "default": 380 },
+    { "type": "range", "id": "word_m", "label": "Grootte kaartwoord telefoon", "min": 24, "max": 80, "step": 1, "unit": "px", "default": 44 },
+    { "type": "range", "id": "word_d", "label": "Grootte kaartwoord laptop", "min": 32, "max": 140, "step": 2, "unit": "px", "default": 80 },
+    { "type": "range", "id": "word1_m", "label": "Grootte woord eerste kaart telefoon", "min": 24, "max": 90, "step": 1, "unit": "px", "default": 52 },
+    { "type": "range", "id": "word1_d", "label": "Grootte woord eerste kaart laptop", "min": 32, "max": 160, "step": 2, "unit": "px", "default": 80 },
+    { "type": "range", "id": "label_size_m", "label": "Labelgrootte telefoon", "min": 10, "max": 20, "step": 1, "unit": "px", "default": 12 },
+    { "type": "range", "id": "label_size_d", "label": "Labelgrootte laptop", "min": 10, "max": 22, "step": 1, "unit": "px", "default": 13 },
+    { "type": "select", "id": "txt_pos_m", "label": "Kaarttekst telefoon", "default": "right", "options": [ { "value": "left", "label": "Linksonder" }, { "value": "right", "label": "Rechtsonder" } ] },
+    { "type": "select", "id": "txt_pos_d", "label": "Kaarttekst laptop", "default": "right", "options": [ { "value": "left", "label": "Linksonder" }, { "value": "right", "label": "Rechtsonder" } ] },
+    { "type": "select", "id": "word_c", "label": "Kleur kaartwoord", "default": "#FFFFFF", "options": [
+      { "value": "#FFFFFF", "label": "Wit" }, { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#CCFF00", "label": "Volt" }, { "value": "#EAE8E5", "label": "Gebroken wit" } ] },
+    { "type": "select", "id": "label_c", "label": "Kleur labels", "default": "#FFFFFF", "options": [
+      { "value": "#FFFFFF", "label": "Wit" }, { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#909194", "label": "Titanium (grijs)" }, { "value": "#CCFF00", "label": "Volt" } ] },
+    { "type": "checkbox", "id": "chev", "label": "Chevronrondje bij het label", "default": true },
+    { "type": "range", "id": "cpad_m", "label": "Binnenruimte kaart telefoon", "min": 12, "max": 48, "step": 2, "unit": "px", "default": 24 },
+    { "type": "range", "id": "cpad_d", "label": "Binnenruimte kaart laptop", "min": 16, "max": 64, "step": 2, "unit": "px", "default": 32 },
+
+    { "type": "header", "content": "Media (alle kaarten)" },
+    { "type": "select", "id": "radius", "label": "Hoekafronding", "default": "groot", "options": [ { "value": "geen", "label": "Geen" }, { "value": "klein", "label": "Klein" }, { "value": "groot", "label": "Groot" } ] },
+    { "type": "select", "id": "glow", "label": "Verloop over de foto", "default": "zwart", "options": [ { "value": "geen", "label": "Geen" }, { "value": "zwart", "label": "Zwart" }, { "value": "wit", "label": "Wit" } ] },
+    { "type": "select", "id": "glow_dir", "label": "Richting verloop", "default": "onder", "options": [ { "value": "onder", "label": "Onder" }, { "value": "boven", "label": "Boven" }, { "value": "overal", "label": "Overal" } ] },
+    { "type": "range", "id": "glow_a", "label": "Sterkte verloop", "min": 0, "max": 90, "step": 5, "unit": "%", "default": 80 },
+    { "type": "checkbox", "id": "hover_zoom", "label": "Foto zoomt licht in bij hover", "default": true },
+
+    { "type": "header", "content": "Indeling en ruimte" },
+    { "type": "range", "id": "sp_btn_m", "label": "Ruimte kop en knop telefoon", "min": 0, "max": 80, "step": 2, "unit": "px", "default": 24 },
+    { "type": "range", "id": "sp_btn_d", "label": "Ruimte kop en knop laptop", "min": 0, "max": 120, "step": 2, "unit": "px", "default": 32 },
+    { "type": "range", "id": "sp_items_m", "label": "Ruimte knop en kaarten telefoon", "min": 0, "max": 120, "step": 2, "unit": "px", "default": 40 },
+    { "type": "range", "id": "sp_items_d", "label": "Ruimte knop en kaarten laptop", "min": 0, "max": 160, "step": 2, "unit": "px", "default": 56 },
+    { "type": "range", "id": "gap_m", "label": "Ruimte tussen kaarten telefoon", "min": 0, "max": 40, "step": 2, "unit": "px", "default": 12 },
+    { "type": "range", "id": "gap_d", "label": "Ruimte tussen kaarten laptop", "min": 0, "max": 48, "step": 2, "unit": "px", "default": 16 },
+
+    { "type": "header", "content": "Achtergrond" },
+    { "type": "select", "id": "bg", "label": "Achtergrondkleur", "default": "#0A0A0A", "options": [
+      { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#111111", "label": "Onyx" }, { "value": "#1A1A1A", "label": "Carbon" },
+      { "value": "#FFFFFF", "label": "Wit" }, { "value": "#EAE8E5", "label": "Gebroken wit" }, { "value": "#F7F7F7", "label": "Studiogrijs" } ] },
+
+    { "type": "header", "content": "Sectie" },
+    { "type": "select", "id": "width", "label": "Breedte", "default": "pagina", "options": [ { "value": "smal", "label": "Smal" }, { "value": "pagina", "label": "Pagina" }, { "value": "vol", "label": "Volledige breedte" } ] },
+    { "type": "range", "id": "gut_m", "label": "Zijmarge telefoon", "min": 0, "max": 40, "step": 2, "unit": "px", "default": 16 },
+    { "type": "range", "id": "gut_d", "label": "Zijmarge laptop", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 40 },
+    { "type": "range", "id": "pt_m", "label": "Ruimte boven telefoon", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 48 },
+    { "type": "range", "id": "pt_d", "label": "Ruimte boven laptop", "min": 0, "max": 200, "step": 4, "unit": "px", "default": 80 },
+    { "type": "range", "id": "pb_m", "label": "Ruimte onder telefoon", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 48 },
+    { "type": "range", "id": "pb_d", "label": "Ruimte onder laptop", "min": 0, "max": 200, "step": 4, "unit": "px", "default": 80 },
+    { "type": "checkbox", "id": "show_m", "label": "Sectie tonen op telefoon", "default": true },
+    { "type": "checkbox", "id": "show_d", "label": "Sectie tonen op laptop", "default": true },
+    { "type": "text", "id": "anchor", "label": "Anker-ID", "info": "Voor links als #zakelijk. Zonder #." },
+
+    { "type": "header", "content": "Animatie" },
+    { "type": "checkbox", "id": "anim_m", "label": "Animatie op telefoon", "default": true },
+    { "type": "checkbox", "id": "anim_d", "label": "Animatie op laptop", "default": true },
+    { "type": "select", "id": "anim_fx", "label": "Effect", "default": "inschuiven", "options": [ { "value": "inschuiven", "label": "Inschuiven" }, { "value": "zoom", "label": "Inschuiven met zoom" } ], "info": "Volgt altijd de apparaatinstelling 'beperk beweging'." }
+  ],
+  "blocks": [
+    {
+      "type": "kaart",
+      "name": "Kaart",
+      "settings": [
+        { "type": "text", "id": "word", "label": "Woord op de foto", "default": "Clubs" },
+        { "type": "text", "id": "label", "label": "Label", "default": "Eigen clubkleuren en logo" },
+        { "type": "url", "id": "link", "label": "Link" },
+        { "type": "image_picker", "id": "image", "label": "Foto laptop" },
+        { "type": "image_picker", "id": "image_m", "label": "Foto telefoon", "info": "Leeg = foto laptop." },
+        { "type": "text", "id": "alt", "label": "Alt-tekst", "info": "Leeg = alt van het bestand." },
+        { "type": "range", "id": "fx_m", "label": "Focuspunt horizontaal telefoon", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50 },
+        { "type": "range", "id": "fy_m", "label": "Focuspunt verticaal telefoon", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50 },
+        { "type": "range", "id": "fx_d", "label": "Focuspunt horizontaal laptop", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50 },
+        { "type": "range", "id": "fy_d", "label": "Focuspunt verticaal laptop", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50 },
+        { "type": "checkbox", "id": "show_m", "label": "Tonen op telefoon", "default": true },
+        { "type": "checkbox", "id": "show_d", "label": "Tonen op laptop", "default": true }
+      ]
+    }
+  ],
+  "max_blocks": 6,
+  "presets": [
+    {
+      "name": "Zakelijk bento",
+      "blocks": [
+        { "type": "kaart", "settings": { "word": "Clubs", "label": "Eigen clubkleuren en logo", "link": "/pages/zakelijk#clubs" } },
+        { "type": "kaart", "settings": { "word": "Winkels", "label": "Vanaf 6 paar, adviesprijs €19,95", "link": "/pages/zakelijk#retailers" } },
+        { "type": "kaart", "settings": { "word": "Studio's", "label": "Eigen ontwerp vanaf 150 paar", "link": "/pages/zakelijk#studios" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

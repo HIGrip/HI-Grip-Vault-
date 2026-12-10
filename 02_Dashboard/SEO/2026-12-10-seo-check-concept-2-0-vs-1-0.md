@@ -195,3 +195,17 @@ Besloten door Lars op 10-12 en daarom geen vraag meer: gelijktrekken retour, red
 
 Geen vraag meer: titel en meta op de wisseldag is al besloten door Lars ("nog beter bij de wissel"); de Oranje-claim in de meta is mijn aanbeveling met terugval (pakket §1a), tenzij Lars bezwaar heeft.
 BEOORDEEL: ★ 1 tot 5 na lezing.
+
+## Aantekeningen
+
+Tegenspraakcheck 10-12-2026 (taak t_ef8ec7dc). Zelf live hermeten (web_extract), hersteld in werkthema 205342998855 (unpublished; live 206420508999 niet aangeraakt, niets in Admin). Gecontroleerd in preview op 390 px.
+
+| # | Bevinding | Echt? | Wat staat er nu |
+|---|---|---|---|
+| 1 | `/collections/gripsokken`: "3000+ sporters gingen je voor" | Ja, live bevestigd | Werkthema `templates/collection.json` USP nu "3500+ sporters gingen je voor"; preview toont 3500+ (390 px). Rest: de collectiebeschrijving in Shopify Admin (zichtbaar in de JSON-LD) zegt nog "Al 3000+ sporters gingen je voor". Dat staat in Admin, niet in het thema, en valt buiten mijn grens. Aanpassen door Lars of Timo. |
+| 2 | Homepage-FAQ koppelt x2 aan Performance Days (27 t/m 30 november) | Ja, tegenstrijdig | Feit: de actie is verlopen. De PDP-instelling `deal_end` is 30-11-2026 23:59, het x2-blok is op de live en preview-PDP niet meer zichtbaar, en live prijzen zijn normaal (1.0 €14,95; 2.0 €17,95). De live homepage-FAQ "Wat kosten HÏ Grip gripsokken?" noemt de actie nog in de tegenwoordige tijd. De "+1/+3/+5 paar gratis" zit niet zichtbaar op de PDP, maar nog wel in het blok Early Access in `templates/index.json` (`offer_label` "1+1, 3+3 of 5+5 gratis", lead "tot 25 nov"). Niets aangepast. |
+| 3 | 95%-claim zonder bronregel op 2.0-pagina | Deels | De 1.0-pagina is vals alarm (noemt bronnen). Op de 2.0-PDP stond de claim zichtbaar zonder bron; de bronlink stond er alleen als verborgen schermlezer-tekst achter. De FAQ op dezelfde pagina en de homepage-FAQ hebben de bron wel. Fix in werkthema `templates/product.performance-grip-socks-2.json`: "Gripsokken geven 95% meer grip dan gewone sokken (Apps et al. 2022)." Preview 390 px toont de bronregel in de zichtbare tekst. Categorieformulering blijft (geen HÏ Grip-test), conform Feiten. |
+
+Besluit: de x2-actie (HÏ Performance Days) is verlopen. Kies voor Lars: (a) actie bewust beëindigd laten en de homepage-FAQ-alinea over de actie plus het Early Access-blok in het werkthema herschrijven of verwijderen, of (b) actie verlengen of herhalen (dan nieuwe einddatum en tekst). Tot dat besluit staat er niets aangepast.
+
+Niet gecontroleerd: andere pagina's op "3000+" buiten collectie, index, PDP en over-ons (over-ons mag 3000+ behouden voor de tijdlijn). Live zetten van 1 en 3 doet Lars (preview: `?preview_theme_id=205342998855`).

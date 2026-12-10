@@ -8,6 +8,15 @@ onderzoek: 2026-12-10-seo-check-concept-2-0-vs-1-0
 
 > Map: [[06 Website Agent — Index]]
 
+## Wijzigingen na besluiten Lars 10-12 (nieuwste bovenaan)
+
+| Besluit Lars | Wat er nu staat | Plek |
+|---|---|---|
+| Retour gelijktrekken | Beschrijving heeft "30 dagen retour" met voorwaarde en een variant zonder; policy-concept in [[Retourbeleid gelijktrekken (10-12-2026)]] | §3, §0 |
+| `/pages/gripsokken-2-0` en `-2-1` worden redirects | Live bevindingen en uitvoering (door een mens) | §4b, check-notitie sectie 4 en 5 |
+| `vraag_06` met prijzen blijft | Geen open besluit meer | §6 |
+| Conceptproduct al ingevuld (stap 1) | §1 tot §3 zijn de stap-2-teksten en vervangen wat Lars nu heeft ingevuld | §0 |
+
 ## Wijzigingen ronde 1 (correctie 1 na QA CORRIGEER)
 
 Per herstelpunt: wat er nu staat en op welke regel van dit pakket (C = regel in de check-notitie).
@@ -41,11 +50,13 @@ Per herstelpunt: wat er nu staat en op welke regel (C = regel in de check-notiti
 | 6 | Bron 74 afbeeldingen (meting Denzel 10-12) genoemd; wit-miniaturen `t-sok-wit`, `t-pack3-wit`, `t-pack5-wit` in het alt-oordeel | C 74, 158 |
 
 > [!summary] Kern
-> Plakklaar in Shopify Admin op de wisseldag (stap 2): SEO-titel (60 tekens), meta (142), producttitel, beschrijving (2x "gripsokken", 1x "grip sokken"), twee nieuwe FAQ-vragen en één aangepast FAQ-antwoord. Daarnaast tien interne links met exacte zin of veld, per link wie het doet. Alt-teksten staan al in het thema; twee alts moeten beter. Geen retourclaim in de beschrijving tot Lars besluit over de retourpagina. Nummer 1 is niet beloofd.
+> Plakklaar in Shopify Admin op de wisseldag (stap 2): SEO-titel (60 tekens), meta (142), producttitel, beschrijving (2x "gripsokken", 1x "grip sokken"), twee nieuwe FAQ-vragen en één aangepast FAQ-antwoord. Daarnaast tien interne links met exacte zin of veld, per link wie het doet. Alt-teksten staan al in het thema; twee alts moeten beter. Geen retourclaim in titel en meta; in de beschrijving staat "30 dagen retour" onder de voorwaarde dat de retourpolicy eerst is gelijkgetrokken (besluit Lars 10-12). Nummer 1 is niet beloofd.
 
 Hoort bij [[2026-12-10-seo-check-concept-2-0-vs-1-0]]. Alles hieronder is concept en nog niet door Website Copy of Website-QA gezien (QA ronde 1 gaf CORRIGEER; dit is het herstel). Lars plakt het in Shopify Admin; ik wijzig daar niets. Elke tekst gebruikt alleen feiten uit [[Feiten & Actuele Staat]] en [[Performance Grip Socks 2.0]]. Geen gedachtestreepjes.
 
 ## 0. Stap 1 en stap 2: wat wanneer
+
+**Stap 1 is al gedaan: Lars heeft het conceptproduct in Admin zelf volledig ingevuld (10-12). §1 tot §3 hieronder zijn de stap-2-teksten, voor de wisseldag. Ze vervangen wat hij nu heeft ingevuld (producttitel, beschrijving, SEO-titel, meta).** Neem niets uit het huidige conceptproduct over.
 
 | Stap | Wat | SEO-tekst plakken? |
 |---|---|---|
@@ -108,11 +119,15 @@ De H1 "Kies je gripsok." blijft en sluit aan op deze titel. Tekens geteld met ee
 <li>Constructie: naadloos rondom gebreid, versterkte hiel</li>
 <li>Maten: 35-38, 39-42 en 43-47. Kleuren: zwart en wit</li>
 </ul>
-<p>Gratis verzending vanaf €35 en binnen 1 werkdag verzonden.</p>
+<p>Gratis verzending vanaf €35, binnen 1 werkdag verzonden en 30 dagen retour.</p>
 ```
 
+**Variant zonder retourzin** (gebruiken als de retourpolicy op de wisseldag nog niet is geplakt): laatste regel `<p>Gratis verzending vanaf €35 en binnen 1 werkdag verzonden.</p>`.
+
+**Voorwaarde voor de variant met "30 dagen retour" (besluit Lars 10-12):** `/policies/refund-policy` moet eerst zijn gelijkgetrokken met `/pages/retourbeleid` (concepttekst: [[Retourbeleid gelijktrekken (10-12-2026)]]; plakken door Lars of Timo, direct live). Zie de wisseldag-lijst stap A in de check-notitie. Check vóór plakken van de beschrijving: `/policies/refund-policy` zegt 30 dagen en niet meer 14 dagen, "ongeopend" of 25%.
+
 - "gripsokken" staat 2 keer ("Performance Gripsokken 2.0" en "gripsokken voor padel"), "grip sokken" 1 keer. Geteld op de HTML hierboven.
-- Geen retourzin: `/policies/refund-policy` zegt nog 14 dagen (met 25% herbevoorradingskosten), `/pages/retourbeleid` en Feiten zeggen 30 dagen. Zolang die verschillen staat "30 dagen retour" niet in de beschrijving. Toevoegen zodra de policy is gelijkgetrokken: laatste zin wordt dan `Gratis verzending vanaf €35, binnen 1 werkdag verzonden en 30 dagen retour.` Zie Besluit in de check-notitie.
+- Retour: "30 dagen retour" staat in de hoofdvariant (Feiten r.92: 30 dagen). Titel en meta hebben geen retourclaim.
 - Geen materiaalpercentages: Feiten markeert ze als "nog niet tegen het label gecontroleerd". Alleen "Coolmax®" staat erin (Brand Core). Volledige samenstelling toevoegen kan na een labelcheck.
 - De grip-claim met 95% staat in de FAQ met bronregel, niet in de beschrijving.
 
@@ -144,6 +159,10 @@ De nummering is gewijzigd ten opzichte van versie 1: de collectie is nr. 1 gewor
 `wissel.py` (gelezen, alleen lezen): het script vervangt alleen de exacte handles `performance-gripsokken-2-0-zwart` of `-wit` (stap 1), en in stap 2 met `--van performance-gripsokken-2-0` alleen die handle. De kale handle `performance-gripsokken` en `-1-0` raakt het niet. Het script neemt de 1.0-links dus **niet** mee, en het kan ze niet onderscheiden van 2.0-links zodra stap 2 ze op de kale handle zet. Daarom is de volgorde bindend (zie "Moment van de wissel" in de check-notitie, stap 2, nummers 1 tot 5). Eigenaar: Website Agent in het werkthema.
 
 Aanvullend, niet in de tien: `/pages/collection` (de links naar 2.0 daar lopen via `wissel.py`; de 1.0-links daar niet, zie voorwaarde) en `/pages/ontdek-jouw-sport`. De modelkiezer uit de blauwdruk ontwerpt de Design Agent (§7).
+
+### 4b. `/pages/gripsokken-2-0` en `/pages/gripsokken-2-1` (besluit Lars 10-12)
+
+Besluit: 2.0 wordt het standaardmodel; beide pagina's worden redirects naar `/products/performance-gripsokken`. Live gelezen op 10-12 (details in de check-notitie, sectie 4): beide HTTP 200, indexeerbaar (geen noindex), in de sitemap, canonical naar zichzelf, en niemand linkt ernaar behalve de pagina's zelf (37 sitemap-URL's gecrawld, plus een verse pull van werkthema 205342998855 met 0 treffers). Interne links die in de klaarstaande diffs meegenomen moeten worden: **geen**; de diffs in "Klaar voor de wisseldag" hoeven niet te veranderen. Redirects maakt een mens, op de wisseldag na de handle-wissel (check-notitie sectie 5, stap D). Niet gecontroleerd: links vanuit Admin-blogteksten, e-mails, advertenties, Merchant-feed en externe sites.
 
 ## 5. Alt-teksten
 
@@ -208,7 +227,7 @@ Totaal na dit pakket: 12 vragen op de live site (10 plus 2), 13 in het werkthema
 
 Eerlijk over de waarde: Google toont FAQ-rich-results voor webshops sinds 2023 zelden. De waarde van deze vragen zit in de inhoud op de pagina, niet in het schema.
 
-Niet toegevoegd, bewust: "goedkope gripsokken" (past niet bij het prijsniveau van de 2.0) en typfouten. Let op: `vraag_06` noemt prijzen (€17,95 en €14,95) en veroudert bij een prijswijziging; zie Besluit in de check-notitie.
+Niet toegevoegd, bewust: "goedkope gripsokken" (past niet bij het prijsniveau van de 2.0) en typfouten. `vraag_06` noemt prijzen (€17,95 en €14,95) en blijft staan (besluit Lars 10-12); een prijswijziging wordt opgevangen door de wekelijkse tegenspraakcheck van Denzel. Geen open besluit meer.
 
 ## 7. Themawijzigingen (alleen werkthema 205342998855, niet live)
 

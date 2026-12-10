@@ -28,18 +28,18 @@ gerelateerd: [2026-12-03-seo-striking-distance, 2026-12-01-seo-blauwdruk-product
 
 Per herstelpunt: wat er nu staat en op welke regel van deze notitie (P = regel in het pakket).
 
-| Punt | Wat er nu staat | Regel |
-|---|---|---|
-| 1 | De €30/€13,49-tegenstrijdigheid is verwijderd; prijzen en drempel kloppen met Feiten | 93 |
-| 2 | Samengevoegd beeld (±3.747 vertoningen, 9 klikken, ±0,24%) in kern, titelregel en samenvatting; "het pakket dicht die 3" vervangen door de echte stand | 4, 11, 38 |
-| 3 | "Zonder bron" vervangen door het citaat uit de 1.0 (factor 9, 16 en open punt) | 58, 65, 94 |
-| 4 | "30 dagen retour" niet in de beschrijving; Besluit voor Lars bij besluit 4 | 98, 156 |
-| 5 | FAQ: twee schrappen, twee nieuwe, 7 en 10 en 12 consistent geteld; waarde van FAQ-schema eerlijk benoemd | 59, 156 (P 173) |
-| 6 | Stap 1 (samenvoegen) en stap 2 (URL-wissel) gescheiden, afwijking van checklist en "eerst meten" benoemd | 69, 102 (P 35) |
-| 7 | Titel opnieuw gekozen en onderbouwd, meta met Oranje, tellingen | 50 (P 48) |
-| 8 | Interne links met zin, plek en eigenaar; ankers op zoekterm | 60 (P 106) |
-| 9 | Callout Kern, 7 FAQ-vragen op de 1.0, 107 vertoningen typfouten, "gripsokken" 2x | 37, 57, 59 (P 101) |
-| 10 | Factor 14 pas na de wissel meetbaar; canonical in nazorg | 63, 123 |
+| Punt | Wat er nu staat                                                                                                                                        | Regel              |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
+| 1    | De €30/€13,49-tegenstrijdigheid is verwijderd; prijzen en drempel kloppen met Feiten                                                                   | 93                 |
+| 2    | Samengevoegd beeld (±3.747 vertoningen, 9 klikken, ±0,24%) in kern, titelregel en samenvatting; "het pakket dicht die 3" vervangen door de echte stand | 4, 11, 38          |
+| 3    | "Zonder bron" vervangen door het citaat uit de 1.0 (factor 9, 16 en open punt)                                                                         | 58, 65, 94         |
+| 4    | "30 dagen retour" niet in de beschrijving; Besluit voor Lars bij besluit 4                                                                             | 98, 156            |
+| 5    | FAQ: twee schrappen, twee nieuwe, 7 en 10 en 12 consistent geteld; waarde van FAQ-schema eerlijk benoemd                                               | 59, 156 (P 173)    |
+| 6    | Stap 1 (samenvoegen) en stap 2 (URL-wissel) gescheiden, afwijking van checklist en "eerst meten" benoemd                                               | 69, 102 (P 35)     |
+| 7    | Titel opnieuw gekozen en onderbouwd, meta met Oranje, tellingen                                                                                        | 50 (P 48)          |
+| 8    | Interne links met zin, plek en eigenaar; ankers op zoekterm                                                                                            | 60 (P 106)         |
+| 9    | Callout Kern, 7 FAQ-vragen op de 1.0, 107 vertoningen typfouten, "gripsokken" 2x                                                                       | 37, 57, 59 (P 101) |
+| 10   | Factor 14 pas na de wissel meetbaar; canonical in nazorg                                                                                               | 63, 123            |
 
 Statusregels uit ronde 0 bijgewerkt: "Onafhankelijke toets" staat nu op "QA ronde 1: CORRIGEER, herstel ronde 1" (regel 151).
 

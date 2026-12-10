@@ -55,7 +55,7 @@
     --hgzb-hs: {{ s.h_m }}px; --hgzb-ta: {{ s.align_m }}; --hgzb-bp: {{ s.pos_m }};
     --hgzb-hmax: {{ s.hmax_m }}px; --hgzb-accd: {% if s.acc_inline_m %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_m }}px; --hgzb-s2: {{ s.sp_items_m }}px;
     --hgzb-ba: {{ s.btn_align_m }}; --hp-btn-k: {% if s.btn_size_m == 'groot' %}1.15{% else %}1{% endif %}; --hgzb-chev: {% if s.btn_size_m == 'groot' %}48px{% else %}40px{% endif %}; --hgzb-bw: {% if s.btn_full_m %}100%{% else %}auto{% endif %};
-    --hgzb-ws: {{ s.word_m }}px; --hgzb-ws1: {{ s.word1_m }}px; --hgzb-ls: {{ s.label_size_m }}px;
+    --hgzb-ws: {{ s.word_m }}px; --hgzb-ta: {{ s.txt_pos_m }}; --hgzb-tj: {% if s.txt_pos_m == 'right' %}flex-end{% else %}flex-start{% endif %}; --hgzb-ws1: {{ s.word1_m }}px; --hgzb-ls: {{ s.label_size_m }}px;
     --hgzb-gap: {{ s.gap_m }}px; --hgzb-ch: {{ s.card_h_m }}px; --hgzb-ch1: {{ s.card1_h_m }}px; --hgzb-cpad: {{ s.cpad_m }}px;
   }
   #{{ sid }} .hgzb__only-d { display: none !important; }
@@ -69,7 +69,7 @@
     --hgzb-hs: {{ s.h_d }}px; --hgzb-ta: {{ s.align_d }}; --hgzb-bp: {{ s.pos_d }};
     --hgzb-hmax: {{ s.hmax_d }}px; --hgzb-accd: {% if s.acc_inline_d %}inline{% else %}block{% endif %}; --hgzb-s1: {{ s.sp_btn_d }}px; --hgzb-s2: {{ s.sp_items_d }}px;
     --hgzb-ba: {{ s.btn_align_d }}; --hp-btn-k: {% if s.btn_size_d == 'groot' %}1.15{% else %}1{% endif %}; --hgzb-chev: {% if s.btn_size_d == 'groot' %}48px{% else %}40px{% endif %}; --hgzb-bw: {% if s.btn_full_d %}100%{% else %}auto{% endif %};
-    --hgzb-ws: {{ s.word_d }}px; --hgzb-ws1: {{ s.word1_d }}px; --hgzb-ls: {{ s.label_size_d }}px;
+    --hgzb-ws: {{ s.word_d }}px; --hgzb-ta: {{ s.txt_pos_d }}; --hgzb-tj: {% if s.txt_pos_d == 'right' %}flex-end{% else %}flex-start{% endif %}; --hgzb-ws1: {{ s.word1_d }}px; --hgzb-ls: {{ s.label_size_d }}px;
     --hgzb-gap: {{ s.gap_d }}px; --hgzb-bh: {{ s.bento_h_d }}px; --hgzb-ch: {{ s.card_h_d }}px; --hgzb-cols: {{ s.cols_d }}; --hgzb-cpad: {{ s.cpad_d }}px;
   }
   #{{ sid }} .hgzb__only-m { display: none !important; }
@@ -93,9 +93,9 @@
 #{{ sid }} .hgzb__card { position: relative; display: block; overflow: hidden; border-radius: var(--hgzb-r); background: #141414; color: var(--hgzb-word); text-decoration: none; isolation: isolate; }
 #{{ sid }} .hgzb__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--fx) var(--fy); transition: transform 600ms var(--hp-ease, ease); }
 #{{ sid }} .hgzb__card::after { content: ''; position: absolute; inset: 0; background: var(--hgzb-glow); pointer-events: none; }
-#{{ sid }} .hgzb__body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: var(--hgzb-cpad); }
+#{{ sid }} .hgzb__body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: var(--hgzb-cpad); text-align: var(--hgzb-ta, left); }
 #{{ sid }} .hgzb__word { display: block; font-size: var(--hgzb-ws); font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: -0.04em; line-height: 0.9; color: var(--hgzb-word); overflow-wrap: anywhere; }
-#{{ sid }} .hgzb__label { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: var(--hgzb-ls); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.3; color: var(--hgzb-label); }
+#{{ sid }} .hgzb__label { display: flex; align-items: center; gap: 10px; margin-top: 14px; justify-content: var(--hgzb-tj, flex-start); font-size: var(--hgzb-ls); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.3; color: var(--hgzb-label); }
 #{{ sid }} .hgzb__chev { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #FFFFFF; color: #0A0A0A; transition: transform 160ms var(--hp-ease, ease); }
 #{{ sid }} .hgzb__chev svg { width: 12px; height: 12px; }
 {%- if s.hover_zoom %}
@@ -310,6 +310,8 @@
     { "type": "range", "id": "word1_d", "label": "Grootte woord eerste kaart laptop", "min": 32, "max": 160, "step": 2, "unit": "px", "default": 80 },
     { "type": "range", "id": "label_size_m", "label": "Labelgrootte telefoon", "min": 10, "max": 20, "step": 1, "unit": "px", "default": 12 },
     { "type": "range", "id": "label_size_d", "label": "Labelgrootte laptop", "min": 10, "max": 22, "step": 1, "unit": "px", "default": 13 },
+    { "type": "select", "id": "txt_pos_m", "label": "Kaarttekst telefoon", "default": "right", "options": [ { "value": "left", "label": "Linksonder" }, { "value": "right", "label": "Rechtsonder" } ] },
+    { "type": "select", "id": "txt_pos_d", "label": "Kaarttekst laptop", "default": "right", "options": [ { "value": "left", "label": "Linksonder" }, { "value": "right", "label": "Rechtsonder" } ] },
     { "type": "select", "id": "word_c", "label": "Kleur kaartwoord", "default": "#FFFFFF", "options": [
       { "value": "#FFFFFF", "label": "Wit" }, { "value": "#0A0A0A", "label": "Zwart" }, { "value": "#CCFF00", "label": "Volt" }, { "value": "#EAE8E5", "label": "Gebroken wit" } ] },
     { "type": "select", "id": "label_c", "label": "Kleur labels", "default": "#FFFFFF", "options": [

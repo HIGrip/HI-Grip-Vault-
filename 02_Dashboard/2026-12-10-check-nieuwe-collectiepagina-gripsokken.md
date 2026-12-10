@@ -25,8 +25,8 @@ Werkthema 206448394567. De keuze voor een echte collectie-URL is goed. Voor live
 - [ ] P1 · Nieuwe shoppagina uit thema 206448394567 overzetten naar homepagethema 206120517959, want dat staat voor 11-12 gepland om live te gaan; niet los publiceren
 - [x] P1 · Op livegang: pagina /pages/collection verbergen en 301 naar /collections/gripsokken (pagina staat nu nog gepubliceerd)
 - [ ] P1 · hi-shop-2: 1.0-kaart loskoppelen van handle performance-gripsokken vóór de 2.0-URL-wissel, anders toont die kaart prijs en link van de 2.0
-- [ ] P2 · hi-shop-2 mobiel: productlabel bedekt de bovenkant en het logo van de sok
-- [ ] P2 · hi-shop-2: hoverfoto's alleen laden op apparaten met hover, en srcset toevoegen
+- [x] P2 · hi-shop-2 mobiel: productlabel bedekt de bovenkant en het logo van de sok
+- [x] P2 · hi-shop-2: hoverfoto's alleen laden op apparaten met hover, en srcset toevoegen
 - [ ] P2 · Links en redirects naar /collections/all (blogs, ontdek-jouw-sport, FAQ, 404, /winkel, /winkelwagen) direct naar /collections/gripsokken
 - [ ] P2 · Engelse versie: vaste NL-links en NL-teksten in de hi-shop-secties controleren; /en/collections/gripsokken krijgt al bezoek
 - [ ] P2 · Besluit: mikt de collectie op "gripsokken" (advies) of het 2.0-product (staat zo in het SEO-pakket)?

@@ -132,6 +132,8 @@ analytics.subscribe('winkelwagen_5plus_paar', function (e) { naarMeta('Winkelwag
 | Aangepaste conversie `Teamlink gedeeld` | **Nog door een mens te maken** | |
 | Campagne die optimaliseert op `TeamorderActie` | Niet gemaakt: pas bij ±20 tot 50 acties per week, met akkoord Lars of Timo | |
 
+**Besluit Lars 11-12-2026:** voorlopig alleen verzamelen. Meta ontvangt en bewaart de teamorder-acties en de doelgroep groeit mee, zodat toekomstige ads erop kunnen leren. Geen ad, set of campagne stuurt er nu op en er wordt niets omgezet. Wel blijft staan: de twee aangepaste conversies maken (meten per ad), en optimaliseren pas bij ±20 tot 50 acties per week (besluit Timo).
+
 **Klikstappen aangepaste conversies:** Events Manager → gegevensbron HÏ Grip → Aangepaste conversies → Aangepaste conversie maken. Naam `Teamorder actie`; conversie-event: het aangepaste event `TeamorderActie` uit de lijst; **geen URL-regel** (Meta ziet de URL als de homepage); categorie Lead of Overig → Maken. Herhaal met naam `Teamlink gedeeld` en event `TeamlinkGedeeld`. Ze tellen vanaf het aanmaken, niet met terugwerkende kracht. Controleer daarna met `ads_get_customconversions` en zet de ID's in deze tabel.
 
 ### Testen en gebruiken in Meta

@@ -34,9 +34,11 @@ export default {
     if (await teVaak(ip, env)) return antwoord(429, { melding: 'Even rustig aan. Probeer het over een minuut opnieuw.' });
 
     let email = '';
+    let taal = /^https:\/\/[^/]+\/en(?:[/?#]|$)/.test(request.headers.get('Referer') || '') ? 'en' : 'nl';
     try {
       const body = await request.json();
       email = String(body.email || '').trim().toLowerCase();
+      if (body.taal === 'en' || body.taal === 'nl') taal = body.taal;
     } catch (e) {
       return antwoord(400, { melding: 'Vul je mailadres in.' });
     }
@@ -45,7 +47,7 @@ export default {
     }
 
     try {
-      const code = await schrijfIn(email, env);
+      const code = await schrijfIn(email, env, taal);
       return antwoord(200, { code });
     } catch (e) {
       if (e instanceof Geweigerd) return antwoord(409, { melding: e.message });
@@ -72,7 +74,7 @@ function antwoord(status, data) {
 
 /* ---------- inschrijven ---------- */
 
-async function schrijfIn(email, env) {
+async function schrijfIn(email, env, taal) {
   const gevonden = await gql(
     env,
     `query ($email: String!, $ns: String!, $key: String!) {
@@ -140,6 +142,7 @@ async function schrijfIn(email, env) {
   if (bewaard.metafieldsSet.userErrors.length) throw fout('code bewaren (afgewezen)');
 
   // De welkomstmail leest de code uit deze tag: klanttags mogen in Shopify-mails, metafields niet.
+  // Engels heeft een eigen tag, zodat de Engelse workflow reageert en de Nederlandse niet.
   // Mislukt dit, dan krijgt de bezoeker zijn code toch in de popup.
   try {
     const getagd = await gql(
@@ -147,7 +150,7 @@ async function schrijfIn(email, env) {
       `mutation ($id: ID!, $tags: [String!]!) {
         tagsAdd(id: $id, tags: $tags) { userErrors { message } }
       }`,
-      { id: klant.id, tags: ['ledenpas', `ledenpas-code:${code}`] },
+      { id: klant.id, tags: ['ledenpas', `ledenpas-code${taal === 'en' ? '-en' : ''}:${code}`] },
       'code als tag'
     );
     if (getagd.tagsAdd.userErrors.length) throw fout('code als tag (afgewezen)');

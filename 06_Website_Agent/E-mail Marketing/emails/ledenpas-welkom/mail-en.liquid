@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your HÏ Grip code</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600');</style>
+</head>
+<body style="margin:0;padding:0;background-color:#FFFFFF;">
+{%- assign pas_tags = customer.tags | join: ',' -%}
+{%- assign pas_code = '' -%}
+{%- if pas_tags contains 'ledenpas-code-en:' -%}
+{%- assign pas_rest = pas_tags | split: 'ledenpas-code-en:' | last -%}
+{%- assign pas_code = pas_rest | split: ',' | first | strip -%}
+{%- endif -%}
+{%- assign pas_url = 'https://www.higrip.nl/en?ledenpas=1' -%}
+{%- if pas_code != '' -%}
+{%- capture pas_url -%}https://www.higrip.nl/discount/{{ pas_code }}?redirect=/en/collections/gripsokken{%- endcapture -%}
+{%- endif -%}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;">
+<tr><td align="left" style="padding:32px 24px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;font-family:Poppins,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;color:#0A0A0A;">
+<tr><td style="padding:0 0 16px;">HÏ, welcome to the Performance Academy,</td></tr>
+{%- if pas_code != '' -%}
+<tr><td style="padding:0 0 16px;">Your pass is active. Here is your personal code for 15% off:</td></tr>
+<tr><td style="padding:0 0 24px;font-size:22px;font-weight:600;letter-spacing:1px;">{{ pas_code }}</td></tr>
+<tr><td style="padding:0 0 28px;"><a href="{{ pas_url }}" style="display:inline-block;background-color:#0A0A0A;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px;line-height:20px;padding:15px 28px;border-radius:999px;">Shop with your code&nbsp;&nbsp;&rsaquo;</a></td></tr>
+{%- else -%}
+<tr><td style="padding:0 0 16px;">Your pass is active. Open it with your email to see your code for 15% off.</td></tr>
+<tr><td style="padding:0 0 28px;"><a href="{{ pas_url }}" style="display:inline-block;background-color:#0A0A0A;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px;line-height:20px;padding:15px 28px;border-radius:999px;">View my pass&nbsp;&nbsp;&rsaquo;</a></td></tr>
+{%- endif -%}
+<tr><td style="padding:0 0 16px;">Any questions? Feel free to ask.</td></tr>
+<tr><td style="padding:0 0 32px;">Timo<br>HÏ Grip</td></tr>
+<tr><td style="padding:16px 0 0;border-top:1px solid #E5E5E5;font-size:12px;line-height:1.6;color:#5F5F5F;">You are receiving this email because you signed up at higrip.nl.<br>HÏ Grip, {{ shop.address.address1 }}, {{ shop.address.zip }} {{ shop.address.city }}<br><a href="{{ unsubscribe_url }}" style="color:inherit;">Unsubscribe</a></td></tr>
+</table>
+</td></tr>
+</table>
+{{ open_tracking_block }}
+</body>
+</html>

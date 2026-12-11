@@ -222,10 +222,10 @@ Op akkoord van Timo. Live thema is **`206497972551` "Ledenpas test 10-12-2026"**
 - Terugdraaien: `206448394567` publiceren, SendWILL-popup aan, workflow uit.
 - Opgeruimd op 11-12: vier proefcodes uitgezet (`NZ6G`, `J8U2`, `9V9H`, `RM2V`) en vier proefklanten verwijderd, op akkoord van Timo.
 
-### Engelse welkomstmail (2026-12-11, klaargezet, nog uit)
+### Engelse welkomstmail (live sinds 2026-12-11)
 
-- Workflow "Welkomstmail ledenpas Engels" staat uit, mail "Your HÏ Grip code" op concept. Bron: `E-mail Marketing/emails/ledenpas-welkom/mail-en.liquid`.
+- Workflow "Welkomstmail ledenpas Engels" en mail "Your HÏ Grip code" staan aan, op akkoord van Timo. Bron: `E-mail Marketing/emails/ledenpas-welkom/mail-en.liquid`.
 - Start op de tag `ledenpas-code-en:`. De Nederlandse workflow reageert alleen op `ledenpas-code:` en krijgt die dus niet.
-- `worker.js` zet die tag bij een inschrijving vanaf `/en` (via de Referer, of `taal` in het verzoek). **Nog niet uitgerold:** eerst de Engelse workflow aan, anders krijgen Engelse inschrijvers geen mail. Of Shopify de Referer doorgeeft is nog niet getest.
+- `worker.js` zet die tag bij een inschrijving vanaf `/en` (via de Referer, of `taal` in het verzoek). Uitgerold in Cloudflare als versie `0828f543`. Getest op live: inschrijving op `/en` gaf alleen de Engelse mail, op `/` alleen de Nederlandse.
 
 > Map: [[06 Website Agent — Index]]

@@ -12,6 +12,8 @@ bijgewerkt: 2026-10-29
 
 ## Harde regel — theme-ID's (nooit negeren)
 
+> **Toegevoegd 2026-12-11 (ledenpas, op opdracht van Timo):** live is nu **`206497972551` "Ledenpas test 10-12-2026"**. `206448394567` is unpublished en dient als terugval. Let op: werkthema's die vóór 11-12 van live zijn gekopieerd, missen de ledenpas (`sections/hi-ledenpas.liquid`, `sections/footer-group.json`, `locales/en.default.json`).
+>
 > **Toegevoegd 2026-12-10, later (Admin API):** live is nu **`206448394567` "Shop op collectie 09-12-2026"**, gepubliceerd door Timo. `206420508999` is unpublished.
 >
 > **Toegevoegd 2026-12-10 (landkiezer, op opdracht van Timo):** nieuw werkthema **`206490763591` "werkthema van Shop op collectie 09-12-2026"** (unpublished, kopie van live `206448394567`). Bedoeld voor een duidelijkere land- en taalkiezer in de header; nog niets aangepast. Nu 20 thema's (maximum). Zie [[2026-12-10-landkiezer-taal-internationale-markt]].

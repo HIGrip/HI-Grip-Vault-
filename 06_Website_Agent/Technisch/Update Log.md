@@ -14,6 +14,10 @@ bijgewerkt: 2026-11-18
 
 ---
 
+## 2026-12-11 — Ledenpas-popup vervangt de SendWILL-popup (LIVE)
+
+Op akkoord van Timo: thema `206497972551` gepubliceerd, welkomstmail aan, SendWILL-popup uit. Details: [[2026-12-08 Ledenpas-popup en app]].
+
 ## 2026-12-10 — Productpagina 2.0: flits maatadvies weg (LIVE)
 
 Melding Timo: bij doorklikken naar de productpagina flitste kort een maatschema. Oorzaak: het paneel `#hiPdpSizeDr` in `hi-pdp-buy` stond alleen met `transform` buiten beeld; tijdens laden was het even zichtbaar. Fix: inline `<style>` vóór de scrim, `.hi-pdp .drawer` krijgt `visibility:hidden` (met vertraagde visibility-transitie) en pas `visible` met `.on`. Commit `e1d680b5`, gepubliceerd met akkoord van Timo. Flits zelf niet te testen met screenshots; 1.0-pagina (Horizon-template) niet aangepast.

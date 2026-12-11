@@ -1,5 +1,5 @@
 ---
-status: concept, niet live
+status: live sinds 2026-12-11
 datum: 2026-12-08
 eigenaar: Website Agent + Design Agent
 ---
@@ -212,5 +212,14 @@ Timo merkte dat passen van meerdere mailadressen in de winkelwagen stapelden. Be
 - Oplossing: het script in de sectie houdt alleen de laatste `HIGRIP-`code in de winkelwagen, ook bij een ingetypte code. Getest in `206497972551` op de winkelwagenpagina: 3-pack 2.0 blijft €38,21.
 - De echte grens zit in de checkout: een pas werkt alleen op het mailadres waarop hij staat (getest 10-12). Tot dat adres is ingevuld kan de checkout twee ingetypte passen nog tonen. Snelle betaalknoppen zijn niet getest.
 - Blijft stapelen: een pas met influencercodes die zelf mogen combineren, zoals `MIKE10`.
+
+## Live sinds 2026-12-11, 13:18
+
+Op akkoord van Timo. Live thema is **`206497972551` "Ledenpas test 10-12-2026"**; het vorige live thema `206448394567` is bewaard. Vooraf vergeleken: alle themabestanden en Engelse vertalingen gelijk, op de ledenpas na.
+
+- Workflow "Welkomstmail ledenpas" staat aan. De SendWILL-popup staat uit; de SendWILL-automatiseringen zijn niet aangepast.
+- Getest op live: popup verschijnt vanzelf op telefoon en laptop, inschrijving met een eigen adres gaf `HIGRIP-RM2V`, mail met dezelfde code in de inbox, 3-pack 2.0 €38,21, twaalf pagina's zonder fouten.
+- Terugdraaien: `206448394567` publiceren, SendWILL-popup aan, workflow uit.
+- Op te ruimen: de proefklanten en proefcodes, en de uitgezette korting "Ledenpas 15%".
 
 > Map: [[06 Website Agent — Index]]

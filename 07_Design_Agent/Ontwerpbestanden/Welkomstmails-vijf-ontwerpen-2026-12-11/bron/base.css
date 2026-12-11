@@ -1,0 +1,8 @@
+@font-face{font-family:P;src:url(../fonts/Poppins-BlackItalic.ttf);font-weight:900;font-style:italic}
+@font-face{font-family:P;src:url(../fonts/Poppins-Black.ttf);font-weight:900}
+@font-face{font-family:P;src:url(../fonts/Poppins-Bold.ttf);font-weight:700}
+@font-face{font-family:P;src:url(../fonts/Poppins-SemiBold.ttf);font-weight:600}
+@font-face{font-family:P;src:url(../fonts/Poppins-Regular.ttf);font-weight:400}
+*{box-sizing:border-box;margin:0}body{font-family:P;width:600px;overflow:hidden;background:#fff}
+.f{position:relative;width:600px;overflow:hidden}.a{position:absolute}
+.kop{font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-.04em;line-height:.9;color:#fff}

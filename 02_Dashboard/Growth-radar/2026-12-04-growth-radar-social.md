@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P3
 samenvatting: "Geen van de vandaag gevonden berichten over Meta-attributie/CAPI, Advantage+ creative, TikTok Shop NL of het Shopify-pixel-changelog haalde de drempel van een primaire bron op de toegestane lijst met een decemberdatum die higrip.nl concreet raakt. De sinds 6 november gevolgde, onbevestigde claim over een Meta-meetwijziging per 12 november wordt nu door meer secundaire bronnen genoemd, maar die spreken elkaar ook tegen over de datum — status blijft onbevestigd."
-gerelateerd: [2026-11-27-growth-radar-social]
+gerelateerd: [2026-11-27-growth-radar-social, 2026-12-11-growth-radar-social]
 vervangt: []
 bronbestand: ""
 deadline: ""

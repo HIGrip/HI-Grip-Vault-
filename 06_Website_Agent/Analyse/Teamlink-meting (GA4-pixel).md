@@ -77,7 +77,7 @@ Schrijf elke `analytics.subscribe` uit met de eventnaam als vaste tekst. Shopify
 
 Doel: Meta ziet welke profielen op de teamorderpagina iets doen. Zo kun je per ad de acties zien en doelgroepen maken, en later optimaliseren op de actie. Een tweede aangepaste pixel naast `Teamlink-meting`, voor dezelfde Meta-pixel `3125677007638719` als het Meta-kanaal.
 
-Status 11-12-2026: code geschreven, **nog niet geplaatst en niet getest in Meta**. Vervangt het concept in [[2026-12-04 Teamorder-kit en meet-events]] (dat gebruikte een lus en die weigert Shopify; deelklikken ontbraken).
+Status 11-12-2026: **geplaatst en verbonden** in Shopify Klantevents als `Teamorder-acties Meta` (pixel-ID Shopify 374833479), toestemming: alleen Marketing, verkoop van gegevens: standaard. Getest op live: de pixel laadt op /pages/teamorder zonder consolefouten en een test-teamlink (club "TEST pixel", team "TEST", 11-12) is gemaakt. Dat Meta de events ontvangt, is nog niet bevestigd: de pixel draait in een afgeschermd frame waarvan het netwerkverkeer niet zichtbaar is. Controle: Events Manager > Overzicht, zoek `TeamlinkGemaakt` en `TeamorderActie`. Vervangt het concept in [[2026-12-04 Teamorder-kit en meet-events]] (dat gebruikte een lus en die weigert Shopify; deelklikken ontbraken).
 
 | Klantevent (live) | Meta custom event | Extra |
 |---|---|---|
@@ -131,7 +131,7 @@ analytics.subscribe('winkelwagen_5plus_paar', function (e) { naarMeta('Winkelwag
 4. **Doelgroepen:** Aangepaste doelgroep → Website → event `TeamorderActie` (180 dagen) voor retargeting. Een lookalike kan vanaf 100 mensen in die doelgroep.
 5. **Optimaliseren (Meta laten leren):** campagnedoel Verkoop of Leads met `TeamorderActie` als conversie, pas bij ±20 tot 50 acties per week. Daaronder stuurt Meta op ruis en lukt het vaak niet om het budget uit te geven. Een lopende advertentieset omzetten start de leerfase opnieuw: dat besluit Timo (verantwoordelijk voor de ads).
 
-Beperkingen: alleen browserkant. Telt alleen bezoekers die marketing-cookies accepteren. De koppeling aan de advertentie (via de Meta-cookie `_fbc`) moet in de eerste dagen worden gecontroleerd tegen GA4 (UTM `utm_content`). Server-side (Conversions API) voor deze events is niet gebouwd; zie de opties in [[2026-12-04 Teamorder-kit en meet-events]].
+Beperkingen: alleen browserkant. Shopify draait aangepaste pixels in een frame zonder eigen cookies (`sandbox="allow-scripts allow-forms"`), dus de Meta-cookies `_fbp` en `_fbc` van higrip.nl zijn voor deze pixel niet leesbaar en `fbclid` in de URL komt niet mee. Meta koppelt de events dan op wat het zelf ziet (IP, apparaat, eigen cookie). Controleer in Events Manager de matchkwaliteit van `TeamorderActie`; is die laag, dan is server-side (Conversions API met `_fbp`/`_fbc` via `browser.cookie.get`) de volgende stap. Telt alleen bezoekers die marketing-cookies accepteren. De koppeling aan de advertentie (via de Meta-cookie `_fbc`) moet in de eerste dagen worden gecontroleerd tegen GA4 (UTM `utm_content`). Server-side (Conversions API) voor deze events is niet gebouwd; zie de opties in [[2026-12-04 Teamorder-kit en meet-events]].
 
 ## Uitlezen
 

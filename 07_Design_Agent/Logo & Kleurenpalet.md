@@ -57,11 +57,11 @@ Primair werken we in **wit en zwart**. Drie achtergrond- en tekstgrijzen brengen
 
 ### Secundair — achtergrond- en tekstgrijzen
 
-| Kleur | Hex | RGB | Gebruik | CSS-variabele |
-|---|---|---|---|---|
-| **Titanium** | `#909194` | 144 · 145 · 148 | Tekstgrijs op zwart (6,3:1 op Donkerzwart; 3,2:1 op wit, dus niet voor lopende tekst op wit) | — |
-| **Onyx** | `#111111` | 17 · 17 · 17 | Achtergrond- en tekstgrijs | `--hi-near-black` |
-| **Carbon Black** | `#1A1A1A` | 26 · 26 · 26 | Achtergrond- en tekstgrijs | `--hi-warm-dark` |
+| Kleur            | Hex       | RGB             | Gebruik                                                                                      | CSS-variabele     |
+| ---------------- | --------- | --------------- | -------------------------------------------------------------------------------------------- | ----------------- |
+| **Titanium**     | `#909194` | 144 · 145 · 148 | Tekstgrijs op zwart (6,3:1 op Donkerzwart; 3,2:1 op wit, dus niet voor lopende tekst op wit) | —                 |
+| **Onyx**         | `#111111` | 17 · 17 · 17    | Achtergrond- en tekstgrijs                                                                   | `--hi-near-black` |
+| **Carbon Black** | `#1A1A1A` | 26 · 26 · 26    | Achtergrond- en tekstgrijs                                                                   | `--hi-warm-dark`  |
 
 ### Performance-accenten — één per kernsport
 

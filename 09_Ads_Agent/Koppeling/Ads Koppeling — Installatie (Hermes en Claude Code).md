@@ -1,7 +1,7 @@
 ---
 type: koppeling
-bijgewerkt: 2026-12-01
-status: gebouwd en getest (49 tests geslaagd, nagebootste Meta-server); live `meta_account_info` via Claude Code geeft op 06-11-2026 echte accountdata; overige vijf tools en Hermes live nog niet getest; geen token in de vault
+bijgewerkt: 2026-12-11
+status: versie 1.2.0 (8 tools, 60 tests geslaagd); live in Claude Code op de Mac (Timo); Windows (Lars) en Hermes nog bijwerken naar 1.2.0; geen token in de vault
 ---
 
 # Ads Koppeling — Installatie (Hermes en Claude Code)
@@ -15,7 +15,7 @@ Dezelfde alleen-lezen Meta-koppeling draait in Hermes (profiel `ads`) en in Clau
 ## Vaste waarden (gelijk voor iedereen)
 - Advertentieaccount: `act_581294088143656` (omgevingsvariabele `META_AD_ACCOUNT_ID`; het voorvoegsel `act_` wordt zo nodig aangevuld). Geen ander account kiesbaar.
 - Token: Windows-referentiekluis, doel `HIGRIP_META_ADS_TOKEN`. Nooit in een bestand, `.env`, config of de chat.
-- Tools: `meta_account_info`, `meta_campaigns`, `meta_adsets`, `meta_ads`, `meta_insights`, `meta_activities`, `meta_pixels`. Na een update van het programma: Claude Code of Hermes herstarten.
+- Tools: `meta_account_info`, `meta_campaigns`, `meta_adsets`, `meta_ads`, `meta_insights`, `meta_activities`, `meta_pixels`, `meta_interest_search`. Na een update van het programma (bv. na `git pull`): Claude Code of Hermes herstarten.
 
 ## Token zetten (elke gebruiker zelf, in een eigen terminal)
 Een beheerder maakt in Meta Business Settings een token voor de systeemgebruiker met alleen leesrechten (`ads_read`). Daarna, in de eigen terminal van die gebruiker:
@@ -23,7 +23,7 @@ Een beheerder maakt in Meta Business Settings een token voor de systeemgebruiker
 Vervang `HIER_JE_TOKEN` door het token, zonder haakjes, spaties of aanhalingstekens. Een Meta-token begint met `EAA`.
 Controle zonder de waarde te tonen: `cmdkey /list` en zoek op `HIGRIP_META`. Dit toont alleen dat de regel bestaat, niet of de inhoud klopt. Doe daarom daarna de test met `meta_account_info`.
 
-## macOS (Claude Code; ingesteld en getest 01-12-2026, goedkeuring Lars open)
+## macOS (Claude Code; ingesteld en getest 01-12-2026, in gebruik)
 Het programma leest de Windows-kluis alleen op Windows. Op een Mac staat het token in de sleutelhanger, en een kleine shell-regel geeft het bij elke start door aan het programma via de omgeving van dat ene proces. Het programma zelf is niet aangepast.
 1. Token in de sleutelhanger, in een eigen terminal: `security add-generic-password -a meta -s HIGRIP_META_ADS_TOKEN -w` en het token plakken bij de vraag (twee keer; je ziet niets, dat is normaal). Lukt plakken daar niet: Sleutelhangertoegang, Archief, Nieuw wachtwoordonderdeel, naam `HIGRIP_META_ADS_TOKEN`, account `meta`.
 2. Registreren (gebruikersscope; in de desktop-app staat `claude` niet altijd in het pad, gebruik dan de meegeleverde versie):
@@ -56,11 +56,8 @@ claude mcp add --scope user meta-ads -e META_AD_ACCOUNT_ID=act_581294088143656 -
 ```
 Controle: `claude mcp list` toont `meta-ads` als Connected. Zet nooit het token in deze configuratie.
 
-## Agent en command in Claude Code
-Kant-en-klare bestanden staan in de vault (`09_Ads_Agent/Koppeling/Claude Code/`: agentbestand en commandbestand, als .txt zodat ze niet als vaultnotitie meetellen). Kopieer ze zonder wijziging naar de Claude Code-gebruikersmap (`agents/ads-agent.md` en `commands/ads-agent.md`). Een collega die alles door Claude laat doen gebruikt [[Ads Koppeling — Installatieprompt voor collega]].
-
-- Agent `ads-agent` (bestand `ads-agent.md` in de map `agents` van de Claude Code-gebruikersmap): alleen Read/Grep/Glob, vault lezen en de zeven `meta-ads`-tools. Geen Bash, Write of Edit. Leest bij de start `01_Agent_Infrastructuur/Ads Agent/Agents Ads Agent.md` en `09_Ads_Agent/Profiel/Ads Profiel — SOUL.md`.
-- Command `/ads-agent <opdracht>` (bestand `ads-agent.md` in de map `commands`): start de agent als sub-agent met een zelfstandige briefing.
+## Agent en skill in Claude Code
+Niets kopiëren. De agent (`.claude/agents/ads-agent.md`) en de skill `/ads-agent` (`.claude/skills/ads-agent/`) staan in de vault en laden vanzelf als je Claude Code in de vault start. Klaarzetten gaat via Meta's eigen koppeling; installatie: [[Ads Koppeling — Meta klaarzetten (officiële Ads MCP)]]. Een collega die alles door Claude laat doen, gebruikt [[Ads Koppeling — Installatieprompt voor collega]].
 
 ## Bekend
 - Rechten die het programma accepteert: `ads_read`, `public_profile`, `read_insights`, plus brede rechten (`ads_management`, `business_management`, `catalog_management`, `pages_manage_ads`, `pages_read_engagement`, `pages_show_list`). Onbekende extra rechten: het programma weigert (fail closed). Het kan hoe dan ook niets wijzigen. Aanbevolen: token met alleen `ads_read`.

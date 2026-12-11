@@ -38,3 +38,6 @@ task_plan.md
 findings.md
 progress.md
 .planning/
+
+# Aanroeplog van de Meta-leeskoppeling (hoort buiten de vault; zie META_MCP_LOG)
+09_Ads_Agent/Koppeling/meta_ads_readonly_mcp.log

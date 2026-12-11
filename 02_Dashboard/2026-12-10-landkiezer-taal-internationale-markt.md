@@ -16,6 +16,8 @@ deadline: ""
 ---
 # Land- en taalkiezer: waarom de taal niet meeverandert met het land
 
+> Map: [[Waar staat wat]]
+
 ## In het kort
 Timo merkte dat je in de header zowel een land als een taal (NL/EN) kunt kiezen, en dat een land kiezen de taal niet verandert. Oorzaak: twee Shopify Markets, elk met Nederlands en Engels. Op 10-12-2026 is Nederlands op de internationale markt kort uitgezet en dezelfde dag weer aangezet. Besluit Timo: een Nederlandstalige bezoeker in het buitenland (of een Belg) moet Nederlands kunnen kiezen. De opzet blijft dus zoals hij was.
 

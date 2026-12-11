@@ -1,15 +1,15 @@
 ---
 id: 2026-12-11-niche-ads-plan-positieve-roas
 titel: "Niche-ads op Meta: onderzoek en plan naar winst per bestelling (voorstel 11-12-2026)"
-kerntitel: "Echt niche is nooit getest; drie niches met een harde stop op €71"
+kerntitel: "Niche op het probleem in de schoen: vier ads met een stop op €71"
 datum: 2026-12-11
 bron: los
 routine: ""
 categorie: Social
 status: nieuw
 prioriteit: P1
-samenvatting: "De ads heetten rugby en voetbal, maar stonden in Meta op iedereen van 18 tot 65+; van het budget ging 60% naar 45-plussers en de ROAS was 0,17. Voorstel: van 11 januari tot 5 februari rugbyteams, competitiepadellers en zaalvoetbalteams testen binnen de bestaande €450, met een stop op €71 per niche zonder bestelling. Winst is niet te garanderen; het plan begrenst het verlies en schaalt alleen een niche op die zichzelf terugverdient."
-gerelateerd: [2026-11-29-meta-roas-3-plan, 2026-11-29-roas-benchmarks-gripsokken, 2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner, 2026-12-04-teamorder-ads-voorstel-meta-inrichting, 2026-12-08-testplan-video-ideeen]
+samenvatting: "De ads heetten rugby en voetbal, maar stonden in Meta op iedereen van 18 tot 65+; de ROAS was 0,17. Nieuw voorstel na de wens van Timo: vier ads op een concreet probleem in de schoen (smalle voet, halve maat te groot, tenen stoten, zelf bedachte oplossing), elk met een eigen pagina en een stop op €71 zonder bestelling. Winst is niet te garanderen."
+gerelateerd: [2026-11-29-meta-roas-3-plan, 2026-12-08-testplan-video-ideeen, 2026-11-29-roas-benchmarks-gripsokken, 2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-12-04-meta-klikken-vs-paginaweergaven-cookiebanner, 2026-12-04-teamorder-ads-voorstel-meta-inrichting]
 vervangt: []
 bronbestand: ""
 deadline: "2027-01-08"
@@ -35,8 +35,8 @@ Vraag van Timo (11-12): in plaats van standaard ads veel meer niche-ads draaien;
 ## Acties
 - [ ] P1 · Besluit: Instagram Reels uit de lopende teamorder-vraagtest halen (93% van de uitgaven gaat daarheen, 8 gemeten sessies in Shopify op 183 klikken)
 - [ ] P1 · Besluit: het niche-plan van 11 januari tot 5 februari goedkeuren, betaald uit de €450 die voor de warme herhaling van de teamorder stond (Timo en Lars)
-- [ ] P1 · Website Agent: landingspagina's rugbyteam, padel en zaalvoetbalteam klaar vóór 8 januari, elk met dezelfde belofte als de ad en een vraag na de bestelling "voor welke sport?"
-- [ ] P1 · Design Agent: per niche twee ads (4:5 en 9:16) met echte foto uit die sport, klaar vóór 8 januari
+- [ ] P1 · Website Agent: vier landingspagina's (smalle voet, halve maat te groot, tenen stoten, zelf bedachte oplossing) klaar vóór 8 januari, elk met dezelfde belofte als de ad en een eerlijk blok "wanneer helpt het niet"
+- [ ] P1 · Design Agent: per probleem één ad (4:5 en 9:16) met echte foto, volgens bevinding 7, klaar vóór 8 januari
 - [ ] P2 · Timo: echte verzend- en betaalkosten per webshopbestelling doorgeven, zodat de grens van €71 definitief wordt
 - [ ] P2 · Timo: uitgavenplafond van het account met €200 verhogen vóór 11 januari
 
@@ -66,7 +66,7 @@ Kostprijs €2,50 per paar en €10 verzending per teamorder: Timo, 04-12. Aanna
 
 De site zelf haalt buiten betaald verkeer rond 2%. Een los paar kan dus niet uit; een 3-pack net niet; een teamorder wel, maar of teams via een ad bestellen is nog onbewezen.
 
-### 4. Welke niches
+### 4. Welke niches (vervallen, vervangen door bevinding 7)
 Zoektermen in de Ad Library (NL, actief, 11-12): "gripsokken" 122 ads (veel pilates, plus GXOX met een Matchday Bundel voor voetballers), "rugby sokken" 0, "padelsokken" 0. Dit zijn losse zoektermen, geen volledige marktmeting.
 
 | Niche | Waarom | Aanbod | Ad-idee |
@@ -80,7 +80,7 @@ Niet nu: algemeen voetbal (druk), pilates (ander product), hockey (buiten de ker
 ### 5. Niche of breed: wat de bronnen zeggen
 De meeste bronnen raden breed aan en laten de advertentie zelf de juiste mensen kiezen. Een aparte set is volgens hen pas zinvol bij 50 resultaten per week. Onafhankelijk bewijs voor kleine budgetten is niet gevonden. Wij wijken bewust af: met zo weinig bestellingen kan Meta nog niet leren wie koopt, en breed bracht ons bij 45-plussers. Nadeel: de sets blijven in de leerfase en de uitslag is een richting, geen bewijs.
 
-### 6. Het plan
+### 6. Het plan (fasering en beslisregels gelden nog; niches en bedragen: zie bevinding 7)
 **Waarom 11 januari:** Timo wil geen test rond kerst (04-12). Het budget is de bestaande €450; de warme herhaling vervalt dan. De hook-test van 18 januari (€168, [[2026-12-08-testplan-video-ideeen]]) loopt beter niet tegelijk.
 
 | Fase | Periode | Wat | Maximaal |
@@ -99,6 +99,31 @@ De meeste bronnen raden breed aan en laten de advertentie zelf de juiste mensen 
 - Geen niche haalt het: stoppen met koude Meta-ads, het restant van €237 niet uitgeven.
 - Bij opschalen: hooguit 20% meer budget per 3 dagen, en alleen zolang de marge hoger is dan de kosten.
 
+### 7. Nieuwe richting: niche op het probleem (Timo, 11-12)
+Timo: de teamorder staat al live; nog nicher, op voetproblemen (brede schoenen, smalle voeten, pijn aan tenen, koude tenen, blaren). Elk probleem is getoetst op: lost de sok het op, is er vraag, mag het.
+
+| Probleem | Lost de sok het op? | Oordeel |
+|---|---|---|
+| Smalle voet, te brede schoen | Ja, deels: minder schuiven. Maakt de schoen niet smaller | **Testen** |
+| Halve maat te groot | Ja, deels, zelfde reden | **Testen** |
+| Tenen stoten tegen de neus | Aannemelijk: Apps 2022 zag minder schuiven van de voorvoet, Friedl 2023 niet. Geen pijnbelofte | **Testen** |
+| Twee paar sokken, tape of veters te strak | Ja: vervangt de noodoplossing. Sterkste koopsignaal: deze sporter zoekt al | **Testen** |
+| Zweetvoeten | Deels: 30% Coolmax en grip. Google vult dit aan als zoekvraag | Reserve |
+| Blaren | Niet bewezen. Vaste regel: geen blarenclaim. Wel de meeste zoekvragen, en druk: 64 actieve ads op "blaren sokken" | Nog niet |
+| Pijn aan tenen | Niet bewezen; medisch, en Meta kan vragen over iemands gezondheid afkeuren | Nee, wel "tenen stoten" |
+| Koude tenen | Nee, de sok is juist ademend | Nee |
+
+Tegenstrijdig: de one-pagers 2.0 zeggen "geen blaren" ([[Performance Grip Socks 2.0]] §2), terwijl [[Explainers voetproblemen sporters]] die claim verbiedt. Voorstel: 20 klanten vier weken laten dragen en hun blaren voor en na bijhouden; alleen een aanwijzing, geen bewijs.
+
+| Ad | Beeld | Kop in beeld | Tekst | Kop onder de ad |
+|---|---|---|---|---|
+| 1 Smalle voet | Van bovenaf: voet in een schoen, lege ruimte links en rechts | SMALLE VOET. BREDE SCHOEN. | Je trekt je veters aan en toch schuift je voet bij elke draai. De siliconen zones van HÏ Grip houden je voet vast in je schoen. 3-pack €44,95, gratis verzonden, 30 dagen retour. | Vast in je schoen |
+| 2 Halve maat | Hiel die uit de schoen komt, van achter | 42 TE KLEIN. 43 TE GROOT. | Zit jij tussen twee maten? Met HÏ Grip schuift je voet minder in de grotere maat. Past de schoen echt niet, dan redt geen sok hem. 3-pack €44,95, 30 dagen retour. | Voor wie tussen twee maten zit |
+| 3 Tenen stoten | Schoen van opzij bij het afremmen, pijl van hiel naar neus | JIJ STOPT. JE TENEN NIET. | Bij elke stop schuift je voet naar voren, tot je tenen de neus raken. De siliconen zones van HÏ Grip houden je voet vast in je schoen. 3-pack €44,95, gratis verzonden. | Grip in je schoen |
+| 4 Noodoplossing | Flatlay: twee paar sokken, tape, strakgetrokken veter; daarnaast één paar HÏ Grip | TWEE PAAR SOKKEN. TAPE. NOG STRAKKER STRIKKEN. | Je hebt alles al geprobeerd om je voet stil te houden. Probeer één paar dat ervoor gemaakt is. 3-pack €44,95, gratis verzonden, 30 dagen retour. | Eén paar is genoeg |
+
+Opzet: 4 sets met precies dezelfde doelgroep (NL, 18 tot 44, voetbal, padel, tennis of rugby), zodat alleen het probleem verschilt. 11 t/m 20 januari, €7 per dag per set (€280); daarna de winnaar, 25 januari t/m 5 februari, €14 per dag (€168). Totaal €448. Stopregel en quittepunt (€71, 3-pack maximaal €24) blijven. Nadeel: Meta kan niet op smalle voeten of maat richten; de ad zelf moet de juiste mensen eruit halen.
+
 ## Wat niet lukte
 - Nederlandse doelgroepgroottes per interesse: de koppeling geeft alleen wereldwijde cijfers.
 - Geen actueel aantal zaalvoetballers en geen Rugby Nederland-cijfer 2026 gevonden. Reddit-ervaringen kwamen niet naar boven.
@@ -106,6 +131,7 @@ De meeste bronnen raden breed aan en laten de advertentie zelf de juiste mensen 
 - Geen onafhankelijke Ads-QA. Het dashboard is niet gepubliceerd: dit account heeft er geen schrijfrechten op.
 
 ## Bronnen
+- Voetproblemen: [[Explainers voetproblemen sporters]], Google-zoeksuggesties NL en Ad Library NL, 11-12-2026. Pasvorm: https://pmc.ncbi.nlm.nih.gov/articles/PMC6064070 (63 tot 72% draagt niet passende schoenen; hele bevolking). Meta-regel: https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/ (via zoeksamenvatting).
 - Meta (leeskoppeling en officiële koppeling), Shopify, GA4: peildatum 11-12-2026.
 - Breed of niche: https://segwise.ai/blog/broad-vs-interest-vs-lookalike-targeting-meta.md · https://spicyweb.com.au/notes/how-to-run-meta-ads-in-the-andromeda-era (beide leveranciers)
 - ROAS bij lage orderwaarde: https://mhigrowthengine.com/blog/meta-ads-for-low-price-dtc (21 merken)

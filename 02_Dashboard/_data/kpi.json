@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "2026-12-10T04:19:02+01:00",
+ "bijgewerkt": "2026-12-11T04:21:12+01:00",
  "status": "ok",
  "fouten": {},
- "gsc_laatste_dag": "2026-12-07",
+ "gsc_laatste_dag": "2026-12-08",
  "weken": [
   {
    "week": "2026-W39",
@@ -161,16 +161,16 @@
   {
    "week": "2026-W50",
    "start": "2026-12-07",
-   "sessies": 129,
-   "sessies_nl": 66,
-   "gebruikers": 110,
+   "sessies": 155,
+   "sessies_nl": 82,
+   "gebruikers": 131,
    "aankopen": 1,
    "omzet": 37.7,
-   "conversie": 0.78,
-   "gsc_klikken": 9,
-   "gsc_vertoningen": 436,
-   "gsc_ctr": 2.06,
-   "gsc_positie": 9.2
+   "conversie": 0.65,
+   "gsc_klikken": 16,
+   "gsc_vertoningen": 857,
+   "gsc_ctr": 1.87,
+   "gsc_positie": 8.5
   }
  ],
  "kernwoorden": [
@@ -234,8 +234,8 @@
     },
     {
      "week": "2026-W50",
-     "positie": 7.4,
-     "vertoningen": 170
+     "positie": 7.1,
+     "vertoningen": 360
     }
    ]
   },
@@ -299,8 +299,8 @@
     },
     {
      "week": "2026-W50",
-     "positie": 2.0,
-     "vertoningen": 1
+     "positie": 5.7,
+     "vertoningen": 3
     }
    ]
   },
@@ -365,7 +365,7 @@
     {
      "week": "2026-W50",
      "positie": 1.0,
-     "vertoningen": 1
+     "vertoningen": 2
     }
    ]
   },

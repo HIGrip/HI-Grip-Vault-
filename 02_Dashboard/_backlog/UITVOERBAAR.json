@@ -6071,6 +6071,96 @@
   "wat_claude_doet": "controle van het 2+1-aanbod op de live site en een voorstel voor Feiten in de vault",
   "wat_jij_doet": "het voorstel goedkeuren en in Feiten zetten"
  },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#122585d9": {
+  "beoordeeld": "2026-12-11",
+  "claude": "ja",
+  "wat_claude_doet": "het koopblok inkorten (omschrijving naar één zin, uitklapvak samenvoegen met kenmerken) in het testthema",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#15a3730c": {
+  "beoordeeld": "2026-12-11",
+  "claude": "ja",
+  "wat_claude_doet": "de claim in hi-pdp-buy.liquid gelijktrekken met de formuleringsregel (0,60/1,17 + bronregel) in het testthema",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#2445546e": {
+  "beoordeeld": "2026-12-11",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "meenemen in het besluit \"prototype v2.0 goedkeuren\""
+ },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#5918a6a6": {
+  "beoordeeld": "2026-12-11",
+  "claude": "deels",
+  "wat_claude_doet": "een conceptkruisverkoopblok onder de FAQ voorbereiden in het testthema (zonder definitieve productfoto's)",
+  "wat_jij_doet": "geschikte productbeelden aanleveren, controleren en live zetten"
+ },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#5d7a91ea": {
+  "beoordeeld": "2026-12-11",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten over de plek van het bewijs in de vergelijkingstabel"
+ },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#ad572f29": {
+  "beoordeeld": "2026-12-11",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten of de foto's terugkomen of wegblijven"
+ },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#c99cb9ae": {
+  "beoordeeld": "2026-12-11",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "het besluit van 11-10-2026 heroverwegen voor deze reviewkop"
+ },
+ "2026-12-08-pdp-secties-concurrentie-onderzoek#de06ab69": {
+  "beoordeeld": "2026-12-11",
+  "claude": "ja",
+  "wat_claude_doet": "de clubkousen-vraag toevoegen aan de productpagina-FAQ (hi-pdp-faq.liquid) in het testthema",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-12-10-check-nieuwe-collectiepagina-gripsokken#3c347198": {
+  "beoordeeld": "2026-12-11",
+  "claude": "nee",
+  "wat_claude_doet": "niets (vereist samenvoegen van thema-inhoud in de Shopify-admin/theme-editor en een publiceerbeslissing)",
+  "wat_jij_doet": "de shoppagina en homepagethema samenvoegen en bewust publiceren"
+ },
+ "2026-12-10-check-nieuwe-collectiepagina-gripsokken#4608fed4": {
+  "beoordeeld": "2026-12-11",
+  "claude": "ja",
+  "wat_claude_doet": "hi-shop-2.liquid aanpassen zodat de 1.0-kaart niet meer hardcoded aan de handle performance-gripsokken hangt, in het testthema",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-12-10-check-nieuwe-collectiepagina-gripsokken#7aba92b3": {
+  "beoordeeld": "2026-12-11",
+  "claude": "ja",
+  "wat_claude_doet": "redirects/links naar /collections/all vervangen door /collections/gripsokken in het testthema",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-12-10-check-nieuwe-collectiepagina-gripsokken#86e0fdb8": {
+  "beoordeeld": "2026-12-11",
+  "claude": "ja",
+  "wat_claude_doet": "de hi-shop-2-sectie voor /en vertalen en NL-links controleren in het testthema",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-12-10-check-nieuwe-collectiepagina-gripsokken#c718e81c": {
+  "beoordeeld": "2026-12-11",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten of de collectie op \"gripsokken\" of het 2.0-product mikt"
+ },
+ "2026-12-10-landkiezer-taal-internationale-markt#4fe4548d": {
+  "beoordeeld": "2026-12-11",
+  "claude": "ja",
+  "wat_claude_doet": "een duidelijkere land/taalkiezer (knop of label) bouwen in het werkthema 206490763591",
+  "wat_jij_doet": "controleren en live zetten"
+ },
+ "2026-12-10-landkiezer-taal-internationale-markt#d4743a35": {
+  "beoordeeld": "2026-12-11",
+  "claude": "nee",
+  "wat_claude_doet": "niets",
+  "wat_jij_doet": "besluiten of FR/DE via Translate & Adapt komt of bij EN/NL blijft"
+ },
  "backlog#01dc4258": {
   "beoordeeld": "2026-09-26",
   "claude": "nee",

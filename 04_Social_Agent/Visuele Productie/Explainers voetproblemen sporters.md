@@ -34,7 +34,7 @@ status: voorraad voor de ochtendroutine
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
 | E8 | Breuk in het vijfde middenvoetsbeentje | Waarom breken voetballers dat ene botje? | voetbal | gebruikt 2026-12-08 |
 | E9 | Kunstgrasteen (turf toe) | Deze blessure is vernoemd naar kunstgras | voetbal, rugby | gebruikt 2026-12-10 |
-| E10 | Achillespeesscheur | Iemand schopt je. Er staat niemand. | padel, tennis, voetbal | gebruikt 2026-12-11 |
+| E10 | Achillespeesscheur | Iemand schopt je. Er staat niemand. | padel, tennis, voetbal | verwijderd 2026-12-11 |
 
 Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: GRIP (zie [[2026-12-15 Productexplainer 2.0 vier reels]]).
 
@@ -171,7 +171,7 @@ Wel een herkenbare klacht om te toetsen, maar we vonden geen bruikbare bron. Eer
 
 ## E10 · Achillespeesscheur
 
-**Status:** gebruikt 2026-12-11 als `IEMAND SCHOPT JE. ER STAAT NIEMAND. | REEL | 18 MRT` (Upfront-stijl, script, productieblok, vijf re-hooks, twee tips en een check). Nieuw toegevoegd door de routine omdat de voorraad op was.
+**Status:** verwijderd 2026-12-11. Tigo: "niet relevant en saai" (leerregel in het geheugen: explainers alleen over problemen die de sporter van 18 tot 35 in de kernsporten zelf vaak meemaakt). Niet opnieuw gebruiken. Eerder die ochtend gebruikt als `IEMAND SCHOPT JE. ER STAAT NIEMAND. | REEL | 18 MRT` (Buffer-ID 6b1bb4bb25c0056361eee8cf). Nieuw toegevoegd door de routine omdat de voorraad op was.
 **Kern:** de pees die kuit en hiel verbindt, knapt bij een plotselinge afzet (stoppen, draaien, sprinten). Mensen voelen het alsof iemand tegen hun kuit of hiel trapt. Vooral mannen van 30 tot 50 in sporten met stoppen en starten. Boodschap: bouw rustig op, ga niet door op een zeurende pees, en bij een knap, een kuiltje of niet meer op je tenen kunnen staan meteen naar de huisarts.
 **Bronnen (zelf gelezen 11-12-2026; abstracts via PubMed E-utilities, omdat PubMed, PMC en StatPearls een bot-check gaven en Mayo Clinic 403):**
 - Čretnik en Košir, J Int Med Res 2023 (pubmed.ncbi.nlm.nih.gov/37976267): één Sloveense regio, 273.485 inwoners, 1991 tot 2015, 524 patiënten; 67% tijdens sport, 92,75% man, gemiddeld 39 jaar.

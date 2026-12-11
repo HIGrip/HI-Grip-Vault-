@@ -77,7 +77,7 @@ Schrijf elke `analytics.subscribe` uit met de eventnaam als vaste tekst. Shopify
 
 Doel: Meta ziet welke profielen op de teamorderpagina iets doen. Zo kun je per ad de acties zien en doelgroepen maken, en later optimaliseren op de actie. Een tweede aangepaste pixel naast `Teamlink-meting`, voor dezelfde Meta-pixel `3125677007638719` als het Meta-kanaal.
 
-Status 11-12-2026: **geplaatst en verbonden** in Shopify Klantevents als `Teamorder-acties Meta` (pixel-ID Shopify 374833479), toestemming: alleen Marketing, verkoop van gegevens: standaard. Getest op live: de pixel laadt op /pages/teamorder zonder consolefouten en een test-teamlink (club "TEST pixel", team "TEST", 11-12) is gemaakt. Dat Meta de events ontvangt, is nog niet bevestigd: de pixel draait in een afgeschermd frame waarvan het netwerkverkeer niet zichtbaar is. Controle: Events Manager > Overzicht, zoek `TeamlinkGemaakt` en `TeamorderActie`. Vervangt het concept in [[2026-12-04 Teamorder-kit en meet-events]] (dat gebruikte een lus en die weigert Shopify; deelklikken ontbraken).
+Status 11-12-2026: **geplaatst en verbonden** in Shopify Klantevents als `Teamorder-acties Meta` (pixel-ID Shopify 374833479), toestemming: alleen Marketing, verkoop van gegevens: standaard. Getest op live: de pixel laadt op /pages/teamorder zonder consolefouten en een test-teamlink (club "TEST pixel", team "TEST", 11-12) is gemaakt. Dat Meta de events ontvangt, is nog niet bevestigd: de pixel draait in een afgeschermd frame waarvan het netwerkverkeer niet zichtbaar is. Controle: Events Manager > Overzicht, zoek `TeamlinkGemaakt` en `TeamorderActie`. **Ontvangst bevestigd 11-12-2026** (via `meta-ads-officieel`): `TeamorderActie` 2×, `TeamlinkGemaakt` 1×, `TeamlinkGedeeld` 1×. Meta registreert ze op de URL `https://www.higrip.nl/` (niet /pages/teamorder), dus filter in Meta altijd op de eventnaam. Vervangt het concept in [[2026-12-04 Teamorder-kit en meet-events]] (dat gebruikte een lus en die weigert Shopify; deelklikken ontbraken).
 
 | Klantevent (live) | Meta custom event | Extra |
 |---|---|---|
@@ -122,6 +122,17 @@ analytics.subscribe('teamorder_club', function (e) { naarMeta('TeamorderAfrekene
 analytics.subscribe('stel_samen_gebruikt', function (e) { naarMeta('StelSamenGebruikt', e); });
 analytics.subscribe('winkelwagen_5plus_paar', function (e) { naarMeta('Winkelwagen5PlusPaar', e); });
 ```
+
+### Stand in Meta (11-12-2026)
+
+| Wat | Status | ID |
+|---|---|---|
+| Website-doelgroep `Teamorder actie 180d` (event `TeamorderActie`, 180 dagen) | Aangemaakt via de koppeling (akkoord Lars 11-12) | 120247985015120449 |
+| Aangepaste conversie `Teamorder actie` | **Nog door een mens te maken** (de koppeling kan het niet) | |
+| Aangepaste conversie `Teamlink gedeeld` | **Nog door een mens te maken** | |
+| Campagne die optimaliseert op `TeamorderActie` | Niet gemaakt: pas bij ±20 tot 50 acties per week, met akkoord Lars of Timo | |
+
+**Klikstappen aangepaste conversies:** Events Manager → gegevensbron HÏ Grip → Aangepaste conversies → Aangepaste conversie maken. Naam `Teamorder actie`; conversie-event: het aangepaste event `TeamorderActie` uit de lijst; **geen URL-regel** (Meta ziet de URL als de homepage); categorie Lead of Overig → Maken. Herhaal met naam `Teamlink gedeeld` en event `TeamlinkGedeeld`. Ze tellen vanaf het aanmaken, niet met terugwerkende kracht. Controleer daarna met `ads_get_customconversions` en zet de ID's in deze tabel.
 
 ### Testen en gebruiken in Meta
 

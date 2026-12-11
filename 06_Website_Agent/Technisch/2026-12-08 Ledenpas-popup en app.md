@@ -220,6 +220,6 @@ Op akkoord van Timo. Live thema is **`206497972551` "Ledenpas test 10-12-2026"**
 - Workflow "Welkomstmail ledenpas" staat aan. De SendWILL-popup staat uit; de SendWILL-automatiseringen zijn niet aangepast.
 - Getest op live: popup verschijnt vanzelf op telefoon en laptop, inschrijving met een eigen adres gaf `HIGRIP-RM2V`, mail met dezelfde code in de inbox, 3-pack 2.0 €38,21, twaalf pagina's zonder fouten.
 - Terugdraaien: `206448394567` publiceren, SendWILL-popup aan, workflow uit.
-- Op te ruimen: de proefklanten en proefcodes, en de uitgezette korting "Ledenpas 15%".
+- Opgeruimd op 11-12: vier proefcodes uitgezet (`NZ6G`, `J8U2`, `9V9H`, `RM2V`) en vier proefklanten verwijderd, op akkoord van Timo.
 
 > Map: [[06 Website Agent — Index]]

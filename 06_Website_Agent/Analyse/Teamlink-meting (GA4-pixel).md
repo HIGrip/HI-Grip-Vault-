@@ -66,6 +66,72 @@ analytics.subscribe('teamorder_club', stuur);
 
 Schrijf elke `analytics.subscribe` uit met de eventnaam als vaste tekst. Shopify herkent een abonnement alleen zo; met een lus geeft de editor de melding "De pixel volgt geen klantgedrag".
 
+## Waarom een eigen pixel nodig is
+
+- De Google-app en het Meta-kanaal van Shopify draaien in een afgeschermde omgeving. Ze zien geen knoppen op de pagina en sturen alleen de standaardevents van Shopify (paginaweergave, product bekeken, winkelwagen, checkout, aankoop).
+- De automatische klikmeting van GA4 werkt daardoor niet. Knoppen als Maak deellink, Kopieer en Delen zijn bovendien geen gewone links.
+- `add_to_cart` / `AddToCart` komt wel standaard binnen, maar zegt niet of het een teamorder is. Bij de teamlink rekent vaak een ander dagen later af, dus de deelklik is de meting die bij de advertentie hoort.
+- Een `fbq`-aanroep in het thema doet op live niets (`window.fbq` bestaat daar niet). Events naar Meta kunnen alleen via een aangepaste pixel in Klantevents.
+
+## Meta-pixel (teamorder-acties naar Meta)
+
+Doel: Meta ziet welke profielen op de teamorderpagina iets doen. Zo kun je per ad de acties zien en doelgroepen maken, en later optimaliseren op de actie. Een tweede aangepaste pixel naast `Teamlink-meting`, voor dezelfde Meta-pixel `3125677007638719` als het Meta-kanaal.
+
+Status 11-12-2026: code geschreven, **nog niet geplaatst en niet getest in Meta**. Vervangt het concept in [[2026-12-04 Teamorder-kit en meet-events]] (dat gebruikte een lus en die weigert Shopify; deelklikken ontbraken).
+
+| Klantevent (live) | Meta custom event | Extra |
+|---|---|---|
+| `teamlink_gemaakt` | `TeamlinkGemaakt` | |
+| `teamlink_whatsapp` | `TeamlinkGedeeld` | `kanaal` = whatsapp, `bron` |
+| `teamlink_gekopieerd` | `TeamlinkGedeeld` | `kanaal` = kopieer_of_delen, `bron` |
+| `teamorder_club` | `TeamorderAfrekenen` | |
+| `stel_samen_gebruikt`, `winkelwagen_5plus_paar` | `StelSamenGebruikt`, `Winkelwagen5PlusPaar` | nog niet live (werkthema teamorder-kit); gaan vanzelf mee |
+
+Elke actie stuurt ook `TeamorderActie` (met `actie`). Dat is het verzamel-event om op te leren: Meta wil ±50 conversies per week per advertentieset, en één event voor alle acties haalt dat eerder dan elk event apart. Maak deellink stuurt `TeamlinkGemaakt` én `TeamlinkGedeeld`, dus die klik telt 2× in `TeamorderActie`.
+
+`club` en `team` gaan bewust niet naar Meta: het is vrije tekst die een naam kan bevatten. In GA4 staan ze wel.
+
+### Plaatsen (eenmalig, door een mens)
+
+Shopify-admin → Instellingen → Klantevents → Aangepaste pixel toevoegen → naam `Teamorder-acties Meta` → machtiging: **Marketing** → code hieronder plakken → Opslaan → Verbinden.
+
+```js
+// Teamorder-acties naar Meta-pixel 3125677007638719.
+// Geen PageView: die stuurt het Meta-kanaal van Shopify al.
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3125677007638719');
+
+function naarMeta(naam, event, extra) {
+  const d = event.customData || {};
+  const data = Object.assign({ bron: d.bron, modus: d.modus, paar: d.paar }, extra || {});
+  if (d.waarde != null) { data.value = d.waarde; data.currency = d.valuta || 'EUR'; }
+  fbq('trackCustom', naam, data, { eventID: event.id + '-' + naam });
+  fbq('trackCustom', 'TeamorderActie', Object.assign({ actie: naam }, data), { eventID: event.id + '-actie' });
+}
+
+analytics.subscribe('teamlink_gemaakt', function (e) { naarMeta('TeamlinkGemaakt', e); });
+analytics.subscribe('teamlink_whatsapp', function (e) { naarMeta('TeamlinkGedeeld', e, { kanaal: 'whatsapp' }); });
+analytics.subscribe('teamlink_gekopieerd', function (e) { naarMeta('TeamlinkGedeeld', e, { kanaal: 'kopieer_of_delen' }); });
+analytics.subscribe('teamorder_club', function (e) { naarMeta('TeamorderAfrekenen', e); });
+// Nog niet live (werkthema teamorder-kit); gaan vanzelf mee zodra dat thema live staat.
+analytics.subscribe('stel_samen_gebruikt', function (e) { naarMeta('StelSamenGebruikt', e); });
+analytics.subscribe('winkelwagen_5plus_paar', function (e) { naarMeta('Winkelwagen5PlusPaar', e); });
+```
+
+### Testen en gebruiken in Meta
+
+1. **Testen:** Meta Events Manager → pixel HÏ Grip → Test Events → open higrip.nl/pages/teamorder, accepteer cookies, maak een teamlink en deel hem. `TeamlinkGemaakt`, `TeamlinkGedeeld` en `TeamorderActie` moeten verschijnen, en er mag geen tweede PageView bij komen.
+2. **Conversies maken:** Events Manager → Aangepaste conversies → maak er een op `TeamlinkGedeeld` (de deelklik) en een op `TeamorderActie`.
+3. **Zien per ad:** Ads Manager → Kolommen aanpassen → Aangepaste conversies. Werkt vanaf het moment van plaatsen, niet met terugwerkende kracht.
+4. **Doelgroepen:** Aangepaste doelgroep → Website → event `TeamorderActie` (180 dagen) voor retargeting. Een lookalike kan vanaf 100 mensen in die doelgroep.
+5. **Optimaliseren (Meta laten leren):** campagnedoel Verkoop of Leads met `TeamorderActie` als conversie, pas bij ±20 tot 50 acties per week. Daaronder stuurt Meta op ruis en lukt het vaak niet om het budget uit te geven. Een lopende advertentieset omzetten start de leerfase opnieuw: dat besluit Timo (verantwoordelijk voor de ads).
+
+Beperkingen: alleen browserkant. Telt alleen bezoekers die marketing-cookies accepteren. De koppeling aan de advertentie (via de Meta-cookie `_fbc`) moet in de eerste dagen worden gecontroleerd tegen GA4 (UTM `utm_content`). Server-side (Conversions API) voor deze events is niet gebouwd; zie de opties in [[2026-12-04 Teamorder-kit en meet-events]].
+
 ## Uitlezen
 
 - GA4 → Rapporten → Betrokkenheid → Gebeurtenissen → `teamlink_whatsapp` (aantal keer gedeeld via WhatsApp).

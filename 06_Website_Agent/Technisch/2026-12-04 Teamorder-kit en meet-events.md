@@ -34,7 +34,9 @@ Wat nodig is, door wie, en wat ik niet gedaan heb.
 3. Keuzes: (a) Shopify Admin aangepaste pixel plus Stape, GTM-server of vergelijkbaar (kost een tool of app: besluit Lars en Timo, ik installeer niets); (b) een eigen kleine functie (bijvoorbeeld Cloudflare Worker) die de aangepaste pixel aanroept; (c) alleen browserkant en in Meta Events Manager de custom conversions op de standaardevents laten rusten. Voor de klik-vraagtest in december is (c) of browserkant via de aangepaste pixel voldoende.
 4. Wie: Timo of Lars maakt het toegangstoken aan in Meta Events Manager (ik zie en gebruik geen tokens). Website Agent levert de aangepaste pixel-code en de payload; testen kan met Test Events in Events Manager.
 
-## Aangepaste pixel (concept, niet geplaatst)
+## Aangepaste pixel (concept, niet geplaatst; vervangen 11-12-2026)
+> Vervangen door de werkende versie in [[Teamlink-meting (GA4-pixel)]], sectie Meta-pixel. Dit concept gebruikt een lus (weigert Shopify) en mist de deelklikken.
+
 Plaats in Admin > Instellingen > Klantevents, naast de bestaande pixel 'Teamlink-meting'. Volgt dezelfde pixel-ID. Een mens plakt dit en test in Events Manager > Test Events.
 
 ```js

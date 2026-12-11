@@ -34,6 +34,7 @@ status: voorraad voor de ochtendroutine
 | E7 | Hete of brandende voeten op kunstgras | nog geen haak | voetbal, rugby | wacht op bronnen |
 | E8 | Breuk in het vijfde middenvoetsbeentje | Waarom breken voetballers dat ene botje? | voetbal | gebruikt 2026-12-08 |
 | E9 | Kunstgrasteen (turf toe) | Deze blessure is vernoemd naar kunstgras | voetbal, rugby | gebruikt 2026-12-10 |
+| E10 | Achillespeesscheur | Iemand schopt je. Er staat niemand. | padel, tennis, voetbal | gebruikt 2026-12-11 |
 
 Gripverlies in de schoen staat hier niet bij: dat is al PRODUCT EXPLAINER 1/4: GRIP (zie [[2026-12-15 Productexplainer 2.0 vier reels]]).
 
@@ -167,6 +168,18 @@ Wel een herkenbare klacht om te toetsen, maar we vonden geen bruikbare bron. Eer
 - Gupta e.a., Curr Rev Musculoskelet Med 2023 (europepmc.org/article/MED/37789169): review, mechanisme (geforceerd naar achteren buigen van de grote teen), komt ook voor bij voetbal.
 - Context: Eredivisie vanaf 2025/26 zonder kunstgras (eredivisie.nl, 28 mei 2024).
 **Eerlijk gripsokblok:** een gripsok houdt je voet stiller in je schoen (Apps 2022 ja, Friedl 2023 nee); effect op de grote teen niet onderzocht.
+
+## E10 · Achillespeesscheur
+
+**Status:** gebruikt 2026-12-11 als `IEMAND SCHOPT JE. ER STAAT NIEMAND. | REEL | 18 MRT` (Upfront-stijl, script, productieblok, vijf re-hooks, twee tips en een check). Nieuw toegevoegd door de routine omdat de voorraad op was.
+**Kern:** de pees die kuit en hiel verbindt, knapt bij een plotselinge afzet (stoppen, draaien, sprinten). Mensen voelen het alsof iemand tegen hun kuit of hiel trapt. Vooral mannen van 30 tot 50 in sporten met stoppen en starten. Boodschap: bouw rustig op, ga niet door op een zeurende pees, en bij een knap, een kuiltje of niet meer op je tenen kunnen staan meteen naar de huisarts.
+**Bronnen (zelf gelezen 11-12-2026; abstracts via PubMed E-utilities, omdat PubMed, PMC en StatPearls een bot-check gaven en Mayo Clinic 403):**
+- Čretnik en Košir, J Int Med Res 2023 (pubmed.ncbi.nlm.nih.gov/37976267): één Sloveense regio, 273.485 inwoners, 1991 tot 2015, 524 patiënten; 67% tijdens sport, 92,75% man, gemiddeld 39 jaar.
+- Leino e.a., Orthop J Sports Med 2022 (pubmed.ncbi.nlm.nih.gov/36389616): nationale registers Finland, alle volwassenen, 17,3 naar 32,3 per 100.000 persoonsjaren van 1997 tot 2019; stijging het sterkst bij ouderen. Dus geen sportcijfer.
+- Trap-gevoel en sporten: Cambridge University Hospitals NHS (cuh.nhs.uk/patient-information/achilles-tendon-rupture), Cleveland Clinic (my.clevelandclinic.org/health/articles/achilles-tendon-injury: tennis, squash, voetbal; 30 tot 40 jaar), Health NZ (info.health.nz/conditions-treatments/feet-and-ankles/achilles-tendon-rupture: stop-start-sporten, 30 tot 50 jaar).
+- Tips en alarmsignalen: Merck Manuals (achilles tendon tears: te hard te snel beginnen) en Sportzorg/VeiligheidNL (sportzorg.nl/blessures/achillespeesruptuur, gaat over overbelasting van de pees: te snelle opbouw, excentrische kuitoefeningen verkleinen de kans op terugkeer van klachten, alarmsignalen knap, kuiltje, niet op je tenen).
+- Niet te verifiëren en dus niet gebruikt: dat de Vlaamse anatoom Verheyen zijn eigen afgezette been ontleedde en de pees zo noemde (Wikipedia bevestigt alleen de amputatie en Corporis Humani Anatomia, 1693). Geen padelcijfers gevonden.
+**Eerlijk gripsokblok:** niet onderzocht, dus geen belofte. Dat preventietips een scheur voorkomen is niet bewezen; zo zeggen.
 
 ## Ad-versies (20 tot 25 s, Meta)
 

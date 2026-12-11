@@ -209,3 +209,13 @@ Ronde 4 (4-12, feedback Lars: social proof "veel te onoverzichtelijk", atleten e
 - Bijwerking: er komen nog 2 atleten bij (besluit Lars). Bij 3 of 4 atleten staan de kaarten op laptop staand naast elkaar (portret 4:5, daaronder quote, naam en positie). Een quote is optioneel. De quotetegels zijn op laptop 4:3 met grotere tekst. Theme commit `f41e108`.
 - Slot (sectie 13) is nu een tussensectie, geen koopsectie meer (feedback Lars). De kop en scroll-animatie zijn dezelfde als bij HÏ 12 · Slogan: wit en volt, de regels komen uit hun masker en schuiven uit elkaar. Daaronder staat een gewone pill-knop "Shop gripsokken". Op de achtergrond staat de slotfoto van de productpagina (hi-pdp-rb-zwart-veld.jpg) op 50%. Theme commit `4344a6e`.
 - Instagram (sectie 11) is nu een compacte tussensectie (besluit Lars). Bovenaan staat één balk met de kop (40 px), het account en de knop, op laptop met pijlen. Daaronder een strook kleine reels: 200 px op laptop, 44% op telefoon. Hoogte: 580 px op laptop, 508 px op telefoon. Theme commit `983f943`.
+
+## 11-12-2026 · verbeterpunten Lars (gepusht naar 206120517959, commit e80f32d in theme-homepage-funnel)
+- Social proof: kop op laptop op één regel; bij 4+ atleten staan ze naast elkaar met reviews eronder. Blokken Daan van der Avoird en Mees Voets staan er **uitgeschakeld** in: geen portret op de Drive en geen quote. Aanzetten in de editor zodra foto + letterlijke quote er zijn (Mees: na aankondiging).
+- 360: nieuwe instelling "Schone weergave" (aan): alleen de sok, geen kenmerk-knoppen, nummer, label, pijlen of uitleg; draait rustig rond (16 s per rondje, pauzeert bij slepen). Achtergrond van de frames maakt Lars zelf wit.
+- Over ons: "Standaard geluid aan". Browsers staan geluid pas toe na de eerste klik/tik; daarna gaat het geluid automatisch aan. Video laadt eerder (900px vooruit). Laptopversie is al 1080p en niet bijgesneden; de onscherpte zit in het bronbestand (nachtbeelden, 4,8 Mbps). Fix = scherpere export.
+- B2B: titel "HÏ Grip voor je club, winkel of studio."; telefoon-indeling "Catalogus" (Clubs lang links, Winkels en Studio's rechts).
+- Instagram: laptop 4 kaarten in beeld (groter), slepen met de muis en scrollwiel schuift de rij; klik op een reel opent hem groot op de site; alleen de volgknop/profiel gaat naar Instagram. Feed-cache 20 min (was 6 uur); Behold zelf ververst de volgers 1x per 24 uur (gratis plan).
+- Slot "Ga door waar anderen stoppen": telefoon 56px boven/onder en geen minimale hoogte meer.
+- [ ] P2 · Scherpere 16:9-export van de over ons-video (1080p, hogere bitrate) uploaden
+- [ ] P2 · Portret + quote Daan van der Avoird aanleveren en blok aanzetten

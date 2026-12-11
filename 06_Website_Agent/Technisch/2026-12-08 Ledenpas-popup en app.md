@@ -203,4 +203,14 @@ PageSpeed Insights (Lighthouse 13.7), beide thema's via preview, popup in `20649
 - Toegankelijkheid laptop wisselde: 96 bij home met ledenpas en 97 bij product live. Bij home kwam het door de aankondigingsbalk, niet door de popup.
 - De eigen metingen zijn afgebroken: Cloudflare gaf het meetprogramma een controlepagina (403). Een gewone browser had er geen last van.
 
+### Maar één pas per bestelling (2026-12-11)
+
+Timo merkte dat passen van meerdere mailadressen in de winkelwagen stapelden. Besluit: mag niet.
+
+- Oorzaak: passen moeten met bestelkortingen mogen combineren, anders werken ze niet met de bundels van Section Store. Daardoor combineren ze ook met elkaar.
+- Geprobeerd en afgevallen: alle passen als losse codes onder één korting. Die stapelen ook. De proefkorting "Ledenpas 15%" (`1946837090631`) is uitgezet.
+- Oplossing: het script in de sectie houdt alleen de laatste `HIGRIP-`code in de winkelwagen, ook bij een ingetypte code. Getest in `206497972551` op de winkelwagenpagina: 3-pack 2.0 blijft €38,21.
+- De echte grens zit in de checkout: een pas werkt alleen op het mailadres waarop hij staat (getest 10-12). Tot dat adres is ingevuld kan de checkout twee ingetypte passen nog tonen. Snelle betaalknoppen zijn niet getest.
+- Blijft stapelen: een pas met influencercodes die zelf mogen combineren, zoals `MIKE10`.
+
 > Map: [[06 Website Agent — Index]]

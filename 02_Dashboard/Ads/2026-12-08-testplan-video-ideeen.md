@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "Voorstel van de Ads Agent (v3, na twee QA-rondes): test eerst de eerste 3 seconden van de founder-ad (rugby) en Hoe kwam het zover (voetbal), 3 hooks per idee, 18 t/m 24 januari 2027 voor €168 uit nieuw budget. Fase 2 (max €140) alleen na een go. Niet in december. Uitgavenplafond moet €333 omhoog. Vijf ja/nee-besluiten voor Lars of Timo."
-gerelateerd: [2026-12-08-opzet-testplan-video-ideeen, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-12-04-ads-teamorder-klikvraagtest-opzet, 2026-12-04-teamorder-ads-voorstel-meta-inrichting]
+gerelateerd: [2026-12-08-opzet-testplan-video-ideeen, 2026-12-02-meta-ads-winnaars-en-video-opzet, 2026-12-04-ads-teamorder-klikvraagtest-opzet, 2026-12-04-teamorder-ads-voorstel-meta-inrichting, 2026-12-11-niche-ads-plan-positieve-roas]
 vervangt: []
 bronbestand: ""
 deadline: ""

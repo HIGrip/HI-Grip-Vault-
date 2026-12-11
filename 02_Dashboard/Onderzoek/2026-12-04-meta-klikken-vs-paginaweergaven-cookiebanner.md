@@ -9,7 +9,7 @@ categorie: Social
 status: nieuw
 prioriteit: P1
 samenvatting: "De cookiebanner verschijnt gewoon, ook met de user-agent van de Facebook- en Instagram-app, maar hij is wel de hoofdoorzaak van het gat: in Nederland ziet Meta een bezoek pas na Accepteren, en Meta, GA4 en Shopify missen dezelfde bezoekers (827 paginaweergaven, 866 Shopify-sessies op 1.500 linkklikken). Optimaliseren op paginaweergaven is daardoor gevaarlijk: de Black Friday-campagne kreeg zo vooral meetbare bezoekers buiten de toestemmingslanden (18 van ruim 380 sessies uit Nederland, 0 winkelwagens)."
-gerelateerd: [2026-11-27-meta-black-friday-klikken-vs-paginaweergaven, 2026-11-27-meta-campagne-diagnose-rugby-voetbal-product, 2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-12-02-funnel-90-dagen-tegen-benchmark, 2026-12-04-teamorder-ads-voorstel-meta-inrichting, 2026-11-29-meta-roas-3-plan]
+gerelateerd: [2026-11-27-meta-black-friday-klikken-vs-paginaweergaven, 2026-11-27-meta-campagne-diagnose-rugby-voetbal-product, 2026-12-01-meta-rugby-voetbal-na-performance-days, 2026-12-02-funnel-90-dagen-tegen-benchmark, 2026-12-04-teamorder-ads-voorstel-meta-inrichting, 2026-11-29-meta-roas-3-plan, 2026-12-11-niche-ads-plan-positieve-roas]
 vervangt: []
 bronbestand: ""
 deadline: ""

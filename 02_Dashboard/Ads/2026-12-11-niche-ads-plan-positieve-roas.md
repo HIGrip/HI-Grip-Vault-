@@ -35,8 +35,9 @@ Vraag van Timo (11-12): in plaats van standaard ads veel meer niche-ads draaien;
 ## Acties
 - [ ] P1 · Besluit: Instagram Reels uit de lopende teamorder-vraagtest halen (93% van de uitgaven gaat daarheen, 8 gemeten sessies in Shopify op 183 klikken)
 - [ ] P1 · Besluit: het niche-plan van 11 januari tot 5 februari goedkeuren, betaald uit de €450 die voor de warme herhaling van de teamorder stond (Timo en Lars)
-- [ ] P1 · Website Agent: vier landingspagina's (smalle voet, halve maat te groot, tenen stoten, zelf bedachte oplossing) klaar vóór 8 januari, elk met dezelfde belofte als de ad en een eerlijk blok "wanneer helpt het niet"
+- [ ] P1 · Website Agent: op /pages/performance-gripsokken vóór 8 januari per ad een eigen kop tonen via ?ad= (schuiven, smalle voet, tenen, blaren); geen vier losse pagina's
 - [ ] P1 · Design Agent: per probleem één ad (4:5 en 9:16) met echte foto, volgens bevinding 7, klaar vóór 8 januari
+- [ ] P1 · Besluit: blaren-ad toestaan als uitzondering op de regel "geen blarenclaim" (Timo en Lars); anders draait de ad "twee paar sokken, tape" als vierde
 - [ ] P2 · Timo: echte verzend- en betaalkosten per webshopbestelling doorgeven, zodat de grens van €71 definitief wordt
 - [ ] P2 · Timo: uitgavenplafond van het account met €200 verhogen vóór 11 januari
 
@@ -99,7 +100,7 @@ De meeste bronnen raden breed aan en laten de advertentie zelf de juiste mensen 
 - Geen niche haalt het: stoppen met koude Meta-ads, het restant van €237 niet uitgeven.
 - Bij opschalen: hooguit 20% meer budget per 3 dagen, en alleen zolang de marge hoger is dan de kosten.
 
-### 7. Nieuwe richting: niche op het probleem (Timo, 11-12)
+### 7. Nieuwe richting: niche op het probleem (Timo, 11-12; ads en landingspagina's vervangen door bevinding 8)
 Timo: de teamorder staat al live; nog nicher, op voetproblemen (brede schoenen, smalle voeten, pijn aan tenen, koude tenen, blaren). Elk probleem is getoetst op: lost de sok het op, is er vraag, mag het.
 
 | Probleem | Lost de sok het op? | Oordeel |
@@ -123,6 +124,40 @@ Tegenstrijdig: de one-pagers 2.0 zeggen "geen blaren" ([[Performance Grip Socks 
 | 4 Noodoplossing | Flatlay: twee paar sokken, tape, strakgetrokken veter; daarnaast één paar HÏ Grip | TWEE PAAR SOKKEN. TAPE. NOG STRAKKER STRIKKEN. | Je hebt alles al geprobeerd om je voet stil te houden. Probeer één paar dat ervoor gemaakt is. 3-pack €44,95, gratis verzonden, 30 dagen retour. | Eén paar is genoeg |
 
 Opzet: 4 sets met precies dezelfde doelgroep (NL, 18 tot 44, voetbal, padel, tennis of rugby), zodat alleen het probleem verschilt. 11 t/m 20 januari, €7 per dag per set (€280); daarna de winnaar, 25 januari t/m 5 februari, €14 per dag (€168). Totaal €448. Stopregel en quittepunt (€71, 3-pack maximaal €24) blijven. Nadeel: Meta kan niet op smalle voeten of maat richten; de ad zelf moet de juiste mensen eruit halen.
+
+### 8. Vier ads en campagne-opbouw, getoetst aan lopende ads (11-12)
+Ideeën van Timo: blaren, smalle voeten, schuiven, tenen, te brede schoen (vijf). Smalle voet en brede schoen zijn hetzelfde probleem en worden één ad.
+
+**Bewijs (Ad Library, zelf gelezen op 11-12; looptijd is een aanwijzing, geen resultaat):**
+| Merk | Sinds | Hoek |
+|---|---|---|
+| Stepzz, basketbal (1339517241625923) | 9-7-2026, 155 dagen | Voet schuift in de schoen, je ziet het alleen niet; video 35 s; 3+3 gratis |
+| Tapedesign, padel/tennis (1029376226687762) | 30-7-2026, 134 dagen | Eén moment: richting wisselen aan het net, voet glijdt; stilstaand beeld; prijs in de tekst |
+| Danish Endurance, NL (1774032050229623) | 21-4-2026, 234 dagen | "Minder blaren, meer kilometers", als voordeel in een lijst, niet als vraag |
+| Stepzz, hardlopen (1804772074091619) | 5-11-2026, 36 dagen | Niet je schoenen maar je sokken, met blaren |
+| Stepzz, 10 paar (1341865887459242) | 14-9-2025, 453 dagen | Alleen bundelprijs |
+
+Lessen: probleem eerst, één herkenbaar moment, daarna pas de sok, en de bundelprijs erbij. Voor "smalle voeten" vond ik geen lopende gripsok-ad: de test is daar het minst onderbouwd. Winning Hunter (verkoper, 10.000 ads): 82% heeft tekst in de eerste seconde, 24% opent met het probleem.
+
+**Meta-regel (zelf gelezen):** "Last van depressie? Krijg nu hulp." staat als verboden voorbeeld. "Last van blaren?" en "Last van je tenen?" hebben dezelfde vorm en lopen dus risico. NORVI draait wel een vergelijkbare zin over pijnlijke voeten, dus handhaving is wisselend. Beschrijf het probleem, vraag er niet naar.
+
+| Ad | Kop in beeld | Beeld | Tekst | Kop onder de ad |
+|---|---|---|---|---|
+| A schuiven | JE SCHOEN STAAT STIL. JE VOET NIET. | Scherpe schoen op de grond, voet bewogen | Je remt, draait en sprint. En elke keer schuift je voet een stukje door je schoen. Begin bij je sokken: de siliconen zones van HÏ Grip houden je voet vast. 3-pack €44,95, gratis verzonden. | Stop met schuiven in je schoen |
+| B smalle voet, brede schoen | SMALLE VOET. BREDE SCHOEN. | Van bovenaf: voet met lege ruimte links en rechts | Strakker strikken helpt even. De siliconen zones van HÏ Grip houden je voet vast als je schoen net te ruim zit. Veel te groot? Dan heb je een andere maat nodig. 3-pack €44,95, 30 dagen retour. | Voor schoenen die net te ruim zitten |
+| C tenen | JE SCHOEN STOPT. JE TENEN NIET. | Doorsnede van opzij: tenen tegen de neus | Bij elke stop schuift je voet naar voren, tot je tenen de neus raken. HÏ Grip houdt je voet vast in je schoen. 3-pack €44,95, gratis verzonden. | Grip in je schoen |
+| D blaren (na besluit) | BLAREN BEGINNEN BIJ WRIJVING. | Hiel en sok van dichtbij, geen wond | Huid, sok en schoen schuiven langs elkaar. De 2.0 is naadloos gebreid en heeft siliconen zones die je voet vasthouden. 3-pack €44,95, 30 dagen retour. | Naadloos. Met grip. |
+
+D belooft niets, maar suggereert wel: in strijd met de vaste regel en het besluit van Lars van 02-12. De live productpagina en /pages/performance-gripsokken noemen blaren al; dat moet dus ook gelijkgetrokken worden.
+
+**Opbouw:**
+- Campagne `HG_NL_VOETPROBLEEM_2027-01-11`: doel Verkoop, veiling, budget per set (geen campagnebudget), laagste kosten zonder bodplafond.
+- Vier sets: `A_schuiven`, `B_smallevoet`, `C_tenen`, `D_blaren`. Elk €7 per dag, 11 t/m 20 januari, één ad. Reden: bij één set kiest Meta zelf; in de teamorder-test kreeg één van de twee ads 96% van het geld (€12,81 van €13,34).
+- Doelgroep in alle sets gelijk: NL, 18 t/m 44, Advantage+ doelgroep uit. Interesses (één is genoeg): Voetbal (sport) 6003442346642, Verenigingsvoetbal 6003107902433, Zaalvoetbal 6003169816561, rugby (sport) 6003123320749, Padel 6003198822601, Tennis (sport) 6003397425735.
+- Plaatsingen: Instagram-feed en -stories, Facebook-feed. Geen Reels.
+- Optimaliseren op Aankoop; geeft een set na 3 dagen minder dan de helft uit, dan Checkout. Attributie 7 dagen klik, 1 dag weergave; beoordelen op Shopify.
+- Knop Nu kopen. Link `https://www.higrip.nl/pages/performance-gripsokken?ad=<a/b/c/d>&utm_source=meta&utm_medium=paid_social&utm_campaign=voetprobleem_jan&utm_content=<ad>` ([CHECK] Website: welke ad-nummers de pagina kent).
+- Formaten 4:5 (feed) en 9:16 (stories). Alle Advantage+ creative-verbeteringen uit.
 
 ## Wat niet lukte
 - Nederlandse doelgroepgroottes per interesse: de koppeling geeft alleen wereldwijde cijfers.
